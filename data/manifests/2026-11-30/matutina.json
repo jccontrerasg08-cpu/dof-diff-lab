@@ -1,0 +1,51 @@
+{
+  "edition": "matutina",
+  "generated_at": "2026-11-30T13:32:24+00:00",
+  "insights": {
+    "by_document_type": {
+      "acuerdo": 2,
+      "aviso": 8,
+      "circular": 2,
+      "convenio": 5,
+      "norma": 1,
+      "otro": 4,
+      "resolucion": 2,
+      "sentencia": 1
+    },
+    "by_issuer": {
+      "BANCO DE MEXICO": 3,
+      "COMISION FEDERAL DE ELECTRICIDAD": 1,
+      "FISCALIA GENERAL DE LA REPUBLICA": 1,
+      "INSTITUTO NACIONAL ELECTORAL": 1,
+      "SECRETARIA ANTICORRUPCION Y BUEN GOBIERNO": 1,
+      "SECRETARIA DE DESARROLLO AGRARIO, TERRITORIAL Y URBANO": 1,
+      "SECRETARIA DE ECONOMIA": 2,
+      "SECRETARIA DE ENERGIA": 1,
+      "SECRETARIA DE GOBERNACION": 6,
+      "SECRETARIA DE LAS MUJERES": 5,
+      "SECRETARIA DE SALUD": 2,
+      "SUPREMA CORTE DE JUSTICIA DE LA NACION": 1
+    },
+    "by_topic": {
+      "energy": 1,
+      "environment": 1,
+      "financial": 1,
+      "other": 22
+    }
+  },
+  "normalized_path": "data/normalized/2026-11-30/matutina.json",
+  "normalized_sha256": "f6b2e6fd276e572285fa6d818b262783fa96478e4b22421f6bdde05382d13984",
+  "note_count": 25,
+  "parser_version": "1.1",
+  "publication_date": "2026-11-30",
+  "schema_version": "1.1",
+  "source": {
+    "content_type": "text/html",
+    "http_status": 200,
+    "index_url": "https://dof.gob.mx/index_113.php?year=2026&month=11&day=30",
+    "raw_retained": false,
+    "raw_sha256": "6eb806eaf4ad40cc74676dd68ba14cffa50036c2eddee0ce1f41522d1289bdd9",
+    "raw_size": 98061
+  },
+  "status": "changed"
+}
