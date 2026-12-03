@@ -1,39 +1,20 @@
 {
   "edition": "matutina",
-  "generated_at": "2026-12-02T17:28:06+00:00",
+  "generated_at": "2026-12-03T02:08:30+00:00",
   "insights": {
     "by_document_type": {
-      "acuerdo": 5,
-      "aviso": 5,
-      "circular": 2,
-      "convenio": 7,
-      "decreto": 1,
-      "otro": 4,
-      "sentencia": 1
+      "acuerdo": 1
     },
     "by_issuer": {
-      "BANCO DE MEXICO": 4,
-      "CONSEJO NACIONAL DE NORMALIZACION Y CERTIFICACION DE COMPETENCIAS LABORALES": 2,
-      "FISCALIA GENERAL DE LA REPUBLICA": 1,
-      "INSTITUTO NACIONAL ELECTORAL": 2,
-      "PRESIDENCIA DE LA REPUBLICA": 1,
-      "SECRETARIA ANTICORRUPCION Y BUEN GOBIERNO": 1,
-      "SECRETARIA DE DESARROLLO AGRARIO, TERRITORIAL Y URBANO": 1,
-      "SECRETARIA DE EDUCACION PUBLICA": 1,
-      "SECRETARIA DE GOBERNACION": 4,
-      "SECRETARIA DE HACIENDA Y CREDITO PUBLICO": 1,
-      "SECRETARIA DE INFRAESTRUCTURA, COMUNICACIONES Y TRANSPORTES": 1,
-      "SECRETARIA DE LAS MUJERES": 5,
-      "SUPREMA CORTE DE JUSTICIA DE LA NACION": 1
+      "PRESIDENCIA DE LA REPUBLICA": 1
     },
     "by_topic": {
-      "financial": 1,
-      "other": 24
+      "other": 1
     }
   },
   "normalized_path": "data/normalized/2026-12-02/matutina.json",
-  "normalized_sha256": "21e710e4a9a545e6194da0f995b3d094693f4f732e54c3586319f7721f84c333",
-  "note_count": 25,
+  "normalized_sha256": "94edf4d77e5cc6323caab6b6b72600658acae8e2c6946595ac058a435ff45a98",
+  "note_count": 1,
   "parser_version": "1.1",
   "publication_date": "2026-12-02",
   "schema_version": "1.1",
@@ -42,8 +23,8 @@
     "http_status": 200,
     "index_url": "https://dof.gob.mx/index_113.php?year=2026&month=12&day=02",
     "raw_retained": false,
-    "raw_sha256": "d4ffb4bb2d4e952ccef29ab88077ab5e9c0d2777e7d60fc67003a552191cd081",
-    "raw_size": 90686
+    "raw_sha256": "0c7dc16f2159d310bb93f08ff0ea1fc01393d36ad75c08884085e7a9d87a97dd",
+    "raw_size": 46779
   },
-  "status": "no_change"
+  "status": "changed"
 }
