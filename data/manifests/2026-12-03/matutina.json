@@ -1,0 +1,50 @@
+{
+  "edition": "matutina",
+  "generated_at": "2026-12-03T18:14:38+00:00",
+  "insights": {
+    "by_document_type": {
+      "acuerdo": 4,
+      "aviso": 5,
+      "convenio": 9,
+      "otro": 5,
+      "sentencia": 1
+    },
+    "by_issuer": {
+      "BANCO DE MEXICO": 3,
+      "INSTITUTO NACIONAL ELECTORAL": 1,
+      "SECRETARIA DE DESARROLLO AGRARIO, TERRITORIAL Y URBANO": 2,
+      "SECRETARIA DE ENERGIA": 1,
+      "SECRETARIA DE GOBERNACION": 3,
+      "SECRETARIA DE HACIENDA Y CREDITO PUBLICO": 2,
+      "SECRETARIA DE INFRAESTRUCTURA, COMUNICACIONES Y TRANSPORTES": 1,
+      "SECRETARIA DE LAS MUJERES": 6,
+      "SECRETARIA DE SALUD": 1,
+      "SECRETARIA DEL TRABAJO Y PREVISION SOCIAL": 1,
+      "SUPREMA CORTE DE JUSTICIA DE LA NACION": 1,
+      "TALLERES GRAFICOS DE MEXICO": 1,
+      "TRIBUNAL SUPERIOR AGRARIO": 1
+    },
+    "by_topic": {
+      "energy": 1,
+      "financial": 1,
+      "labor": 1,
+      "other": 20,
+      "public_procurement": 1
+    }
+  },
+  "normalized_path": "data/normalized/2026-12-03/matutina.json",
+  "normalized_sha256": "e9f74acbf6c9904545f8ecaee7f48c9aadfe90266ee52996ec48ed07bc7523fb",
+  "note_count": 24,
+  "parser_version": "1.1",
+  "publication_date": "2026-12-03",
+  "schema_version": "1.1",
+  "source": {
+    "content_type": "text/html",
+    "http_status": 200,
+    "index_url": "https://dof.gob.mx/index_113.php?year=2026&month=12&day=03",
+    "raw_retained": false,
+    "raw_sha256": "7de49744a785f3c256c7175da054114b5af44708d603ed9741f29b62dd0a07ab",
+    "raw_size": 89591
+  },
+  "status": "changed"
+}
