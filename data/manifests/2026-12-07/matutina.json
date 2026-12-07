@@ -1,0 +1,62 @@
+{
+  "edition": "matutina",
+  "generated_at": "2026-12-07T13:15:43+00:00",
+  "insights": {
+    "by_document_type": {
+      "acuerdo": 8,
+      "aviso": 9,
+      "circular": 2,
+      "convenio": 8,
+      "decreto": 3,
+      "otro": 7,
+      "sentencia": 1
+    },
+    "by_issuer": {
+      "ARCHIVO GENERAL DE LA NACION": 1,
+      "BANCO DE MEXICO": 3,
+      "COMISION NACIONAL DE LOS DERECHOS HUMANOS": 1,
+      "COMISION NACIONAL DE LOS SALARIOS MINIMOS": 1,
+      "CONSEJO DE SALUBRIDAD GENERAL": 2,
+      "FISCALIA GENERAL DE LA REPUBLICA": 1,
+      "INSTITUTO MEXICANO DEL SEGURO SOCIAL": 1,
+      "INSTITUTO NACIONAL ELECTORAL": 2,
+      "PRESIDENCIA DE LA REPUBLICA": 3,
+      "PROCURADURIA FEDERAL DEL CONSUMIDOR": 1,
+      "SECRETARIA ANTICORRUPCION Y BUEN GOBIERNO": 2,
+      "SECRETARIA DE CIENCIA, HUMANIDADES, TECNOLOGIA E INNOVACION": 1,
+      "SECRETARIA DE DESARROLLO AGRARIO, TERRITORIAL Y URBANO": 1,
+      "SECRETARIA DE GOBERNACION": 1,
+      "SECRETARIA DE HACIENDA Y CREDITO PUBLICO": 3,
+      "SECRETARIA DE INFRAESTRUCTURA, COMUNICACIONES Y TRANSPORTES": 1,
+      "SECRETARIA DE LAS MUJERES": 5,
+      "SECRETARIA DE MARINA": 4,
+      "SECRETARIA DE SALUD": 2,
+      "SUPREMA CORTE DE JUSTICIA DE LA NACION": 1,
+      "TRIBUNAL FEDERAL DE JUSTICIA ADMINISTRATIVA": 1
+    },
+    "by_topic": {
+      "data_protection": 1,
+      "financial": 2,
+      "fiscal": 1,
+      "health": 3,
+      "other": 29,
+      "public_procurement": 1,
+      "trade": 1
+    }
+  },
+  "normalized_path": "data/normalized/2026-12-07/matutina.json",
+  "normalized_sha256": "78de225b5b64b2a2d86a4b962d197408684bc11fe0c38266c1f2f947f2f18471",
+  "note_count": 38,
+  "parser_version": "1.1",
+  "publication_date": "2026-12-07",
+  "schema_version": "1.1",
+  "source": {
+    "content_type": "text/html",
+    "http_status": 200,
+    "index_url": "https://dof.gob.mx/index_113.php?year=2026&month=12&day=07",
+    "raw_retained": false,
+    "raw_sha256": "4a4d44aaa7bd4c0011d54d36e82dde4796a4915cae585441c9a0309d79f37d5e",
+    "raw_size": 115804
+  },
+  "status": "changed"
+}
