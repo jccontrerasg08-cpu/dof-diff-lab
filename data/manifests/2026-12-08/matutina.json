@@ -1,0 +1,53 @@
+{
+  "edition": "matutina",
+  "generated_at": "2026-12-08T07:44:17+00:00",
+  "insights": {
+    "by_document_type": {
+      "acuerdo": 9,
+      "aviso": 6,
+      "circular": 1,
+      "convenio": 7,
+      "norma": 3,
+      "otro": 7,
+      "sentencia": 1
+    },
+    "by_issuer": {
+      "BANCO DE MEXICO": 3,
+      "FISCALIA GENERAL DE LA REPUBLICA": 1,
+      "FONDO NACIONAL DE PENSIONES DE LOS TRABAJADORES AL SERVICIO DEL ESTADO": 1,
+      "INSTITUTO MEXICANO DEL SEGURO SOCIAL": 4,
+      "INSTITUTO NACIONAL DE CIENCIAS PENALES": 3,
+      "INSTITUTO NACIONAL ELECTORAL": 2,
+      "ORGANO DE ADMINISTRACION JUDICIAL": 1,
+      "PROCURADURIA DE LA DEFENSA DEL CONTRIBUYENTE": 1,
+      "SECRETARIA ANTICORRUPCION Y BUEN GOBIERNO": 1,
+      "SECRETARIA DE DESARROLLO AGRARIO, TERRITORIAL Y URBANO": 2,
+      "SECRETARIA DE ECONOMIA": 3,
+      "SECRETARIA DE GOBERNACION": 1,
+      "SECRETARIA DE HACIENDA Y CREDITO PUBLICO": 4,
+      "SECRETARIA DE LAS MUJERES": 6,
+      "SUPREMA CORTE DE JUSTICIA DE LA NACION": 1
+    },
+    "by_topic": {
+      "environment": 1,
+      "financial": 1,
+      "fiscal": 3,
+      "other": 29
+    }
+  },
+  "normalized_path": "data/normalized/2026-12-08/matutina.json",
+  "normalized_sha256": "d61af176251a63c5c4424482647e4f646fe83cf795455d4406bc1502d09ddda9",
+  "note_count": 34,
+  "parser_version": "1.1",
+  "publication_date": "2026-12-08",
+  "schema_version": "1.1",
+  "source": {
+    "content_type": "text/html",
+    "http_status": 200,
+    "index_url": "https://dof.gob.mx/index_113.php?year=2026&month=12&day=08",
+    "raw_retained": false,
+    "raw_sha256": "3f07749e846f0bf2571ffde3acc1ef1947cab4980cbb7e26da6bc392662f477b",
+    "raw_size": 108946
+  },
+  "status": "changed"
+}
