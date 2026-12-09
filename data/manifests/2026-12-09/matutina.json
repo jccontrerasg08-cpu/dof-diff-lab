@@ -1,0 +1,51 @@
+{
+  "edition": "matutina",
+  "generated_at": "2026-12-09T06:47:09+00:00",
+  "insights": {
+    "by_document_type": {
+      "acuerdo": 2,
+      "aviso": 5,
+      "circular": 2,
+      "convenio": 6,
+      "norma": 4,
+      "otro": 7,
+      "resolucion": 1,
+      "sentencia": 1
+    },
+    "by_issuer": {
+      "BANCO DE MEXICO": 3,
+      "INSTITUTO MEXICANO DE LA PROPIEDAD INDUSTRIAL": 2,
+      "INSTITUTO NACIONAL DE ECOLOGIA Y CAMBIO CLIMATICO": 1,
+      "INSTITUTO NACIONAL ELECTORAL": 1,
+      "SECRETARIA DE CULTURA": 1,
+      "SECRETARIA DE DESARROLLO AGRARIO, TERRITORIAL Y URBANO": 1,
+      "SECRETARIA DE ECONOMIA": 5,
+      "SECRETARIA DE HACIENDA Y CREDITO PUBLICO": 2,
+      "SECRETARIA DE INFRAESTRUCTURA, COMUNICACIONES Y TRANSPORTES": 1,
+      "SECRETARIA DE LAS MUJERES": 5,
+      "SECRETARIA DE MARINA": 1,
+      "SECRETARIA DE RELACIONES EXTERIORES": 4,
+      "SUPREMA CORTE DE JUSTICIA DE LA NACION": 1
+    },
+    "by_topic": {
+      "environment": 2,
+      "financial": 1,
+      "other": 25
+    }
+  },
+  "normalized_path": "data/normalized/2026-12-09/matutina.json",
+  "normalized_sha256": "5b1e5c9bde3227ca284257bdb2103fd94dc4095580762e29236bec2f61987e7d",
+  "note_count": 28,
+  "parser_version": "1.1",
+  "publication_date": "2026-12-09",
+  "schema_version": "1.1",
+  "source": {
+    "content_type": "text/html",
+    "http_status": 200,
+    "index_url": "https://dof.gob.mx/index_113.php?year=2026&month=12&day=09",
+    "raw_retained": false,
+    "raw_sha256": "154b0f12a3a947ef495a085cd483ed4f20b3499a4e8b34a3b95a901641e318f9",
+    "raw_size": 98170
+  },
+  "status": "changed"
+}
