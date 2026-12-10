@@ -1,0 +1,54 @@
+{
+  "edition": "matutina",
+  "generated_at": "2026-12-10T06:16:26+00:00",
+  "insights": {
+    "by_document_type": {
+      "acuerdo": 6,
+      "aviso": 5,
+      "circular": 4,
+      "convenio": 3,
+      "convocatoria": 1,
+      "otro": 10,
+      "sentencia": 1
+    },
+    "by_issuer": {
+      "AUDITORIA SUPERIOR DE LA FEDERACION": 2,
+      "BANCO DE MEXICO": 4,
+      "COMISION FEDERAL DE ELECTRICIDAD": 1,
+      "CORREDOR INTEROCEANICO DEL ISTMO DE TEHUANTEPEC": 1,
+      "INSTITUTO NACIONAL DE ESTADISTICA Y GEOGRAFIA": 1,
+      "INSTITUTO NACIONAL ELECTORAL": 1,
+      "SECRETARIA ANTICORRUPCION Y BUEN GOBIERNO": 1,
+      "SECRETARIA DE CIENCIA, HUMANIDADES, TECNOLOGIA E INNOVACION": 1,
+      "SECRETARIA DE DESARROLLO AGRARIO, TERRITORIAL Y URBANO": 1,
+      "SECRETARIA DE GOBERNACION": 3,
+      "SECRETARIA DE HACIENDA Y CREDITO PUBLICO": 4,
+      "SECRETARIA DE INFRAESTRUCTURA, COMUNICACIONES Y TRANSPORTES": 1,
+      "SECRETARIA DE LAS MUJERES": 1,
+      "SECRETARIA DE RELACIONES EXTERIORES": 4,
+      "SECRETARIA DE SALUD": 2,
+      "SUPREMA CORTE DE JUSTICIA DE LA NACION": 1,
+      "TRIBUNAL DE DISCIPLINA JUDICIAL": 1
+    },
+    "by_topic": {
+      "energy": 1,
+      "financial": 2,
+      "other": 27
+    }
+  },
+  "normalized_path": "data/normalized/2026-12-10/matutina.json",
+  "normalized_sha256": "acd7dea582b3685f03127283f517465646a9a552e1277140d615620600093f1b",
+  "note_count": 30,
+  "parser_version": "1.1",
+  "publication_date": "2026-12-10",
+  "schema_version": "1.1",
+  "source": {
+    "content_type": "text/html",
+    "http_status": 200,
+    "index_url": "https://dof.gob.mx/index_113.php?year=2026&month=12&day=10",
+    "raw_retained": false,
+    "raw_sha256": "a5cb3d1db168df5175846f9d25108cc833e4bcc2df88341771dc86cdd05288c9",
+    "raw_size": 104445
+  },
+  "status": "changed"
+}
