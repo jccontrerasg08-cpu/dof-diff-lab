@@ -1,0 +1,55 @@
+{
+  "edition": "matutina",
+  "generated_at": "2026-12-14T06:28:45+00:00",
+  "insights": {
+    "by_document_type": {
+      "acuerdo": 8,
+      "aviso": 7,
+      "convenio": 7,
+      "otro": 7,
+      "resolucion": 1,
+      "sentencia": 1
+    },
+    "by_issuer": {
+      "AGENCIA DE TRANSFORMACION DIGITAL Y TELECOMUNICACIONES": 2,
+      "BANCO DE MEXICO": 4,
+      "CENTRO NACIONAL DE CONTROL DE ENERGIA": 1,
+      "COMISION NACIONAL PARA LA PROTECCION Y DEFENSA DE LOS USUARIOS DE SERVICIOS FINANCIEROS": 1,
+      "CONSEJO DE SALUBRIDAD GENERAL": 1,
+      "INSTITUTO MEXICANO DEL SEGURO SOCIAL": 1,
+      "SECRETARIA DE CIENCIA, HUMANIDADES, TECNOLOGIA E INNOVACION": 1,
+      "SECRETARIA DE DESARROLLO AGRARIO, TERRITORIAL Y URBANO": 4,
+      "SECRETARIA DE ECONOMIA": 1,
+      "SECRETARIA DE GOBERNACION": 2,
+      "SECRETARIA DE HACIENDA Y CREDITO PUBLICO": 2,
+      "SECRETARIA DE LAS MUJERES": 5,
+      "SECRETARIA DE SALUD": 1,
+      "SECRETARIA DE TURISMO": 1,
+      "SUPREMA CORTE DE JUSTICIA DE LA NACION": 1,
+      "TRIBUNAL FEDERAL DE JUSTICIA ADMINISTRATIVA": 3
+    },
+    "by_topic": {
+      "energy": 1,
+      "environment": 1,
+      "financial": 2,
+      "fiscal": 2,
+      "health": 2,
+      "other": 25
+    }
+  },
+  "normalized_path": "data/normalized/2026-12-14/matutina.json",
+  "normalized_sha256": "96369932e9bb84c083189c71640d067cce2d9a22f719ca8caf394f49229c0866",
+  "note_count": 31,
+  "parser_version": "1.1",
+  "publication_date": "2026-12-14",
+  "schema_version": "1.1",
+  "source": {
+    "content_type": "text/html",
+    "http_status": 200,
+    "index_url": "https://dof.gob.mx/index_113.php?year=2026&month=12&day=14",
+    "raw_retained": false,
+    "raw_sha256": "01cb72661b46f24904691d5f3417129334a6394ac54a9b42829e4cddd6f87643",
+    "raw_size": 104998
+  },
+  "status": "changed"
+}
