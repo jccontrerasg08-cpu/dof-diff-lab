@@ -1,0 +1,63 @@
+{
+  "edition": "matutina",
+  "generated_at": "2026-12-16T07:42:46+00:00",
+  "insights": {
+    "by_document_type": {
+      "acuerdo": 11,
+      "aviso": 7,
+      "convenio": 6,
+      "decreto": 1,
+      "otro": 17,
+      "sentencia": 1
+    },
+    "by_issuer": {
+      "BANCO DE MEXICO": 3,
+      "CENTRO NACIONAL DE CONTROL DEL GAS NATURAL": 1,
+      "COMISION NACIONAL ANTIMONOPOLIO": 1,
+      "CONSEJERIA JURIDICA DEL EJECUTIVO FEDERAL": 1,
+      "CONSEJO DE SALUBRIDAD GENERAL": 2,
+      "INSTITUTO NACIONAL DE ESTADISTICA Y GEOGRAFIA": 1,
+      "INSTITUTO NACIONAL ELECTORAL": 1,
+      "ORGANO DE ADMINISTRACION JUDICIAL": 1,
+      "PRESIDENCIA DE LA REPUBLICA": 1,
+      "SECRETARIA ANTICORRUPCION Y BUEN GOBIERNO": 1,
+      "SECRETARIA DE CIENCIA, HUMANIDADES, TECNOLOGIA E INNOVACION": 2,
+      "SECRETARIA DE CULTURA": 3,
+      "SECRETARIA DE DESARROLLO AGRARIO, TERRITORIAL Y URBANO": 5,
+      "SECRETARIA DE GOBERNACION": 2,
+      "SECRETARIA DE HACIENDA Y CREDITO PUBLICO": 2,
+      "SECRETARIA DE INFRAESTRUCTURA, COMUNICACIONES Y TRANSPORTES": 1,
+      "SECRETARIA DE LAS MUJERES": 5,
+      "SECRETARIA DE MARINA": 1,
+      "SECRETARIA DE MEDIO AMBIENTE Y RECURSOS NATURALES": 2,
+      "SECRETARIA DE SALUD": 1,
+      "SECRETARIA DEL TRABAJO Y PREVISION SOCIAL": 1,
+      "SERVICIOS DE SALUD DEL INSTITUTO MEXICANO DEL SEGURO SOCIAL PARA EL BIENESTAR (IMSS-BIENESTAR)": 1,
+      "SUPREMA CORTE DE JUSTICIA DE LA NACION": 1,
+      "TRIBUNAL FEDERAL DE JUSTICIA ADMINISTRATIVA": 3
+    },
+    "by_topic": {
+      "environment": 1,
+      "financial": 1,
+      "fiscal": 5,
+      "health": 3,
+      "labor": 1,
+      "other": 33
+    }
+  },
+  "normalized_path": "data/normalized/2026-12-16/matutina.json",
+  "normalized_sha256": "70396807f4dc6a288f917f525d105c7d622889d2eac6d051b74fd29abe7c5881",
+  "note_count": 43,
+  "parser_version": "1.1",
+  "publication_date": "2026-12-16",
+  "schema_version": "1.1",
+  "source": {
+    "content_type": "text/html",
+    "http_status": 200,
+    "index_url": "https://dof.gob.mx/index_113.php?year=2026&month=12&day=16",
+    "raw_retained": false,
+    "raw_sha256": "30e2f728cead50ccf61c9d01a4be4c80b1f292b494d0669fa3726ce3f47e3ef0",
+    "raw_size": 127748
+  },
+  "status": "changed"
+}
