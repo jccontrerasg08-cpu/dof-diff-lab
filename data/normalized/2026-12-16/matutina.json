@@ -1,70 +1,16 @@
 {
   "notes": [
     {
-      "canonical_url": "https://dof.gob.mx/nota_detalle.php?codigo=5807782&fecha=16/12/2026",
-      "code": "5807782",
+      "canonical_url": "https://dof.gob.mx/nota_detalle.php?codigo=5807901&fecha=16/12/2026",
+      "code": "5807901",
       "issuer_primary": "PODER EJECUTIVO",
-      "issuer_secondary": "PRESIDENCIA DE LA REPUBLICA",
-      "record_sha256": "6077754fe17ca1052c422b144bd5bc56abb097fe4535d9277bc009de8c7efcfb",
-      "section": "UNICA SECCION",
-      "tags": [
-        {
-          "confidence": "rule_match",
-          "evidence": "decreto",
-          "name": "document_type",
-          "rule_id": "document_type.decreto",
-          "rule_version": "1.0",
-          "value": "decreto"
-        },
-        {
-          "confidence": "low",
-          "evidence": "Decreto por el que se expropia por causa de utilidad pública la superficie de 00-10-11 hectáreas del ejido \"Pejelagarto\", municipio de Candelaria, estado de Campeche, a favor de Tren Maya, S.A. de C.V.",
-          "name": "topic",
-          "rule_id": "topic.other",
-          "rule_version": "1.0",
-          "value": "other"
-        }
-      ],
-      "title": "Decreto por el que se expropia por causa de utilidad pública la superficie de 00-10-11 hectáreas del ejido \"Pejelagarto\", municipio de Candelaria, estado de Campeche, a favor de Tren Maya, S.A. de C.V."
-    },
-    {
-      "canonical_url": "https://dof.gob.mx/nota_detalle.php?codigo=5807784&fecha=16/12/2026",
-      "code": "5807784",
-      "issuer_primary": "PODER EJECUTIVO",
-      "issuer_secondary": "SECRETARIA DE GOBERNACION",
-      "record_sha256": "9d32ef89124e28bd31e880f44e34dfe707ab6ccb7247c495f6cee92597a859c0",
-      "section": "UNICA SECCION",
-      "tags": [
-        {
-          "confidence": "rule_match",
-          "evidence": "acuerdo",
-          "name": "document_type",
-          "rule_id": "document_type.acuerdo",
-          "rule_version": "1.0",
-          "value": "acuerdo"
-        },
-        {
-          "confidence": "low",
-          "evidence": "Acuerdo por el que se hace del conocimiento público los días que no se considerarán hábiles para la Coordinación General de la Comisión Mexicana de Ayuda a Refugiados.",
-          "name": "topic",
-          "rule_id": "topic.other",
-          "rule_version": "1.0",
-          "value": "other"
-        }
-      ],
-      "title": "Acuerdo por el que se hace del conocimiento público los días que no se considerarán hábiles para la Coordinación General de la Comisión Mexicana de Ayuda a Refugiados."
-    },
-    {
-      "canonical_url": "https://dof.gob.mx/nota_detalle.php?codigo=5807785&fecha=16/12/2026",
-      "code": "5807785",
-      "issuer_primary": "PODER EJECUTIVO",
-      "issuer_secondary": "SECRETARIA DE GOBERNACION",
-      "record_sha256": "1d06875dddfb97554d3c8d7a2f704074bec205172ec48784d069308726d567ca",
+      "issuer_secondary": "SECRETARIA DE LA DEFENSA NACIONAL",
+      "record_sha256": "872aa2f5bf6bb16888262b313b372a7b76407f0df7171d5ef89645035d825d91",
       "section": "UNICA SECCION",
       "tags": [
         {
           "confidence": "low",
-          "evidence": "Calendario de Presupuesto autorizado al Ramo Administrativo 04 Gobernación para el ejercicio fiscal 2027.",
+          "evidence": "Calendario de presupuesto autorizado para el ejercicio fiscal 2027 de la Secretaría de la Defensa Nacional.",
           "name": "document_type",
           "rule_id": "document_type.other",
           "rule_version": "1.0",
@@ -79,19 +25,46 @@
           "value": "fiscal"
         }
       ],
-      "title": "Calendario de Presupuesto autorizado al Ramo Administrativo 04 Gobernación para el ejercicio fiscal 2027."
+      "title": "Calendario de presupuesto autorizado para el ejercicio fiscal 2027 de la Secretaría de la Defensa Nacional."
     },
     {
-      "canonical_url": "https://dof.gob.mx/nota_detalle.php?codigo=5807787&fecha=16/12/2026",
-      "code": "5807787",
+      "canonical_url": "https://dof.gob.mx/nota_detalle.php?codigo=5807903&fecha=16/12/2026",
+      "code": "5807903",
       "issuer_primary": "PODER EJECUTIVO",
-      "issuer_secondary": "SECRETARIA DE MARINA",
-      "record_sha256": "379748460a14308f1b61e8e0ff3a62cc8821c303b3fab93bacef1bef993569ad",
+      "issuer_secondary": "SECRETARIA DE ENERGIA",
+      "record_sha256": "d1964dc13855a934913fd1b4cc25bac851f017ee8bf2d002d8d7b7798a09d301",
+      "section": "UNICA SECCION",
+      "tags": [
+        {
+          "confidence": "rule_match",
+          "evidence": "acuerdo",
+          "name": "document_type",
+          "rule_id": "document_type.acuerdo",
+          "rule_version": "1.0",
+          "value": "acuerdo"
+        },
+        {
+          "confidence": "rule_match",
+          "evidence": "energia",
+          "name": "topic",
+          "rule_id": "topic.energy",
+          "rule_version": "1.0",
+          "value": "energy"
+        }
+      ],
+      "title": "Acuerdo de la Comisión Nacional de Energía por el que se establece el Programa de Registro de personas que cuentan con instalaciones en las que se realiza la actividad de Almacenamiento para Usos Propios de Petrolíferos."
+    },
+    {
+      "canonical_url": "https://dof.gob.mx/nota_detalle.php?codigo=5807905&fecha=16/12/2026",
+      "code": "5807905",
+      "issuer_primary": "PODER EJECUTIVO",
+      "issuer_secondary": "SECRETARIA DE ECONOMIA",
+      "record_sha256": "beeda9f671a27087373de32f4024ca33c4acd50a0c441d4ce6b763ea57f62509",
       "section": "UNICA SECCION",
       "tags": [
         {
           "confidence": "low",
-          "evidence": "Calendario de Presupuesto Autorizado a las Unidades Responsables para el ejercicio fiscal 2027 de la Secretaría de Marina.",
+          "evidence": "Calendario de presupuesto autorizado a la Secretaría de Economía y Entidades Paraestatales apoyadas, para el ejercicio fiscal 2027.",
           "name": "document_type",
           "rule_id": "document_type.other",
           "rule_version": "1.0",
@@ -106,19 +79,19 @@
           "value": "fiscal"
         }
       ],
-      "title": "Calendario de Presupuesto Autorizado a las Unidades Responsables para el ejercicio fiscal 2027 de la Secretaría de Marina."
+      "title": "Calendario de presupuesto autorizado a la Secretaría de Economía y Entidades Paraestatales apoyadas, para el ejercicio fiscal 2027."
     },
     {
-      "canonical_url": "https://dof.gob.mx/nota_detalle.php?codigo=5807789&fecha=16/12/2026",
-      "code": "5807789",
+      "canonical_url": "https://dof.gob.mx/nota_detalle.php?codigo=5807907&fecha=16/12/2026",
+      "code": "5807907",
       "issuer_primary": "PODER EJECUTIVO",
-      "issuer_secondary": "SECRETARIA DE HACIENDA Y CREDITO PUBLICO",
-      "record_sha256": "ebfbbbef50d97d6e516987643beb2bba47243a8d1e5eb1c68c32e2bab3330a0e",
+      "issuer_secondary": "SECRETARIA DE EDUCACION PUBLICA",
+      "record_sha256": "2c61f6f8d879ce33ce6f34021ed48630e74bbe1afc82512ad8904739f9658a35",
       "section": "UNICA SECCION",
       "tags": [
         {
           "confidence": "low",
-          "evidence": "Calendario de presupuesto autorizado al Ramo Administrativo 06 Hacienda y Crédito Público, para el ejercicio fiscal 2027.",
+          "evidence": "Calendario de presupuesto autorizado al Ramo 11 Educación Pública para el ejercicio fiscal 2027.",
           "name": "document_type",
           "rule_id": "document_type.other",
           "rule_version": "1.0",
@@ -133,243 +106,19 @@
           "value": "fiscal"
         }
       ],
-      "title": "Calendario de presupuesto autorizado al Ramo Administrativo 06 Hacienda y Crédito Público, para el ejercicio fiscal 2027."
+      "title": "Calendario de presupuesto autorizado al Ramo 11 Educación Pública para el ejercicio fiscal 2027."
     },
     {
-      "canonical_url": "https://dof.gob.mx/nota_detalle.php?codigo=5807790&fecha=16/12/2026",
-      "code": "5807790",
-      "issuer_primary": "PODER EJECUTIVO",
-      "issuer_secondary": "SECRETARIA DE HACIENDA Y CREDITO PUBLICO",
-      "record_sha256": "524dc36b5b392390396a910de07fbc90b32605a33ace56b7ef569ee697af35e8",
-      "section": "UNICA SECCION",
-      "tags": [
-        {
-          "confidence": "low",
-          "evidence": "Declaratoria por la que se establece que el inmueble federal denominado \"Patio Barroco\", también conocido como \"Universidad Autónoma de Querétaro\", \"Campus Centro Histórico\" o \"Ex Colegio de San Ignacio\", con Registro Federal Inmobiliario 22-3809-6, forma parte del patrimonio de la Federación.",
-          "name": "document_type",
-          "rule_id": "document_type.other",
-          "rule_version": "1.0",
-          "value": "otro"
-        },
-        {
-          "confidence": "low",
-          "evidence": "Declaratoria por la que se establece que el inmueble federal denominado \"Patio Barroco\", también conocido como \"Universidad Autónoma de Querétaro\", \"Campus Centro Histórico\" o \"Ex Colegio de San Ignacio\", con Registro Federal Inmobiliario 22-3809-6, forma parte del patrimonio de la Federación.",
-          "name": "topic",
-          "rule_id": "topic.other",
-          "rule_version": "1.0",
-          "value": "other"
-        }
-      ],
-      "title": "Declaratoria por la que se establece que el inmueble federal denominado \"Patio Barroco\", también conocido como \"Universidad Autónoma de Querétaro\", \"Campus Centro Histórico\" o \"Ex Colegio de San Ignacio\", con Registro Federal Inmobiliario 22-3809-6, forma parte del patrimonio de la Federación."
-    },
-    {
-      "canonical_url": "https://dof.gob.mx/nota_detalle.php?codigo=5807792&fecha=16/12/2026",
-      "code": "5807792",
-      "issuer_primary": "PODER EJECUTIVO",
-      "issuer_secondary": "SECRETARIA DE MEDIO AMBIENTE Y RECURSOS NATURALES",
-      "record_sha256": "bed1a934259f263a241c943045bcb11e67e040a4c0cb653ecd6eaa2dc7e9c1bd",
-      "section": "UNICA SECCION",
-      "tags": [
-        {
-          "confidence": "rule_match",
-          "evidence": "acuerdo",
-          "name": "document_type",
-          "rule_id": "document_type.acuerdo",
-          "rule_version": "1.0",
-          "value": "acuerdo"
-        },
-        {
-          "confidence": "low",
-          "evidence": "Acuerdo por el que se da a conocer el resumen del Programa de Manejo del Santuario Playa Platanitos.",
-          "name": "topic",
-          "rule_id": "topic.other",
-          "rule_version": "1.0",
-          "value": "other"
-        }
-      ],
-      "title": "Acuerdo por el que se da a conocer el resumen del Programa de Manejo del Santuario Playa Platanitos."
-    },
-    {
-      "canonical_url": "https://dof.gob.mx/nota_detalle.php?codigo=5807793&fecha=16/12/2026",
-      "code": "5807793",
-      "issuer_primary": "PODER EJECUTIVO",
-      "issuer_secondary": "SECRETARIA DE MEDIO AMBIENTE Y RECURSOS NATURALES",
-      "record_sha256": "67cc8fbf44ed67fb2e8b84ac05dbd2efcfc273668bd50db265e24ba8fbb2bd5e",
-      "section": "UNICA SECCION",
-      "tags": [
-        {
-          "confidence": "rule_match",
-          "evidence": "acuerdo",
-          "name": "document_type",
-          "rule_id": "document_type.acuerdo",
-          "rule_version": "1.0",
-          "value": "acuerdo"
-        },
-        {
-          "confidence": "low",
-          "evidence": "Acuerdo por el que se da a conocer el resumen del Programa de Manejo del Santuario Playa Lechuguillas.",
-          "name": "topic",
-          "rule_id": "topic.other",
-          "rule_version": "1.0",
-          "value": "other"
-        }
-      ],
-      "title": "Acuerdo por el que se da a conocer el resumen del Programa de Manejo del Santuario Playa Lechuguillas."
-    },
-    {
-      "canonical_url": "https://dof.gob.mx/nota_detalle.php?codigo=5807795&fecha=16/12/2026",
-      "code": "5807795",
-      "issuer_primary": "PODER EJECUTIVO",
-      "issuer_secondary": "SECRETARIA DE INFRAESTRUCTURA, COMUNICACIONES Y TRANSPORTES",
-      "record_sha256": "aa895f14854e0746361aa190d04dfe4df909c072eb7236b431f9986803c84757",
-      "section": "UNICA SECCION",
-      "tags": [
-        {
-          "confidence": "rule_match",
-          "evidence": "acuerdo",
-          "name": "document_type",
-          "rule_id": "document_type.acuerdo",
-          "rule_version": "1.0",
-          "value": "acuerdo"
-        },
-        {
-          "confidence": "low",
-          "evidence": "Acuerdo por el que se dan a conocer los días de diciembre de 2026 que no serán considerados como hábiles para efectos de los actos, plazos, términos y procedimientos administrativos que se sustancian ante la Agencia de Trenes y Transporte Público Integrado.",
-          "name": "topic",
-          "rule_id": "topic.other",
-          "rule_version": "1.0",
-          "value": "other"
-        }
-      ],
-      "title": "Acuerdo por el que se dan a conocer los días de diciembre de 2026 que no serán considerados como hábiles para efectos de los actos, plazos, términos y procedimientos administrativos que se sustancian ante la Agencia de Trenes y Transporte Público Integrado."
-    },
-    {
-      "canonical_url": "https://dof.gob.mx/nota_detalle.php?codigo=5807797&fecha=16/12/2026",
-      "code": "5807797",
-      "issuer_primary": "PODER EJECUTIVO",
-      "issuer_secondary": "SECRETARIA ANTICORRUPCION Y BUEN GOBIERNO",
-      "record_sha256": "eafbf83152dc8f0ac6c47b6de59b3e1f75b9b96e67fbbaf7d074839377a77a06",
-      "section": "UNICA SECCION",
-      "tags": [
-        {
-          "confidence": "low",
-          "evidence": "Calendario de presupuesto autorizado al Ramo 27 Anticorrupción y Buen Gobierno para el ejercicio fiscal 2027.",
-          "name": "document_type",
-          "rule_id": "document_type.other",
-          "rule_version": "1.0",
-          "value": "otro"
-        },
-        {
-          "confidence": "rule_match",
-          "evidence": "fiscal",
-          "name": "topic",
-          "rule_id": "topic.fiscal",
-          "rule_version": "1.0",
-          "value": "fiscal"
-        }
-      ],
-      "title": "Calendario de presupuesto autorizado al Ramo 27 Anticorrupción y Buen Gobierno para el ejercicio fiscal 2027."
-    },
-    {
-      "canonical_url": "https://dof.gob.mx/nota_detalle.php?codigo=5807799&fecha=16/12/2026",
-      "code": "5807799",
-      "issuer_primary": "PODER EJECUTIVO",
-      "issuer_secondary": "SECRETARIA DE CIENCIA, HUMANIDADES, TECNOLOGIA E INNOVACION",
-      "record_sha256": "7953bb8067467f33e0f71e68de284cbcb99459f0924465a2b1540839891caf73",
-      "section": "UNICA SECCION",
-      "tags": [
-        {
-          "confidence": "rule_match",
-          "evidence": "acuerdo",
-          "name": "document_type",
-          "rule_id": "document_type.acuerdo",
-          "rule_version": "1.0",
-          "value": "acuerdo"
-        },
-        {
-          "confidence": "rule_match",
-          "evidence": "aguascalientes",
-          "name": "topic",
-          "rule_id": "topic.environment",
-          "rule_version": "1.0",
-          "value": "environment"
-        }
-      ],
-      "title": "Acuerdo por el que se señalan los días inhábiles para el Centro de Investigación y Docencia Económicas, A.C., en las sedes Santa Fe y región Centro-Aguascalientes, para 2027-2028."
-    },
-    {
-      "canonical_url": "https://dof.gob.mx/nota_detalle.php?codigo=5807800&fecha=16/12/2026",
-      "code": "5807800",
-      "issuer_primary": "PODER EJECUTIVO",
-      "issuer_secondary": "SECRETARIA DE CIENCIA, HUMANIDADES, TECNOLOGIA E INNOVACION",
-      "record_sha256": "2e76b3910ecea68145cef9a95ec7eef064f5cf2059a2dc6de8a61ad0261bbab9",
-      "section": "UNICA SECCION",
-      "tags": [
-        {
-          "confidence": "low",
-          "evidence": "Programa Institucional del Centro de Investigación y Docencia Económicas A.C. 2026-2030.",
-          "name": "document_type",
-          "rule_id": "document_type.other",
-          "rule_version": "1.0",
-          "value": "otro"
-        },
-        {
-          "confidence": "low",
-          "evidence": "Programa Institucional del Centro de Investigación y Docencia Económicas A.C. 2026-2030.",
-          "name": "topic",
-          "rule_id": "topic.other",
-          "rule_version": "1.0",
-          "value": "other"
-        }
-      ],
-      "title": "Programa Institucional del Centro de Investigación y Docencia Económicas A.C. 2026-2030."
-    },
-    {
-      "canonical_url": "https://dof.gob.mx/nota_detalle.php?codigo=5807802&fecha=16/12/2026",
-      "code": "5807802",
-      "issuer_primary": "PODER EJECUTIVO",
-      "issuer_secondary": "SECRETARIA DE SALUD",
-      "record_sha256": "9ecb0b2c93483ac250b82b8fe486e73394fa19d1d0c05003328a4e3b5f01222f",
-      "section": "UNICA SECCION",
-      "tags": [
-        {
-          "confidence": "rule_match",
-          "evidence": "convenio",
-          "name": "document_type",
-          "rule_id": "document_type.convenio",
-          "rule_version": "1.0",
-          "value": "convenio"
-        },
-        {
-          "confidence": "rule_match",
-          "evidence": "fiscal",
-          "name": "topic",
-          "rule_id": "topic.fiscal",
-          "rule_version": "1.0",
-          "value": "fiscal"
-        },
-        {
-          "confidence": "rule_match",
-          "evidence": "salud",
-          "name": "topic",
-          "rule_id": "topic.health",
-          "rule_version": "1.0",
-          "value": "health"
-        }
-      ],
-      "title": "Convenio Específico en materia de transferencia de recursos federales con el carácter de subsidios, para fortalecer la ejecución y desarrollo del programa y proyectos federales de Protección contra Riesgos Sanitarios, así como de la Red Nacional de Laboratorios de Salud Pública, correspondiente al ejercicio fiscal 2026, que celebran la Secretaría de Salud y el Estado de Chiapas."
-    },
-    {
-      "canonical_url": "https://dof.gob.mx/nota_detalle.php?codigo=5807804&fecha=16/12/2026",
-      "code": "5807804",
+      "canonical_url": "https://dof.gob.mx/nota_detalle.php?codigo=5807909&fecha=16/12/2026",
+      "code": "5807909",
       "issuer_primary": "PODER EJECUTIVO",
       "issuer_secondary": "SECRETARIA DEL TRABAJO Y PREVISION SOCIAL",
-      "record_sha256": "54279f8372b9456a215fd465aa6c6bf828e550bf89cb59f486a9984400246d8a",
+      "record_sha256": "5e4b4633bcf1bf47c03250b7d4e2d7e556ba5081924bc1cf17b538304e2148b3",
       "section": "UNICA SECCION",
       "tags": [
         {
           "confidence": "low",
-          "evidence": "Disposiciones de carácter general que determinan el ámbito de aplicación y excepción del Registro Electrónico de la Jornada Laboral.",
+          "evidence": "Calendario de presupuesto autorizado a la Secretaría del Trabajo y Previsión Social para el ejercicio fiscal 2027.",
           "name": "document_type",
           "rule_id": "document_type.other",
           "rule_version": "1.0",
@@ -377,735 +126,53 @@
         },
         {
           "confidence": "rule_match",
-          "evidence": "laboral",
+          "evidence": "fiscal",
           "name": "topic",
-          "rule_id": "topic.labor",
+          "rule_id": "topic.fiscal",
           "rule_version": "1.0",
-          "value": "labor"
+          "value": "fiscal"
         }
       ],
-      "title": "Disposiciones de carácter general que determinan el ámbito de aplicación y excepción del Registro Electrónico de la Jornada Laboral."
+      "title": "Calendario de presupuesto autorizado a la Secretaría del Trabajo y Previsión Social para el ejercicio fiscal 2027."
     },
     {
-      "canonical_url": "https://dof.gob.mx/nota_detalle.php?codigo=5807806&fecha=16/12/2026",
-      "code": "5807806",
+      "canonical_url": "https://dof.gob.mx/nota_detalle.php?codigo=5807911&fecha=16/12/2026",
+      "code": "5807911",
       "issuer_primary": "PODER EJECUTIVO",
       "issuer_secondary": "SECRETARIA DE DESARROLLO AGRARIO, TERRITORIAL Y URBANO",
-      "record_sha256": "384ceffeb9b6fb02f64738ac19948151ed59919916e2ce17ae8b474c956dd16d",
+      "record_sha256": "52892f32b3a88ac4490db92761ef90b7e649b5b034374e0ab7a6a71600bbfd97",
       "section": "UNICA SECCION",
       "tags": [
         {
           "confidence": "rule_match",
-          "evidence": "aviso",
+          "evidence": "acuerdo",
           "name": "document_type",
-          "rule_id": "document_type.aviso",
+          "rule_id": "document_type.acuerdo",
           "rule_version": "1.0",
-          "value": "aviso"
+          "value": "acuerdo"
         },
         {
           "confidence": "low",
-          "evidence": "Aviso de medición y deslinde del predio de presunta propiedad nacional denominado SUP.026, con una superficie aproximada de 1,667.74 metros cuadrados, ubicado en el Municipio de Tenosique, Tab.",
+          "evidence": "Acuerdo por el que se emiten los Lineamientos de operación del Programa Presupuestario E042 Servicios de Ordenamiento y Procuración de Justicia Agraria.",
           "name": "topic",
           "rule_id": "topic.other",
           "rule_version": "1.0",
           "value": "other"
         }
       ],
-      "title": "Aviso de medición y deslinde del predio de presunta propiedad nacional denominado SUP.026, con una superficie aproximada de 1,667.74 metros cuadrados, ubicado en el Municipio de Tenosique, Tab."
+      "title": "Acuerdo por el que se emiten los Lineamientos de operación del Programa Presupuestario E042 Servicios de Ordenamiento y Procuración de Justicia Agraria."
     },
     {
-      "canonical_url": "https://dof.gob.mx/nota_detalle.php?codigo=5807807&fecha=16/12/2026",
-      "code": "5807807",
+      "canonical_url": "https://dof.gob.mx/nota_detalle.php?codigo=5807912&fecha=16/12/2026",
+      "code": "5807912",
       "issuer_primary": "PODER EJECUTIVO",
       "issuer_secondary": "SECRETARIA DE DESARROLLO AGRARIO, TERRITORIAL Y URBANO",
-      "record_sha256": "2257315501f8712eca4a940652751569fcb70d56781e39bcc7b593a1f316d893",
-      "section": "UNICA SECCION",
-      "tags": [
-        {
-          "confidence": "rule_match",
-          "evidence": "aviso",
-          "name": "document_type",
-          "rule_id": "document_type.aviso",
-          "rule_version": "1.0",
-          "value": "aviso"
-        },
-        {
-          "confidence": "low",
-          "evidence": "Aviso de medición y deslinde del predio de presunta propiedad nacional denominado SUP.027, con una superficie aproximada de 1,291.18 metros cuadrados, ubicado en el Municipio de Balancán, Tab.",
-          "name": "topic",
-          "rule_id": "topic.other",
-          "rule_version": "1.0",
-          "value": "other"
-        }
-      ],
-      "title": "Aviso de medición y deslinde del predio de presunta propiedad nacional denominado SUP.027, con una superficie aproximada de 1,291.18 metros cuadrados, ubicado en el Municipio de Balancán, Tab."
-    },
-    {
-      "canonical_url": "https://dof.gob.mx/nota_detalle.php?codigo=5807808&fecha=16/12/2026",
-      "code": "5807808",
-      "issuer_primary": "PODER EJECUTIVO",
-      "issuer_secondary": "SECRETARIA DE DESARROLLO AGRARIO, TERRITORIAL Y URBANO",
-      "record_sha256": "c26d33794b02789fe56e0e8e1e65dc57b5a298397322df3e82fea6e8afd52ce7",
-      "section": "UNICA SECCION",
-      "tags": [
-        {
-          "confidence": "rule_match",
-          "evidence": "aviso",
-          "name": "document_type",
-          "rule_id": "document_type.aviso",
-          "rule_version": "1.0",
-          "value": "aviso"
-        },
-        {
-          "confidence": "low",
-          "evidence": "Aviso de medición y deslinde del predio de presunta propiedad nacional denominado SUP.028, con una superficie aproximada de 488.53 metros cuadrados, ubicado en el Municipio de Balancán, Tab.",
-          "name": "topic",
-          "rule_id": "topic.other",
-          "rule_version": "1.0",
-          "value": "other"
-        }
-      ],
-      "title": "Aviso de medición y deslinde del predio de presunta propiedad nacional denominado SUP.028, con una superficie aproximada de 488.53 metros cuadrados, ubicado en el Municipio de Balancán, Tab."
-    },
-    {
-      "canonical_url": "https://dof.gob.mx/nota_detalle.php?codigo=5807809&fecha=16/12/2026",
-      "code": "5807809",
-      "issuer_primary": "PODER EJECUTIVO",
-      "issuer_secondary": "SECRETARIA DE DESARROLLO AGRARIO, TERRITORIAL Y URBANO",
-      "record_sha256": "a4f3e73318911ca3019927ea2c61c57d72a9c1869611d84ad603fa8415c82b3e",
-      "section": "UNICA SECCION",
-      "tags": [
-        {
-          "confidence": "rule_match",
-          "evidence": "aviso",
-          "name": "document_type",
-          "rule_id": "document_type.aviso",
-          "rule_version": "1.0",
-          "value": "aviso"
-        },
-        {
-          "confidence": "low",
-          "evidence": "Aviso de medición y deslinde del predio de presunta propiedad nacional denominado SUP.029, con una superficie aproximada de 6,415.87 metros cuadrados, ubicado en el Municipio de Balancán, Tab.",
-          "name": "topic",
-          "rule_id": "topic.other",
-          "rule_version": "1.0",
-          "value": "other"
-        }
-      ],
-      "title": "Aviso de medición y deslinde del predio de presunta propiedad nacional denominado SUP.029, con una superficie aproximada de 6,415.87 metros cuadrados, ubicado en el Municipio de Balancán, Tab."
-    },
-    {
-      "canonical_url": "https://dof.gob.mx/nota_detalle.php?codigo=5807810&fecha=16/12/2026",
-      "code": "5807810",
-      "issuer_primary": "PODER EJECUTIVO",
-      "issuer_secondary": "SECRETARIA DE DESARROLLO AGRARIO, TERRITORIAL Y URBANO",
-      "record_sha256": "15fb305dec22fc09d3682c002fc0bca49a3bacc30fd09044b2bceb3c4bd16a59",
-      "section": "UNICA SECCION",
-      "tags": [
-        {
-          "confidence": "rule_match",
-          "evidence": "aviso",
-          "name": "document_type",
-          "rule_id": "document_type.aviso",
-          "rule_version": "1.0",
-          "value": "aviso"
-        },
-        {
-          "confidence": "low",
-          "evidence": "Aviso de medición y deslinde del predio de presunta propiedad nacional denominado SUP.031, con una superficie aproximada de 276.02 metros cuadrados, ubicado en el Municipio de Balancán, Tab.",
-          "name": "topic",
-          "rule_id": "topic.other",
-          "rule_version": "1.0",
-          "value": "other"
-        }
-      ],
-      "title": "Aviso de medición y deslinde del predio de presunta propiedad nacional denominado SUP.031, con una superficie aproximada de 276.02 metros cuadrados, ubicado en el Municipio de Balancán, Tab."
-    },
-    {
-      "canonical_url": "https://dof.gob.mx/nota_detalle.php?codigo=5807812&fecha=16/12/2026",
-      "code": "5807812",
-      "issuer_primary": "PODER EJECUTIVO",
-      "issuer_secondary": "SECRETARIA DE CULTURA",
-      "record_sha256": "34ec4e86dc363def4da659a5c872c901a5d345cf44040a6ba61a1aa330fa39bc",
-      "section": "UNICA SECCION",
-      "tags": [
-        {
-          "confidence": "rule_match",
-          "evidence": "acuerdo",
-          "name": "document_type",
-          "rule_id": "document_type.acuerdo",
-          "rule_version": "1.0",
-          "value": "acuerdo"
-        },
-        {
-          "confidence": "low",
-          "evidence": "Acuerdo por el que se establecen acciones de simplificación y mejora administrativa al trámite que se realiza ante la Dirección de Arbitraje del Instituto Nacional del Derecho de Autor.",
-          "name": "topic",
-          "rule_id": "topic.other",
-          "rule_version": "1.0",
-          "value": "other"
-        }
-      ],
-      "title": "Acuerdo por el que se establecen acciones de simplificación y mejora administrativa al trámite que se realiza ante la Dirección de Arbitraje del Instituto Nacional del Derecho de Autor."
-    },
-    {
-      "canonical_url": "https://dof.gob.mx/nota_detalle.php?codigo=5807813&fecha=16/12/2026",
-      "code": "5807813",
-      "issuer_primary": "PODER EJECUTIVO",
-      "issuer_secondary": "SECRETARIA DE CULTURA",
-      "record_sha256": "515b0c0a843ec1c4757e657f3d477a2adf58b3f4eed4ed0709fdba844e360566",
-      "section": "UNICA SECCION",
-      "tags": [
-        {
-          "confidence": "rule_match",
-          "evidence": "acuerdo",
-          "name": "document_type",
-          "rule_id": "document_type.acuerdo",
-          "rule_version": "1.0",
-          "value": "acuerdo"
-        },
-        {
-          "confidence": "low",
-          "evidence": "Acuerdo por el que se establecen acciones de simplificación y mejora administrativa a trámites que se realizan ante la Dirección de Protección contra la Violación del Derecho de Autor del Instituto Nacional del Derecho de Autor.",
-          "name": "topic",
-          "rule_id": "topic.other",
-          "rule_version": "1.0",
-          "value": "other"
-        }
-      ],
-      "title": "Acuerdo por el que se establecen acciones de simplificación y mejora administrativa a trámites que se realizan ante la Dirección de Protección contra la Violación del Derecho de Autor del Instituto Nacional del Derecho de Autor."
-    },
-    {
-      "canonical_url": "https://dof.gob.mx/nota_detalle.php?codigo=5807814&fecha=16/12/2026",
-      "code": "5807814",
-      "issuer_primary": "PODER EJECUTIVO",
-      "issuer_secondary": "SECRETARIA DE CULTURA",
-      "record_sha256": "6f1e86f184fdb1c1397ec57e499111baf206944c24b459d520352f23ef787d2e",
-      "section": "UNICA SECCION",
-      "tags": [
-        {
-          "confidence": "rule_match",
-          "evidence": "aviso",
-          "name": "document_type",
-          "rule_id": "document_type.aviso",
-          "rule_version": "1.0",
-          "value": "aviso"
-        },
-        {
-          "confidence": "low",
-          "evidence": "Aviso por el que se dan a conocer las páginas electrónicas en las que puede ser consultado el Código de Conducta del Fideicomiso para la Cineteca Nacional (FICINE).",
-          "name": "topic",
-          "rule_id": "topic.other",
-          "rule_version": "1.0",
-          "value": "other"
-        }
-      ],
-      "title": "Aviso por el que se dan a conocer las páginas electrónicas en las que puede ser consultado el Código de Conducta del Fideicomiso para la Cineteca Nacional (FICINE)."
-    },
-    {
-      "canonical_url": "https://dof.gob.mx/nota_detalle.php?codigo=5807816&fecha=16/12/2026",
-      "code": "5807816",
-      "issuer_primary": "PODER EJECUTIVO",
-      "issuer_secondary": "SECRETARIA DE LAS MUJERES",
-      "record_sha256": "74c187d82110a0f96f71a975a3f2d67da7d6d7470bbeb618c3eab84859ec92ca",
-      "section": "UNICA SECCION",
-      "tags": [
-        {
-          "confidence": "rule_match",
-          "evidence": "convenio",
-          "name": "document_type",
-          "rule_id": "document_type.convenio",
-          "rule_version": "1.0",
-          "value": "convenio"
-        },
-        {
-          "confidence": "rule_match",
-          "evidence": "modificatorio",
-          "name": "signal",
-          "rule_id": "signal.possible_modification",
-          "rule_version": "1.0",
-          "value": "possible_modification"
-        },
-        {
-          "confidence": "rule_match",
-          "evidence": "adicionar",
-          "name": "signal",
-          "rule_id": "signal.possible_addition",
-          "rule_version": "1.0",
-          "value": "possible_addition"
-        },
-        {
-          "confidence": "low",
-          "evidence": "Convenio Modificatorio al Convenio Específico de Colaboración que celebran la Secretaría de las Mujeres y la Secretaría de las Mujeres del Estado de Nuevo León, que tiene por objeto adicionar un párrafo a la Cláusula Sexta. Forma de entrega de los recursos, para aumentar el monto asignado al Proyecto para la Implementación de la Estrategia de Atención Integral.",
-          "name": "topic",
-          "rule_id": "topic.other",
-          "rule_version": "1.0",
-          "value": "other"
-        }
-      ],
-      "title": "Convenio Modificatorio al Convenio Específico de Colaboración que celebran la Secretaría de las Mujeres y la Secretaría de las Mujeres del Estado de Nuevo León, que tiene por objeto adicionar un párrafo a la Cláusula Sexta. Forma de entrega de los recursos, para aumentar el monto asignado al Proyecto para la Implementación de la Estrategia de Atención Integral."
-    },
-    {
-      "canonical_url": "https://dof.gob.mx/nota_detalle.php?codigo=5807817&fecha=16/12/2026",
-      "code": "5807817",
-      "issuer_primary": "PODER EJECUTIVO",
-      "issuer_secondary": "SECRETARIA DE LAS MUJERES",
-      "record_sha256": "835856554dfa57dc9848263c0553a11f211b2e64ff9b7ca52d910851fa454dbc",
-      "section": "UNICA SECCION",
-      "tags": [
-        {
-          "confidence": "rule_match",
-          "evidence": "convenio",
-          "name": "document_type",
-          "rule_id": "document_type.convenio",
-          "rule_version": "1.0",
-          "value": "convenio"
-        },
-        {
-          "confidence": "rule_match",
-          "evidence": "modificatorio",
-          "name": "signal",
-          "rule_id": "signal.possible_modification",
-          "rule_version": "1.0",
-          "value": "possible_modification"
-        },
-        {
-          "confidence": "rule_match",
-          "evidence": "adicionar",
-          "name": "signal",
-          "rule_id": "signal.possible_addition",
-          "rule_version": "1.0",
-          "value": "possible_addition"
-        },
-        {
-          "confidence": "low",
-          "evidence": "Convenio Modificatorio al Convenio Específico de Colaboración que celebran la Secretaría de las Mujeres y la Secretaría de las Mujeres del Estado de Oaxaca, que tiene por objeto adicionar un párrafo a la Cláusula Sexta. Forma de entrega de los recursos, para aumentar el monto asignado al Proyecto para la Implementación de la Estrategia de Atención Integral.",
-          "name": "topic",
-          "rule_id": "topic.other",
-          "rule_version": "1.0",
-          "value": "other"
-        }
-      ],
-      "title": "Convenio Modificatorio al Convenio Específico de Colaboración que celebran la Secretaría de las Mujeres y la Secretaría de las Mujeres del Estado de Oaxaca, que tiene por objeto adicionar un párrafo a la Cláusula Sexta. Forma de entrega de los recursos, para aumentar el monto asignado al Proyecto para la Implementación de la Estrategia de Atención Integral."
-    },
-    {
-      "canonical_url": "https://dof.gob.mx/nota_detalle.php?codigo=5807818&fecha=16/12/2026",
-      "code": "5807818",
-      "issuer_primary": "PODER EJECUTIVO",
-      "issuer_secondary": "SECRETARIA DE LAS MUJERES",
-      "record_sha256": "f6d583bdaeadc74d418decb16d5ad0738e51bd8d5f4042353cd9f5816816a33a",
-      "section": "UNICA SECCION",
-      "tags": [
-        {
-          "confidence": "rule_match",
-          "evidence": "convenio",
-          "name": "document_type",
-          "rule_id": "document_type.convenio",
-          "rule_version": "1.0",
-          "value": "convenio"
-        },
-        {
-          "confidence": "rule_match",
-          "evidence": "modificatorio",
-          "name": "signal",
-          "rule_id": "signal.possible_modification",
-          "rule_version": "1.0",
-          "value": "possible_modification"
-        },
-        {
-          "confidence": "rule_match",
-          "evidence": "adicionar",
-          "name": "signal",
-          "rule_id": "signal.possible_addition",
-          "rule_version": "1.0",
-          "value": "possible_addition"
-        },
-        {
-          "confidence": "low",
-          "evidence": "Convenio Modificatorio al Convenio Específico de Colaboración que celebran la Secretaría de las Mujeres y la Secretaría de las Mujeres del Estado de Tamaulipas, que tiene por objeto adicionar un párrafo a la Cláusula Sexta. Forma de entrega de los recursos, para aumentar el monto asignado al Proyecto para la Implementación de la Estrategia de Atención Integral.",
-          "name": "topic",
-          "rule_id": "topic.other",
-          "rule_version": "1.0",
-          "value": "other"
-        }
-      ],
-      "title": "Convenio Modificatorio al Convenio Específico de Colaboración que celebran la Secretaría de las Mujeres y la Secretaría de las Mujeres del Estado de Tamaulipas, que tiene por objeto adicionar un párrafo a la Cláusula Sexta. Forma de entrega de los recursos, para aumentar el monto asignado al Proyecto para la Implementación de la Estrategia de Atención Integral."
-    },
-    {
-      "canonical_url": "https://dof.gob.mx/nota_detalle.php?codigo=5807819&fecha=16/12/2026",
-      "code": "5807819",
-      "issuer_primary": "PODER EJECUTIVO",
-      "issuer_secondary": "SECRETARIA DE LAS MUJERES",
-      "record_sha256": "90bc9dd82b195fad72f97443ecff22a8fe6c3e5ca20bf66bac6e12cb0efb9a95",
-      "section": "UNICA SECCION",
-      "tags": [
-        {
-          "confidence": "rule_match",
-          "evidence": "convenio",
-          "name": "document_type",
-          "rule_id": "document_type.convenio",
-          "rule_version": "1.0",
-          "value": "convenio"
-        },
-        {
-          "confidence": "rule_match",
-          "evidence": "modificatorio",
-          "name": "signal",
-          "rule_id": "signal.possible_modification",
-          "rule_version": "1.0",
-          "value": "possible_modification"
-        },
-        {
-          "confidence": "rule_match",
-          "evidence": "adicionar",
-          "name": "signal",
-          "rule_id": "signal.possible_addition",
-          "rule_version": "1.0",
-          "value": "possible_addition"
-        },
-        {
-          "confidence": "low",
-          "evidence": "Convenio Modificatorio al Convenio Específico de Colaboración que celebran la Secretaría de las Mujeres y el Instituto Veracruzano de las Mujeres, que tiene por objeto adicionar un párrafo a la Cláusula Sexta. Forma de entrega de los recursos, para aumentar el monto asignado al Proyecto para la Implementación de la Estrategia de Atención Integral.",
-          "name": "topic",
-          "rule_id": "topic.other",
-          "rule_version": "1.0",
-          "value": "other"
-        }
-      ],
-      "title": "Convenio Modificatorio al Convenio Específico de Colaboración que celebran la Secretaría de las Mujeres y el Instituto Veracruzano de las Mujeres, que tiene por objeto adicionar un párrafo a la Cláusula Sexta. Forma de entrega de los recursos, para aumentar el monto asignado al Proyecto para la Implementación de la Estrategia de Atención Integral."
-    },
-    {
-      "canonical_url": "https://dof.gob.mx/nota_detalle.php?codigo=5807820&fecha=16/12/2026",
-      "code": "5807820",
-      "issuer_primary": "PODER EJECUTIVO",
-      "issuer_secondary": "SECRETARIA DE LAS MUJERES",
-      "record_sha256": "d8a57fe6d8e594d1840f7df0d0a72e81e2da2db82ea80778c9997ef2706410fc",
-      "section": "UNICA SECCION",
-      "tags": [
-        {
-          "confidence": "rule_match",
-          "evidence": "convenio",
-          "name": "document_type",
-          "rule_id": "document_type.convenio",
-          "rule_version": "1.0",
-          "value": "convenio"
-        },
-        {
-          "confidence": "rule_match",
-          "evidence": "modificatorio",
-          "name": "signal",
-          "rule_id": "signal.possible_modification",
-          "rule_version": "1.0",
-          "value": "possible_modification"
-        },
-        {
-          "confidence": "rule_match",
-          "evidence": "adicionar",
-          "name": "signal",
-          "rule_id": "signal.possible_addition",
-          "rule_version": "1.0",
-          "value": "possible_addition"
-        },
-        {
-          "confidence": "low",
-          "evidence": "Convenio Modificatorio al Convenio Específico de Colaboración que celebran la Secretaría de las Mujeres y la Secretaría de las Mujeres del Estado de Zacatecas, que tiene por objeto adicionar un párrafo a la Cláusula Sexta. Forma de entrega de los recursos, para aumentar el monto asignado al Proyecto para la Implementación de la Estrategia de Atención Integral.",
-          "name": "topic",
-          "rule_id": "topic.other",
-          "rule_version": "1.0",
-          "value": "other"
-        }
-      ],
-      "title": "Convenio Modificatorio al Convenio Específico de Colaboración que celebran la Secretaría de las Mujeres y la Secretaría de las Mujeres del Estado de Zacatecas, que tiene por objeto adicionar un párrafo a la Cláusula Sexta. Forma de entrega de los recursos, para aumentar el monto asignado al Proyecto para la Implementación de la Estrategia de Atención Integral."
-    },
-    {
-      "canonical_url": "https://dof.gob.mx/nota_detalle.php?codigo=5807822&fecha=16/12/2026",
-      "code": "5807822",
-      "issuer_primary": "PODER EJECUTIVO",
-      "issuer_secondary": "CONSEJERIA JURIDICA DEL EJECUTIVO FEDERAL",
-      "record_sha256": "c13ca787f41f29a46a5302512f4ab0ecc8d5ed1844244b41cc6746953ab0ed8e",
-      "section": "UNICA SECCION",
-      "tags": [
-        {
-          "confidence": "rule_match",
-          "evidence": "acuerdo",
-          "name": "document_type",
-          "rule_id": "document_type.acuerdo",
-          "rule_version": "1.0",
-          "value": "acuerdo"
-        },
-        {
-          "confidence": "low",
-          "evidence": "Acuerdo por el que se suspenden plazos y términos legales en la Consejería Jurídica del Ejecutivo Federal, en los días que se indican.",
-          "name": "topic",
-          "rule_id": "topic.other",
-          "rule_version": "1.0",
-          "value": "other"
-        }
-      ],
-      "title": "Acuerdo por el que se suspenden plazos y términos legales en la Consejería Jurídica del Ejecutivo Federal, en los días que se indican."
-    },
-    {
-      "canonical_url": "https://dof.gob.mx/nota_detalle.php?codigo=5807824&fecha=16/12/2026",
-      "code": "5807824",
-      "issuer_primary": "PODER EJECUTIVO",
-      "issuer_secondary": "CONSEJO DE SALUBRIDAD GENERAL",
-      "record_sha256": "b4632d95a6b6e984a63df467fa66d09e216903353fa441a8ba017e9544ba540a",
-      "section": "UNICA SECCION",
-      "tags": [
-        {
-          "confidence": "rule_match",
-          "evidence": "acuerdo",
-          "name": "document_type",
-          "rule_id": "document_type.acuerdo",
-          "rule_version": "1.0",
-          "value": "acuerdo"
-        },
-        {
-          "confidence": "rule_match",
-          "evidence": "salud",
-          "name": "topic",
-          "rule_id": "topic.health",
-          "rule_version": "1.0",
-          "value": "health"
-        }
-      ],
-      "title": "Acuerdo por el que se actualiza el Compendio Nacional de Insumos para la Salud versión 2025, publicado el 26 de abril de 2025."
-    },
-    {
-      "canonical_url": "https://dof.gob.mx/nota_detalle.php?codigo=5807825&fecha=16/12/2026",
-      "code": "5807825",
-      "issuer_primary": "PODER EJECUTIVO",
-      "issuer_secondary": "CONSEJO DE SALUBRIDAD GENERAL",
-      "record_sha256": "19cae29027693f532813dd7875e63a6892d2752afe11edb48e7aa12612fb1487",
-      "section": "UNICA SECCION",
-      "tags": [
-        {
-          "confidence": "rule_match",
-          "evidence": "acuerdo",
-          "name": "document_type",
-          "rule_id": "document_type.acuerdo",
-          "rule_version": "1.0",
-          "value": "acuerdo"
-        },
-        {
-          "confidence": "rule_match",
-          "evidence": "adiciona",
-          "name": "signal",
-          "rule_id": "signal.possible_addition",
-          "rule_version": "1.0",
-          "value": "possible_addition"
-        },
-        {
-          "confidence": "low",
-          "evidence": "Acuerdo por el que se adiciona a la relación de medicamentos contenida en el artículo segundo del diverso que determina el tipo de prueba para demostrar intercambiabilidad de medicamentos genéricos y se definen los criterios que deberán aplicárseles, publicado el 19 de septiembre de 2017.",
-          "name": "topic",
-          "rule_id": "topic.other",
-          "rule_version": "1.0",
-          "value": "other"
-        }
-      ],
-      "title": "Acuerdo por el que se adiciona a la relación de medicamentos contenida en el artículo segundo del diverso que determina el tipo de prueba para demostrar intercambiabilidad de medicamentos genéricos y se definen los criterios que deberán aplicárseles, publicado el 19 de septiembre de 2017."
-    },
-    {
-      "canonical_url": "https://dof.gob.mx/nota_detalle.php?codigo=5807827&fecha=16/12/2026",
-      "code": "5807827",
-      "issuer_primary": "ORGANISMOS DESCONCENTRADOS O DESCENTRALIZADOS",
-      "issuer_secondary": "CENTRO NACIONAL DE CONTROL DEL GAS NATURAL",
-      "record_sha256": "e6afc3d1c36ba5c40c7819500b8dc4057a45074b97580b5d32f83e825cce1bc7",
+      "record_sha256": "7314ab8a5737574b77b8ebb261e2e0cfd709156eaf1742a678a40933498d4824",
       "section": "UNICA SECCION",
       "tags": [
         {
           "confidence": "low",
-          "evidence": "Calendario mensual de presupuesto autorizado 2027 del Centro Nacional de Control del Gas Natural.",
-          "name": "document_type",
-          "rule_id": "document_type.other",
-          "rule_version": "1.0",
-          "value": "otro"
-        },
-        {
-          "confidence": "low",
-          "evidence": "Calendario mensual de presupuesto autorizado 2027 del Centro Nacional de Control del Gas Natural.",
-          "name": "topic",
-          "rule_id": "topic.other",
-          "rule_version": "1.0",
-          "value": "other"
-        }
-      ],
-      "title": "Calendario mensual de presupuesto autorizado 2027 del Centro Nacional de Control del Gas Natural."
-    },
-    {
-      "canonical_url": "https://dof.gob.mx/nota_detalle.php?codigo=5807829&fecha=16/12/2026",
-      "code": "5807829",
-      "issuer_primary": "ORGANISMOS DESCONCENTRADOS O DESCENTRALIZADOS",
-      "issuer_secondary": "COMISION NACIONAL ANTIMONOPOLIO",
-      "record_sha256": "ceaeb07c045294ec6e00e82671a6cf928120b6e42617fcff920aba7ac2ea7aba",
-      "section": "UNICA SECCION",
-      "tags": [
-        {
-          "confidence": "low",
-          "evidence": "Extracto del Acuerdo por el que la Comisión Nacional Antimonopolio inicia la investigación, identificada bajo el número de expediente IEBC-004-2026, en los mercados de los servicios hospitalarios del sector privado, de seguros de gastos médicos mayores en territorio nacional y servicios relacionados, con el fin de determinar la probable existencia de barreras a la competencia y libre concurrencia y/o insumos esenciales que puedan generar efectos anticompetitivos.",
-          "name": "document_type",
-          "rule_id": "document_type.other",
-          "rule_version": "1.0",
-          "value": "otro"
-        },
-        {
-          "confidence": "low",
-          "evidence": "Extracto del Acuerdo por el que la Comisión Nacional Antimonopolio inicia la investigación, identificada bajo el número de expediente IEBC-004-2026, en los mercados de los servicios hospitalarios del sector privado, de seguros de gastos médicos mayores en territorio nacional y servicios relacionados, con el fin de determinar la probable existencia de barreras a la competencia y libre concurrencia y/o insumos esenciales que puedan generar efectos anticompetitivos.",
-          "name": "topic",
-          "rule_id": "topic.other",
-          "rule_version": "1.0",
-          "value": "other"
-        }
-      ],
-      "title": "Extracto del Acuerdo por el que la Comisión Nacional Antimonopolio inicia la investigación, identificada bajo el número de expediente IEBC-004-2026, en los mercados de los servicios hospitalarios del sector privado, de seguros de gastos médicos mayores en territorio nacional y servicios relacionados, con el fin de determinar la probable existencia de barreras a la competencia y libre concurrencia y/o insumos esenciales que puedan generar efectos anticompetitivos."
-    },
-    {
-      "canonical_url": "https://dof.gob.mx/nota_detalle.php?codigo=5807831&fecha=16/12/2026",
-      "code": "5807831",
-      "issuer_primary": "ORGANISMOS DESCONCENTRADOS O DESCENTRALIZADOS",
-      "issuer_secondary": "SERVICIOS DE SALUD DEL INSTITUTO MEXICANO DEL SEGURO SOCIAL PARA EL BIENESTAR (IMSS-BIENESTAR)",
-      "record_sha256": "dee266f5a164e61428faae3dbb3929e97b181cecd7e2e524fba5ec66661a8de2",
-      "section": "UNICA SECCION",
-      "tags": [
-        {
-          "confidence": "rule_match",
-          "evidence": "aviso",
-          "name": "document_type",
-          "rule_id": "document_type.aviso",
-          "rule_version": "1.0",
-          "value": "aviso"
-        },
-        {
-          "confidence": "rule_match",
-          "evidence": "salud",
-          "name": "topic",
-          "rule_id": "topic.health",
-          "rule_version": "1.0",
-          "value": "health"
-        }
-      ],
-      "title": "Aviso mediante el cual se da a conocer la publicación de las \"Bases generales para el registro, afectación, disposición final y baja de bienes muebles propiedad de Servicios de Salud del Instituto Mexicano del Seguro Social para el Bienestar\"."
-    },
-    {
-      "canonical_url": "https://dof.gob.mx/nota_detalle.php?codigo=5807833&fecha=16/12/2026",
-      "code": "5807833",
-      "issuer_primary": "PODER JUDICIAL",
-      "issuer_secondary": "SUPREMA CORTE DE JUSTICIA DE LA NACION",
-      "record_sha256": "627fa36b329a55482274f857afafabbf51d8764c6111d8d509e8131e2f0495f0",
-      "section": "UNICA SECCION",
-      "tags": [
-        {
-          "confidence": "rule_match",
-          "evidence": "sentencia",
-          "name": "document_type",
-          "rule_id": "document_type.sentencia",
-          "rule_version": "1.0",
-          "value": "sentencia"
-        },
-        {
-          "confidence": "low",
-          "evidence": "Sentencia dictada por el Tribunal Pleno de la Suprema Corte de Justicia de la Nación en la Acción de Inconstitucionalidad 35/2026, así como los Votos Particulares de las señoras Ministras María Estela Ríos González, Sara Irene Herrerías Guerra, Lenia Batres Guadarrama y del señor Ministro Irving Espinosa Betanzo.",
-          "name": "topic",
-          "rule_id": "topic.other",
-          "rule_version": "1.0",
-          "value": "other"
-        }
-      ],
-      "title": "Sentencia dictada por el Tribunal Pleno de la Suprema Corte de Justicia de la Nación en la Acción de Inconstitucionalidad 35/2026, así como los Votos Particulares de las señoras Ministras María Estela Ríos González, Sara Irene Herrerías Guerra, Lenia Batres Guadarrama y del señor Ministro Irving Espinosa Betanzo."
-    },
-    {
-      "canonical_url": "https://dof.gob.mx/nota_detalle.php?codigo=5807835&fecha=16/12/2026",
-      "code": "5807835",
-      "issuer_primary": "PODER JUDICIAL",
-      "issuer_secondary": "ORGANO DE ADMINISTRACION JUDICIAL",
-      "record_sha256": "158a4a42ecadd8c7227db8112af7641e323d17d7c3961c69efcf7984298c1a6b",
-      "section": "UNICA SECCION",
-      "tags": [
-        {
-          "confidence": "rule_match",
-          "evidence": "acuerdo",
-          "name": "document_type",
-          "rule_id": "document_type.acuerdo",
-          "rule_version": "1.0",
-          "value": "acuerdo"
-        },
-        {
-          "confidence": "low",
-          "evidence": "Acuerdo del Pleno del Órgano de Administración Judicial por el que se aprueba la Declaratoria Conjunta de Interconexión Tecnológica entre el Órgano de Administración Judicial del Poder Judicial de la Federación y el Poder Judicial del Estado de Yucatán.",
-          "name": "topic",
-          "rule_id": "topic.other",
-          "rule_version": "1.0",
-          "value": "other"
-        }
-      ],
-      "title": "Acuerdo del Pleno del Órgano de Administración Judicial por el que se aprueba la Declaratoria Conjunta de Interconexión Tecnológica entre el Órgano de Administración Judicial del Poder Judicial de la Federación y el Poder Judicial del Estado de Yucatán."
-    },
-    {
-      "canonical_url": "https://dof.gob.mx/nota_detalle.php?codigo=5807837&fecha=16/12/2026",
-      "code": "5807837",
-      "issuer_primary": "ORGANISMOS AUTONOMOS",
-      "issuer_secondary": "BANCO DE MEXICO",
-      "record_sha256": "829d95e538153b44fc0510af564ac21a57eaac600d5bdd7a8c6a75aca9b2ef0a",
-      "section": "UNICA SECCION",
-      "tags": [
-        {
-          "confidence": "low",
-          "evidence": "Tipo de cambio para solventar obligaciones denominadas en moneda extranjera pagaderas en la República Mexicana.",
-          "name": "document_type",
-          "rule_id": "document_type.other",
-          "rule_version": "1.0",
-          "value": "otro"
-        },
-        {
-          "confidence": "low",
-          "evidence": "Tipo de cambio para solventar obligaciones denominadas en moneda extranjera pagaderas en la República Mexicana.",
-          "name": "topic",
-          "rule_id": "topic.other",
-          "rule_version": "1.0",
-          "value": "other"
-        }
-      ],
-      "title": "Tipo de cambio para solventar obligaciones denominadas en moneda extranjera pagaderas en la República Mexicana."
-    },
-    {
-      "canonical_url": "https://dof.gob.mx/nota_detalle.php?codigo=5807838&fecha=16/12/2026",
-      "code": "5807838",
-      "issuer_primary": "ORGANISMOS AUTONOMOS",
-      "issuer_secondary": "BANCO DE MEXICO",
-      "record_sha256": "93115ecb407d30bc5c3631f399f7d39a8300514ea7202cf91b2655ecd7cbd73d",
-      "section": "UNICA SECCION",
-      "tags": [
-        {
-          "confidence": "low",
-          "evidence": "Tasas de interés interbancarias de equilibrio.",
-          "name": "document_type",
-          "rule_id": "document_type.other",
-          "rule_version": "1.0",
-          "value": "otro"
-        },
-        {
-          "confidence": "low",
-          "evidence": "Tasas de interés interbancarias de equilibrio.",
-          "name": "topic",
-          "rule_id": "topic.other",
-          "rule_version": "1.0",
-          "value": "other"
-        }
-      ],
-      "title": "Tasas de interés interbancarias de equilibrio."
-    },
-    {
-      "canonical_url": "https://dof.gob.mx/nota_detalle.php?codigo=5807839&fecha=16/12/2026",
-      "code": "5807839",
-      "issuer_primary": "ORGANISMOS AUTONOMOS",
-      "issuer_secondary": "BANCO DE MEXICO",
-      "record_sha256": "afffd0ffe785c2d93bcba97024a2cc1d832dc497597791ce80f681a8b33181ed",
-      "section": "UNICA SECCION",
-      "tags": [
-        {
-          "confidence": "low",
-          "evidence": "Tasa de interés interbancaria de equilibrio de fondeo a un día hábil bancario.",
+          "evidence": "Calendario mensual del Presupuesto de Egresos de la Federación para el ejercicio fiscal 2027 del Ramo 15 Desarrollo Agrario, Territorial y Urbano por unidad responsable.",
           "name": "document_type",
           "rule_id": "document_type.other",
           "rule_version": "1.0",
@@ -1113,26 +180,26 @@
         },
         {
           "confidence": "rule_match",
-          "evidence": "tasa de interes",
+          "evidence": "fiscal",
           "name": "topic",
-          "rule_id": "topic.financial",
+          "rule_id": "topic.fiscal",
           "rule_version": "1.0",
-          "value": "financial"
+          "value": "fiscal"
         }
       ],
-      "title": "Tasa de interés interbancaria de equilibrio de fondeo a un día hábil bancario."
+      "title": "Calendario mensual del Presupuesto de Egresos de la Federación para el ejercicio fiscal 2027 del Ramo 15 Desarrollo Agrario, Territorial y Urbano por unidad responsable."
     },
     {
-      "canonical_url": "https://dof.gob.mx/nota_detalle.php?codigo=5807841&fecha=16/12/2026",
-      "code": "5807841",
-      "issuer_primary": "ORGANISMOS AUTONOMOS",
-      "issuer_secondary": "INSTITUTO NACIONAL DE ESTADISTICA Y GEOGRAFIA",
-      "record_sha256": "e62771a6d5519345bf7f9b732a93d471489e9b48679cf90d3f6471e6fbec466a",
+      "canonical_url": "https://dof.gob.mx/nota_detalle.php?codigo=5807914&fecha=16/12/2026",
+      "code": "5807914",
+      "issuer_primary": "PODER EJECUTIVO",
+      "issuer_secondary": "AGENCIA DE TRANSFORMACION DIGITAL Y TELECOMUNICACIONES",
+      "record_sha256": "8402a139893061d34f504ad51d26b5dc23a7e30db6a045ad8c90eaf7387ba20c",
       "section": "UNICA SECCION",
       "tags": [
         {
           "confidence": "low",
-          "evidence": "Encadenamiento de productos del índice nacional de precios al consumidor, correspondiente al mes de noviembre de 2026.",
+          "evidence": "Lineamientos para la gestión de los niveles de madurez en ciberseguridad de la Administración Pública Federal.",
           "name": "document_type",
           "rule_id": "document_type.other",
           "rule_version": "1.0",
@@ -1140,122 +207,68 @@
         },
         {
           "confidence": "low",
-          "evidence": "Encadenamiento de productos del índice nacional de precios al consumidor, correspondiente al mes de noviembre de 2026.",
+          "evidence": "Lineamientos para la gestión de los niveles de madurez en ciberseguridad de la Administración Pública Federal.",
           "name": "topic",
           "rule_id": "topic.other",
           "rule_version": "1.0",
           "value": "other"
         }
       ],
-      "title": "Encadenamiento de productos del índice nacional de precios al consumidor, correspondiente al mes de noviembre de 2026."
+      "title": "Lineamientos para la gestión de los niveles de madurez en ciberseguridad de la Administración Pública Federal."
     },
     {
-      "canonical_url": "https://dof.gob.mx/nota_detalle.php?codigo=5807843&fecha=16/12/2026",
-      "code": "5807843",
-      "issuer_primary": "ORGANISMOS AUTONOMOS",
-      "issuer_secondary": "INSTITUTO NACIONAL ELECTORAL",
-      "record_sha256": "982de0786867602cddb33ef2e4688053724e11c16cb43ff1945ec956c3621cbe",
+      "canonical_url": "https://dof.gob.mx/nota_detalle.php?codigo=5807916&fecha=16/12/2026",
+      "code": "5807916",
+      "issuer_primary": "PODER EJECUTIVO",
+      "issuer_secondary": "OFICINA DE LA PRESIDENCIA DE LA REPUBLICA",
+      "record_sha256": "3e2308589ba5409457098330293c3112f936175f03480776da22c6854220d1a3",
       "section": "UNICA SECCION",
       "tags": [
         {
           "confidence": "low",
-          "evidence": "Amonestación Pública determinada en la Resolución del Consejo General del Instituto Nacional Electoral respecto del procedimiento administrativo sancionador oficioso en materia de fiscalización, instaurado en contra de Roberto Sánchez Hinojosa, identificado como INE/P- COF-UTF/617/2025/IND.",
+          "evidence": "Calendario de presupuesto autorizado para el ejercicio fiscal 2027 de la Oficina de la Presidencia de la República.",
           "name": "document_type",
           "rule_id": "document_type.other",
           "rule_version": "1.0",
           "value": "otro"
         },
         {
-          "confidence": "low",
-          "evidence": "Amonestación Pública determinada en la Resolución del Consejo General del Instituto Nacional Electoral respecto del procedimiento administrativo sancionador oficioso en materia de fiscalización, instaurado en contra de Roberto Sánchez Hinojosa, identificado como INE/P- COF-UTF/617/2025/IND.",
+          "confidence": "rule_match",
+          "evidence": "fiscal",
           "name": "topic",
-          "rule_id": "topic.other",
+          "rule_id": "topic.fiscal",
           "rule_version": "1.0",
-          "value": "other"
+          "value": "fiscal"
         }
       ],
-      "title": "Amonestación Pública determinada en la Resolución del Consejo General del Instituto Nacional Electoral respecto del procedimiento administrativo sancionador oficioso en materia de fiscalización, instaurado en contra de Roberto Sánchez Hinojosa, identificado como INE/P- COF-UTF/617/2025/IND."
+      "title": "Calendario de presupuesto autorizado para el ejercicio fiscal 2027 de la Oficina de la Presidencia de la República."
     },
     {
-      "canonical_url": "https://dof.gob.mx/nota_detalle.php?codigo=5807846&fecha=16/12/2026",
-      "code": "5807846",
-      "issuer_primary": "TRIBUNAL FEDERAL DE JUSTICIA ADMINISTRATIVA",
+      "canonical_url": "https://dof.gob.mx/nota_detalle.php?codigo=5807918&fecha=16/12/2026",
+      "code": "5807918",
+      "issuer_primary": "TRIBUNAL SUPERIOR AGRARIO",
       "issuer_secondary": null,
-      "record_sha256": "2f63942eb4b456247fe46010022006fe4c238db110f5417b617f6604f6a37f1a",
+      "record_sha256": "1b005253faa4b0efc29ca6b128cf40e1d2fff51e050233b885b2a76cc718f259",
       "section": "UNICA SECCION",
       "tags": [
         {
-          "confidence": "low",
-          "evidence": "Extracto de la \"Declaratoria de Patrimonio Documental 02/2026. Transferencia Secundaria (Pleno Jurisdiccional de Sala Superior y Salas Regionales)\".",
+          "confidence": "rule_match",
+          "evidence": "aviso",
           "name": "document_type",
-          "rule_id": "document_type.other",
+          "rule_id": "document_type.aviso",
           "rule_version": "1.0",
-          "value": "otro"
+          "value": "aviso"
         },
         {
-          "confidence": "low",
-          "evidence": "Extracto de la \"Declaratoria de Patrimonio Documental 02/2026. Transferencia Secundaria (Pleno Jurisdiccional de Sala Superior y Salas Regionales)\".",
+          "confidence": "rule_match",
+          "evidence": "fiscal",
           "name": "topic",
-          "rule_id": "topic.other",
+          "rule_id": "topic.fiscal",
           "rule_version": "1.0",
-          "value": "other"
+          "value": "fiscal"
         }
       ],
-      "title": "Extracto de la \"Declaratoria de Patrimonio Documental 02/2026. Transferencia Secundaria (Pleno Jurisdiccional de Sala Superior y Salas Regionales)\"."
-    },
-    {
-      "canonical_url": "https://dof.gob.mx/nota_detalle.php?codigo=5807847&fecha=16/12/2026",
-      "code": "5807847",
-      "issuer_primary": "TRIBUNAL FEDERAL DE JUSTICIA ADMINISTRATIVA",
-      "issuer_secondary": null,
-      "record_sha256": "409a5f5e5482e6ab31fff08e67e36aaef23140744d7a56e3e6c0ed82b85783f4",
-      "section": "UNICA SECCION",
-      "tags": [
-        {
-          "confidence": "low",
-          "evidence": "Extracto de la \"Declaratoria de Patrimonio Documental 03/2026. Transferencia Secundaria (Primera y Segunda Sección de la Sala Superior y Salas Regionales)\".",
-          "name": "document_type",
-          "rule_id": "document_type.other",
-          "rule_version": "1.0",
-          "value": "otro"
-        },
-        {
-          "confidence": "low",
-          "evidence": "Extracto de la \"Declaratoria de Patrimonio Documental 03/2026. Transferencia Secundaria (Primera y Segunda Sección de la Sala Superior y Salas Regionales)\".",
-          "name": "topic",
-          "rule_id": "topic.other",
-          "rule_version": "1.0",
-          "value": "other"
-        }
-      ],
-      "title": "Extracto de la \"Declaratoria de Patrimonio Documental 03/2026. Transferencia Secundaria (Primera y Segunda Sección de la Sala Superior y Salas Regionales)\"."
-    },
-    {
-      "canonical_url": "https://dof.gob.mx/nota_detalle.php?codigo=5807848&fecha=16/12/2026",
-      "code": "5807848",
-      "issuer_primary": "TRIBUNAL FEDERAL DE JUSTICIA ADMINISTRATIVA",
-      "issuer_secondary": null,
-      "record_sha256": "12eae4b76d7b9eeb28e61181df5d50e9f4a34ddb7cc26365cc59d31033fa5189",
-      "section": "UNICA SECCION",
-      "tags": [
-        {
-          "confidence": "low",
-          "evidence": "Extracto del Acuerdo G/JGA/93/2026, denominado \"Se deja sin efectos el Acuerdo G/JGA/88/2026, por el que se determinó la suplencia de persona Magistrada, en la Primera Ponencia de la Segunda Sala Regional en Nuevo León\".",
-          "name": "document_type",
-          "rule_id": "document_type.other",
-          "rule_version": "1.0",
-          "value": "otro"
-        },
-        {
-          "confidence": "low",
-          "evidence": "Extracto del Acuerdo G/JGA/93/2026, denominado \"Se deja sin efectos el Acuerdo G/JGA/88/2026, por el que se determinó la suplencia de persona Magistrada, en la Primera Ponencia de la Segunda Sala Regional en Nuevo León\".",
-          "name": "topic",
-          "rule_id": "topic.other",
-          "rule_version": "1.0",
-          "value": "other"
-        }
-      ],
-      "title": "Extracto del Acuerdo G/JGA/93/2026, denominado \"Se deja sin efectos el Acuerdo G/JGA/88/2026, por el que se determinó la suplencia de persona Magistrada, en la Primera Ponencia de la Segunda Sala Regional en Nuevo León\"."
+      "title": "Aviso mediante el cual se informa de la publicación del Presupuesto de Egresos de la Federación para el ejercicio fiscal 2027 de los Tribunales Agrarios."
     }
   ],
   "schema_version": "1.1",
