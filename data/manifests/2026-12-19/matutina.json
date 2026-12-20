@@ -1,29 +1,30 @@
 {
   "edition": "matutina",
-  "generated_at": "2026-12-19T19:51:32+00:00",
+  "generated_at": "2026-12-20T01:01:19+00:00",
   "insights": {
-    "by_document_type": {},
-    "by_issuer": {},
-    "by_topic": {}
+    "by_document_type": {
+      "decreto": 1
+    },
+    "by_issuer": {
+      "PRESIDENCIA DE LA REPUBLICA": 1
+    },
+    "by_topic": {
+      "other": 1
+    }
   },
   "normalized_path": "data/normalized/2026-12-19/matutina.json",
-  "normalized_sha256": "033d314aa4ab23836301a90f705d5f13d5c40f6155da93be7400c594b734da99",
-  "note_count": 0,
-  "parser_version": "hybrid-1.1",
+  "normalized_sha256": "d2ee6d004eb4021402ff82b5ec385cb5bdd4b63012cc700005d43b6c3e8946f6",
+  "note_count": 1,
+  "parser_version": "1.1",
   "publication_date": "2026-12-19",
   "schema_version": "1.1",
   "source": {
-    "authority": "primary",
-    "dof_content_type": "text/html",
-    "dof_http_status": 200,
-    "dof_index_url": "https://dof.gob.mx/index_113.php?year=2026&month=12&day=19",
-    "dof_raw_retained": false,
-    "dof_raw_sha256": "8485532edb1e90d39b117ee7f3543180ea8c53ac245ce15e173b1f0bcb2a580b",
-    "no_edition_basis": "weekend",
-    "sidof_empty": false,
-    "sidof_http_status": 406,
-    "sidof_url": "https://sidof.segob.gob.mx/dof/sidof/notas/19-12-2026",
-    "source_id": "sidof+dof_index"
+    "content_type": "text/html",
+    "http_status": 200,
+    "index_url": "https://dof.gob.mx/index_113.php?year=2026&month=12&day=19",
+    "raw_retained": false,
+    "raw_sha256": "775ff8d7162c4b1d28996614c2ffebd1305aeb76170ce4ff0fce81e5422b22c5",
+    "raw_size": 54158
   },
-  "status": "no_edition"
+  "status": "changed"
 }

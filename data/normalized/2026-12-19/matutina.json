@@ -1,12 +1,38 @@
 {
-  "notes": [],
+  "notes": [
+    {
+      "canonical_url": "https://dof.gob.mx/nota_detalle.php?codigo=5808257&fecha=19/12/2026",
+      "code": "5808257",
+      "issuer_primary": "PODER EJECUTIVO",
+      "issuer_secondary": "PRESIDENCIA DE LA REPUBLICA",
+      "record_sha256": "9b47aa7265ae9189102d053f83e029d44b24096276a2c741fba4c5c7b728f9fe",
+      "section": "UNICA SECCION",
+      "tags": [
+        {
+          "confidence": "rule_match",
+          "evidence": "decreto",
+          "name": "document_type",
+          "rule_id": "document_type.decreto",
+          "rule_version": "1.0",
+          "value": "decreto"
+        },
+        {
+          "confidence": "low",
+          "evidence": "Decreto por el que se entrega, en restitución y resarcimiento, a favor del Pueblo Yaqui los predios denominados \"El Tigre y/o Rancho El Tigre\", con una superficie de 1,207-85-73.07 hectáreas (mil doscientas siete hectáreas, ochenta y cinco áreas, setenta y tres punto cero siete centiáreas); \"El Rescate y/o Rancho El Rescate\", con una superficie de 2,588-35-88.42 hectáreas (dos mil quinientas ochenta y ocho hectáreas, treinta y cinco áreas, ochenta y ocho punto cuarenta y dos centiáreas), y \"Rancho las Palomas y/o Las Palomas y/o Cerro Tordillo\", con una superficie de 3,243-63- 29.30 hectáreas (tres mil doscientas cuarenta y tres hectáreas, sesenta y tres áreas, veintinueve punto treinta centiáreas), ubicados en el municipio de Cajeme del estado de Sonora.",
+          "name": "topic",
+          "rule_id": "topic.other",
+          "rule_version": "1.0",
+          "value": "other"
+        }
+      ],
+      "title": "Decreto por el que se entrega, en restitución y resarcimiento, a favor del Pueblo Yaqui los predios denominados \"El Tigre y/o Rancho El Tigre\", con una superficie de 1,207-85-73.07 hectáreas (mil doscientas siete hectáreas, ochenta y cinco áreas, setenta y tres punto cero siete centiáreas); \"El Rescate y/o Rancho El Rescate\", con una superficie de 2,588-35-88.42 hectáreas (dos mil quinientas ochenta y ocho hectáreas, treinta y cinco áreas, ochenta y ocho punto cuarenta y dos centiáreas), y \"Rancho las Palomas y/o Las Palomas y/o Cerro Tordillo\", con una superficie de 3,243-63- 29.30 hectáreas (tres mil doscientas cuarenta y tres hectáreas, sesenta y tres áreas, veintinueve punto treinta centiáreas), ubicados en el municipio de Cajeme del estado de Sonora."
+    }
+  ],
   "schema_version": "1.1",
   "source": {
-    "dof_index_url": "https://dof.gob.mx/index_113.php?year=2026&month=12&day=19",
     "edition": "matutina",
-    "name": "SIDOF + DOF cross-check",
-    "publication_date": "2026-12-19",
-    "sidof_url": "https://sidof.segob.gob.mx/dof/sidof/notas/19-12-2026",
-    "source_id": "sidof+dof_index"
+    "index_url": "https://dof.gob.mx/index_113.php?year=2026&month=12&day=19",
+    "name": "DOF official index",
+    "publication_date": "2026-12-19"
   }
 }
