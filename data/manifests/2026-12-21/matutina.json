@@ -1,0 +1,57 @@
+{
+  "edition": "matutina",
+  "generated_at": "2026-12-21T10:28:40+00:00",
+  "insights": {
+    "by_document_type": {
+      "acuerdo": 7,
+      "aviso": 6,
+      "circular": 7,
+      "convenio": 1,
+      "decreto": 1,
+      "norma": 1,
+      "otro": 4,
+      "resolucion": 2,
+      "sentencia": 1
+    },
+    "by_issuer": {
+      "BANCO DE MEXICO": 3,
+      "COMISION NACIONAL DE LOS SALARIOS MINIMOS": 1,
+      "COMISION NACIONAL PARA LA PROTECCION Y DEFENSA DE LOS USUARIOS DE SERVICIOS FINANCIEROS": 1,
+      "INSTITUTO DE SEGURIDAD SOCIAL PARA LAS FUERZAS ARMADAS MEXICANAS": 1,
+      "INSTITUTO NACIONAL DE ESTADISTICA Y GEOGRAFIA": 1,
+      "INSTITUTO NACIONAL ELECTORAL": 1,
+      "PRESIDENCIA DE LA REPUBLICA": 1,
+      "SECRETARIA ANTICORRUPCION Y BUEN GOBIERNO": 7,
+      "SECRETARIA DE CIENCIA, HUMANIDADES, TECNOLOGIA E INNOVACION": 2,
+      "SECRETARIA DE GOBERNACION": 5,
+      "SECRETARIA DE HACIENDA Y CREDITO PUBLICO": 1,
+      "SECRETARIA DE MARINA": 1,
+      "SECRETARIA DE MEDIO AMBIENTE Y RECURSOS NATURALES": 1,
+      "SECRETARIA DE SALUD": 2,
+      "SUPREMA CORTE DE JUSTICIA DE LA NACION": 1,
+      "TRIBUNAL SUPERIOR AGRARIO": 1
+    },
+    "by_topic": {
+      "environment": 1,
+      "financial": 2,
+      "fiscal": 1,
+      "health": 2,
+      "other": 25
+    }
+  },
+  "normalized_path": "data/normalized/2026-12-21/matutina.json",
+  "normalized_sha256": "49fdc5b604151ac1b13f2756e867928d3f75c0a1dd73930c77cf10e2761bc9c7",
+  "note_count": 30,
+  "parser_version": "1.1",
+  "publication_date": "2026-12-21",
+  "schema_version": "1.1",
+  "source": {
+    "content_type": "text/html",
+    "http_status": 200,
+    "index_url": "https://dof.gob.mx/index_113.php?year=2026&month=12&day=21",
+    "raw_retained": false,
+    "raw_sha256": "998f13869a20bb654a2532bebf32e9570443c5b7598131d91ca315496001c4ea",
+    "raw_size": 105993
+  },
+  "status": "changed"
+}
