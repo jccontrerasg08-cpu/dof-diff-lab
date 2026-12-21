@@ -97,6 +97,8 @@ El flujo sincroniza las fuentes oficiales, construye el corpus, sube derivados v
 
 El workflow `web-watch.yml` revisa cada seis horas páginas oficiales de SNICE, el feed RSS de ANAM, los enlaces del índice anual del SAT relacionados con RGCE (incluido su Anexo 22), NICO o clasificación arancelaria (siguiendo su redirección oficial), documentos RGCE/Anexo 22 y la portada de VUCEM. Guarda hashes, enlaces oficiales, listados observados y diffs en `data/web-watch/`; no ingiere contenido a `data/normalized/`, no descarga PDFs al repositorio ni emite conclusiones legales. El workflow falla si una fuente no responde o su formato cambia inesperadamente, en vez de reportar un falso “sin cambios”.
 
+El portal de VUCEM todavía negocia una clave Diffie-Hellman de 1024 bits, que OpenSSL 3 rechaza con su nivel de seguridad por defecto (`DH_KEY_TOO_SMALL`). Solo esa fuente (`legacy_tls=True`) usa el nivel de seguridad 1; conserva la verificación del certificado y del nombre del servidor, y las demás fuentes siguen con la configuración estricta.
+
 ```bash
 python3 -m dof_diff_lab.web_watch --root .
 ```
