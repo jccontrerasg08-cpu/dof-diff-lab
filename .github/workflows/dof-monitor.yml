@@ -113,6 +113,55 @@ jobs:
           git pull --rebase origin main
           git push
 
+  texto:
+    # Texto completo de las notas del día, fuera de git: un asset por día en un
+    # release mensual "texto-AAAA-MM". No bloquea la publicación ni el sitio.
+    needs: capture
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    permissions:
+      contents: write
+    steps:
+      - name: Recuperar repositorio
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+
+      - name: Recuperar derivados verificados
+        uses: actions/download-artifact@3e5f45b2cfb9172054b4087a40e8e0b5a5461e7c
+        with:
+          name: dof-monitor-${{ needs.capture.outputs.publication_date }}-${{ github.run_id }}
+          path: .
+
+      - name: Bajar el texto de cada nota
+        id: texto
+        continue-on-error: true
+        run: |
+          python3 -m dof_diff_lab.fulltext \
+            --date "${{ needs.capture.outputs.publication_date }}" \
+            --root . --output tmp/texto
+
+      - name: Subir el texto al release del mes
+        shell: bash
+        env:
+          GH_TOKEN: ${{ github.token }}
+          PUBLICATION_DATE: ${{ needs.capture.outputs.publication_date }}
+        run: |
+          file="tmp/texto/${PUBLICATION_DATE}.jsonl.gz"
+          if [[ ! -s "$file" ]]; then
+            echo "Sin texto para ${PUBLICATION_DATE} (día sin edición o sin notas)."
+          else
+            tag="texto-${PUBLICATION_DATE:0:7}"
+            gh release view "$tag" >/dev/null 2>&1 || gh release create "$tag" \
+              --title "Texto completo DOF ${PUBLICATION_DATE:0:7}" \
+              --notes "Un archivo JSONL comprimido por día con el texto de cada nota, tomado de dof.gob.mx. Derivado técnico: la fuente oficial es la publicación en el DOF."
+            gh release upload "$tag" "$file" --clobber
+          fi
+
+      - name: Mantener visible el fallo de texto
+        if: steps.texto.outcome == 'failure'
+        run: |
+          echo "Una o más notas quedaron sin texto; revisa el paso anterior." >&2
+          exit 1
+
   deploy:
     needs: [capture, publish]
     if: needs.publish.outputs.site_changed == 'true'

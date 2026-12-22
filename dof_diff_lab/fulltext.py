@@ -1,0 +1,142 @@
+"""Texto completo de las notas del DOF para un día, como JSONL comprimido.
+
+Lee las notas ya normalizadas en data/normalized/AAAA-MM-DD/, baja la página
+oficial de cada nota en dof.gob.mx y guarda solo el texto del cuerpo
+(div#DivDetalleNota). El resultado va fuera de git, pensado para subirse como
+asset de un release.
+"""
+from __future__ import annotations
+
+import argparse
+from datetime import date
+import gzip
+from hashlib import sha256
+from html.parser import HTMLParser
+import json
+from pathlib import Path
+import sys
+from typing import Callable
+
+from .web_watch import SourceError, SourceResponse, _fetch_url
+
+DISCLAIMER = "En el documento que usted está visualizando"
+_BLOCK_TAGS = {"p", "br", "div", "tr", "table", "h1", "h2", "h3", "h4", "h5", "h6", "li"}
+
+
+def note_url(code: str, publication_date: date) -> str:
+    return f"https://dof.gob.mx/nota_detalle.php?codigo={code}&fecha={publication_date:%d/%m/%Y}"
+
+
+class _NoteParser(HTMLParser):
+    # El cuerpo vive en divs anidados dentro de #DivDetalleNota. El texto suelto
+    # en el primer nivel es un título recortado y el aviso legal va en una tabla
+    # de primer nivel, así que solo se toma texto desde el segundo nivel de div.
+    def __init__(self) -> None:
+        super().__init__(convert_charrefs=True)
+        self.found = False
+        self.depth = 0
+        self.hidden = 0
+        self.parts: list[str] = []
+
+    def handle_starttag(self, tag: str, attrs: list[tuple[str, str | None]]) -> None:
+        if tag in ("script", "style"):
+            self.hidden += 1
+        if tag == "div":
+            if self.depth:
+                self.depth += 1
+            elif dict(attrs).get("id") == "DivDetalleNota":
+                self.found = True
+                self.depth = 1
+        if self.depth >= 2 and tag in _BLOCK_TAGS:
+            self.parts.append("\n")
+        elif self.depth >= 2 and tag == "td":
+            self.parts.append("\t")
+
+    def handle_endtag(self, tag: str) -> None:
+        if tag in ("script", "style") and self.hidden:
+            self.hidden -= 1
+        if tag == "div" and self.depth:
+            self.depth -= 1
+
+    def handle_data(self, data: str) -> None:
+        if self.depth >= 2 and not self.hidden:
+            self.parts.append(data)
+
+
+def extract_note_text(html: str) -> str:
+    parser = _NoteParser()
+    parser.feed(html)
+    if not parser.found:
+        raise SourceError("la página no tiene el cuerpo de la nota (DivDetalleNota)")
+    lines = (" ".join(line.split()) for line in "".join(parser.parts).splitlines())
+    text = "\n".join(line for line in lines if line)
+    text = text.split(DISCLAIMER, 1)[0].strip()
+    if not text:
+        raise SourceError("el cuerpo de la nota está vacío")
+    return text
+
+
+def _decode(response: SourceResponse) -> str:
+    try:
+        return response.body.decode(response.charset or "utf-8")
+    except (LookupError, UnicodeDecodeError):
+        return response.body.decode("latin-1")
+
+
+def fetch_day(
+    publication_date: date,
+    root: Path,
+    fetcher: Callable[[str], SourceResponse] = lambda url: _fetch_url(url, timeout=30, attempts=3),
+) -> tuple[list[dict[str, object]], list[str]]:
+    day = root / "data" / "normalized" / publication_date.isoformat()
+    records: list[dict[str, object]] = []
+    failures: list[str] = []
+    for path in sorted(day.glob("*.json")):
+        for note in json.loads(path.read_text(encoding="utf-8")).get("notes", []):
+            code = str(note["code"])
+            url = note_url(code, publication_date)
+            try:
+                text = extract_note_text(_decode(fetcher(url)))
+            except SourceError as exc:
+                failures.append(f"{code}: {exc}")
+                continue
+            records.append({
+                "code": code,
+                "publication_date": publication_date.isoformat(),
+                "edition": path.stem,
+                "title": note.get("title"),
+                "issuer_primary": note.get("issuer_primary"),
+                "issuer_secondary": note.get("issuer_secondary"),
+                "url": url,
+                "text": text,
+                "text_sha256": sha256(text.encode("utf-8")).hexdigest(),
+            })
+    return records, failures
+
+
+def write_jsonl_gz(records: list[dict[str, object]], path: Path) -> None:
+    path.parent.mkdir(parents=True, exist_ok=True)
+    lines = "".join(json.dumps(r, ensure_ascii=False, sort_keys=True) + "\n" for r in records)
+    # Sin nombre ni fecha en la cabecera: mismo contenido, mismos bytes.
+    with open(path, "wb") as raw, gzip.GzipFile(filename="", fileobj=raw, mode="wb", mtime=0) as out:
+        out.write(lines.encode("utf-8"))
+
+
+def main(argv: list[str] | None = None) -> int:
+    parser = argparse.ArgumentParser(description="Texto completo de las notas del DOF de un día.")
+    parser.add_argument("--date", required=True, type=date.fromisoformat)
+    parser.add_argument("--root", type=Path, default=Path("."))
+    parser.add_argument("--output", type=Path, default=Path("tmp/texto"))
+    args = parser.parse_args(argv)
+    records, failures = fetch_day(args.date, args.root)
+    out = args.output / f"{args.date.isoformat()}.jsonl.gz"
+    if records:
+        write_jsonl_gz(records, out)
+    print(f"{len(records)} notas con texto en {out}; {len(failures)} sin texto")
+    for failure in failures:
+        print(failure, file=sys.stderr)
+    return 1 if failures else 0
+
+
+if __name__ == "__main__":
+    raise SystemExit(main())

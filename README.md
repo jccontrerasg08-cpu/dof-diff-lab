@@ -55,6 +55,14 @@ Analizador de respaldo, para diagnóstico:
 python3 -m dof_diff_lab.monitor --date 2026-08-29 --root .
 ```
 
+## Texto completo de las notas
+
+Cada corrida del monitor baja también el texto de cada nota desde su página oficial en `dof.gob.mx` (solo el cuerpo, `div#DivDetalleNota`, sin el aviso legal del pie) y lo sube como `AAAA-MM-DD.jsonl.gz` al release mensual `texto-AAAA-MM`. El texto no se guarda en git para no inflar el repositorio. Cada línea trae código, fecha, edición, título, emisor, URL oficial, texto y `text_sha256`. Es un derivado técnico: la fuente oficial sigue siendo el DOF.
+
+```bash
+python3 -m dof_diff_lab.fulltext --date 2026-12-21 --root . --output tmp/texto
+```
+
 ## Sitio publicado
 
 `site/index.html` es **un solo archivo HTML autocontenido** generado de forma determinista (mismos datos, mismos bytes) por `dof_diff_lab/site.py`:
@@ -115,7 +123,7 @@ Los primeros resultados solo crean una línea base. Los cambios posteriores gene
 ## Verificaciones
 
 ```bash
-for t in entrypoint monitor monitor_workflow public_readiness sources corpus discovery intelligence trade_watch web_watch web_watch_workflow repository_integrity site; do
+for t in entrypoint monitor monitor_workflow public_readiness sources corpus discovery intelligence trade_watch web_watch web_watch_workflow repository_integrity site fulltext; do
   python3 tests/check_$t.py
 done
 ```
