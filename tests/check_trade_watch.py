@@ -76,6 +76,8 @@ def main() -> None:
     assert title_signals("Decreto que modifica la LIGIE")[0]["family"] == "tariff"
     assert title_signals("Acuerdo de Regulaciones y Restricciones No Arancelarias")[0]["family"] == "trade_regulation"
     assert title_signals("RGCE para el próximo año")[0]["family"] == "trade_regulation"
+    assert title_signals("Resolución final de la investigación antidumping sobre las importaciones de vajillas")[0]["family"] == "trade_regulation"
+    assert title_signals("Resolución final del examen de vigencia de las cuotas compensatorias")[0]["family"] == "trade_regulation"
     assert title_signals("Tratado de comercio exterior") == []
     assert title_signals("Informe de importación de manzanas") == []
     assert not _official_url("https://sidof.segob.gob.mx.evil.invalid/notas/1")

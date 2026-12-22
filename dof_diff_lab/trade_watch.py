@@ -22,7 +22,7 @@ from urllib.parse import urlsplit
 from .monitor import folded_text
 
 SCHEMA_VERSION = "1.0"
-RULE_VERSION = "trade-title-v1"
+RULE_VERSION = "trade-title-v2"
 TEXT_RULE_ID = "trade-text-v1.tariff.01"
 OFFICIAL_HOSTS = frozenset({"dof.gob.mx", "www.dof.gob.mx", "sidof.segob.gob.mx"})
 
@@ -51,6 +51,11 @@ RULES: tuple[tuple[str, str, tuple[str, ...]], ...] = (
             r"\brrna\b",
             r"\bpermisos? previos? de (?:importacion|exportacion)\b",
             r"\bcupos? (?:de )?(?:importacion|exportacion|arancelarios?)\b",
+            # Remedios comerciales (v2): antidumping, cuotas compensatorias y
+            # salvaguardas. arancel-mx los analiza aparte de las tasas generales.
+            r"\b(?:anti)?dumping\b",
+            r"\bcuotas? compensatorias?\b",
+            r"\bsalvaguardas?\b",
         ),
     ),
 )
