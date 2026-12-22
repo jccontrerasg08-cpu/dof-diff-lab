@@ -22,6 +22,7 @@ from .monitor import derive_tags
 from .web_watch import SourceError, SourceResponse, _fetch_url
 
 DISCLAIMER = "En el documento que usted está visualizando"
+MIN_NOTES_FOR_LAYOUT_CHECK = 3
 _BLOCK_TAGS = {"p", "br", "div", "tr", "table", "h1", "h2", "h3", "h4", "h5", "h6", "li"}
 
 
@@ -151,6 +152,11 @@ def fetch_day(
                 **references(text),
                 "text_sha256": sha256(text.encode("utf-8")).hexdigest(),
             })
+    # Si ninguna de varias notas trae cuerpo, lo probable es que dof.gob.mx
+    # cambió su página, no que todas sean imagen: se trata como falla para no
+    # sellar el día con un archivo vacío.
+    if not records and len(without_html) >= MIN_NOTES_FOR_LAYOUT_CHECK:
+        failures.append(f"ninguna de {len(without_html)} notas trajo cuerpo HTML; posible cambio de página")
     return records, without_html, failures
 
 

@@ -79,6 +79,13 @@ def main() -> None:
         assert without_html == ["1"]
         assert len(failures) == 1 and failures[0].startswith("2:")
 
+        # Tres notas y ninguna con cuerpo: posible cambio de página, es falla.
+        changed = lambda url: SourceResponse(200, "text/html", "utf-8", url, b"<html><div id='Nuevo'></div></html>")
+        (folder / "vespertina.json").write_text(json.dumps({"notes": [{"code": c} for c in "789"]}), encoding="utf-8")
+        records_v, without_v, failures_v = fetch_day(day, root, fetcher=changed)
+        assert records_v == [] and len(without_v) == 6 and failures_v and "cambio de página" in failures_v[-1]
+        (folder / "vespertina.json").unlink()
+
         first, second = root / "a.jsonl.gz", root / "b.jsonl.gz"
         write_jsonl_gz(records, first)
         write_jsonl_gz(records, second)
