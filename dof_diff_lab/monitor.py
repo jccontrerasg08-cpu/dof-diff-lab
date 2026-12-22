@@ -19,7 +19,7 @@ from .site import render_site
 
 SCHEMA_VERSION = "1.1"
 PARSER_VERSION = "1.1"
-RULE_VERSION = "1.0"
+RULE_VERSION = "1.1"
 EDITION = "matutina"
 
 
@@ -223,9 +223,26 @@ def derive_tags(title: str) -> list[dict[str, str]]:
         ("health", (r"\bsalud\b", r"\bsanitari\w*\b", r"\bcofepris\b")),
         ("environment", (r"\bambient\w*\b", r"\becologi\w*\b", r"\bagua\w*\b")),
         ("energy", (r"\benergia\b", r"\bpetrol\w*\b", r"\belectric\w*\b")),
-        ("financial", (r"\bfinancier\w*\b", r"\bbanco\b", r"\btiie\b", r"\btasa de interes\b")),
+        ("financial", (
+            r"\bfinancier\w*\b", r"\bbanco\b", r"\btiie\b", r"\btasas? de interes\b",
+            r"\btipo de cambio\b", r"\bcosto de captacion\b", r"\bunidad(?:es)? de inversion\b",
+            r"\bindice nacional de precios\b",
+        )),
         ("public_procurement", (r"\blicitacion\b", r"\badquisicion\w*\b", r"\bcontratacion\b")),
         ("data_protection", (r"\bdatos personales\b", r"\bprivacidad\b")),
+        ("judicial", (
+            r"\bsentencia\b", r"\bsuprema corte\b", r"\bjuzgado\b", r"\bjuicio de amparo\b",
+            r"\baccion de inconstitucionalidad\b", r"\bcontroversia constitucional\b", r"\bedicto\b",
+        )),
+        ("electoral", (r"\belectoral\w*\b",)),
+        ("land", (
+            r"\bexpropia\w*\b", r"\bejido\b", r"\bjuicio agrario\b", r"\bdotacion de tierras\b",
+            r"\bterreno\w* nacional\w*\b",
+        )),
+        ("intergovernmental", (r"^convenio\b",)),
+        ("standards", (r"\bnorma oficial mexicana\b", r"\bnom-\d", r"\bnormas? mexicanas?\b")),
+        ("gender", (r"\bmujeres\b", r"\bigualdad sustantiva\b", r"\bgenero\b")),
+        ("public_integrity", (r"\banticorrupcion\b", r"\binhabilita\w*\b", r"\bservidor\w* public\w*\b")),
     )
     for value, expressions in topics:
         evidence = first_match(folded, expressions)
