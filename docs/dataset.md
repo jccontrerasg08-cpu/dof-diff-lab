@@ -1,0 +1,38 @@
+# Dataset: texto completo del DOF
+
+Texto del cuerpo de cada nota del Diario Oficial de la Federación, con sus metadatos y etiquetas, pensado para búsqueda, análisis y entrenamiento de modelos.
+
+## Dónde está
+
+- Un archivo por día: `AAAA-MM-DD.jsonl.gz`, en el release mensual `texto-AAAA-MM` de este repositorio.
+- El monitor diario sube el día en curso y repone los 6 días anteriores que falten.
+- El workflow `historial.yml` recupera hacia atrás hasta 10 fechas por día, desde el 1 de enero de 2025 salvo que se indique otra fecha.
+
+## Campos (una nota por línea)
+
+| Campo | Contenido |
+|---|---|
+| `code` | Código de la nota en el DOF. |
+| `publication_date` | Fecha de publicación (AAAA-MM-DD). |
+| `edition` | `matutina`, `vespertina` o `extraordinaria`. |
+| `title` | Título oficial. |
+| `issuer_primary`, `issuer_secondary` | Poder u organismo y dependencia emisora. |
+| `tags` | Etiquetas por reglas sobre el título (tipo de documento, señales, tema), con la versión de reglas. |
+| `url` | Página oficial de la nota en `dof.gob.mx`. |
+| `text` | Texto del cuerpo, un párrafo por línea, sin el aviso legal del pie. |
+| `text_sha256` | SHA-256 del texto, para verificar integridad. |
+
+## Cargarlo
+
+```python
+import gzip, json
+with gzip.open("2026-12-21.jsonl.gz", "rt", encoding="utf-8") as f:
+    notas = [json.loads(linea) for linea in f]
+```
+
+## Límites
+
+- Las notas publicadas solo como imagen no tienen texto HTML y no aparecen.
+- El texto viene de la conversión a HTML del DOF; el propio DOF advierte que puede haber caracteres u objetos mal convertidos y que la referencia es la imagen o el PDF de la edición.
+- Las etiquetas son coincidencias de reglas sobre el título, no una clasificación jurídica.
+- Es un derivado técnico sin afiliación con el DOF. Antes de redistribuir el dataset conviene confirmar los términos de reutilización de las publicaciones oficiales.

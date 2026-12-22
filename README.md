@@ -63,6 +63,8 @@ Cada corrida del monitor baja también el texto de cada nota desde su página of
 python3 -m dof_diff_lab.fulltext --date 2026-12-21 --root . --output tmp/texto
 ```
 
+El workflow `historial.yml` recupera cada día hasta 10 fechas pasadas sin manifiesto (desde el 1 de enero de 2025) y sube también su texto; solo guarda metadatos en git y no toca el estado del día ni el sitio. Campos, límites y cómo cargarlo: [`docs/dataset.md`](docs/dataset.md).
+
 ## Sitio publicado
 
 `site/index.html` es **un solo archivo HTML autocontenido** generado de forma determinista (mismos datos, mismos bytes) por `dof_diff_lab/site.py`:
@@ -123,7 +125,7 @@ Los primeros resultados solo crean una línea base. Los cambios posteriores gene
 ## Verificaciones
 
 ```bash
-for t in entrypoint monitor monitor_workflow public_readiness sources corpus discovery intelligence trade_watch web_watch web_watch_workflow repository_integrity site fulltext; do
+for t in entrypoint monitor monitor_workflow public_readiness sources corpus discovery intelligence trade_watch web_watch web_watch_workflow repository_integrity site fulltext backfill; do
   python3 tests/check_$t.py
 done
 ```

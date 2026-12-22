@@ -1,0 +1,35 @@
+from __future__ import annotations
+
+from datetime import date
+from pathlib import Path
+import sys
+import tempfile
+
+ROOT = Path(__file__).resolve().parents[1]
+sys.path.insert(0, str(ROOT))
+
+from dof_diff_lab.backfill import missing_dates
+
+
+def main() -> None:
+    with tempfile.TemporaryDirectory() as tmp:
+        root = Path(tmp)
+        for day in ("2026-08-18", "2026-08-20"):
+            (root / "data" / "manifests" / day).mkdir(parents=True)
+        found = missing_dates(root, date(2026, 8, 16), date(2026, 8, 21), limit=10)
+        assert found == [date(2026, 8, 19), date(2026, 8, 17), date(2026, 8, 16)], found
+        assert missing_dates(root, date(2026, 8, 16), date(2026, 8, 21), limit=1) == [date(2026, 8, 19)]
+        assert missing_dates(root, date(2026, 8, 20), date(2026, 8, 21), limit=5) == []
+
+    workflow = (ROOT / ".github" / "workflows" / "historial.yml").read_text(encoding="utf-8")
+    assert "git add -- data/normalized data/manifests" in workflow
+    assert "data/state" not in workflow.split("git add", 1)[1].split("\n", 1)[0]
+    assert "site" not in workflow.split("git add", 1)[1].split("\n", 1)[0]
+    assert "group: dof-monitor-publication" in workflow
+    import re
+    refs = re.findall(r"uses:\s*[^@\s]+@([^\s]+)", workflow)
+    assert refs and all(re.fullmatch(r"[0-9a-f]{40}", ref) for ref in refs), refs
+
+
+if __name__ == "__main__":
+    main()
