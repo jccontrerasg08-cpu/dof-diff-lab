@@ -149,7 +149,10 @@ def fetch_json(
         url,
         headers={
             "User-Agent": "dof-diff-lab/1.1 (+https://github.com/jccontrerasg08-cpu/dof-diff-lab)",
-            "Accept": "application/json",
+            # Con "application/json" a secas SIDOF responde 406 (su API declara
+            # otro tipo y no negocia); con esta lista responde 200 con el JSON.
+            # Probado desde GitHub Actions el 22-12-2026.
+            "Accept": "application/json, text/plain, */*",
         },
     )
     last_error: OSError | None = None

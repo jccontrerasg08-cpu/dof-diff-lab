@@ -25,7 +25,9 @@ concurrency:
 jobs:
   backfill:
     runs-on: ubuntu-latest
-    timeout-minutes: 45
+    # Con SIDOF un día puede traer más de 150 notas (incluye avisos); 10 días
+    # con su texto son ~1,500 descargas de una en una.
+    timeout-minutes: 150
     permissions:
       contents: write
     steps:
@@ -50,7 +52,7 @@ jobs:
           fi
           failed=0
           for day in $days; do
-            if [[ ! -d "data/manifests/${day}" ]] &&
+            if { [[ ! -d "data/manifests/${day}" ]] || ! grep -qs '"source_id": "sidof' data/manifests/"${day}"/*.json; } &&
                ! python3 -m dof_diff_lab.intelligence sync --date "$day" --root .; then
               echo "No se pudo recuperar ${day}; se intentará en la próxima corrida." >&2
               failed=1

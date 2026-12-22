@@ -9,6 +9,10 @@ Texto del cuerpo de cada nota del Diario Oficial de la Federación, con sus meta
 - El workflow `historial.yml` completa hacia atrás hasta 10 fechas por día, desde el 1 de enero de 2025 salvo que se indique otra fecha: recupera las que no tienen manifiesto y sube el texto de las que ya lo tienen pero no tienen archivo (incluidos los días capturados antes de que existiera el texto).
 - Solo se sube un día completo: si una nota falla, el día se reintenta en la siguiente corrida. Un día cuyas notas son todas imagen queda como archivo vacío. Si 3 o más notas de un día llegan sin cuerpo, se toma como posible cambio de página del DOF y el día queda pendiente.
 
+## Qué cubre
+
+Todas las notas que publica SIDOF para cada día y edición (matutina, vespertina, extraordinaria), incluidos los avisos judiciales y generales. Hasta el 21-12-2026 el monitor caía siempre al índice HTML del DOF porque SIDOF le respondía 406; ese índice solo trae las notas principales (por ejemplo, 17 de 175 el 13-10-2026). El historial vuelve a capturar con SIDOF esos días.
+
 ## Campos (una nota por línea)
 
 Esquema JSON (draft 2020-12): [`dataset.schema.json`](dataset.schema.json). Las pruebas fallan si un registro deja de coincidir con él.

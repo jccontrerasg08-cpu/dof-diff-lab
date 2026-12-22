@@ -1,7 +1,7 @@
 """Fechas pasadas por completar, de la más reciente a la más vieja.
 
-Una fecha está completa cuando tiene manifiesto y, si tuvo notas, su archivo de
-texto en el release. El workflow de historial completa unas pocas por corrida,
+Una fecha está completa cuando tiene manifiesto de SIDOF (no solo del índice
+HTML del DOF) y, si tuvo notas, su archivo de texto en el release. El workflow de historial completa unas pocas por corrida,
 así el corpus crece hacia atrás sin intervención y sin saturar las fuentes.
 """
 from __future__ import annotations
@@ -12,8 +12,22 @@ import json
 from pathlib import Path
 
 
+def _manifests(folder: Path) -> list[dict[str, object]]:
+    return [json.loads(p.read_text(encoding="utf-8")) for p in sorted(folder.glob("*.json"))]
+
+
 def _note_count(folder: Path) -> int:
-    return sum(int(json.loads(p.read_text(encoding="utf-8")).get("note_count") or 0) for p in folder.glob("*.json"))
+    return sum(int(m.get("note_count") or 0) for m in _manifests(folder))
+
+
+def _index_only(folder: Path) -> bool:
+    """Captured only from the DOF HTML index, without SIDOF.
+
+    The index lists only the main notes (no avisos and sometimes no evening
+    edition), so those days are captured again once SIDOF answers.
+    """
+    manifests = _manifests(folder)
+    return bool(manifests) and all("sidof" not in str((m.get("source") or {}).get("source_id") or "") for m in manifests)
 
 
 def missing_dates(root: Path, start: date, today: date, limit: int, have_text: frozenset[str] = frozenset()) -> list[date]:
@@ -22,7 +36,7 @@ def missing_dates(root: Path, start: date, today: date, limit: int, have_text: f
     day = today - timedelta(days=1)
     while day >= start and len(found) < limit:
         folder = manifests / day.isoformat()
-        if not folder.is_dir() or (day.isoformat() not in have_text and _note_count(folder) > 0):
+        if not folder.is_dir() or _index_only(folder) or (day.isoformat() not in have_text and _note_count(folder) > 0):
             found.append(day)
         day -= timedelta(days=1)
     return found

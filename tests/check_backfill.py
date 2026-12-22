@@ -23,11 +23,19 @@ def main() -> None:
 
         # Un día con notas y sin texto en el release sigue pendiente; un día sin
         # edición (0 notas) no necesita texto.
-        (root / "data" / "manifests" / "2026-08-20" / "matutina.json").write_text('{"note_count": 3}', encoding="utf-8")
-        (root / "data" / "manifests" / "2026-08-18" / "matutina.json").write_text('{"note_count": 0}', encoding="utf-8")
+        (root / "data" / "manifests" / "2026-08-20" / "matutina.json").write_text('{"note_count": 3, "source": {"source_id": "sidof"}}', encoding="utf-8")
+        (root / "data" / "manifests" / "2026-08-18" / "matutina.json").write_text('{"note_count": 0, "source": {"source_id": "sidof+dof_index"}}', encoding="utf-8")
         assert missing_dates(root, date(2026, 8, 18), date(2026, 8, 21), limit=5) == [date(2026, 8, 20), date(2026, 8, 19)]
         have = frozenset({"2026-08-20"})
         assert missing_dates(root, date(2026, 8, 18), date(2026, 8, 21), limit=5, have_text=have) == [date(2026, 8, 19)]
+
+        # Un día capturado solo del índice HTML (sin SIDOF) se vuelve a capturar.
+        (root / "data" / "manifests" / "2026-08-20" / "matutina.json").write_text(
+            '{"note_count": 3, "source": {"index_url": "https://dof.gob.mx/index_113.php"}}', encoding="utf-8")
+        assert missing_dates(root, date(2026, 8, 20), date(2026, 8, 21), limit=5, have_text=have) == [date(2026, 8, 20)]
+        (root / "data" / "manifests" / "2026-08-20" / "matutina.json").write_text(
+            '{"note_count": 3, "source": {"source_id": "sidof"}}', encoding="utf-8")
+        assert missing_dates(root, date(2026, 8, 20), date(2026, 8, 21), limit=5, have_text=have) == []
 
     workflow = (ROOT / ".github" / "workflows" / "historial.yml").read_text(encoding="utf-8")
     assert "git add -- data/normalized data/manifests" in workflow
