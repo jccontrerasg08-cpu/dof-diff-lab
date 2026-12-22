@@ -69,7 +69,7 @@ El workflow `historial.yml` recupera cada día hasta 10 fechas pasadas sin manif
 
 `site/index.html` es **un solo archivo HTML autocontenido** generado de forma determinista (mismos datos, mismos bytes) por `dof_diff_lab/site.py`:
 
-- Estado del día (`changed`, `no_change`, `no_edition`), fecha, tarjetas de resumen y gráficas de barras en CSS por tipo documental, tema y emisor. Los temas salen de reglas sobre el título (versión 1.1): fiscal, comercio, laboral, salud, ambiente, energía, financiero, compras públicas, datos personales, judicial, electoral, tierras, convenios entre gobiernos, normas, género e integridad pública; lo demás queda como `other`.
+- Estado del día (`changed`, `no_change`, `no_edition`), fecha, tarjetas de resumen y gráficas de barras en CSS por tipo documental, tema y emisor. Los temas salen de reglas sobre el título (versión 1.2): fiscal, comercio exterior (incluye antidumping, cuotas compensatorias, reglas de origen, IMMEX y PROSEC), laboral, salud, ambiente, energía, financiero, compras públicas, datos personales, judicial, electoral, tierras, convenios entre gobiernos, normas, género, integridad pública, asuntos religiosos, transporte y días inhábiles; lo demás queda como `other` (22 % de las notas capturadas hasta diciembre de 2026).
 - Una tarjeta por nota con enlace al DOF oficial; la evidencia de cada regla va en un `<details>`.
 - Filtro de texto y por tipo con JavaScript mínimo opcional: sin JS la página sigue completa.
 - Modo claro y oscuro (`prefers-color-scheme`), adaptable desde 360 px, enlace de salto, foco visible y hoja de estilos de impresión.
@@ -125,7 +125,7 @@ Los primeros resultados solo crean una línea base. Los cambios posteriores gene
 ## Verificaciones
 
 ```bash
-for t in entrypoint monitor monitor_workflow public_readiness sources corpus discovery intelligence trade_watch web_watch web_watch_workflow repository_integrity site fulltext backfill; do
+for t in entrypoint monitor monitor_workflow public_readiness sources corpus discovery intelligence trade_watch web_watch web_watch_workflow repository_integrity site fulltext backfill topics; do
   python3 tests/check_$t.py
 done
 ```

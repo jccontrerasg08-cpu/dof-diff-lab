@@ -19,7 +19,7 @@ from .site import render_site
 
 SCHEMA_VERSION = "1.1"
 PARSER_VERSION = "1.1"
-RULE_VERSION = "1.1"
+RULE_VERSION = "1.2"
 EDITION = "matutina"
 
 
@@ -217,16 +217,22 @@ def derive_tags(title: str) -> list[dict[str, str]]:
             tags.append(tag("signal", value, evidence, f"signal.{value}"))
 
     topics = (
-        ("fiscal", (r"\bfiscal\b", r"\bhacienda\b", r"\bimpuesto\w*\b", r"\btributari\w*\b")),
-        ("trade", (r"\bcomercio exterior\b", r"\baduan\w*\b", r"\barancel\w*\b", r"\bimportacion\b", r"\bexportacion\b")),
-        ("labor", (r"\blaboral\b", r"\btrabajad\w*\b", r"\bempleo\b")),
+        ("fiscal", (r"\bfiscal(?:es)?\b", r"\bhacienda\b", r"\bimpuesto\w*\b", r"\btributari\w*\b")),
+        ("trade", (
+            r"\bcomercio exterior\b", r"\baduan\w*\b", r"\barancel\w*\b", r"\bimportacion(?:es)?\b",
+            r"\bexportacion(?:es)?\b", r"\bcuotas? compensatorias?\b", r"\b(?:anti)?dumping\b", r"\bligie\b",
+            r"\breglas? de origen\b", r"\bcertificados? de origen\b", r"\btratado de libre comercio\b",
+            r"\bt-mec\b", r"\bimmex\b", r"\bprosec\b", r"\bpadron de importadores\b",
+        )),
+        ("labor", (r"\blaboral\b", r"\btrabajad\w*\b", r"\bempleo\b", r"\bsalarios? minimos?\b")),
         ("health", (r"\bsalud\b", r"\bsanitari\w*\b", r"\bcofepris\b")),
         ("environment", (r"\bambient\w*\b", r"\becologi\w*\b", r"\bagua\w*\b")),
-        ("energy", (r"\benergia\b", r"\bpetrol\w*\b", r"\belectric\w*\b")),
+        ("energy", (r"\benergia\b", r"\bpetrol\w*\b", r"\belectric\w*\b", r"\bgasolin\w*\b", r"\bdiesel\b", r"\bcombustibles?\b")),
         ("financial", (
             r"\bfinancier\w*\b", r"\bbanco\b", r"\btiie\b", r"\btasas? de interes\b",
             r"\btipo de cambio\b", r"\bcosto de captacion\b", r"\bunidad(?:es)? de inversion\b",
-            r"\bindice nacional de precios\b",
+            r"\bindice nacional de precios\b", r"\bseguros y fianzas\b", r"\bemisoras de valores\b",
+            r"\bmercado de valores\b", r"\bahorro y prestamo\b",
         )),
         ("public_procurement", (r"\blicitacion\b", r"\badquisicion\w*\b", r"\bcontratacion\b")),
         ("data_protection", (r"\bdatos personales\b", r"\bprivacidad\b")),
@@ -242,7 +248,16 @@ def derive_tags(title: str) -> list[dict[str, str]]:
         ("intergovernmental", (r"^convenio\b",)),
         ("standards", (r"\bnorma oficial mexicana\b", r"\bnom-\d", r"\bnormas? mexicanas?\b")),
         ("gender", (r"\bmujeres\b", r"\bigualdad sustantiva\b", r"\bgenero\b")),
-        ("public_integrity", (r"\banticorrupcion\b", r"\binhabilita\w*\b", r"\bservidor\w* public\w*\b")),
+        ("public_integrity", (
+            r"\banticorrupcion\b", r"\binhabilita\w*\b", r"\bservidor\w* public\w*\b",
+            r"\bcodigo de (?:conducta|etica)\b", r"\babstenerse de aceptar\b",
+        )),
+        ("religious_affairs", (r"\basociacion(?:es)? religios\w*\b",)),
+        ("transport", (
+            r"\bportuari\w*\b", r"\bpuertos?\b", r"\baeropuert\w*\b", r"\baeroportuari\w*\b",
+            r"\bcarreter\w*\b", r"\bferroviari\w*\b", r"\bautotransporte\b",
+        )),
+        ("administrative_calendar", (r"\binhabiles\b", r"\bno seran considerados como habiles\b", r"\bno se consideran habiles\b")),
     )
     for value, expressions in topics:
         evidence = first_match(folded, expressions)

@@ -1,0 +1,48 @@
+from __future__ import annotations
+
+from pathlib import Path
+import sys
+
+sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+
+from dof_diff_lab.monitor import RULE_VERSION, derive_tags
+
+# Títulos reales del DOF (2026) y el tema que deben llevar.
+CASES = {
+    "Resolución final de la investigación antidumping sobre las importaciones de vajillas": "trade",
+    "Decreto por el que se reforman y adicionan diversas disposiciones de la Ley Aduanera.": "trade",
+    "Tasas de interés interbancarias de equilibrio.": "financial",
+    "Tipo de cambio para solventar obligaciones denominadas en moneda extranjera": "financial",
+    "Acuerdo por el cual se dan a conocer los montos de los estímulos fiscales aplicables a la enajenación de gasolinas": "fiscal",
+    "Sentencia dictada por el Tribunal Pleno de la Suprema Corte de Justicia de la Nación": "judicial",
+    "Acuerdo del Consejo General del Instituto Nacional Electoral por el que se aprueba": "electoral",
+    "Decreto por el que se expropia por causa de utilidad pública la superficie del ejido": "land",
+    "Convenio de Coordinación que celebran la Secretaría de Salud y el Estado de Sonora": "intergovernmental",
+    "Norma Oficial Mexicana NOM-059-SEMARNAT-2026, Protección Ambiental": "standards",
+    "Aviso por el que se da a conocer el Código de Conducta de la Administración del Sistema Portuario Nacional": "public_integrity",
+    "Aviso por el que se da a conocer el extracto de la solicitud de registro constitutivo como asociación religiosa": "religious_affairs",
+    "Acuerdo por el que se modifica la Delimitación del Recinto Portuario del Puerto de Guaymas": "transport",
+    "Acuerdo por el que se señalan los días inhábiles para el Centro de Investigación": "administrative_calendar",
+}
+
+# Falsos positivos que ya se corrigieron.
+NOT = {
+    "Convenio de Coordinación que celebran la Secretaría de Desarrollo Agrario, Territorial y Urbano": "land",
+    "Circular por la que se comunica a la Fiscalía General de la República": "fiscal",
+}
+
+
+def topics(title: str) -> set[str]:
+    return {t["value"] for t in derive_tags(title) if t["name"] == "topic"}
+
+
+def main() -> None:
+    assert RULE_VERSION == "1.2"
+    for title, topic in CASES.items():
+        assert topic in topics(title), (title, topics(title))
+    for title, topic in NOT.items():
+        assert topic not in topics(title), (title, topics(title))
+
+
+if __name__ == "__main__":
+    main()
