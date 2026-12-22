@@ -6,7 +6,7 @@ Texto del cuerpo de cada nota del Diario Oficial de la Federación, con sus meta
 
 - Un archivo por día: `AAAA-MM-DD.jsonl.gz`, en el release mensual `texto-AAAA-MM` de este repositorio.
 - El monitor diario sube el día en curso y repone los 6 días anteriores que falten.
-- El workflow `historial.yml` completa hacia atrás hasta 10 fechas por día, desde el 1 de enero de 2025 salvo que se indique otra fecha: recupera las que no tienen manifiesto y sube el texto de las que ya lo tienen pero no tienen archivo (incluidos los días capturados antes de que existiera el texto).
+- El workflow `historial.yml` completa hacia atrás hasta 20 fechas por día, desde el 1 de enero de 2020 (cuando entraron la LIGIE y los NICO vigentes y el T-MEC) salvo que se indique otra fecha. De 2025 en adelante guarda también los metadatos en git; antes de 2025 solo sube el texto al release, para no inflar el repositorio (un día con SIDOF pesa unos 400 KB de metadatos). Además: recupera las que no tienen manifiesto y sube el texto de las que ya lo tienen pero no tienen archivo (incluidos los días capturados antes de que existiera el texto).
 - Solo se sube un día completo: si una nota falla, el día se reintenta en la siguiente corrida. Un día cuyas notas son todas imagen queda como archivo vacío. Si 3 o más notas de un día llegan sin cuerpo, se toma como posible cambio de página del DOF y el día queda pendiente.
 
 ## Qué cubre
@@ -42,7 +42,7 @@ with gzip.open("2026-12-21.jsonl.gz", "rt", encoding="utf-8") as f:
 
 ## Límites
 
-- Las notas publicadas solo como imagen no tienen texto HTML y no aparecen.
+- Las notas publicadas solo como imagen no tienen texto HTML y no aparecen; antes de 2025 tampoco quedan en git, así que de esos años solo existen las notas con texto. Un día de esos años sin notas queda como archivo vacío.
 - El texto viene de la conversión a HTML del DOF; el propio DOF advierte que puede haber caracteres u objetos mal convertidos y que la referencia es la imagen o el PDF de la edición.
 - Las etiquetas son coincidencias de reglas sobre el título, no una clasificación jurídica. Las fracciones, NOM y fechas citadas son coincidencias de patrón sobre el texto: una cita no implica que la nota las modifique.
 - Es un derivado técnico sin afiliación con el DOF. Antes de redistribuir el dataset conviene confirmar los términos de reutilización de las publicaciones oficiales.

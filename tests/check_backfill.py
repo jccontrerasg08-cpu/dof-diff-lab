@@ -37,12 +37,19 @@ def main() -> None:
             '{"note_count": 3, "source": {"source_id": "sidof"}}', encoding="utf-8")
         assert missing_dates(root, date(2026, 8, 20), date(2026, 8, 21), limit=5, have_text=have) == []
 
+        # Antes de git_start solo cuenta el archivo de texto del release.
+        old = missing_dates(root, date(2019, 12, 30), date(2020, 1, 2), limit=5,
+                            have_text=frozenset({"2019-12-31"}), git_start=date(2025, 1, 1))
+        assert old == [date(2020, 1, 1), date(2019, 12, 30)], old
+
     workflow = (ROOT / ".github" / "workflows" / "historial.yml").read_text(encoding="utf-8")
     assert "git add -- data/normalized data/manifests" in workflow
     assert "data/state" not in workflow.split("git add", 1)[1].split("\n", 1)[0]
     assert "site" not in workflow.split("git add", 1)[1].split("\n", 1)[0]
     assert "group: dof-monitor-publication" in workflow
     assert "--have-text tmp/have-text.txt" in workflow
+    assert "START: ${{ inputs.start || '2020-01-01' }}" in workflow and "GIT_START: '2025-01-01'" in workflow
+    assert "--mark-empty" in workflow
     assert "exit 1" in workflow.rsplit("Avisar si alguna fecha", 1)[1]
     import re
     refs = re.findall(r"uses:\s*[^@\s]+@([^\s]+)", workflow)

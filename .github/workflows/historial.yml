@@ -1,6 +1,6 @@
 name: Recuperar historial del DOF
 
-# Cada día completa hasta 10 fechas pasadas, de la más reciente a la más vieja,
+# Cada día completa hasta 20 fechas pasadas, de la más reciente a la más vieja,
 # hasta la fecha de inicio: recupera la fecha si no tiene manifiesto y sube su
 # texto al release mensual si falta. Guarda solo los metadatos (data/normalized y
 # data/manifests) en git. No toca el estado del día ni el sitio publicado.
@@ -26,8 +26,8 @@ jobs:
   backfill:
     runs-on: ubuntu-latest
     # Con SIDOF un día puede traer más de 150 notas (incluye avisos); 10 días
-    # con su texto son ~1,500 descargas de una en una.
-    timeout-minutes: 150
+    # con su texto son ~1,500 descargas de una en una; 20 días, el doble.
+    timeout-minutes: 180
     permissions:
       contents: write
     steps:
@@ -39,26 +39,38 @@ jobs:
         shell: bash
         env:
           GH_TOKEN: ${{ github.token }}
-          START: ${{ inputs.start || '2025-01-01' }}
+          START: ${{ inputs.start || '2020-01-01' }}
+          # Desde esta fecha los metadatos van a git; antes, solo el texto a releases.
+          GIT_START: '2025-01-01'
         run: |
           today="$(TZ=America/Mexico_City date +%F)"
           mkdir -p tmp
           gh api "repos/${GITHUB_REPOSITORY}/releases?per_page=100" --paginate \
             --jq '.[] | select(.tag_name | startswith("texto-")) | .assets[].name' > tmp/have-text.txt
-          days="$(python3 -m dof_diff_lab.backfill --start "$START" --today "$today" --limit 10 --have-text tmp/have-text.txt)"
+          days="$(python3 -m dof_diff_lab.backfill --start "$START" --today "$today" --limit 20 --have-text tmp/have-text.txt --git-start "$GIT_START")"
           if [[ -z "$days" ]]; then
             echo "No faltan fechas desde ${START}."
             exit 0
           fi
           failed=0
           for day in $days; do
-            if { [[ ! -d "data/manifests/${day}" ]] || ! grep -qs '"source_id": "sidof' data/manifests/"${day}"/*.json; } &&
+            if [[ "$day" < "$GIT_START" ]]; then
+              # Archivo: se captura en una carpeta aparte y solo se sube el texto.
+              root="tmp/archivo/${day}"
+              if ! python3 -m dof_diff_lab.intelligence sync --date "$day" --root "$root"; then
+                echo "No se pudo recuperar ${day}; se intentará en la próxima corrida." >&2
+                failed=1
+                continue
+              fi
+              python3 -m dof_diff_lab.fulltext --date "$day" --root "$root" --output tmp/texto --mark-empty || failed=1
+            elif { [[ ! -d "data/manifests/${day}" ]] || ! grep -qs '"source_id": "sidof' data/manifests/"${day}"/*.json; } &&
                ! python3 -m dof_diff_lab.intelligence sync --date "$day" --root .; then
               echo "No se pudo recuperar ${day}; se intentará en la próxima corrida." >&2
               failed=1
               continue
+            else
+              python3 -m dof_diff_lab.fulltext --date "$day" --root . --output tmp/texto || failed=1
             fi
-            python3 -m dof_diff_lab.fulltext --date "$day" --root . --output tmp/texto || failed=1
             file="tmp/texto/${day}.jsonl.gz"
             [[ -s "$file" ]] || continue
             tag="texto-${day:0:7}"

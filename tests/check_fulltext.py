@@ -113,6 +113,11 @@ def main() -> None:
             assert (out / "2026-12-21.jsonl.gz").exists() is written, result
             if written:
                 (out / "2026-12-21.jsonl.gz").unlink()
+        # --mark-empty: el historial marca como hecho un día viejo sin notas.
+        fulltext.fetch_day = lambda *args, **kwargs: ([], [], [])
+        out = root / "vacio"
+        assert fulltext.main(["--date", "2020-01-01", "--root", str(root), "--output", str(out), "--mark-empty"]) == 0
+        assert gzip.decompress((out / "2020-01-01.jsonl.gz").read_bytes()) == b""
         fulltext.fetch_day = real
 
 

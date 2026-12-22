@@ -173,6 +173,7 @@ def main(argv: list[str] | None = None) -> int:
     parser.add_argument("--date", required=True, type=date.fromisoformat)
     parser.add_argument("--root", type=Path, default=Path("."))
     parser.add_argument("--output", type=Path, default=Path("tmp/texto"))
+    parser.add_argument("--mark-empty", action="store_true", help="Escribir el archivo aunque el día no tenga notas (marca el día como hecho en el historial).")
     args = parser.parse_args(argv)
     records, without_html, failures = fetch_day(args.date, args.root)
     out = args.output / f"{args.date.isoformat()}.jsonl.gz"
@@ -180,7 +181,7 @@ def main(argv: list[str] | None = None) -> int:
     # ausencia en el release hace que la próxima corrida lo vuelva a intentar.
     # Un día con notas pero todas solo imagen deja un archivo vacío, para no
     # reintentarlo para siempre.
-    if not failures and (records or without_html):
+    if not failures and (records or without_html or args.mark_empty):
         write_jsonl_gz(records, out)
     print(f"{len(records)} notas con texto en {out}; {len(without_html)} sin texto HTML; {len(failures)} fallas")
     if without_html:
