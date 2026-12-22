@@ -23,6 +23,11 @@ CASES = {
     "Aviso por el que se da a conocer el extracto de la solicitud de registro constitutivo como asociación religiosa": "religious_affairs",
     "Acuerdo por el que se modifica la Delimitación del Recinto Portuario del Puerto de Guaymas": "transport",
     "Acuerdo por el que se señalan los días inhábiles para el Centro de Investigación": "administrative_calendar",
+    "Aviso por el que se publica la información contenida en la solicitud de reconocimiento de la denominación de origen protegida en el extranjero": "intellectual_property",
+    "Cancelación del Exequátur número veintiuno, expedido a favor del señor Cónsul Honorario": "foreign_affairs",
+    "Aviso mediante el cual se informa de la publicación del Manual General de Organización de AGROASEMEX, S.A.": "administrative_organization",
+    "Costo porcentual promedio de captación de los pasivos en moneda nacional a cargo de las instituciones de banca múltiple del país (CPP).": "financial",
+    "Acuerdo por el que se establecen acciones de simplificación para trámites que se realizan ante la Secretaría de Infraestructura, Comunicaciones y Transportes": "transport",
 }
 
 # Falsos positivos que ya se corrigieron.
@@ -37,7 +42,7 @@ def topics(title: str) -> set[str]:
 
 
 def main() -> None:
-    assert RULE_VERSION == "1.2"
+    assert RULE_VERSION == "1.3"
     for title, topic in CASES.items():
         assert topic in topics(title), (title, topics(title))
     for title, topic in NOT.items():
