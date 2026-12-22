@@ -19,7 +19,7 @@ from .site import render_site
 
 SCHEMA_VERSION = "1.1"
 PARSER_VERSION = "1.1"
-RULE_VERSION = "1.3"
+RULE_VERSION = "1.4"
 EDITION = "matutina"
 
 
@@ -210,6 +210,16 @@ def derive_tags(title: str) -> list[dict[str, str]]:
         ("contains_effective_date", (r"\bentra en vigor\b", r"\bvigencia\b")),
         ("contains_deadline", (r"\bplazo\b", r"\bfecha limite\b")),
         ("contains_call_for_bids", (r"\bconvocatoria\b", r"\blicitacion\b")),
+        # Indicadores y avisos que salen igual casi todos los días (tipo de cambio,
+        # TIIE, INPC, UDI, CPP, estímulos a gasolinas). Marcarlos separa la rutina
+        # de lo nuevo y ayuda a quitar duplicados al entrenar modelos.
+        ("routine_publication", (
+            r"^tipo de cambio para solventar\b", r"^tasas? de interes interbancarias? de equilibrio\b",
+            r"^indice nacional de precios\b", r"^valor de la unidad de inversion\b",
+            r"^costo porcentual promedio de captacion\b", r"^equivalencia de las monedas\b",
+            r"\bestimulos? fiscal\w* aplicables? a la enajenacion de gasolinas\b",
+            r"\bcuotas disminuidas del impuesto especial sobre produccion y servicios\b",
+        )),
     )
     for value, expressions in signals:
         evidence = first_match(folded, expressions)

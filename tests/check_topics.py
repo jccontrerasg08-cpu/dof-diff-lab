@@ -41,10 +41,32 @@ def topics(title: str) -> set[str]:
     return {t["value"] for t in derive_tags(title) if t["name"] == "topic"}
 
 
+ROUTINE = (
+    "Tipo de cambio para solventar obligaciones denominadas en moneda extranjera pagaderas en la República Mexicana.",
+    "Tasas de interés interbancarias de equilibrio.",
+    "Tasa de interés interbancaria de equilibrio de fondeo a un día hábil bancario.",
+    "Índice nacional de precios al consumidor.",
+    "Valor de la unidad de inversión.",
+    "Acuerdo por el cual se dan a conocer los montos de los estímulos fiscales aplicables a la enajenación de gasolinas en la región fronteriza",
+)
+NOT_ROUTINE = (
+    "Decreto por el que se modifica la Tarifa de la Ley de los Impuestos Generales de Importación y de Exportación.",
+    "Acuerdo por el que se modifica el tipo de cambio de referencia del programa",
+)
+
+
+def signals(title: str) -> set[str]:
+    return {t["value"] for t in derive_tags(title) if t["name"] == "signal"}
+
+
 def main() -> None:
-    assert RULE_VERSION == "1.3"
+    assert RULE_VERSION == "1.4"
     for title, topic in CASES.items():
         assert topic in topics(title), (title, topics(title))
+    for title in ROUTINE:
+        assert "routine_publication" in signals(title), title
+    for title in NOT_ROUTINE:
+        assert "routine_publication" not in signals(title), title
     for title, topic in NOT.items():
         assert topic not in topics(title), (title, topics(title))
 

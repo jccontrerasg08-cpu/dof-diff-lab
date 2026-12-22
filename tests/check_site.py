@@ -64,6 +64,11 @@ def main() -> None:
     assert not re.search(r"@import|url\(|<link|<img|<iframe|<script[^>]+src=|https?://(?!(?:www\.)?dof\.gob\.mx|sidof\.segob\.gob\.mx)", html), "Recurso externo detectado"
     check_contrast(html)
 
+    # Las notas de rutina diaria van al final y llevan su marca.
+    mixed = [note("200", "Tipo de cambio para solventar obligaciones denominadas en moneda extranjera."), note("201", "Decreto por el que se reforma la Ley Aduanera.")]
+    mixed_html = render_site({**manifest, "note_count": 2, "insights": build_insights(mixed)}, mixed)
+    assert mixed_html.index("codigo=201") < mixed_html.index("codigo=200")
+    assert mixed_html.count("Rutina diaria") == 1
     empty = render_site({"status": "no_edition", "publication_date": "2026-11-22", "note_count": 0, "insights": build_insights([])}, [])
     for text in ("Sin edición confirmada", "No afiliación", "Fuente primaria", "no sustituye la fuente oficial", 'content="noindex,nofollow"', "badge no_edition"):
         assert text in empty, text
