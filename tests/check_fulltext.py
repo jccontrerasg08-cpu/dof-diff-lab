@@ -75,7 +75,13 @@ def main() -> None:
         records, without_html, failures = fetch_day(day, root, fetcher=fake)
         assert [r["code"] for r in records] == ["5808277"]
         assert records[0]["edition"] == "matutina" and len(records[0]["text_sha256"]) == 64
-        assert set(records[0]) >= {"tariff_items", "noms", "cited_dof_dates"}
+        # El registro coincide con el esquema publicado en docs/dataset.schema.json.
+        import re
+        schema = json.loads((Path(__file__).resolve().parents[1] / "docs" / "dataset.schema.json").read_text(encoding="utf-8"))
+        assert set(records[0]) == set(schema["required"]) == set(schema["properties"])
+        for key, rule in schema["properties"].items():
+            if "pattern" in rule:
+                assert re.match(rule["pattern"], records[0][key]), key
         assert without_html == ["1"]
         assert len(failures) == 1 and failures[0].startswith("2:")
 

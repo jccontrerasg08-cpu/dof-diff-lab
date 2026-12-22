@@ -11,6 +11,8 @@ Texto del cuerpo de cada nota del Diario Oficial de la Federación, con sus meta
 
 ## Campos (una nota por línea)
 
+Esquema JSON (draft 2020-12): [`dataset.schema.json`](dataset.schema.json). Las pruebas fallan si un registro deja de coincidir con él.
+
 | Campo | Contenido |
 |---|---|
 | `code` | Código de la nota en el DOF. |

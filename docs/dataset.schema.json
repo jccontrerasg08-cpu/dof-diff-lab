@@ -1,0 +1,24 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/jccontrerasg08-cpu/dof-diff-lab/blob/main/docs/dataset.schema.json",
+  "title": "Nota del DOF con texto completo",
+  "description": "Una línea de AAAA-MM-DD.jsonl.gz en los releases texto-AAAA-MM. Derivado técnico; la fuente oficial es el DOF.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["code", "publication_date", "edition", "title", "tags", "issuer_primary", "issuer_secondary", "url", "text", "text_sha256", "tariff_items", "noms", "cited_dof_dates"],
+  "properties": {
+    "code": {"type": "string", "pattern": "^[0-9A-Za-z-]+$"},
+    "publication_date": {"type": "string", "format": "date"},
+    "edition": {"type": "string"},
+    "title": {"type": ["string", "null"]},
+    "tags": {"type": "array", "items": {"type": "object"}},
+    "issuer_primary": {"type": ["string", "null"]},
+    "issuer_secondary": {"type": ["string", "null"]},
+    "url": {"type": "string", "pattern": "^https://dof\\.gob\\.mx/nota_detalle\\.php\\?codigo="},
+    "text": {"type": "string", "minLength": 1},
+    "text_sha256": {"type": "string", "pattern": "^[0-9a-f]{64}$"},
+    "tariff_items": {"type": "array", "items": {"type": "string", "pattern": "^\\d{4}\\.\\d{2}\\.\\d{2}$"}},
+    "noms": {"type": "array", "items": {"type": "string"}},
+    "cited_dof_dates": {"type": "array", "items": {"type": "string", "format": "date"}}
+  }
+}
