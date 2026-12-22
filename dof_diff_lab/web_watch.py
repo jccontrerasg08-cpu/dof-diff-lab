@@ -185,14 +185,11 @@ SOURCES = (
     ),
 )
 
-LEGACY_TLS_SECURITY_LEVEL = 1
-
-
 def tls_context(*, legacy: bool = False) -> ssl.SSLContext:
     """Return a verifying TLS context; ``legacy`` only relaxes the key-size floor."""
     context = ssl.create_default_context()
     if legacy:
-        context.set_ciphers(f"DEFAULT:@SECLEVEL={LEGACY_TLS_SECURITY_LEVEL}")
+        context.set_ciphers("DEFAULT:@SECLEVEL=1")
     return context
 
 

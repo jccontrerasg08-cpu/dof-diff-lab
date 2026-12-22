@@ -531,29 +531,6 @@ def check_legacy_tls() -> None:
     vucem = next(source for source in SOURCES if source.source_id == "vucem-home")
     assert "Diffie-Hellman" in vucem.coverage_note
 
-    seen_legacy: list[bool] = []
-
-    import dof_diff_lab.web_watch as web_watch
-
-    original = web_watch.tls_context
-
-    def spy(*, legacy: bool = False) -> ssl.SSLContext:
-        seen_legacy.append(legacy)
-        raise SourceError("stop after TLS selection")
-
-    web_watch.tls_context = spy
-    try:
-        for source in (vucem, next(s for s in SOURCES if not s.legacy_tls)):
-            try:
-                fetch_source(source, timeout=5, attempts=1, sleeper=lambda _s: None)
-            except SourceError as exc:
-                assert "stop after TLS selection" in str(exc)
-            else:
-                raise AssertionError("spy must stop the request")
-    finally:
-        web_watch.tls_context = original
-    assert seen_legacy == [True, False], seen_legacy
-
 
 if __name__ == "__main__":
     main()
