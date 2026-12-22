@@ -76,12 +76,26 @@ El workflow `historial.yml` completa cada día hasta 10 fechas pasadas (desde el
 - Sin fuentes, scripts, imágenes ni rastreadores externos; `noindex,nofollow`.
 - Los avisos de no afiliación y fuente primaria permanecen visibles.
 
+## Relación con arancel-mx
+
+Los dos repositorios se complementan; ninguno publica lo que publica el otro.
+
+| | dof-diff-lab | [arancel-mx](https://github.com/jccontrerasg08-cpu/arancel-mx) |
+|---|---|---|
+| Qué guarda | Todo el DOF: cada nota de cada día, con texto, etiquetas y referencias, de forma permanente. | La tarifa vigente LIGIE/NICO (tasas, unidades, vigencias), verificada y versionada. |
+| Cómo vigila | Captura completa diaria y historial hacia atrás; el texto queda en releases. | Solo notas arancelarias de los últimos días, con revisión humana y artefactos de 7 días. |
+| Qué aporta al otro | Pistas de notas que citan fracciones aunque su título no hable de aranceles, y el archivo durable del DOF. | La ficha oficial de cada fracción citada (`arancel-mx lookup 84713001`). |
+| Qué no hace | No interpreta tasas ni declara vigencias. | No archiva notas que no son arancelarias. |
+
 ## Triaje de cambios comerciales
 
-El comando `triage` es **sin conexión y de solo lectura**: busca términos arancelarios o de regulación comercial en los **títulos publicados** de los catálogos ya normalizados. Sirve a investigadores y a proyectos como `arancel-mx` y `wiki-comercio-exterior-mx`; no es una fuente de leyes ni de aranceles automáticos.
+El comando `triage` es **sin conexión y de solo lectura**: busca términos arancelarios o de regulación comercial en los **títulos publicados** de los catálogos ya normalizados y, con `--text-dir`, también las notas cuyo **texto cita fracciones arancelarias** aunque su título no lo diga. Eso es lo que la vigilancia por título de `arancel-mx` no alcanza a ver. Sirve a investigadores y a proyectos como `arancel-mx` y `wiki-comercio-exterior-mx`; no es una fuente de leyes ni de aranceles automáticos.
 
 ```bash
 python3 -m dof_diff_lab triage --root . --start 2026-11-01 --end 2026-11-10 --limit 100
+# Con texto completo: baja los archivos del mes y pásalos con --text-dir
+gh release download texto-2026-11 --dir tmp/texto
+python3 -m dof_diff_lab triage --root . --start 2026-11-01 --end 2026-11-30 --text-dir tmp/texto
 ```
 
 La respuesta incluye reglas coincidentes, evidencia textual exacta, enlace oficial, hash de la nota y diagnóstico de cobertura. Cero coincidencias locales **no** prueba que no haya cambios relevantes; `priority_review` significa coincidencia de palabra clave en el título, **no** importancia jurídica, vigencia ni cambio arancelario confirmado. Detalles y límites en [Contrato de trade watch](docs/trade-watch-contract.md).

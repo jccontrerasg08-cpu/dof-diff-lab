@@ -286,6 +286,12 @@ def _parser() -> argparse.ArgumentParser:
     triage.add_argument("--start", type=parse_iso_date, default=None)
     triage.add_argument("--end", type=parse_iso_date, default=None)
     triage.add_argument("--limit", type=int, default=1000)
+    triage.add_argument(
+        "--text-dir",
+        type=Path,
+        default=None,
+        help="Folder with AAAA-MM-DD.jsonl.gz files from the texto-AAAA-MM releases; adds notes whose body cites tariff items.",
+    )
 
     discover = sub.add_parser("discover", help="Optional Tavily discovery restricted to official DOF/SIDOF domains.")
     discover.add_argument("query")
@@ -308,6 +314,7 @@ def main() -> int:
                 start=args.start,
                 end=args.end,
                 limit=args.limit,
+                text_dir=args.text_dir,
             )
         else:
             result = {"urls": tavily_search(args.query)}

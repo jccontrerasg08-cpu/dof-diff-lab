@@ -114,6 +114,33 @@ def main() -> None:
         assert candidates[0]["canonical_url"].startswith("https://sidof.segob.gob.mx")
         assert all(item["review_status"] == "unverified_title_match" for item in candidates)
 
+        # Texto completo: la nota 103 no habla de aranceles en el título, pero su
+        # cuerpo cita fracciones; la 101 ya tenía señal de título y no se duplica.
+        import gzip
+        text_dir = root / "texto"
+        text_dir.mkdir()
+        rows = [
+            {"code": "101", "tariff_items": ["8471.30.01"]},
+            {"code": "103", "tariff_items": ["2710.12.99", "2710.19.99"]},
+            {"code": "102", "tariff_items": []},
+        ]
+        with gzip.open(text_dir / "2026-11-10.jsonl.gz", "wt", encoding="utf-8") as handle:
+            handle.write("".join(json.dumps(row) + "\n" for row in rows))
+        with_text = scan_trade_candidates(root / "data" / "normalized", text_dir=text_dir)
+        assert [item["code"] for item in with_text["candidates"]] == ["101", "102", "103", "106"]
+        by_code = {item["code"]: item for item in with_text["candidates"]}
+        assert by_code["103"]["review_status"] == "unverified_text_match"
+        assert by_code["103"]["priority"] == "priority_review"
+        assert by_code["103"]["signals"] == [{
+            "rule_id": "trade-text-v1.tariff.01", "family": "tariff", "priority": "priority_review",
+            "matched_text": "2710.12.99, 2710.19.99", "evidence_surface": "text",
+        }]
+        assert by_code["103"]["tariff_items"] == ["2710.12.99", "2710.19.99"]
+        assert [s["evidence_surface"] for s in by_code["101"]["signals"]] == ["title"]
+        assert by_code["106"]["tariff_items"] == []
+        assert with_text["coverage"]["notes_with_text"] == 3
+        assert "notes_with_text" not in results["coverage"]
+
         limited = scan_trade_candidates(root / "data" / "normalized", limit=1)
         assert limited["coverage"]["results_truncated"] is True
         assert len(limited["candidates"]) == 1
