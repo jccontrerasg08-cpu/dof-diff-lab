@@ -9,7 +9,7 @@ import tempfile
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 
-from dof_diff_lab.fulltext import extract_note_text, fetch_day, note_url, write_jsonl_gz
+from dof_diff_lab.fulltext import references, extract_note_text, fetch_day, note_url, write_jsonl_gz
 from dof_diff_lab.web_watch import SourceError, SourceResponse
 
 # Misma forma que una nota real de dof.gob.mx (21/12/2026, código 5808277), recortada.
@@ -46,6 +46,15 @@ def main() -> None:
     for empty in ("<html><body>sin cuerpo</body></html>", '<div id="DivDetalleNota"> solo título </div>'):
         assert extract_note_text(empty) is None
 
+    refs = references(
+        "Se modifica la fracción arancelaria 8471.30.01 y la 0201.10.01; la 8471.30.01 otra vez. "
+        "Aplica la NOM-051-SCFI/SSA1-2010, la NOM-EM-001-SE-2026 y el PROY-NOM-019-SICT2/2026. No son fracciones: 1,234.56, 12.3456.78.90 ni 2026-12-21."
+    )
+    assert refs == {
+        "tariff_items": ["0201.10.01", "8471.30.01"],
+        "noms": ["NOM-051-SCFI/SSA1-2010", "NOM-EM-001-SE-2026", "PROY-NOM-019-SICT2/2026"],
+    }, refs
+
     day = date(2026, 12, 21)
     assert note_url("5808277", day) == "https://dof.gob.mx/nota_detalle.php?codigo=5808277&fecha=21/12/2026"
     with tempfile.TemporaryDirectory() as tmp:
@@ -64,6 +73,7 @@ def main() -> None:
         records, without_html, failures = fetch_day(day, root, fetcher=fake)
         assert [r["code"] for r in records] == ["5808277"]
         assert records[0]["edition"] == "matutina" and len(records[0]["text_sha256"]) == 64
+        assert set(records[0]) >= {"tariff_items", "noms"}
         assert without_html == ["1"]
         assert len(failures) == 1 and failures[0].startswith("2:")
 

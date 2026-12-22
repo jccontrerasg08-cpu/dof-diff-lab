@@ -14,6 +14,7 @@ from hashlib import sha256
 from html.parser import HTMLParser
 import json
 from pathlib import Path
+import re
 import sys
 from typing import Callable
 
@@ -22,6 +23,21 @@ from .web_watch import SourceError, SourceResponse, _fetch_url
 
 DISCLAIMER = "En el documento que usted está visualizando"
 _BLOCK_TAGS = {"p", "br", "div", "tr", "table", "h1", "h2", "h3", "h4", "h5", "h6", "li"}
+
+
+# Fracción arancelaria de la TIGIE (8 dígitos, p. ej. 8471.30.01) y clave de
+# Norma Oficial Mexicana o su proyecto (p. ej. NOM-051-SCFI/SSA1-2010,
+# NOM-EM-001-SE-2026, PROY-NOM-019-SICT2/2026).
+_TARIFF_ITEM = re.compile(r"(?<![\d.])\d{4}\.\d{2}\.\d{2}(?![\d.])")
+_NOM = re.compile(r"\b(?:PROY-)?NOM-(?:EM-)?\d{3}-[A-Z0-9]+(?:/[A-Z0-9]+)*[-/]\d{4}\b")
+
+
+def references(text: str) -> dict[str, list[str]]:
+    """Fracciones arancelarias y NOM citadas en el texto, sin repetir y ordenadas."""
+    return {
+        "tariff_items": sorted(set(_TARIFF_ITEM.findall(text))),
+        "noms": sorted(set(_NOM.findall(text))),
+    }
 
 
 def note_url(code: str, publication_date: date) -> str:
@@ -115,6 +131,7 @@ def fetch_day(
                 "issuer_secondary": note.get("issuer_secondary"),
                 "url": url,
                 "text": text,
+                **references(text),
                 "text_sha256": sha256(text.encode("utf-8")).hexdigest(),
             })
     return records, without_html, failures

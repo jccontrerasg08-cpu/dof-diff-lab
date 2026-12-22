@@ -22,6 +22,8 @@ Texto del cuerpo de cada nota del Diario Oficial de la Federación, con sus meta
 | `url` | Página oficial de la nota en `dof.gob.mx`. |
 | `text` | Texto del cuerpo, un párrafo por línea, sin el aviso legal del pie. |
 | `text_sha256` | SHA-256 del texto, para verificar integridad. |
+| `tariff_items` | Fracciones arancelarias de la TIGIE citadas en el texto (8 dígitos, p. ej. `8471.30.01`). |
+| `noms` | Claves de Normas Oficiales Mexicanas citadas en el texto (p. ej. `NOM-051-SCFI/SSA1-2010`). |
 
 ## Cargarlo
 
@@ -35,5 +37,5 @@ with gzip.open("2026-12-21.jsonl.gz", "rt", encoding="utf-8") as f:
 
 - Las notas publicadas solo como imagen no tienen texto HTML y no aparecen.
 - El texto viene de la conversión a HTML del DOF; el propio DOF advierte que puede haber caracteres u objetos mal convertidos y que la referencia es la imagen o el PDF de la edición.
-- Las etiquetas son coincidencias de reglas sobre el título, no una clasificación jurídica.
+- Las etiquetas son coincidencias de reglas sobre el título, no una clasificación jurídica. Las fracciones y NOM son coincidencias de patrón sobre el texto: una cita no implica que la nota las modifique.
 - Es un derivado técnico sin afiliación con el DOF. Antes de redistribuir el dataset conviene confirmar los términos de reutilización de las publicaciones oficiales.
