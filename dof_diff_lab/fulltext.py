@@ -31,12 +31,29 @@ _BLOCK_TAGS = {"p", "br", "div", "tr", "table", "h1", "h2", "h3", "h4", "h5", "h
 _TARIFF_ITEM = re.compile(r"(?<![\d.])\d{4}\.\d{2}\.\d{2}(?![\d.])")
 _NOM = re.compile(r"\b(?:PROY-)?NOM-(?:EM-)?\d{3}-[A-Z0-9]+(?:/[A-Z0-9]+)*[-/]\d{4}\b")
 
+# Fechas de publicaciones anteriores citadas como "Diario Oficial de la
+# Federación el 7 de junio de 2022", para enlazar una nota con las que modifica.
+_MONTHS = ("enero", "febrero", "marzo", "abril", "mayo", "junio", "julio", "agosto",
+           "septiembre", "octubre", "noviembre", "diciembre")
+_DOF_DATE = re.compile(
+    r"Diario Oficial de la Federaci[oó]n[^.;]{0,40}?\b(\d{1,2}) de (" + "|".join(_MONTHS) + r") de (\d{4})",
+    re.IGNORECASE,
+)
+
+
+def _iso(day: str, month: str, year: str) -> str | None:
+    try:
+        return date(int(year), _MONTHS.index(month.lower()) + 1, int(day)).isoformat()
+    except ValueError:
+        return None
+
 
 def references(text: str) -> dict[str, list[str]]:
-    """Fracciones arancelarias y NOM citadas en el texto, sin repetir y ordenadas."""
+    """Fracciones arancelarias, NOM y fechas del DOF citadas en el texto, sin repetir y ordenadas."""
     return {
         "tariff_items": sorted(set(_TARIFF_ITEM.findall(text))),
         "noms": sorted(set(_NOM.findall(text))),
+        "cited_dof_dates": sorted({d for m in _DOF_DATE.findall(text) if (d := _iso(*m))}),
     }
 
 

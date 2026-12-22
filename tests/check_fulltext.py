@@ -48,11 +48,13 @@ def main() -> None:
 
     refs = references(
         "Se modifica la fracción arancelaria 8471.30.01 y la 0201.10.01; la 8471.30.01 otra vez. "
-        "Aplica la NOM-051-SCFI/SSA1-2010, la NOM-EM-001-SE-2026 y el PROY-NOM-019-SICT2/2026. No son fracciones: 1,234.56, 12.3456.78.90 ni 2026-12-21."
+        "Aplica la NOM-051-SCFI/SSA1-2010, la NOM-EM-001-SE-2026 y el PROY-NOM-019-SICT2/2026. No son fracciones: 1,234.56, 12.3456.78.90 ni 2026-12-21. "
+        "Publicado en el Diario Oficial de la Federación el 7 de junio de 2022 y en el DIARIO OFICIAL DE LA FEDERACION del 31 de febrero de 2020."
     )
     assert refs == {
         "tariff_items": ["0201.10.01", "8471.30.01"],
         "noms": ["NOM-051-SCFI/SSA1-2010", "NOM-EM-001-SE-2026", "PROY-NOM-019-SICT2/2026"],
+        "cited_dof_dates": ["2022-06-07"],
     }, refs
 
     day = date(2026, 12, 21)
@@ -73,7 +75,7 @@ def main() -> None:
         records, without_html, failures = fetch_day(day, root, fetcher=fake)
         assert [r["code"] for r in records] == ["5808277"]
         assert records[0]["edition"] == "matutina" and len(records[0]["text_sha256"]) == 64
-        assert set(records[0]) >= {"tariff_items", "noms"}
+        assert set(records[0]) >= {"tariff_items", "noms", "cited_dof_dates"}
         assert without_html == ["1"]
         assert len(failures) == 1 and failures[0].startswith("2:")
 
