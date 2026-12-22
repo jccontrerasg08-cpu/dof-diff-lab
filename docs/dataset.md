@@ -40,3 +40,7 @@ with gzip.open("2026-12-21.jsonl.gz", "rt", encoding="utf-8") as f:
 - El texto viene de la conversión a HTML del DOF; el propio DOF advierte que puede haber caracteres u objetos mal convertidos y que la referencia es la imagen o el PDF de la edición.
 - Las etiquetas son coincidencias de reglas sobre el título, no una clasificación jurídica. Las fracciones, NOM y fechas citadas son coincidencias de patrón sobre el texto: una cita no implica que la nota las modifique.
 - Es un derivado técnico sin afiliación con el DOF. Antes de redistribuir el dataset conviene confirmar los términos de reutilización de las publicaciones oficiales.
+
+## Cómo citarlo
+
+GitHub muestra "Cite this repository" con los datos de [`CITATION.cff`](../CITATION.cff). Para un archivo concreto, cita el release y el día, por ejemplo `texto-2026-12/2026-12-21.jsonl.gz`, y usa `text_sha256` para comprobar que el texto es el mismo.
