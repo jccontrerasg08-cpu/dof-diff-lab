@@ -21,11 +21,21 @@ def main() -> None:
         assert missing_dates(root, date(2026, 8, 16), date(2026, 8, 21), limit=1) == [date(2026, 8, 19)]
         assert missing_dates(root, date(2026, 8, 20), date(2026, 8, 21), limit=5) == []
 
+        # Un día con notas y sin texto en el release sigue pendiente; un día sin
+        # edición (0 notas) no necesita texto.
+        (root / "data" / "manifests" / "2026-08-20" / "matutina.json").write_text('{"note_count": 3}', encoding="utf-8")
+        (root / "data" / "manifests" / "2026-08-18" / "matutina.json").write_text('{"note_count": 0}', encoding="utf-8")
+        assert missing_dates(root, date(2026, 8, 18), date(2026, 8, 21), limit=5) == [date(2026, 8, 20), date(2026, 8, 19)]
+        have = frozenset({"2026-08-20"})
+        assert missing_dates(root, date(2026, 8, 18), date(2026, 8, 21), limit=5, have_text=have) == [date(2026, 8, 19)]
+
     workflow = (ROOT / ".github" / "workflows" / "historial.yml").read_text(encoding="utf-8")
     assert "git add -- data/normalized data/manifests" in workflow
     assert "data/state" not in workflow.split("git add", 1)[1].split("\n", 1)[0]
     assert "site" not in workflow.split("git add", 1)[1].split("\n", 1)[0]
     assert "group: dof-monitor-publication" in workflow
+    assert "--have-text tmp/have-text.txt" in workflow
+    assert "exit 1" in workflow.rsplit("Avisar si alguna fecha", 1)[1]
     import re
     refs = re.findall(r"uses:\s*[^@\s]+@([^\s]+)", workflow)
     assert refs and all(re.fullmatch(r"[0-9a-f]{40}", ref) for ref in refs), refs

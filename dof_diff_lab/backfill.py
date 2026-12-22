@@ -1,35 +1,44 @@
-"""Fechas pasadas que todavía no tienen manifiesto, de la más reciente a la más vieja.
+"""Fechas pasadas por completar, de la más reciente a la más vieja.
 
-El workflow de historial las sincroniza de a pocas por corrida, así el corpus
-crece hacia atrás sin intervención y sin saturar las fuentes oficiales.
+Una fecha está completa cuando tiene manifiesto y, si tuvo notas, su archivo de
+texto en el release. El workflow de historial completa unas pocas por corrida,
+así el corpus crece hacia atrás sin intervención y sin saturar las fuentes.
 """
 from __future__ import annotations
 
 import argparse
 from datetime import date, timedelta
+import json
 from pathlib import Path
 
 
-def missing_dates(root: Path, start: date, today: date, limit: int) -> list[date]:
+def _note_count(folder: Path) -> int:
+    return sum(int(json.loads(p.read_text(encoding="utf-8")).get("note_count") or 0) for p in folder.glob("*.json"))
+
+
+def missing_dates(root: Path, start: date, today: date, limit: int, have_text: frozenset[str] = frozenset()) -> list[date]:
     manifests = root / "data" / "manifests"
-    have = {path.name[:10] for path in manifests.glob("*")} if manifests.exists() else set()
     found: list[date] = []
     day = today - timedelta(days=1)
     while day >= start and len(found) < limit:
-        if day.isoformat() not in have:
+        folder = manifests / day.isoformat()
+        if not folder.is_dir() or (day.isoformat() not in have_text and _note_count(folder) > 0):
             found.append(day)
         day -= timedelta(days=1)
     return found
 
 
 def main(argv: list[str] | None = None) -> int:
-    parser = argparse.ArgumentParser(description="Lista fechas sin manifiesto para recuperar.")
+    parser = argparse.ArgumentParser(description="Lista fechas por completar (sin manifiesto o sin texto).")
     parser.add_argument("--root", type=Path, default=Path("."))
     parser.add_argument("--start", type=date.fromisoformat, required=True)
     parser.add_argument("--today", type=date.fromisoformat, default=date.today())
     parser.add_argument("--limit", type=int, default=10)
+    parser.add_argument("--have-text", type=Path, help="Archivo con los nombres de assets ya subidos, uno por línea.")
     args = parser.parse_args(argv)
-    for day in missing_dates(args.root, args.start, args.today, args.limit):
+    names = args.have_text.read_text(encoding="utf-8").split() if args.have_text else []
+    have = frozenset(name.removesuffix(".jsonl.gz") for name in names)
+    for day in missing_dates(args.root, args.start, args.today, args.limit, have):
         print(day.isoformat())
     return 0
 

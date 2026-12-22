@@ -63,7 +63,7 @@ Cada corrida del monitor baja también el texto de cada nota desde su página of
 python3 -m dof_diff_lab.fulltext --date 2026-12-21 --root . --output tmp/texto
 ```
 
-El workflow `historial.yml` recupera cada día hasta 10 fechas pasadas sin manifiesto (desde el 1 de enero de 2025) y sube también su texto; solo guarda metadatos en git y no toca el estado del día ni el sitio. Campos, límites y cómo cargarlo: [`docs/dataset.md`](docs/dataset.md).
+El workflow `historial.yml` completa cada día hasta 10 fechas pasadas (desde el 1 de enero de 2025): recupera las que no tienen manifiesto y sube el texto que falte, también el de los días capturados antes de que existiera el texto. Solo sube días completos, así que una nota que falla se reintenta en la siguiente corrida; solo guarda metadatos en git y no toca el estado del día ni el sitio. Campos, límites y cómo cargarlo: [`docs/dataset.md`](docs/dataset.md).
 
 ## Sitio publicado
 

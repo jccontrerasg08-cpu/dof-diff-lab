@@ -1,9 +1,9 @@
 name: Recuperar historial del DOF
 
-# Cada día recupera hasta 10 fechas pasadas que no tienen manifiesto, de la más
-# reciente a la más vieja, hasta la fecha de inicio. Guarda solo los metadatos
-# (data/normalized y data/manifests) en git y sube el texto de cada día al
-# release mensual. No toca el estado del día ni el sitio publicado.
+# Cada día completa hasta 10 fechas pasadas, de la más reciente a la más vieja,
+# hasta la fecha de inicio: recupera la fecha si no tiene manifiesto y sube su
+# texto al release mensual si falta. Guarda solo los metadatos (data/normalized y
+# data/manifests) en git. No toca el estado del día ni el sitio publicado.
 
 on:
   workflow_dispatch:
@@ -33,23 +33,30 @@ jobs:
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
 
       - name: Recuperar fechas faltantes y su texto
+        id: recover
         shell: bash
         env:
           GH_TOKEN: ${{ github.token }}
           START: ${{ inputs.start || '2025-01-01' }}
         run: |
           today="$(TZ=America/Mexico_City date +%F)"
-          days="$(python3 -m dof_diff_lab.backfill --start "$START" --today "$today" --limit 10)"
+          mkdir -p tmp
+          gh api "repos/${GITHUB_REPOSITORY}/releases?per_page=100" --paginate \
+            --jq '.[] | select(.tag_name | startswith("texto-")) | .assets[].name' > tmp/have-text.txt
+          days="$(python3 -m dof_diff_lab.backfill --start "$START" --today "$today" --limit 10 --have-text tmp/have-text.txt)"
           if [[ -z "$days" ]]; then
             echo "No faltan fechas desde ${START}."
             exit 0
           fi
+          failed=0
           for day in $days; do
-            if ! python3 -m dof_diff_lab.intelligence sync --date "$day" --root .; then
+            if [[ ! -d "data/manifests/${day}" ]] &&
+               ! python3 -m dof_diff_lab.intelligence sync --date "$day" --root .; then
               echo "No se pudo recuperar ${day}; se intentará en la próxima corrida." >&2
+              failed=1
               continue
             fi
-            python3 -m dof_diff_lab.fulltext --date "$day" --root . --output tmp/texto || true
+            python3 -m dof_diff_lab.fulltext --date "$day" --root . --output tmp/texto || failed=1
             file="tmp/texto/${day}.jsonl.gz"
             [[ -s "$file" ]] || continue
             tag="texto-${day:0:7}"
@@ -58,6 +65,9 @@ jobs:
               --notes "Un archivo JSONL comprimido por día con el texto de cada nota, tomado de dof.gob.mx. Derivado técnico: la fuente oficial es la publicación en el DOF."
             gh release upload "$tag" "$file" --clobber
           done
+          # El paso siguiente guarda lo que sí se recuperó; esta marca deja la
+          # corrida en rojo para que se vea qué fechas faltaron.
+          echo "failed=${failed}" >> "$GITHUB_OUTPUT"
 
       - name: Guardar solo los metadatos recuperados
         shell: bash
@@ -75,3 +85,9 @@ jobs:
           git stash --include-untracked --quiet || true
           git pull --rebase origin main
           git push
+
+      - name: Avisar si alguna fecha falló
+        if: steps.recover.outputs.failed == '1'
+        run: |
+          echo "Algunas fechas o notas no se pudieron recuperar; se reintentan en la próxima corrida." >&2
+          exit 1

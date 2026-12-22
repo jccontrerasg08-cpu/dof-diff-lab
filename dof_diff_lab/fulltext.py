@@ -136,7 +136,11 @@ def main(argv: list[str] | None = None) -> int:
     args = parser.parse_args(argv)
     records, without_html, failures = fetch_day(args.date, args.root)
     out = args.output / f"{args.date.isoformat()}.jsonl.gz"
-    if records:
+    # Solo días completos: si una nota falló no se escribe el archivo, así su
+    # ausencia en el release hace que la próxima corrida lo vuelva a intentar.
+    # Un día con notas pero todas solo imagen deja un archivo vacío, para no
+    # reintentarlo para siempre.
+    if not failures and (records or without_html):
         write_jsonl_gz(records, out)
     print(f"{len(records)} notas con texto en {out}; {len(without_html)} sin texto HTML; {len(failures)} fallas")
     if without_html:

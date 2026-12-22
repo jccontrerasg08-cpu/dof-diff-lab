@@ -6,7 +6,8 @@ Texto del cuerpo de cada nota del Diario Oficial de la Federación, con sus meta
 
 - Un archivo por día: `AAAA-MM-DD.jsonl.gz`, en el release mensual `texto-AAAA-MM` de este repositorio.
 - El monitor diario sube el día en curso y repone los 6 días anteriores que falten.
-- El workflow `historial.yml` recupera hacia atrás hasta 10 fechas por día, desde el 1 de enero de 2025 salvo que se indique otra fecha.
+- El workflow `historial.yml` completa hacia atrás hasta 10 fechas por día, desde el 1 de enero de 2025 salvo que se indique otra fecha: recupera las que no tienen manifiesto y sube el texto de las que ya lo tienen pero no tienen archivo (incluidos los días capturados antes de que existiera el texto).
+- Solo se sube un día completo: si una nota falla, el día se reintenta en la siguiente corrida. Un día cuyas notas son todas imagen queda como archivo vacío.
 
 ## Campos (una nota por línea)
 

@@ -73,6 +73,23 @@ def main() -> None:
         assert first.read_bytes() == second.read_bytes()
         assert json.loads(gzip.decompress(first.read_bytes()))["code"] == "5808277"
 
+        # Día incompleto: no se escribe archivo, para reintentarlo después.
+        # Día con notas solo imagen: archivo vacío. Día sin notas: nada.
+        import dof_diff_lab.fulltext as fulltext
+        real = fulltext.fetch_day
+        for result, exit_code, written in (
+            ((records, [], ["2: caída"]), 1, False),
+            (([], ["1"], []), 0, True),
+            (([], [], []), 0, False),
+        ):
+            fulltext.fetch_day = lambda *args, _r=result, **kwargs: _r
+            out = root / "salida"
+            assert fulltext.main(["--date", "2026-12-21", "--root", str(root), "--output", str(out)]) == exit_code
+            assert (out / "2026-12-21.jsonl.gz").exists() is written, result
+            if written:
+                (out / "2026-12-21.jsonl.gz").unlink()
+        fulltext.fetch_day = real
+
 
 if __name__ == "__main__":
     main()
