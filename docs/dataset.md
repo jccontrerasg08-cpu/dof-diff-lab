@@ -20,7 +20,7 @@ Esquema JSON (draft 2020-12): [`dataset.schema.json`](dataset.schema.json). Las 
 | `edition` | `matutina`, `vespertina` o `extraordinaria`. |
 | `title` | Título oficial. |
 | `issuer_primary`, `issuer_secondary` | Poder u organismo y dependencia emisora. |
-| `tags` | Etiquetas por reglas sobre el título (tipo de documento, señales, tema), con la versión de reglas. |
+| `tags` | Etiquetas por reglas sobre el título (tipo de documento, señales, tema), con la versión de reglas. Un tema que sale del emisor y no del título lleva `confidence: low` y `rule_id` `topic.issuer.*`. |
 | `url` | Página oficial de la nota en `dof.gob.mx`. |
 | `text` | Texto del cuerpo, un párrafo por línea, sin el aviso legal del pie. |
 | `text_sha256` | SHA-256 del texto, para verificar integridad. |

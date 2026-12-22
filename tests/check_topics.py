@@ -55,18 +55,28 @@ NOT_ROUTINE = (
 )
 
 
+def topics_with(title: str, issuer: str) -> set[str]:
+    return {t["value"] for t in derive_tags(title, issuer) if t["name"] == "topic"}
+
+
 def signals(title: str) -> set[str]:
     return {t["value"] for t in derive_tags(title) if t["name"] == "signal"}
 
 
 def main() -> None:
-    assert RULE_VERSION == "1.4"
+    assert RULE_VERSION == "1.5"
     for title, topic in CASES.items():
         assert topic in topics(title), (title, topics(title))
     assert "correction" in signals("Nota Aclaratoria al Convenio de Coordinación para el otorgamiento del subsidio")
     assert "correction" in signals("Fe de erratas al Acuerdo publicado el 3 de diciembre de 2026")
     assert "public_consultation" in signals("Aviso de consulta pública del Proyecto de Norma Oficial Mexicana PROY-NOM-086-SE-2026")
     assert not signals("Convenio de Coordinación que celebran la Secretaría de Salud y el Estado de Sonora") & {"correction", "public_consultation"}
+    # Respaldo por emisor: solo si el título no da tema, y con confianza baja.
+    fallback = [t for t in derive_tags("Acuerdo por el que se deja sin efectos el Criterio No. 6/2015", "SECRETARIA DE HACIENDA Y CREDITO PUBLICO") if t["name"] == "topic"]
+    assert [(t["value"], t["confidence"], t["rule_id"]) for t in fallback] == [("fiscal", "low", "topic.issuer.fiscal")], fallback
+    assert topics("Acuerdo por el que se deja sin efectos el Criterio No. 6/2015") == {"other"}
+    assert topics_with("Tipo de cambio para solventar obligaciones", "SECRETARIA DE HACIENDA Y CREDITO PUBLICO") == {"financial"}
+    assert "trade" in topics("Acuerdo que modifica al diverso por el que se dan a conocer los Números de Identificación Comercial (NICO)")
     for title in ROUTINE:
         assert "routine_publication" in signals(title), title
     for title in NOT_ROUTINE:

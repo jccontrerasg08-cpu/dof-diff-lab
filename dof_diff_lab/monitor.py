@@ -19,7 +19,7 @@ from .site import render_site
 
 SCHEMA_VERSION = "1.1"
 PARSER_VERSION = "1.1"
-RULE_VERSION = "1.4"
+RULE_VERSION = "1.5"
 EDITION = "matutina"
 
 
@@ -180,7 +180,22 @@ def first_match(text: str, expressions: tuple[str, ...]) -> str | None:
     return None
 
 
-def derive_tags(title: str) -> list[dict[str, str]]:
+# Tema de respaldo por emisor, solo cuando el título no da ninguno.
+ISSUER_TOPICS = (
+    ("fiscal", "hacienda y credito publico"),
+    ("financial", "banco de mexico"),
+    ("judicial", "fiscalia general"),
+    ("judicial", "tribunal"),
+    ("judicial", "poder judicial"),
+    ("health", "seguro social"),
+    ("health", "secretaria de salud"),
+    ("environment", "medio ambiente"),
+    ("electoral", "instituto nacional electoral"),
+    ("land", "desarrollo agrario"),
+)
+
+
+def derive_tags(title: str, issuer: str | None = None) -> list[dict[str, str]]:
     folded = folded_text(title)
     tags: list[dict[str, str]] = []
     document_types = (
@@ -237,6 +252,7 @@ def derive_tags(title: str) -> list[dict[str, str]]:
             r"\bexportacion(?:es)?\b", r"\bcuotas? compensatorias?\b", r"\b(?:anti)?dumping\b", r"\bligie\b",
             r"\breglas? de origen\b", r"\bcertificados? de origen\b", r"\btratado de libre comercio\b",
             r"\bt-mec\b", r"\bimmex\b", r"\bprosec\b", r"\bpadron de importadores\b",
+            r"\bnumeros? de identificacion comercial\b", r"\bnico\b",
         )),
         ("labor", (r"\blaboral\b", r"\btrabajad\w*\b", r"\bempleo\b", r"\bsalarios? minimos?\b", r"\bcontrato ley\b")),
         ("health", (r"\bsalud\b", r"\bsanitari\w*\b", r"\bcofepris\b")),
@@ -281,6 +297,13 @@ def derive_tags(title: str) -> list[dict[str, str]]:
         evidence = first_match(folded, expressions)
         if evidence:
             tags.append(tag("topic", value, evidence, f"topic.{value}"))
+    if not any(item["name"] == "topic" for item in tags) and issuer:
+        # Si el título no dice el tema, el emisor suele decirlo; confianza baja.
+        folded_issuer = folded_text(issuer)
+        for value, fragment in ISSUER_TOPICS:
+            if fragment in folded_issuer:
+                tags.append(tag("topic", value, issuer, f"topic.issuer.{value}", "low"))
+                break
     if not any(item["name"] == "topic" for item in tags):
         tags.append(tag("topic", "other", title, "topic.other", "low"))
     return tags
@@ -300,7 +323,7 @@ def build_note(raw_note: dict[str, object]) -> dict[str, object]:
         "section": raw_note.get("section"),
         "issuer_primary": raw_note.get("issuer_primary"),
         "issuer_secondary": raw_note.get("issuer_secondary"),
-        "tags": derive_tags(title),
+        "tags": derive_tags(title, str(raw_note.get("issuer_secondary") or raw_note.get("issuer_primary") or "") or None),
     }
     note["record_sha256"] = sha256_bytes(canonical_bytes(note))
     return note

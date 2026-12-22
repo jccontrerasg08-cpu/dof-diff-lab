@@ -144,7 +144,7 @@ def fetch_day(
                 "title": note.get("title"),
                 # Etiquetas con las reglas actuales, para que el dataset no dependa
                 # de la versión de reglas con que se capturó la nota.
-                "tags": derive_tags(str(note.get("title") or "")),
+                "tags": derive_tags(str(note.get("title") or ""), note.get("issuer_secondary") or note.get("issuer_primary")),
                 "issuer_primary": note.get("issuer_primary"),
                 "issuer_secondary": note.get("issuer_secondary"),
                 "url": url,
