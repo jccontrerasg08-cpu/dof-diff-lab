@@ -24,6 +24,13 @@ PAGE = """<html><body><table><tr><td>DOF: 21/12/2026</td></tr><tr><td>
   <table><tr><td>En el documento que usted está visualizando puede haber texto ...</td></tr></table>
 </div></td></tr></table></body></html>"""
 
+# Otras notas traen un documento HTML completo dentro del div (21/12/2026, código 5808314).
+EMBEDDED = """<div id="DivDetalleNota"><!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01//EN">
+<html><head><title>TASAS de interés interbancarias de equilibrio</title></head><body>
+<div style=""><h1><span>TASAS</span><span> </span><span>de interés interbancarias de equilibrio.</span></h1>
+<div class="Texto"><span>la TIIE a 28 días fue de 6.5047%;</span><span> </span><span>a 91 días, 6.5391%.</span></div>
+</div></body></html><br/><table><tr><td>En el documento que usted está visualizando ...</td></tr></table></div>"""
+
 
 def main() -> None:
     text = extract_note_text(PAGE)
@@ -32,13 +39,12 @@ def main() -> None:
     assert "PRIMERO. Se expropia \"Maxcanú\"." in text
     assert "usted está visualizando" not in text
     assert "x()" not in text
-    for bad in ("<html><body>sin cuerpo</body></html>", '<div id="DivDetalleNota"> solo título </div>'):
-        try:
-            extract_note_text(bad)
-        except SourceError:
-            pass
-        else:
-            raise AssertionError("una página sin cuerpo debe fallar")
+    assert extract_note_text(EMBEDDED) == (
+        "TASAS de interés interbancarias de equilibrio.\n"
+        "la TIIE a 28 días fue de 6.5047%; a 91 días, 6.5391%."
+    ), extract_note_text(EMBEDDED)
+    for empty in ("<html><body>sin cuerpo</body></html>", '<div id="DivDetalleNota"> solo título </div>'):
+        assert extract_note_text(empty) is None
 
     day = date(2026, 12, 21)
     assert note_url("5808277", day) == "https://dof.gob.mx/nota_detalle.php?codigo=5808277&fecha=21/12/2026"
@@ -46,17 +52,20 @@ def main() -> None:
         root = Path(tmp)
         folder = root / "data" / "normalized" / day.isoformat()
         folder.mkdir(parents=True)
-        notes = [{"code": "5808277", "title": "Decreto"}, {"code": "1", "title": "Rota"}]
+        notes = [{"code": "5808277", "title": "Decreto"}, {"code": "1", "title": "Imagen"}, {"code": "2", "title": "Caída"}]
         (folder / "matutina.json").write_text(json.dumps({"notes": notes}), encoding="utf-8")
 
         def fake(url: str) -> SourceResponse:
+            if "codigo=2&" in url:
+                raise SourceError("request failed after 3 attempts")
             body = PAGE if "5808277" in url else "<html></html>"
             return SourceResponse(200, "text/html", "utf-8", url, body.encode("utf-8"))
 
-        records, failures = fetch_day(day, root, fetcher=fake)
+        records, without_html, failures = fetch_day(day, root, fetcher=fake)
         assert [r["code"] for r in records] == ["5808277"]
         assert records[0]["edition"] == "matutina" and len(records[0]["text_sha256"]) == 64
-        assert len(failures) == 1 and failures[0].startswith("1:")
+        assert without_html == ["1"]
+        assert len(failures) == 1 and failures[0].startswith("2:")
 
         first, second = root / "a.jsonl.gz", root / "b.jsonl.gz"
         write_jsonl_gz(records, first)

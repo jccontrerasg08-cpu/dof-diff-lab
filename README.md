@@ -57,7 +57,7 @@ python3 -m dof_diff_lab.monitor --date 2026-08-29 --root .
 
 ## Texto completo de las notas
 
-Cada corrida del monitor baja también el texto de cada nota desde su página oficial en `dof.gob.mx` (solo el cuerpo, `div#DivDetalleNota`, sin el aviso legal del pie) y lo sube como `AAAA-MM-DD.jsonl.gz` al release mensual `texto-AAAA-MM`. El texto no se guarda en git para no inflar el repositorio. Cada línea trae código, fecha, edición, título, emisor, URL oficial, texto y `text_sha256`. Es un derivado técnico: la fuente oficial sigue siendo el DOF.
+Cada corrida del monitor baja también el texto de cada nota desde su página oficial en `dof.gob.mx` (solo el cuerpo, `div#DivDetalleNota`, sin el aviso legal del pie) y lo sube como `AAAA-MM-DD.jsonl.gz` al release mensual `texto-AAAA-MM`. El texto no se guarda en git para no inflar el repositorio. Cada línea trae código, fecha, edición, título, emisor, etiquetas con las reglas vigentes, URL oficial, texto y `text_sha256`. Cada corrida vuelve a bajar el día en curso y recupera sola cualquiera de los 6 días anteriores cuyo archivo falte en el release. Las notas publicadas solo como imagen no traen texto HTML: se reportan aparte y no cuentan como falla. Es un derivado técnico: la fuente oficial sigue siendo el DOF.
 
 ```bash
 python3 -m dof_diff_lab.fulltext --date 2026-12-21 --root . --output tmp/texto
@@ -67,7 +67,7 @@ python3 -m dof_diff_lab.fulltext --date 2026-12-21 --root . --output tmp/texto
 
 `site/index.html` es **un solo archivo HTML autocontenido** generado de forma determinista (mismos datos, mismos bytes) por `dof_diff_lab/site.py`:
 
-- Estado del día (`changed`, `no_change`, `no_edition`), fecha, tarjetas de resumen y gráficas de barras en CSS por tipo documental, tema y emisor.
+- Estado del día (`changed`, `no_change`, `no_edition`), fecha, tarjetas de resumen y gráficas de barras en CSS por tipo documental, tema y emisor. Los temas salen de reglas sobre el título (versión 1.1): fiscal, comercio, laboral, salud, ambiente, energía, financiero, compras públicas, datos personales, judicial, electoral, tierras, convenios entre gobiernos, normas, género e integridad pública; lo demás queda como `other`.
 - Una tarjeta por nota con enlace al DOF oficial; la evidencia de cada regla va en un `<details>`.
 - Filtro de texto y por tipo con JavaScript mínimo opcional: sin JS la página sigue completa.
 - Modo claro y oscuro (`prefers-color-scheme`), adaptable desde 360 px, enlace de salto, foco visible y hoja de estilos de impresión.

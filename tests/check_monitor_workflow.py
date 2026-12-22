@@ -41,6 +41,7 @@ def main() -> None:
         "if: needs.publish.outputs.site_changed == 'true'",
         "python3 -m dof_diff_lab.fulltext",
         "gh release upload \"$tag\" \"$file\" --clobber",
+        "tail -n 7",
         "echo \"site_changed=false\" >> \"$GITHUB_OUTPUT\"",
         "echo \"site_changed=true\" >> \"$GITHUB_OUTPUT\"",
     )
