@@ -63,6 +63,10 @@ def main() -> None:
     assert RULE_VERSION == "1.4"
     for title, topic in CASES.items():
         assert topic in topics(title), (title, topics(title))
+    assert "correction" in signals("Nota Aclaratoria al Convenio de Coordinación para el otorgamiento del subsidio")
+    assert "correction" in signals("Fe de erratas al Acuerdo publicado el 3 de diciembre de 2026")
+    assert "public_consultation" in signals("Aviso de consulta pública del Proyecto de Norma Oficial Mexicana PROY-NOM-086-SE-2026")
+    assert not signals("Convenio de Coordinación que celebran la Secretaría de Salud y el Estado de Sonora") & {"correction", "public_consultation"}
     for title in ROUTINE:
         assert "routine_publication" in signals(title), title
     for title in NOT_ROUTINE:

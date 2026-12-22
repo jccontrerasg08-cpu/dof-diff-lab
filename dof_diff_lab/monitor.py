@@ -210,6 +210,10 @@ def derive_tags(title: str) -> list[dict[str, str]]:
         ("contains_effective_date", (r"\bentra en vigor\b", r"\bvigencia\b")),
         ("contains_deadline", (r"\bplazo\b", r"\bfecha limite\b")),
         ("contains_call_for_bids", (r"\bconvocatoria\b", r"\blicitacion\b")),
+        # Fe de erratas y notas aclaratorias corrigen una publicación anterior.
+        ("correction", (r"^nota aclaratoria\b", r"^fe de erratas\b", r"^aclaracion\b")),
+        # Proyectos abiertos a comentarios: hay un plazo para participar.
+        ("public_consultation", (r"\bconsulta publica\b", r"^proyecto de norma\b")),
         # Indicadores y avisos que salen igual casi todos los días (tipo de cambio,
         # TIIE, INPC, UDI, CPP, estímulos a gasolinas). Marcarlos separa la rutina
         # de lo nuevo y ayuda a quitar duplicados al entrenar modelos.
