@@ -1,8 +1,15 @@
 {
-  "edition": "matutina",
-  "manifest_path": "data/manifests/2026-12-22/matutina.json",
-  "normalized_sha256": "4d286bd16a5f206488177a0f93666be14802051f474a6e8eb416ca3ca4132bba",
+  "editions": [
+    "matutina",
+    "vespertina"
+  ],
+  "manifests": [
+    "data/manifests/2026-12-22/matutina.json",
+    "data/manifests/2026-12-22/vespertina.json"
+  ],
+  "note_count": 183,
   "publication_date": "2026-12-22",
-  "status": "no_change",
-  "updated_at": "2026-12-22T21:30:29+00:00"
+  "source_id": "sidof",
+  "status": "changed",
+  "updated_at": "2026-12-23T01:45:51+00:00"
 }

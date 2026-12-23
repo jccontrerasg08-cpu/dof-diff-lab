@@ -1,0 +1,83 @@
+{
+  "notes": [
+    {
+      "canonical_url": "https://sidof.segob.gob.mx/notas/5808536",
+      "code": "5808536",
+      "has_document": false,
+      "has_html": true,
+      "has_image": true,
+      "issuer_primary": "PODER EJECUTIVO",
+      "issuer_secondary": "SECRETARIA DE AGRICULTURA Y DESARROLLO RURAL",
+      "journal_code": "331685",
+      "page_end": 0,
+      "page_start": 2,
+      "record_sha256": "75e30f14dcbad3b63bf57a0768ae6b7e0b18c9beede9424de58636f1ced101e1",
+      "section": "UNICA",
+      "source_api_url": "https://sidof.segob.gob.mx/dof/sidof/notas/nota/5808536",
+      "source_id": "sidof",
+      "tags": [],
+      "title": "Nota DOF 5808536",
+      "title_available": false
+    },
+    {
+      "canonical_url": "https://sidof.segob.gob.mx/notas/5808537",
+      "code": "5808537",
+      "has_document": true,
+      "has_html": true,
+      "has_image": true,
+      "issuer_primary": "PODER EJECUTIVO",
+      "issuer_secondary": "SECRETARIA DE AGRICULTURA Y DESARROLLO RURAL",
+      "journal_code": "331685",
+      "page_end": 0,
+      "page_start": 2,
+      "record_sha256": "ef3c861bcf6f4229655bac39824ab4948e2e4e3edfc0fa157176dc8a7150f5d7",
+      "section": "UNICA",
+      "source_api_url": "https://sidof.segob.gob.mx/dof/sidof/notas/nota/5808537",
+      "source_id": "sidof",
+      "tags": [
+        {
+          "confidence": "rule_match",
+          "evidence": "acuerdo",
+          "name": "document_type",
+          "rule_id": "document_type.acuerdo",
+          "rule_version": "1.5",
+          "value": "acuerdo"
+        },
+        {
+          "confidence": "rule_match",
+          "evidence": "modifica",
+          "name": "signal",
+          "rule_id": "signal.possible_modification",
+          "rule_version": "1.5",
+          "value": "possible_modification"
+        },
+        {
+          "confidence": "rule_match",
+          "evidence": "exportacion",
+          "name": "topic",
+          "rule_id": "topic.trade",
+          "rule_version": "1.5",
+          "value": "trade"
+        },
+        {
+          "confidence": "rule_match",
+          "evidence": "aguacate",
+          "name": "topic",
+          "rule_id": "topic.environment",
+          "rule_version": "1.5",
+          "value": "environment"
+        }
+      ],
+      "title": "Acuerdo por el que se modifica el artículo segundo transitorio del similar por el cual se establecen los requisitos y medidas fitosanitarias para la movilización nacional de fruta fresca de aguacate con fines de exportación, publicado el 01 de octubre de 2026.",
+      "title_available": true
+    }
+  ],
+  "schema_version": "1.1",
+  "source": {
+    "edition": "vespertina",
+    "index_url": "https://sidof.segob.gob.mx/dof/sidof/notas/22-12-2026",
+    "name": "SIDOF open data",
+    "publication_date": "2026-12-22",
+    "source_id": "sidof"
+  }
+}
