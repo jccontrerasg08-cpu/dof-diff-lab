@@ -1,31 +1,54 @@
 {
   "edition": "matutina",
-  "generated_at": "2026-12-05T03:39:37+00:00",
+  "generated_at": "2026-12-23T02:03:05+00:00",
   "insights": {
     "by_document_type": {
-      "acuerdo": 3
+      "acuerdo": 4,
+      "aviso": 78,
+      "convenio": 8,
+      "decreto": 2,
+      "otro": 7,
+      "sentencia": 1
     },
     "by_issuer": {
-      "SECRETARIA DE HACIENDA Y CREDITO PUBLICO": 3
+      "AVISOS JUDICIALES Y GENERALES": 74,
+      "BANCO DE MEXICO": 5,
+      "CAMARA DE DIPUTADOS": 3,
+      "INSTITUTO DEL FONDO NACIONAL DE LA VIVIENDA PARA LOS TRABAJADORES": 2,
+      "INSTITUTO NACIONAL ELECTORAL": 3,
+      "SECRETARIA DE DESARROLLO AGRARIO, TERRITORIAL Y URBANO": 3,
+      "SECRETARIA DE GOBERNACION": 5,
+      "SECRETARIA DE HACIENDA Y CREDITO PUBLICO": 3,
+      "SECRETARIA DE LAS MUJERES": 6,
+      "SUPREMA CORTE DE JUSTICIA DE LA NACION": 2,
+      "TRIBUNAL FEDERAL DE JUSTICIA ADMINISTRATIVA": 4
     },
     "by_topic": {
-      "fiscal": 1,
-      "other": 2
+      "administrative_calendar": 1,
+      "administrative_organization": 1,
+      "electoral": 2,
+      "environment": 1,
+      "financial": 4,
+      "fiscal": 2,
+      "gender": 5,
+      "intergovernmental": 8,
+      "judicial": 3,
+      "labor": 1,
+      "other": 76,
+      "religious_affairs": 3,
+      "transport": 2
     }
   },
   "normalized_path": "data/normalized/2026-12-04/matutina.json",
-  "normalized_sha256": "9ecfa1c98746450af7602fc20597df5009fc874373c8db03b978d16eba53a584",
-  "note_count": 3,
-  "parser_version": "1.1",
+  "normalized_sha256": "e47db25f18aedb21b9b7f49b2762b4621e0e8107a32f753ef6e958e5df042f8a",
+  "note_count": 110,
+  "parser_version": "sidof-1.1",
   "publication_date": "2026-12-04",
   "schema_version": "1.1",
   "source": {
-    "content_type": "text/html",
-    "http_status": 200,
-    "index_url": "https://dof.gob.mx/index_113.php?year=2026&month=12&day=04",
-    "raw_retained": false,
-    "raw_sha256": "a7221ce9448006d7fe22b4d9bd33dc2cb9d844865e28e307a2309a45680710b6",
-    "raw_size": 50589
+    "authority": "primary",
+    "source_id": "sidof",
+    "url": "https://sidof.segob.gob.mx/dof/sidof/notas/04-12-2026"
   },
   "status": "changed"
 }

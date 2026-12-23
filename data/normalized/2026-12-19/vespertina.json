@@ -1,0 +1,67 @@
+{
+  "notes": [
+    {
+      "canonical_url": "https://sidof.segob.gob.mx/notas/5808256",
+      "code": "5808256",
+      "has_document": false,
+      "has_html": true,
+      "has_image": true,
+      "issuer_primary": "PODER EJECUTIVO",
+      "issuer_secondary": "PRESIDENCIA DE LA REPUBLICA",
+      "journal_code": "331625",
+      "page_end": 0,
+      "page_start": 2,
+      "record_sha256": "a61a1311ea93d7e151429b3f1a60ad30e1cf582bd3c17030a06f828744e563c0",
+      "section": "UNICA",
+      "source_api_url": "https://sidof.segob.gob.mx/dof/sidof/notas/nota/5808256",
+      "source_id": "sidof",
+      "tags": [],
+      "title": "Nota DOF 5808256",
+      "title_available": false
+    },
+    {
+      "canonical_url": "https://sidof.segob.gob.mx/notas/5808257",
+      "code": "5808257",
+      "has_document": true,
+      "has_html": true,
+      "has_image": true,
+      "issuer_primary": "PODER EJECUTIVO",
+      "issuer_secondary": "PRESIDENCIA DE LA REPUBLICA",
+      "journal_code": "331625",
+      "page_end": 0,
+      "page_start": 2,
+      "record_sha256": "36a95aeaf51e04cc0415c01efac0faa55b53089ffabfcc3d0a0d6ddeec6063b6",
+      "section": "UNICA",
+      "source_api_url": "https://sidof.segob.gob.mx/dof/sidof/notas/nota/5808257",
+      "source_id": "sidof",
+      "tags": [
+        {
+          "confidence": "rule_match",
+          "evidence": "decreto",
+          "name": "document_type",
+          "rule_id": "document_type.decreto",
+          "rule_version": "1.5",
+          "value": "decreto"
+        },
+        {
+          "confidence": "low",
+          "evidence": "Decreto por el que se entrega, en restitución y resarcimiento, a favor del Pueblo Yaqui los predios denominados \"El Tigre y/o Rancho El Tigre\", con una superficie de 1,207-85-73.07 hectáreas (mil doscientas siete hectáreas, ochenta y cinco áreas, setenta y tres punto cero siete centiáreas); \"El Rescate y/o Rancho El Rescate\", con una superficie de 2,588-35-88.42 hectáreas (dos mil quinientas ochenta y ocho hectáreas, treinta y cinco áreas, ochenta y ocho punto cuarenta y dos centiáreas), y \"Rancho las Palomas y/o Las Palomas y/o Cerro Tordillo\", con una superficie de 3,243-63- 29.30 hectáreas (tres mil doscientas cuarenta y tres hectáreas, sesenta y tres áreas, veintinueve punto treinta centiáreas), ubicados en el municipio de Cajeme del estado de Sonora.",
+          "name": "topic",
+          "rule_id": "topic.other",
+          "rule_version": "1.5",
+          "value": "other"
+        }
+      ],
+      "title": "Decreto por el que se entrega, en restitución y resarcimiento, a favor del Pueblo Yaqui los predios denominados \"El Tigre y/o Rancho El Tigre\", con una superficie de 1,207-85-73.07 hectáreas (mil doscientas siete hectáreas, ochenta y cinco áreas, setenta y tres punto cero siete centiáreas); \"El Rescate y/o Rancho El Rescate\", con una superficie de 2,588-35-88.42 hectáreas (dos mil quinientas ochenta y ocho hectáreas, treinta y cinco áreas, ochenta y ocho punto cuarenta y dos centiáreas), y \"Rancho las Palomas y/o Las Palomas y/o Cerro Tordillo\", con una superficie de 3,243-63- 29.30 hectáreas (tres mil doscientas cuarenta y tres hectáreas, sesenta y tres áreas, veintinueve punto treinta centiáreas), ubicados en el municipio de Cajeme del estado de Sonora.",
+      "title_available": true
+    }
+  ],
+  "schema_version": "1.1",
+  "source": {
+    "edition": "vespertina",
+    "index_url": "https://sidof.segob.gob.mx/dof/sidof/notas/19-12-2026",
+    "name": "SIDOF open data",
+    "publication_date": "2026-12-19",
+    "source_id": "sidof"
+  }
+}

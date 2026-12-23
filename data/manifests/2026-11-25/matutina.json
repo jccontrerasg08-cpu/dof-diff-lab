@@ -1,48 +1,55 @@
 {
   "edition": "matutina",
-  "generated_at": "2026-11-26T04:10:15+00:00",
+  "generated_at": "2026-12-23T02:10:43+00:00",
   "insights": {
     "by_document_type": {
       "acuerdo": 4,
-      "aviso": 3,
+      "aviso": 49,
       "convenio": 2,
       "norma": 1,
-      "otro": 10,
+      "otro": 23,
       "resolucion": 1
     },
     "by_issuer": {
-      "BANCO DE MEXICO": 7,
-      "COMISION NACIONAL DE LOS DERECHOS HUMANOS": 1,
-      "CONSEJO DE SALUBRIDAD GENERAL": 1,
-      "FISCALIA GENERAL DE LA REPUBLICA": 1,
-      "INSTITUTO NACIONAL DE ESTADISTICA Y GEOGRAFIA": 1,
-      "INSTITUTO NACIONAL ELECTORAL": 2,
-      "SECRETARIA DE GOBERNACION": 4,
-      "SECRETARIA DE HACIENDA Y CREDITO PUBLICO": 2,
-      "SECRETARIA DE MARINA": 1,
-      "SECRETARIA DE MEDIO AMBIENTE Y RECURSOS NATURALES": 1
+      "AVISOS JUDICIALES Y GENERALES": 46,
+      "BANCO DE MEXICO": 8,
+      "COMISION NACIONAL DE LOS DERECHOS HUMANOS": 2,
+      "CONSEJO DE SALUBRIDAD GENERAL": 2,
+      "CONVOCATORIAS PARA CONCURSOS DE PLAZAS VACANTES DEL SERVICIO PROFESIONAL DE CARRERA EN LA ADMINISTRACION PUBLICA FEDERAL": 13,
+      "FISCALIA GENERAL DE LA REPUBLICA": 2,
+      "INSTITUTO NACIONAL DE ESTADISTICA Y GEOGRAFIA": 2,
+      "INSTITUTO NACIONAL ELECTORAL": 3,
+      "SECRETARIA DE GOBERNACION": 5,
+      "SECRETARIA DE HACIENDA Y CREDITO PUBLICO": 3,
+      "SECRETARIA DE MARINA": 2,
+      "SECRETARIA DE MEDIO AMBIENTE Y RECURSOS NATURALES": 2
     },
     "by_topic": {
+      "electoral": 2,
+      "energy": 1,
       "environment": 1,
-      "financial": 1,
-      "fiscal": 1,
+      "financial": 9,
+      "fiscal": 2,
       "health": 1,
-      "other": 17
+      "intergovernmental": 2,
+      "judicial": 1,
+      "other": 56,
+      "public_integrity": 2,
+      "religious_affairs": 3,
+      "standards": 1,
+      "transport": 2
     }
   },
   "normalized_path": "data/normalized/2026-11-25/matutina.json",
-  "normalized_sha256": "a2ddf0e9f1a170483fd33e9280c9f52cc685e4b9d694ab75efb21edca4f8541a",
-  "note_count": 21,
-  "parser_version": "1.1",
+  "normalized_sha256": "1dc7ebc23d499fb2923d3519577bfbb9556791f8812f4ee78e2a399b7937c559",
+  "note_count": 90,
+  "parser_version": "sidof-1.1",
   "publication_date": "2026-11-25",
   "schema_version": "1.1",
   "source": {
-    "content_type": "text/html",
-    "http_status": 200,
-    "index_url": "https://dof.gob.mx/index_113.php?year=2026&month=11&day=25",
-    "raw_retained": false,
-    "raw_sha256": "19cb4a2967e22366c21095b94c95f7661e881c0d0b575b62422ed84d7b6bb5e1",
-    "raw_size": 87879
+    "authority": "primary",
+    "source_id": "sidof",
+    "url": "https://sidof.segob.gob.mx/dof/sidof/notas/25-11-2026"
   },
-  "status": "no_change"
+  "status": "changed"
 }

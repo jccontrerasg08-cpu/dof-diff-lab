@@ -1,50 +1,56 @@
 {
   "edition": "matutina",
-  "generated_at": "2026-12-11T19:27:10+00:00",
+  "generated_at": "2026-12-23T01:55:59+00:00",
   "insights": {
     "by_document_type": {
       "acuerdo": 5,
-      "aviso": 5,
+      "aviso": 50,
       "circular": 2,
       "convenio": 7,
       "otro": 6,
       "sentencia": 1
     },
     "by_issuer": {
-      "AGENCIA DE TRANSFORMACION DIGITAL Y TELECOMUNICACIONES": 1,
-      "BANCO DE MEXICO": 4,
-      "INSTITUTO NACIONAL ELECTORAL": 1,
-      "ORGANO DE ADMINISTRACION JUDICIAL": 1,
-      "SECRETARIA ANTICORRUPCION Y BUEN GOBIERNO": 1,
-      "SECRETARIA DE CULTURA": 2,
-      "SECRETARIA DE DESARROLLO AGRARIO, TERRITORIAL Y URBANO": 2,
-      "SECRETARIA DE ENERGIA": 1,
-      "SECRETARIA DE GOBERNACION": 2,
-      "SECRETARIA DE HACIENDA Y CREDITO PUBLICO": 3,
-      "SECRETARIA DE INFRAESTRUCTURA, COMUNICACIONES Y TRANSPORTES": 1,
-      "SECRETARIA DE LAS MUJERES": 5,
-      "SUPREMA CORTE DE JUSTICIA DE LA NACION": 2
+      "AGENCIA DE TRANSFORMACION DIGITAL Y TELECOMUNICACIONES": 2,
+      "AVISOS JUDICIALES Y GENERALES": 45,
+      "BANCO DE MEXICO": 5,
+      "INSTITUTO NACIONAL ELECTORAL": 2,
+      "ORGANO DE ADMINISTRACION JUDICIAL": 2,
+      "SECRETARIA ANTICORRUPCION Y BUEN GOBIERNO": 2,
+      "SECRETARIA DE CULTURA": 3,
+      "SECRETARIA DE DESARROLLO AGRARIO, TERRITORIAL Y URBANO": 3,
+      "SECRETARIA DE ENERGIA": 2,
+      "SECRETARIA DE GOBERNACION": 3,
+      "SECRETARIA DE HACIENDA Y CREDITO PUBLICO": 4,
+      "SECRETARIA DE INFRAESTRUCTURA, COMUNICACIONES Y TRANSPORTES": 2,
+      "SECRETARIA DE LAS MUJERES": 6,
+      "SUPREMA CORTE DE JUSTICIA DE LA NACION": 3
     },
     "by_topic": {
+      "administrative_calendar": 2,
+      "electoral": 1,
       "energy": 1,
-      "financial": 2,
-      "fiscal": 1,
-      "other": 22
+      "financial": 4,
+      "fiscal": 3,
+      "gender": 5,
+      "intellectual_property": 2,
+      "intergovernmental": 7,
+      "judicial": 3,
+      "other": 47,
+      "public_integrity": 2,
+      "religious_affairs": 1
     }
   },
   "normalized_path": "data/normalized/2026-12-11/matutina.json",
-  "normalized_sha256": "a1f2a8f9be680d7aa4ef11869b00f9346e2c1c574da924a4593f2485b54f0b77",
-  "note_count": 26,
-  "parser_version": "1.1",
+  "normalized_sha256": "499b5cdf9c600710bbfed88eac78a02f8e560449d8bda822536d3f2815ae8b8f",
+  "note_count": 84,
+  "parser_version": "sidof-1.1",
   "publication_date": "2026-12-11",
   "schema_version": "1.1",
   "source": {
-    "content_type": "text/html",
-    "http_status": 200,
-    "index_url": "https://dof.gob.mx/index_113.php?year=2026&month=12&day=11",
-    "raw_retained": false,
-    "raw_sha256": "3478c268dde1273379347eda1cc23e81330c03759a00e77090b79cc7a4d2da13",
-    "raw_size": 98087
+    "authority": "primary",
+    "source_id": "sidof",
+    "url": "https://sidof.segob.gob.mx/dof/sidof/notas/11-12-2026"
   },
-  "status": "no_change"
+  "status": "changed"
 }

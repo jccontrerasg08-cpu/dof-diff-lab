@@ -1,48 +1,58 @@
 {
   "edition": "matutina",
-  "generated_at": "2026-11-27T04:17:02+00:00",
+  "generated_at": "2026-12-23T02:09:29+00:00",
   "insights": {
     "by_document_type": {
       "acuerdo": 4,
-      "aviso": 7,
+      "aviso": 50,
       "circular": 1,
       "convenio": 2,
-      "otro": 5,
+      "otro": 77,
       "sentencia": 1
     },
     "by_issuer": {
-      "AGENCIA DE TRANSFORMACION DIGITAL Y TELECOMUNICACIONES": 1,
-      "BANCO DE MEXICO": 3,
-      "CONSEJO DE SALUBRIDAD GENERAL": 1,
-      "INSTITUTO NACIONAL ELECTORAL": 2,
-      "ORGANO DE ADMINISTRACION JUDICIAL": 1,
-      "SECRETARIA ANTICORRUPCION Y BUEN GOBIERNO": 1,
-      "SECRETARIA DE CIENCIA, HUMANIDADES, TECNOLOGIA E INNOVACION": 1,
-      "SECRETARIA DE DESARROLLO AGRARIO, TERRITORIAL Y URBANO": 1,
-      "SECRETARIA DE GOBERNACION": 4,
-      "SECRETARIA DE HACIENDA Y CREDITO PUBLICO": 2,
-      "SECRETARIA DE MARINA": 2,
-      "TRIBUNAL SUPERIOR AGRARIO": 1
+      "AGENCIA DE TRANSFORMACION DIGITAL Y TELECOMUNICACIONES": 2,
+      "AVISOS JUDICIALES Y GENERALES": 43,
+      "BANCO DE MEXICO": 4,
+      "CONSEJO DE SALUBRIDAD GENERAL": 2,
+      "CONVOCATORIAS PARA CONCURSOS DE ADQUISICIONES, ARRENDAMIENTOS, OBRAS Y SERVICIOS DEL SECTOR PUBLICO": 72,
+      "INSTITUTO NACIONAL ELECTORAL": 3,
+      "ORGANO DE ADMINISTRACION JUDICIAL": 2,
+      "SECRETARIA ANTICORRUPCION Y BUEN GOBIERNO": 2,
+      "SECRETARIA DE CIENCIA, HUMANIDADES, TECNOLOGIA E INNOVACION": 2,
+      "SECRETARIA DE DESARROLLO AGRARIO, TERRITORIAL Y URBANO": 2,
+      "SECRETARIA DE GOBERNACION": 5,
+      "SECRETARIA DE HACIENDA Y CREDITO PUBLICO": 3,
+      "SECRETARIA DE MARINA": 3,
+      "TRIBUNAL SUPERIOR AGRARIO": 2
     },
     "by_topic": {
-      "financial": 2,
-      "health": 1,
-      "other": 17
+      "administrative_organization": 2,
+      "electoral": 5,
+      "energy": 10,
+      "environment": 6,
+      "financial": 4,
+      "fiscal": 6,
+      "health": 6,
+      "intergovernmental": 2,
+      "judicial": 2,
+      "land": 2,
+      "other": 86,
+      "public_integrity": 2,
+      "religious_affairs": 3,
+      "transport": 3
     }
   },
   "normalized_path": "data/normalized/2026-11-26/matutina.json",
-  "normalized_sha256": "0fdfed140c10b6983dfbeb4698d6fcee51fa9c2efd56f6fb0f3c3e80b4a7cee5",
-  "note_count": 20,
-  "parser_version": "1.1",
+  "normalized_sha256": "298908c1e167285781328605ba172c1aaf02b6cc4ab9bb38f3709e5380505570",
+  "note_count": 147,
+  "parser_version": "sidof-1.1",
   "publication_date": "2026-11-26",
   "schema_version": "1.1",
   "source": {
-    "content_type": "text/html",
-    "http_status": 200,
-    "index_url": "https://dof.gob.mx/index_113.php?year=2026&month=11&day=26",
-    "raw_retained": false,
-    "raw_sha256": "3e38145cad9ad5273bbd9077645b5913688a7eb16ed838e462bf5ec0c60f310e",
-    "raw_size": 89263
+    "authority": "primary",
+    "source_id": "sidof",
+    "url": "https://sidof.segob.gob.mx/dof/sidof/notas/26-11-2026"
   },
-  "status": "no_change"
+  "status": "changed"
 }

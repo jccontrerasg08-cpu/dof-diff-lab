@@ -1,55 +1,60 @@
 {
   "edition": "matutina",
-  "generated_at": "2026-12-14T19:05:43+00:00",
+  "generated_at": "2026-12-23T01:55:24+00:00",
   "insights": {
     "by_document_type": {
       "acuerdo": 8,
-      "aviso": 7,
+      "aviso": 33,
       "convenio": 7,
       "otro": 7,
       "resolucion": 1,
       "sentencia": 1
     },
     "by_issuer": {
-      "AGENCIA DE TRANSFORMACION DIGITAL Y TELECOMUNICACIONES": 2,
-      "BANCO DE MEXICO": 4,
-      "CENTRO NACIONAL DE CONTROL DE ENERGIA": 1,
-      "COMISION NACIONAL PARA LA PROTECCION Y DEFENSA DE LOS USUARIOS DE SERVICIOS FINANCIEROS": 1,
-      "CONSEJO DE SALUBRIDAD GENERAL": 1,
-      "INSTITUTO MEXICANO DEL SEGURO SOCIAL": 1,
-      "SECRETARIA DE CIENCIA, HUMANIDADES, TECNOLOGIA E INNOVACION": 1,
-      "SECRETARIA DE DESARROLLO AGRARIO, TERRITORIAL Y URBANO": 4,
-      "SECRETARIA DE ECONOMIA": 1,
-      "SECRETARIA DE GOBERNACION": 2,
-      "SECRETARIA DE HACIENDA Y CREDITO PUBLICO": 2,
-      "SECRETARIA DE LAS MUJERES": 5,
-      "SECRETARIA DE SALUD": 1,
-      "SECRETARIA DE TURISMO": 1,
-      "SUPREMA CORTE DE JUSTICIA DE LA NACION": 1,
-      "TRIBUNAL FEDERAL DE JUSTICIA ADMINISTRATIVA": 3
+      "AGENCIA DE TRANSFORMACION DIGITAL Y TELECOMUNICACIONES": 3,
+      "AVISOS JUDICIALES Y GENERALES": 26,
+      "BANCO DE MEXICO": 5,
+      "CENTRO NACIONAL DE CONTROL DE ENERGIA": 2,
+      "COMISION NACIONAL PARA LA PROTECCION Y DEFENSA DE LOS USUARIOS DE SERVICIOS FINANCIEROS": 2,
+      "CONSEJO DE SALUBRIDAD GENERAL": 2,
+      "INSTITUTO MEXICANO DEL SEGURO SOCIAL": 2,
+      "SECRETARIA DE CIENCIA, HUMANIDADES, TECNOLOGIA E INNOVACION": 2,
+      "SECRETARIA DE DESARROLLO AGRARIO, TERRITORIAL Y URBANO": 5,
+      "SECRETARIA DE ECONOMIA": 2,
+      "SECRETARIA DE GOBERNACION": 3,
+      "SECRETARIA DE HACIENDA Y CREDITO PUBLICO": 3,
+      "SECRETARIA DE LAS MUJERES": 6,
+      "SECRETARIA DE SALUD": 2,
+      "SECRETARIA DE TURISMO": 2,
+      "SUPREMA CORTE DE JUSTICIA DE LA NACION": 2,
+      "TRIBUNAL FEDERAL DE JUSTICIA ADMINISTRATIVA": 4
     },
     "by_topic": {
+      "administrative_calendar": 3,
       "energy": 1,
       "environment": 1,
-      "financial": 2,
-      "fiscal": 2,
-      "health": 2,
-      "other": 25
+      "financial": 5,
+      "fiscal": 4,
+      "gender": 5,
+      "health": 3,
+      "intergovernmental": 7,
+      "judicial": 3,
+      "land": 4,
+      "other": 28,
+      "public_integrity": 2,
+      "religious_affairs": 1
     }
   },
   "normalized_path": "data/normalized/2026-12-14/matutina.json",
-  "normalized_sha256": "96369932e9bb84c083189c71640d067cce2d9a22f719ca8caf394f49229c0866",
-  "note_count": 31,
-  "parser_version": "1.1",
+  "normalized_sha256": "82f028472ff88843ae1722c3d123b5bf66c53af682f460b8028bdf47839a378a",
+  "note_count": 73,
+  "parser_version": "sidof-1.1",
   "publication_date": "2026-12-14",
   "schema_version": "1.1",
   "source": {
-    "content_type": "text/html",
-    "http_status": 200,
-    "index_url": "https://dof.gob.mx/index_113.php?year=2026&month=12&day=14",
-    "raw_retained": false,
-    "raw_sha256": "da903ac170e7073aa75f56f4a65ee4a3165e6f093d7efd89b7637488ed241ee8",
-    "raw_size": 105769
+    "authority": "primary",
+    "source_id": "sidof",
+    "url": "https://sidof.segob.gob.mx/dof/sidof/notas/14-12-2026"
   },
-  "status": "no_change"
+  "status": "changed"
 }

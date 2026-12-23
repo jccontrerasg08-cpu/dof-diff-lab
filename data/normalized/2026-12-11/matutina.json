@@ -1,19 +1,46 @@
 {
   "notes": [
     {
-      "canonical_url": "https://dof.gob.mx/nota_detalle.php?codigo=5807401&fecha=11/12/2026",
-      "code": "5807401",
+      "canonical_url": "https://sidof.segob.gob.mx/notas/5807400",
+      "code": "5807400",
+      "has_document": false,
+      "has_html": true,
+      "has_image": true,
       "issuer_primary": "PODER EJECUTIVO",
       "issuer_secondary": "SECRETARIA DE GOBERNACION",
-      "record_sha256": "f527765001eeaa785ef34683d74ddd2656cd2b28dc3e7897da51cbee4607ca5d",
-      "section": "UNICA SECCION",
+      "journal_code": "331445",
+      "page_end": 0,
+      "page_start": 5,
+      "record_sha256": "bdf98b7db64c4df3862da0fc32b6f368d4c7deee748f631ca536939071527752",
+      "section": "UNICA",
+      "source_api_url": "https://sidof.segob.gob.mx/dof/sidof/notas/nota/5807400",
+      "source_id": "sidof",
+      "tags": [],
+      "title": "Nota DOF 5807400",
+      "title_available": false
+    },
+    {
+      "canonical_url": "https://sidof.segob.gob.mx/notas/5807401",
+      "code": "5807401",
+      "has_document": true,
+      "has_html": true,
+      "has_image": true,
+      "issuer_primary": "PODER EJECUTIVO",
+      "issuer_secondary": "SECRETARIA DE GOBERNACION",
+      "journal_code": "331445",
+      "page_end": 0,
+      "page_start": 5,
+      "record_sha256": "d3b11f77c8cf88ad9d79f16a9987a430c599c2903ff27951d58fcb528abecf02",
+      "section": "UNICA",
+      "source_api_url": "https://sidof.segob.gob.mx/dof/sidof/notas/nota/5807401",
+      "source_id": "sidof",
       "tags": [
         {
           "confidence": "rule_match",
           "evidence": "aviso",
           "name": "document_type",
           "rule_id": "document_type.aviso",
-          "rule_version": "1.0",
+          "rule_version": "1.5",
           "value": "aviso"
         },
         {
@@ -21,80 +48,126 @@
           "evidence": "Aviso por el que se da a conocer el domicilio oficial de las oficinas de las Unidades Administrativas adscritas a la Subsecretaría de Construcción de Paz, Participación Social y Asuntos Religiosos de la Secretaría de Gobernación, en la Ciudad de México.",
           "name": "topic",
           "rule_id": "topic.other",
-          "rule_version": "1.0",
+          "rule_version": "1.5",
           "value": "other"
         }
       ],
-      "title": "Aviso por el que se da a conocer el domicilio oficial de las oficinas de las Unidades Administrativas adscritas a la Subsecretaría de Construcción de Paz, Participación Social y Asuntos Religiosos de la Secretaría de Gobernación, en la Ciudad de México."
+      "title": "Aviso por el que se da a conocer el domicilio oficial de las oficinas de las Unidades Administrativas adscritas a la Subsecretaría de Construcción de Paz, Participación Social y Asuntos Religiosos de la Secretaría de Gobernación, en la Ciudad de México.",
+      "title_available": true
     },
     {
-      "canonical_url": "https://dof.gob.mx/nota_detalle.php?codigo=5807402&fecha=11/12/2026",
+      "canonical_url": "https://sidof.segob.gob.mx/notas/5807402",
       "code": "5807402",
+      "has_document": true,
+      "has_html": true,
+      "has_image": true,
       "issuer_primary": "PODER EJECUTIVO",
       "issuer_secondary": "SECRETARIA DE GOBERNACION",
-      "record_sha256": "d9effe42a5fc397c68cbbe51e3c9c959a15cee2853f659a911fcdfbd3b18e3b1",
-      "section": "UNICA SECCION",
+      "journal_code": "331445",
+      "page_end": 0,
+      "page_start": 7,
+      "record_sha256": "87352531129c60a457056111e83bdaf55235cffc7cef96c5b4a36c5aee782972",
+      "section": "UNICA",
+      "source_api_url": "https://sidof.segob.gob.mx/dof/sidof/notas/nota/5807402",
+      "source_id": "sidof",
       "tags": [
         {
           "confidence": "rule_match",
           "evidence": "aviso",
           "name": "document_type",
           "rule_id": "document_type.aviso",
-          "rule_version": "1.0",
+          "rule_version": "1.5",
           "value": "aviso"
         },
         {
-          "confidence": "low",
-          "evidence": "Aviso por el que se da a conocer el extracto de la solicitud de registro constitutivo como asociación religiosa de una entidad interna de Iglesia Nacional Presbiteriana de México, A.R., denominada Iglesia Nacional Presbiteriana De México Bethel.",
+          "confidence": "rule_match",
+          "evidence": "asociacion religiosa",
           "name": "topic",
-          "rule_id": "topic.other",
-          "rule_version": "1.0",
-          "value": "other"
+          "rule_id": "topic.religious_affairs",
+          "rule_version": "1.5",
+          "value": "religious_affairs"
         }
       ],
-      "title": "Aviso por el que se da a conocer el extracto de la solicitud de registro constitutivo como asociación religiosa de una entidad interna de Iglesia Nacional Presbiteriana de México, A.R., denominada Iglesia Nacional Presbiteriana De México Bethel."
+      "title": "Aviso por el que se da a conocer el extracto de la solicitud de registro constitutivo como asociación religiosa de una entidad interna de Iglesia Nacional Presbiteriana de México, A.R., denominada Iglesia Nacional Presbiteriana De México Bethel.",
+      "title_available": true
     },
     {
-      "canonical_url": "https://dof.gob.mx/nota_detalle.php?codigo=5807404&fecha=11/12/2026",
-      "code": "5807404",
+      "canonical_url": "https://sidof.segob.gob.mx/notas/5807403",
+      "code": "5807403",
+      "has_document": false,
+      "has_html": true,
+      "has_image": true,
       "issuer_primary": "PODER EJECUTIVO",
       "issuer_secondary": "SECRETARIA DE HACIENDA Y CREDITO PUBLICO",
-      "record_sha256": "4174bd3a0c84529332930e2784c48eb821503edf9c83f8b6c062765415cb082f",
-      "section": "UNICA SECCION",
+      "journal_code": "331445",
+      "page_end": 0,
+      "page_start": 9,
+      "record_sha256": "a67cfdcb7d387205f7d408cbf10e2c1491fd93ef340200cae05366ff958c0f58",
+      "section": "UNICA",
+      "source_api_url": "https://sidof.segob.gob.mx/dof/sidof/notas/nota/5807403",
+      "source_id": "sidof",
+      "tags": [],
+      "title": "Nota DOF 5807403",
+      "title_available": false
+    },
+    {
+      "canonical_url": "https://sidof.segob.gob.mx/notas/5807404",
+      "code": "5807404",
+      "has_document": true,
+      "has_html": true,
+      "has_image": true,
+      "issuer_primary": "PODER EJECUTIVO",
+      "issuer_secondary": "SECRETARIA DE HACIENDA Y CREDITO PUBLICO",
+      "journal_code": "331445",
+      "page_end": 0,
+      "page_start": 9,
+      "record_sha256": "cfe847e5c25c3ee11e1c6dc934736fde0fd7e9509bd4e1cdf82b5c63b66f3bd9",
+      "section": "UNICA",
+      "source_api_url": "https://sidof.segob.gob.mx/dof/sidof/notas/nota/5807404",
+      "source_id": "sidof",
       "tags": [
         {
           "confidence": "low",
           "evidence": "Lineamientos para el ciclo de gestión de los programas y proyectos de inversión, a cargo de las dependencias y entidades de la Administración Pública Federal.",
           "name": "document_type",
           "rule_id": "document_type.other",
-          "rule_version": "1.0",
+          "rule_version": "1.5",
           "value": "otro"
         },
         {
           "confidence": "low",
-          "evidence": "Lineamientos para el ciclo de gestión de los programas y proyectos de inversión, a cargo de las dependencias y entidades de la Administración Pública Federal.",
+          "evidence": "SECRETARIA DE HACIENDA Y CREDITO PUBLICO",
           "name": "topic",
-          "rule_id": "topic.other",
-          "rule_version": "1.0",
-          "value": "other"
+          "rule_id": "topic.issuer.fiscal",
+          "rule_version": "1.5",
+          "value": "fiscal"
         }
       ],
-      "title": "Lineamientos para el ciclo de gestión de los programas y proyectos de inversión, a cargo de las dependencias y entidades de la Administración Pública Federal."
+      "title": "Lineamientos para el ciclo de gestión de los programas y proyectos de inversión, a cargo de las dependencias y entidades de la Administración Pública Federal.",
+      "title_available": true
     },
     {
-      "canonical_url": "https://dof.gob.mx/nota_detalle.php?codigo=5807405&fecha=11/12/2026",
+      "canonical_url": "https://sidof.segob.gob.mx/notas/5807405",
       "code": "5807405",
+      "has_document": true,
+      "has_html": true,
+      "has_image": true,
       "issuer_primary": "PODER EJECUTIVO",
       "issuer_secondary": "SECRETARIA DE HACIENDA Y CREDITO PUBLICO",
-      "record_sha256": "4386bc58373705763a027f7820ecb20889b76367d858192de3141ced821d241a",
-      "section": "UNICA SECCION",
+      "journal_code": "331445",
+      "page_end": 0,
+      "page_start": 21,
+      "record_sha256": "ee7fe9994cd35be8d3abccd469960d6d7d052d0ef216d6a8a5b56175079078c4",
+      "section": "UNICA",
+      "source_api_url": "https://sidof.segob.gob.mx/dof/sidof/notas/nota/5807405",
+      "source_id": "sidof",
       "tags": [
         {
           "confidence": "low",
           "evidence": "Calendarios de presupuesto autorizados para el ejercicio fiscal 2027.",
           "name": "document_type",
           "rule_id": "document_type.other",
-          "rule_version": "1.0",
+          "rule_version": "1.5",
           "value": "otro"
         },
         {
@@ -102,53 +175,90 @@
           "evidence": "fiscal",
           "name": "topic",
           "rule_id": "topic.fiscal",
-          "rule_version": "1.0",
+          "rule_version": "1.5",
           "value": "fiscal"
         }
       ],
-      "title": "Calendarios de presupuesto autorizados para el ejercicio fiscal 2027."
+      "title": "Calendarios de presupuesto autorizados para el ejercicio fiscal 2027.",
+      "title_available": true
     },
     {
-      "canonical_url": "https://dof.gob.mx/nota_detalle.php?codigo=5807406&fecha=11/12/2026",
+      "canonical_url": "https://sidof.segob.gob.mx/notas/5807406",
       "code": "5807406",
+      "has_document": true,
+      "has_html": true,
+      "has_image": true,
       "issuer_primary": "PODER EJECUTIVO",
       "issuer_secondary": "SECRETARIA DE HACIENDA Y CREDITO PUBLICO",
-      "record_sha256": "bdb17fa23f51c7e76e77a4001477ca65d112228f54ba6644b5a2f5dccaa34571",
-      "section": "UNICA SECCION",
+      "journal_code": "331445",
+      "page_end": 0,
+      "page_start": 24,
+      "record_sha256": "b1f5daeb1bfcae6854fd98d60e8eb6320cfdebb99e58e71508d9ede3c0b36916",
+      "section": "UNICA",
+      "source_api_url": "https://sidof.segob.gob.mx/dof/sidof/notas/nota/5807406",
+      "source_id": "sidof",
       "tags": [
         {
           "confidence": "low",
           "evidence": "Disposiciones de carácter general que señalan los días del año 2027 en los que las Administradoras de Fondos para el Retiro, Instituciones Públicas que realicen funciones similares, Sociedades de Inversión Especializadas de Fondos para el Retiro y Empresas Operadoras de la Base de Datos Nacional SAR, deberán cerrar sus puertas y suspender operaciones.",
           "name": "document_type",
           "rule_id": "document_type.other",
-          "rule_version": "1.0",
+          "rule_version": "1.5",
           "value": "otro"
         },
         {
           "confidence": "low",
-          "evidence": "Disposiciones de carácter general que señalan los días del año 2027 en los que las Administradoras de Fondos para el Retiro, Instituciones Públicas que realicen funciones similares, Sociedades de Inversión Especializadas de Fondos para el Retiro y Empresas Operadoras de la Base de Datos Nacional SAR, deberán cerrar sus puertas y suspender operaciones.",
+          "evidence": "SECRETARIA DE HACIENDA Y CREDITO PUBLICO",
           "name": "topic",
-          "rule_id": "topic.other",
-          "rule_version": "1.0",
-          "value": "other"
+          "rule_id": "topic.issuer.fiscal",
+          "rule_version": "1.5",
+          "value": "fiscal"
         }
       ],
-      "title": "Disposiciones de carácter general que señalan los días del año 2027 en los que las Administradoras de Fondos para el Retiro, Instituciones Públicas que realicen funciones similares, Sociedades de Inversión Especializadas de Fondos para el Retiro y Empresas Operadoras de la Base de Datos Nacional SAR, deberán cerrar sus puertas y suspender operaciones."
+      "title": "Disposiciones de carácter general que señalan los días del año 2027 en los que las Administradoras de Fondos para el Retiro, Instituciones Públicas que realicen funciones similares, Sociedades de Inversión Especializadas de Fondos para el Retiro y Empresas Operadoras de la Base de Datos Nacional SAR, deberán cerrar sus puertas y suspender operaciones.",
+      "title_available": true
     },
     {
-      "canonical_url": "https://dof.gob.mx/nota_detalle.php?codigo=5807408&fecha=11/12/2026",
-      "code": "5807408",
+      "canonical_url": "https://sidof.segob.gob.mx/notas/5807407",
+      "code": "5807407",
+      "has_document": false,
+      "has_html": true,
+      "has_image": true,
       "issuer_primary": "PODER EJECUTIVO",
       "issuer_secondary": "SECRETARIA DE ENERGIA",
-      "record_sha256": "6e540ba82cad2b4115053aa8b452d3685956e55106c0363efc76d9ef52da2d95",
-      "section": "UNICA SECCION",
+      "journal_code": "331445",
+      "page_end": 0,
+      "page_start": 26,
+      "record_sha256": "5a21ff5b413732ced2efea0dce33531b8037c04185d8cec2c19ac97502d81c99",
+      "section": "UNICA",
+      "source_api_url": "https://sidof.segob.gob.mx/dof/sidof/notas/nota/5807407",
+      "source_id": "sidof",
+      "tags": [],
+      "title": "Nota DOF 5807407",
+      "title_available": false
+    },
+    {
+      "canonical_url": "https://sidof.segob.gob.mx/notas/5807408",
+      "code": "5807408",
+      "has_document": true,
+      "has_html": true,
+      "has_image": true,
+      "issuer_primary": "PODER EJECUTIVO",
+      "issuer_secondary": "SECRETARIA DE ENERGIA",
+      "journal_code": "331445",
+      "page_end": 0,
+      "page_start": 26,
+      "record_sha256": "4423d1da8873a2c29309eb26d58c590f710a64e9e7efe46c0d8959e2bfe3997d",
+      "section": "UNICA",
+      "source_api_url": "https://sidof.segob.gob.mx/dof/sidof/notas/nota/5807408",
+      "source_id": "sidof",
       "tags": [
         {
           "confidence": "rule_match",
           "evidence": "acuerdo",
           "name": "document_type",
           "rule_id": "document_type.acuerdo",
-          "rule_version": "1.0",
+          "rule_version": "1.5",
           "value": "acuerdo"
         },
         {
@@ -156,26 +266,62 @@
           "evidence": "electricidad",
           "name": "topic",
           "rule_id": "topic.energy",
-          "rule_version": "1.0",
+          "rule_version": "1.5",
           "value": "energy"
+        },
+        {
+          "confidence": "rule_match",
+          "evidence": "inhabiles",
+          "name": "topic",
+          "rule_id": "topic.administrative_calendar",
+          "rule_version": "1.5",
+          "value": "administrative_calendar"
         }
       ],
-      "title": "Acuerdo por el que se dan a conocer los días del mes de diciembre de 2026 y del ejercicio 2027 que se consideran inhábiles para el Instituto Nacional de Electricidad y Energías Limpias."
+      "title": "Acuerdo por el que se dan a conocer los días del mes de diciembre de 2026 y del ejercicio 2027 que se consideran inhábiles para el Instituto Nacional de Electricidad y Energías Limpias.",
+      "title_available": true
     },
     {
-      "canonical_url": "https://dof.gob.mx/nota_detalle.php?codigo=5807410&fecha=11/12/2026",
-      "code": "5807410",
+      "canonical_url": "https://sidof.segob.gob.mx/notas/5807409",
+      "code": "5807409",
+      "has_document": false,
+      "has_html": true,
+      "has_image": true,
       "issuer_primary": "PODER EJECUTIVO",
       "issuer_secondary": "SECRETARIA DE INFRAESTRUCTURA, COMUNICACIONES Y TRANSPORTES",
-      "record_sha256": "eb25a96e7df458efe4205f881802d30a0e3077b1805be10a081c7e3f129cdfc1",
-      "section": "UNICA SECCION",
+      "journal_code": "331445",
+      "page_end": 0,
+      "page_start": 27,
+      "record_sha256": "bcb418d9fdf17ade8859542775de263f794f71e5d248ad0a4a2007dea04f85ec",
+      "section": "UNICA",
+      "source_api_url": "https://sidof.segob.gob.mx/dof/sidof/notas/nota/5807409",
+      "source_id": "sidof",
+      "tags": [],
+      "title": "Nota DOF 5807409",
+      "title_available": false
+    },
+    {
+      "canonical_url": "https://sidof.segob.gob.mx/notas/5807410",
+      "code": "5807410",
+      "has_document": true,
+      "has_html": true,
+      "has_image": true,
+      "issuer_primary": "PODER EJECUTIVO",
+      "issuer_secondary": "SECRETARIA DE INFRAESTRUCTURA, COMUNICACIONES Y TRANSPORTES",
+      "journal_code": "331445",
+      "page_end": 0,
+      "page_start": 27,
+      "record_sha256": "3e9fe12abd7d20f98ebc64fc80f1f73cc25c6a351684db7c75d5f3922132250a",
+      "section": "UNICA",
+      "source_api_url": "https://sidof.segob.gob.mx/dof/sidof/notas/nota/5807410",
+      "source_id": "sidof",
       "tags": [
         {
           "confidence": "rule_match",
           "evidence": "aviso",
           "name": "document_type",
           "rule_id": "document_type.aviso",
-          "rule_version": "1.0",
+          "rule_version": "1.5",
           "value": "aviso"
         },
         {
@@ -183,161 +329,299 @@
           "evidence": "Aviso por el que se informa la ampliación de los lugares de atención y se difunden los requisitos para la obtención de la autorización expresa para la circulación de tractocamión doblemente articulado en caminos y puentes federales.",
           "name": "topic",
           "rule_id": "topic.other",
-          "rule_version": "1.0",
+          "rule_version": "1.5",
           "value": "other"
         }
       ],
-      "title": "Aviso por el que se informa la ampliación de los lugares de atención y se difunden los requisitos para la obtención de la autorización expresa para la circulación de tractocamión doblemente articulado en caminos y puentes federales."
+      "title": "Aviso por el que se informa la ampliación de los lugares de atención y se difunden los requisitos para la obtención de la autorización expresa para la circulación de tractocamión doblemente articulado en caminos y puentes federales.",
+      "title_available": true
     },
     {
-      "canonical_url": "https://dof.gob.mx/nota_detalle.php?codigo=5807412&fecha=11/12/2026",
-      "code": "5807412",
+      "canonical_url": "https://sidof.segob.gob.mx/notas/5807411",
+      "code": "5807411",
+      "has_document": false,
+      "has_html": true,
+      "has_image": true,
       "issuer_primary": "PODER EJECUTIVO",
       "issuer_secondary": "SECRETARIA ANTICORRUPCION Y BUEN GOBIERNO",
-      "record_sha256": "c389eeca81a8dff180b1dd13359e46625e22516d5c4a5528e6688c02994f9dd3",
-      "section": "UNICA SECCION",
+      "journal_code": "331445",
+      "page_end": 0,
+      "page_start": 29,
+      "record_sha256": "b9c2364d3e54efb72af05f9e364a5bc5a303942ae85c80be6d9826b9ef478497",
+      "section": "UNICA",
+      "source_api_url": "https://sidof.segob.gob.mx/dof/sidof/notas/nota/5807411",
+      "source_id": "sidof",
+      "tags": [],
+      "title": "Nota DOF 5807411",
+      "title_available": false
+    },
+    {
+      "canonical_url": "https://sidof.segob.gob.mx/notas/5807412",
+      "code": "5807412",
+      "has_document": true,
+      "has_html": true,
+      "has_image": true,
+      "issuer_primary": "PODER EJECUTIVO",
+      "issuer_secondary": "SECRETARIA ANTICORRUPCION Y BUEN GOBIERNO",
+      "journal_code": "331445",
+      "page_end": 0,
+      "page_start": 29,
+      "record_sha256": "3c2aab513fad7a4392c1bfc1ac910647a4fc21844704c3e8dd36f0067a10a63c",
+      "section": "UNICA",
+      "source_api_url": "https://sidof.segob.gob.mx/dof/sidof/notas/nota/5807412",
+      "source_id": "sidof",
       "tags": [
         {
           "confidence": "rule_match",
           "evidence": "circular",
           "name": "document_type",
           "rule_id": "document_type.circular",
-          "rule_version": "1.0",
+          "rule_version": "1.5",
           "value": "circular"
         },
         {
-          "confidence": "low",
-          "evidence": "Circular por la que se comunica a las dependencias y entidades de la Administración Pública Federal, a las entidades federativas, municipios, a los entes públicos de unas y otros, así como a las demarcaciones territoriales de la Ciudad de México, que deberán abstenerse de aceptar propuestas y/o celebrar contratos con la empresa Distribuidora Sajor, Sociedad Anónima de Capital Variable.",
+          "confidence": "rule_match",
+          "evidence": "abstenerse de aceptar",
           "name": "topic",
-          "rule_id": "topic.other",
-          "rule_version": "1.0",
-          "value": "other"
+          "rule_id": "topic.public_integrity",
+          "rule_version": "1.5",
+          "value": "public_integrity"
         }
       ],
-      "title": "Circular por la que se comunica a las dependencias y entidades de la Administración Pública Federal, a las entidades federativas, municipios, a los entes públicos de unas y otros, así como a las demarcaciones territoriales de la Ciudad de México, que deberán abstenerse de aceptar propuestas y/o celebrar contratos con la empresa Distribuidora Sajor, Sociedad Anónima de Capital Variable."
+      "title": "Circular por la que se comunica a las dependencias y entidades de la Administración Pública Federal, a las entidades federativas, municipios, a los entes públicos de unas y otros, así como a las demarcaciones territoriales de la Ciudad de México, que deberán abstenerse de aceptar propuestas y/o celebrar contratos con la empresa Distribuidora Sajor, Sociedad Anónima de Capital Variable.",
+      "title_available": true
     },
     {
-      "canonical_url": "https://dof.gob.mx/nota_detalle.php?codigo=5807414&fecha=11/12/2026",
+      "canonical_url": "https://sidof.segob.gob.mx/notas/5807413",
+      "code": "5807413",
+      "has_document": false,
+      "has_html": true,
+      "has_image": true,
+      "issuer_primary": "PODER EJECUTIVO",
+      "issuer_secondary": "SECRETARIA DE DESARROLLO AGRARIO, TERRITORIAL Y URBANO",
+      "journal_code": "331445",
+      "page_end": 0,
+      "page_start": 30,
+      "record_sha256": "dc9c15c8e9f5847c0075a67c7058e323098017c903d824d630d2aeb69009db60",
+      "section": "UNICA",
+      "source_api_url": "https://sidof.segob.gob.mx/dof/sidof/notas/nota/5807413",
+      "source_id": "sidof",
+      "tags": [],
+      "title": "Nota DOF 5807413",
+      "title_available": false
+    },
+    {
+      "canonical_url": "https://sidof.segob.gob.mx/notas/5807414",
       "code": "5807414",
+      "has_document": true,
+      "has_html": true,
+      "has_image": true,
       "issuer_primary": "PODER EJECUTIVO",
       "issuer_secondary": "SECRETARIA DE DESARROLLO AGRARIO, TERRITORIAL Y URBANO",
-      "record_sha256": "f2e297eb85a15827b9583ba176e80a19d196fc976b10c4c2956aa08ad96e36b3",
-      "section": "UNICA SECCION",
+      "journal_code": "331445",
+      "page_end": 0,
+      "page_start": 30,
+      "record_sha256": "23304f59c995fd18ef3416469a4b2daeb9cdb58a258c73c3ba6aa0197c6e89ac",
+      "section": "UNICA",
+      "source_api_url": "https://sidof.segob.gob.mx/dof/sidof/notas/nota/5807414",
+      "source_id": "sidof",
       "tags": [
         {
           "confidence": "rule_match",
           "evidence": "convenio",
           "name": "document_type",
           "rule_id": "document_type.convenio",
-          "rule_version": "1.0",
+          "rule_version": "1.5",
           "value": "convenio"
         },
         {
-          "confidence": "low",
-          "evidence": "Convenio de Coordinación que celebran la Secretaría de Desarrollo Agrario, Territorial y Urbano y el Estado de Michoacán de Ocampo, que tiene por objeto otorgar Asistencia Técnica para la elaboración del Programa de Ordenamiento Territorial y Regulación de la Zona Conurbada del Lago de Pátzcuaro.",
+          "confidence": "rule_match",
+          "evidence": "convenio",
           "name": "topic",
-          "rule_id": "topic.other",
-          "rule_version": "1.0",
-          "value": "other"
+          "rule_id": "topic.intergovernmental",
+          "rule_version": "1.5",
+          "value": "intergovernmental"
         }
       ],
-      "title": "Convenio de Coordinación que celebran la Secretaría de Desarrollo Agrario, Territorial y Urbano y el Estado de Michoacán de Ocampo, que tiene por objeto otorgar Asistencia Técnica para la elaboración del Programa de Ordenamiento Territorial y Regulación de la Zona Conurbada del Lago de Pátzcuaro."
+      "title": "Convenio de Coordinación que celebran la Secretaría de Desarrollo Agrario, Territorial y Urbano y el Estado de Michoacán de Ocampo, que tiene por objeto otorgar Asistencia Técnica para la elaboración del Programa de Ordenamiento Territorial y Regulación de la Zona Conurbada del Lago de Pátzcuaro.",
+      "title_available": true
     },
     {
-      "canonical_url": "https://dof.gob.mx/nota_detalle.php?codigo=5807415&fecha=11/12/2026",
+      "canonical_url": "https://sidof.segob.gob.mx/notas/5807415",
       "code": "5807415",
+      "has_document": true,
+      "has_html": true,
+      "has_image": true,
       "issuer_primary": "PODER EJECUTIVO",
       "issuer_secondary": "SECRETARIA DE DESARROLLO AGRARIO, TERRITORIAL Y URBANO",
-      "record_sha256": "220ebb356a4027bfc5d366f563b1e583aab43f393618427b2f1c435302b2e5e4",
-      "section": "UNICA SECCION",
+      "journal_code": "331445",
+      "page_end": 0,
+      "page_start": 40,
+      "record_sha256": "c4e5ef34b0967dd5585145b16cdb0946edb13f2aaac31baf0972570a4ecdb067",
+      "section": "UNICA",
+      "source_api_url": "https://sidof.segob.gob.mx/dof/sidof/notas/nota/5807415",
+      "source_id": "sidof",
       "tags": [
         {
           "confidence": "rule_match",
           "evidence": "convenio",
           "name": "document_type",
           "rule_id": "document_type.convenio",
-          "rule_version": "1.0",
+          "rule_version": "1.5",
           "value": "convenio"
         },
         {
-          "confidence": "low",
-          "evidence": "Convenio de Coordinación que celebran la Secretaría de Desarrollo Agrario, Territorial y Urbano, la Secretaría de Desarrollo Urbano, Obras Públicas y Ordenamiento Territorial del Estado de Guerrero, la Secretaría de Desarrollo Urbano y Movilidad del Estado de Michoacán de Ocampo, el Municipio de La Unión de Isidoro Montes de Oca, Guerrero y el Municipio de Lázaro Cárdenas, Michoacán de Ocampo, que tiene por objeto otorgar Asistencia Técnica para la publicación del Programa Parcial de Desarrollo Urbano de la Zona Conurbada Interestatal de Lázaro Cárdenas-La Unión de Isidoro Montes de Oca.",
+          "confidence": "rule_match",
+          "evidence": "convenio",
           "name": "topic",
-          "rule_id": "topic.other",
-          "rule_version": "1.0",
-          "value": "other"
+          "rule_id": "topic.intergovernmental",
+          "rule_version": "1.5",
+          "value": "intergovernmental"
         }
       ],
-      "title": "Convenio de Coordinación que celebran la Secretaría de Desarrollo Agrario, Territorial y Urbano, la Secretaría de Desarrollo Urbano, Obras Públicas y Ordenamiento Territorial del Estado de Guerrero, la Secretaría de Desarrollo Urbano y Movilidad del Estado de Michoacán de Ocampo, el Municipio de La Unión de Isidoro Montes de Oca, Guerrero y el Municipio de Lázaro Cárdenas, Michoacán de Ocampo, que tiene por objeto otorgar Asistencia Técnica para la publicación del Programa Parcial de Desarrollo Urbano de la Zona Conurbada Interestatal de Lázaro Cárdenas-La Unión de Isidoro Montes de Oca."
+      "title": "Convenio de Coordinación que celebran la Secretaría de Desarrollo Agrario, Territorial y Urbano, la Secretaría de Desarrollo Urbano, Obras Públicas y Ordenamiento Territorial del Estado de Guerrero, la Secretaría de Desarrollo Urbano y Movilidad del Estado de Michoacán de Ocampo, el Municipio de La Unión de Isidoro Montes de Oca, Guerrero y el Municipio de Lázaro Cárdenas, Michoacán de Ocampo, que tiene por objeto otorgar Asistencia Técnica para la publicación del Programa Parcial de Desarrollo Urbano de la Zona Conurbada Interestatal de Lázaro Cárdenas-La Unión de Isidoro Montes de Oca.",
+      "title_available": true
     },
     {
-      "canonical_url": "https://dof.gob.mx/nota_detalle.php?codigo=5807417&fecha=11/12/2026",
+      "canonical_url": "https://sidof.segob.gob.mx/notas/5807416",
+      "code": "5807416",
+      "has_document": false,
+      "has_html": true,
+      "has_image": true,
+      "issuer_primary": "PODER EJECUTIVO",
+      "issuer_secondary": "SECRETARIA DE CULTURA",
+      "journal_code": "331445",
+      "page_end": 0,
+      "page_start": 53,
+      "record_sha256": "84f7d04b9d5b4ca6ddc4589b8dfe78245f13faa565e4cf90ac3aad1847efd205",
+      "section": "UNICA",
+      "source_api_url": "https://sidof.segob.gob.mx/dof/sidof/notas/nota/5807416",
+      "source_id": "sidof",
+      "tags": [],
+      "title": "Nota DOF 5807416",
+      "title_available": false
+    },
+    {
+      "canonical_url": "https://sidof.segob.gob.mx/notas/5807417",
       "code": "5807417",
+      "has_document": true,
+      "has_html": true,
+      "has_image": true,
       "issuer_primary": "PODER EJECUTIVO",
       "issuer_secondary": "SECRETARIA DE CULTURA",
-      "record_sha256": "d208500847c2c6f1cfacf470f4a5fb1e3ced59c493b81018733f614430805040",
-      "section": "UNICA SECCION",
+      "journal_code": "331445",
+      "page_end": 0,
+      "page_start": 53,
+      "record_sha256": "4b5cdb7f1d514fc7978dc03f16a838e22ea8f57a0e1ed4eda2a5cbc69817cc8b",
+      "section": "UNICA",
+      "source_api_url": "https://sidof.segob.gob.mx/dof/sidof/notas/nota/5807417",
+      "source_id": "sidof",
       "tags": [
         {
           "confidence": "rule_match",
           "evidence": "acuerdo",
           "name": "document_type",
           "rule_id": "document_type.acuerdo",
-          "rule_version": "1.0",
+          "rule_version": "1.5",
           "value": "acuerdo"
         },
         {
-          "confidence": "low",
-          "evidence": "Acuerdo por el que se señalan los días en los que el Instituto Nacional del Derecho de Autor suspenderá el servicio de atención al público durante los meses de diciembre de 2026 y enero de 2027.",
+          "confidence": "rule_match",
+          "evidence": "derecho de autor",
           "name": "topic",
-          "rule_id": "topic.other",
-          "rule_version": "1.0",
-          "value": "other"
+          "rule_id": "topic.intellectual_property",
+          "rule_version": "1.5",
+          "value": "intellectual_property"
         }
       ],
-      "title": "Acuerdo por el que se señalan los días en los que el Instituto Nacional del Derecho de Autor suspenderá el servicio de atención al público durante los meses de diciembre de 2026 y enero de 2027."
+      "title": "Acuerdo por el que se señalan los días en los que el Instituto Nacional del Derecho de Autor suspenderá el servicio de atención al público durante los meses de diciembre de 2026 y enero de 2027.",
+      "title_available": true
     },
     {
-      "canonical_url": "https://dof.gob.mx/nota_detalle.php?codigo=5807418&fecha=11/12/2026",
+      "canonical_url": "https://sidof.segob.gob.mx/notas/5807418",
       "code": "5807418",
+      "has_document": true,
+      "has_html": true,
+      "has_image": true,
       "issuer_primary": "PODER EJECUTIVO",
       "issuer_secondary": "SECRETARIA DE CULTURA",
-      "record_sha256": "d196b8329ad3ea8b226c8b82ee3b9401824ab69620e750001d597b11f9ed1847",
-      "section": "UNICA SECCION",
+      "journal_code": "331445",
+      "page_end": 0,
+      "page_start": 54,
+      "record_sha256": "9dccd1a1c06897d79495afb6fbb709b3ded9076b7d855ec61e653ecd86259669",
+      "section": "UNICA",
+      "source_api_url": "https://sidof.segob.gob.mx/dof/sidof/notas/nota/5807418",
+      "source_id": "sidof",
       "tags": [
         {
           "confidence": "rule_match",
           "evidence": "acuerdo",
           "name": "document_type",
           "rule_id": "document_type.acuerdo",
-          "rule_version": "1.0",
+          "rule_version": "1.5",
           "value": "acuerdo"
         },
         {
-          "confidence": "low",
-          "evidence": "Acuerdo por el que se señalan los días inhábiles para el Instituto Nacional del Derecho de Autor durante el ejercicio 2027.",
+          "confidence": "rule_match",
+          "evidence": "derecho de autor",
           "name": "topic",
-          "rule_id": "topic.other",
-          "rule_version": "1.0",
-          "value": "other"
+          "rule_id": "topic.intellectual_property",
+          "rule_version": "1.5",
+          "value": "intellectual_property"
+        },
+        {
+          "confidence": "rule_match",
+          "evidence": "inhabiles",
+          "name": "topic",
+          "rule_id": "topic.administrative_calendar",
+          "rule_version": "1.5",
+          "value": "administrative_calendar"
         }
       ],
-      "title": "Acuerdo por el que se señalan los días inhábiles para el Instituto Nacional del Derecho de Autor durante el ejercicio 2027."
+      "title": "Acuerdo por el que se señalan los días inhábiles para el Instituto Nacional del Derecho de Autor durante el ejercicio 2027.",
+      "title_available": true
     },
     {
-      "canonical_url": "https://dof.gob.mx/nota_detalle.php?codigo=5807420&fecha=11/12/2026",
+      "canonical_url": "https://sidof.segob.gob.mx/notas/5807419",
+      "code": "5807419",
+      "has_document": false,
+      "has_html": true,
+      "has_image": true,
+      "issuer_primary": "PODER EJECUTIVO",
+      "issuer_secondary": "SECRETARIA DE LAS MUJERES",
+      "journal_code": "331445",
+      "page_end": 0,
+      "page_start": 55,
+      "record_sha256": "76e1f0371049d7b419a0230de7989c9a669cc5d9cc8c24a21661eb58b4b88ecb",
+      "section": "UNICA",
+      "source_api_url": "https://sidof.segob.gob.mx/dof/sidof/notas/nota/5807419",
+      "source_id": "sidof",
+      "tags": [],
+      "title": "Nota DOF 5807419",
+      "title_available": false
+    },
+    {
+      "canonical_url": "https://sidof.segob.gob.mx/notas/5807420",
       "code": "5807420",
+      "has_document": true,
+      "has_html": true,
+      "has_image": true,
       "issuer_primary": "PODER EJECUTIVO",
       "issuer_secondary": "SECRETARIA DE LAS MUJERES",
-      "record_sha256": "1b2f3c026cee9c84805064de6ab2f24206c00abe871fa752681560aa9018bdac",
-      "section": "UNICA SECCION",
+      "journal_code": "331445",
+      "page_end": 0,
+      "page_start": 55,
+      "record_sha256": "37793420078b440695ce07527025ac95bd8da15f869eeadd9d673d0b95053792",
+      "section": "UNICA",
+      "source_api_url": "https://sidof.segob.gob.mx/dof/sidof/notas/nota/5807420",
+      "source_id": "sidof",
       "tags": [
         {
           "confidence": "rule_match",
           "evidence": "convenio",
           "name": "document_type",
           "rule_id": "document_type.convenio",
-          "rule_version": "1.0",
+          "rule_version": "1.5",
           "value": "convenio"
         },
         {
@@ -345,7 +629,7 @@
           "evidence": "modificatorio",
           "name": "signal",
           "rule_id": "signal.possible_modification",
-          "rule_version": "1.0",
+          "rule_version": "1.5",
           "value": "possible_modification"
         },
         {
@@ -353,34 +637,51 @@
           "evidence": "adicionar",
           "name": "signal",
           "rule_id": "signal.possible_addition",
-          "rule_version": "1.0",
+          "rule_version": "1.5",
           "value": "possible_addition"
         },
         {
-          "confidence": "low",
-          "evidence": "Convenio Modificatorio al Convenio de Colaboración que celebran la Secretaría de las Mujeres y el Estado de Baja California Sur, que tiene por objeto adicionar un último párrafo a la Cláusula Cuarta. Forma de entrega de los recursos, para incrementar el monto asignado al Proyecto para la Implementación de la Estrategia de Atención Integral.",
+          "confidence": "rule_match",
+          "evidence": "convenio",
           "name": "topic",
-          "rule_id": "topic.other",
-          "rule_version": "1.0",
-          "value": "other"
+          "rule_id": "topic.intergovernmental",
+          "rule_version": "1.5",
+          "value": "intergovernmental"
+        },
+        {
+          "confidence": "rule_match",
+          "evidence": "mujeres",
+          "name": "topic",
+          "rule_id": "topic.gender",
+          "rule_version": "1.5",
+          "value": "gender"
         }
       ],
-      "title": "Convenio Modificatorio al Convenio de Colaboración que celebran la Secretaría de las Mujeres y el Estado de Baja California Sur, que tiene por objeto adicionar un último párrafo a la Cláusula Cuarta. Forma de entrega de los recursos, para incrementar el monto asignado al Proyecto para la Implementación de la Estrategia de Atención Integral."
+      "title": "Convenio Modificatorio al Convenio de Colaboración que celebran la Secretaría de las Mujeres y el Estado de Baja California Sur, que tiene por objeto adicionar un último párrafo a la Cláusula Cuarta. Forma de entrega de los recursos, para incrementar el monto asignado al Proyecto para la Implementación de la Estrategia de Atención Integral.",
+      "title_available": true
     },
     {
-      "canonical_url": "https://dof.gob.mx/nota_detalle.php?codigo=5807421&fecha=11/12/2026",
+      "canonical_url": "https://sidof.segob.gob.mx/notas/5807421",
       "code": "5807421",
+      "has_document": true,
+      "has_html": true,
+      "has_image": true,
       "issuer_primary": "PODER EJECUTIVO",
       "issuer_secondary": "SECRETARIA DE LAS MUJERES",
-      "record_sha256": "83f14a940ca1c235a034b15f7b2c032461505ffeed34c82812c55bf3d4746dc2",
-      "section": "UNICA SECCION",
+      "journal_code": "331445",
+      "page_end": 0,
+      "page_start": 58,
+      "record_sha256": "a818cf08f70ec17ae4aad8ba11eee74187562beb556c197a93f577419a77c547",
+      "section": "UNICA",
+      "source_api_url": "https://sidof.segob.gob.mx/dof/sidof/notas/nota/5807421",
+      "source_id": "sidof",
       "tags": [
         {
           "confidence": "rule_match",
           "evidence": "convenio",
           "name": "document_type",
           "rule_id": "document_type.convenio",
-          "rule_version": "1.0",
+          "rule_version": "1.5",
           "value": "convenio"
         },
         {
@@ -388,7 +689,7 @@
           "evidence": "modificatorio",
           "name": "signal",
           "rule_id": "signal.possible_modification",
-          "rule_version": "1.0",
+          "rule_version": "1.5",
           "value": "possible_modification"
         },
         {
@@ -396,34 +697,51 @@
           "evidence": "adicionar",
           "name": "signal",
           "rule_id": "signal.possible_addition",
-          "rule_version": "1.0",
+          "rule_version": "1.5",
           "value": "possible_addition"
         },
         {
-          "confidence": "low",
-          "evidence": "Convenio Modificatorio al Convenio de Colaboración que celebran la Secretaría de las Mujeres y el Estado de Chihuahua, que tiene por objeto adicionar un último párrafo a la Cláusula Cuarta. Forma de entrega de los recursos, para incrementar el monto asignado al Proyecto para la Implementación de la Estrategia de Atención Integral.",
+          "confidence": "rule_match",
+          "evidence": "convenio",
           "name": "topic",
-          "rule_id": "topic.other",
-          "rule_version": "1.0",
-          "value": "other"
+          "rule_id": "topic.intergovernmental",
+          "rule_version": "1.5",
+          "value": "intergovernmental"
+        },
+        {
+          "confidence": "rule_match",
+          "evidence": "mujeres",
+          "name": "topic",
+          "rule_id": "topic.gender",
+          "rule_version": "1.5",
+          "value": "gender"
         }
       ],
-      "title": "Convenio Modificatorio al Convenio de Colaboración que celebran la Secretaría de las Mujeres y el Estado de Chihuahua, que tiene por objeto adicionar un último párrafo a la Cláusula Cuarta. Forma de entrega de los recursos, para incrementar el monto asignado al Proyecto para la Implementación de la Estrategia de Atención Integral."
+      "title": "Convenio Modificatorio al Convenio de Colaboración que celebran la Secretaría de las Mujeres y el Estado de Chihuahua, que tiene por objeto adicionar un último párrafo a la Cláusula Cuarta. Forma de entrega de los recursos, para incrementar el monto asignado al Proyecto para la Implementación de la Estrategia de Atención Integral.",
+      "title_available": true
     },
     {
-      "canonical_url": "https://dof.gob.mx/nota_detalle.php?codigo=5807422&fecha=11/12/2026",
+      "canonical_url": "https://sidof.segob.gob.mx/notas/5807422",
       "code": "5807422",
+      "has_document": true,
+      "has_html": true,
+      "has_image": true,
       "issuer_primary": "PODER EJECUTIVO",
       "issuer_secondary": "SECRETARIA DE LAS MUJERES",
-      "record_sha256": "39b6b3f230bf88fa721e8f6f739da60da0c51a750703583f959bfbbc9ea00500",
-      "section": "UNICA SECCION",
+      "journal_code": "331445",
+      "page_end": 0,
+      "page_start": 61,
+      "record_sha256": "7b3c64184c6cf5dc183ec17aaf1aec6f078dcb8cb570ec7f084ac0612e7e83d5",
+      "section": "UNICA",
+      "source_api_url": "https://sidof.segob.gob.mx/dof/sidof/notas/nota/5807422",
+      "source_id": "sidof",
       "tags": [
         {
           "confidence": "rule_match",
           "evidence": "convenio",
           "name": "document_type",
           "rule_id": "document_type.convenio",
-          "rule_version": "1.0",
+          "rule_version": "1.5",
           "value": "convenio"
         },
         {
@@ -431,7 +749,7 @@
           "evidence": "modificatorio",
           "name": "signal",
           "rule_id": "signal.possible_modification",
-          "rule_version": "1.0",
+          "rule_version": "1.5",
           "value": "possible_modification"
         },
         {
@@ -439,34 +757,51 @@
           "evidence": "adicionar",
           "name": "signal",
           "rule_id": "signal.possible_addition",
-          "rule_version": "1.0",
+          "rule_version": "1.5",
           "value": "possible_addition"
         },
         {
-          "confidence": "low",
-          "evidence": "Convenio Modificatorio al Convenio de Colaboración que celebran la Secretaría de las Mujeres y el Estado de Durango, que tiene por objeto adicionar un último párrafo a la Cláusula Cuarta. Forma de entrega de los recursos, para incrementar el monto asignado al Proyecto para la Implementación de la Estrategia de Atención Integral.",
+          "confidence": "rule_match",
+          "evidence": "convenio",
           "name": "topic",
-          "rule_id": "topic.other",
-          "rule_version": "1.0",
-          "value": "other"
+          "rule_id": "topic.intergovernmental",
+          "rule_version": "1.5",
+          "value": "intergovernmental"
+        },
+        {
+          "confidence": "rule_match",
+          "evidence": "mujeres",
+          "name": "topic",
+          "rule_id": "topic.gender",
+          "rule_version": "1.5",
+          "value": "gender"
         }
       ],
-      "title": "Convenio Modificatorio al Convenio de Colaboración que celebran la Secretaría de las Mujeres y el Estado de Durango, que tiene por objeto adicionar un último párrafo a la Cláusula Cuarta. Forma de entrega de los recursos, para incrementar el monto asignado al Proyecto para la Implementación de la Estrategia de Atención Integral."
+      "title": "Convenio Modificatorio al Convenio de Colaboración que celebran la Secretaría de las Mujeres y el Estado de Durango, que tiene por objeto adicionar un último párrafo a la  Cláusula Cuarta. Forma de entrega de los recursos, para incrementar el monto asignado al Proyecto para la Implementación de la Estrategia de Atención Integral.",
+      "title_available": true
     },
     {
-      "canonical_url": "https://dof.gob.mx/nota_detalle.php?codigo=5807423&fecha=11/12/2026",
+      "canonical_url": "https://sidof.segob.gob.mx/notas/5807423",
       "code": "5807423",
+      "has_document": true,
+      "has_html": true,
+      "has_image": true,
       "issuer_primary": "PODER EJECUTIVO",
       "issuer_secondary": "SECRETARIA DE LAS MUJERES",
-      "record_sha256": "977bda16b0f6d9fba7d57d00e805672d7e17b27ac64c094a5701d41e1a57c722",
-      "section": "UNICA SECCION",
+      "journal_code": "331445",
+      "page_end": 0,
+      "page_start": 64,
+      "record_sha256": "1070b73acb6ccf4aa0b0bb2773cfc42b19043d0a8d85e804af2f6ccb20ee54aa",
+      "section": "UNICA",
+      "source_api_url": "https://sidof.segob.gob.mx/dof/sidof/notas/nota/5807423",
+      "source_id": "sidof",
       "tags": [
         {
           "confidence": "rule_match",
           "evidence": "convenio",
           "name": "document_type",
           "rule_id": "document_type.convenio",
-          "rule_version": "1.0",
+          "rule_version": "1.5",
           "value": "convenio"
         },
         {
@@ -474,7 +809,7 @@
           "evidence": "modificatorio",
           "name": "signal",
           "rule_id": "signal.possible_modification",
-          "rule_version": "1.0",
+          "rule_version": "1.5",
           "value": "possible_modification"
         },
         {
@@ -482,34 +817,51 @@
           "evidence": "adicionar",
           "name": "signal",
           "rule_id": "signal.possible_addition",
-          "rule_version": "1.0",
+          "rule_version": "1.5",
           "value": "possible_addition"
         },
         {
-          "confidence": "low",
-          "evidence": "Convenio Modificatorio al Convenio de Colaboración que celebran la Secretaría de las Mujeres y el Estado de Guanajuato, que tiene por objeto adicionar un último párrafo a la Cláusula Cuarta. Forma de entrega de los recursos, para incrementar el monto asignado al Proyecto para la Implementación de la Estrategia de Atención Integral.",
+          "confidence": "rule_match",
+          "evidence": "convenio",
           "name": "topic",
-          "rule_id": "topic.other",
-          "rule_version": "1.0",
-          "value": "other"
+          "rule_id": "topic.intergovernmental",
+          "rule_version": "1.5",
+          "value": "intergovernmental"
+        },
+        {
+          "confidence": "rule_match",
+          "evidence": "mujeres",
+          "name": "topic",
+          "rule_id": "topic.gender",
+          "rule_version": "1.5",
+          "value": "gender"
         }
       ],
-      "title": "Convenio Modificatorio al Convenio de Colaboración que celebran la Secretaría de las Mujeres y el Estado de Guanajuato, que tiene por objeto adicionar un último párrafo a la Cláusula Cuarta. Forma de entrega de los recursos, para incrementar el monto asignado al Proyecto para la Implementación de la Estrategia de Atención Integral."
+      "title": "Convenio Modificatorio al Convenio de Colaboración que celebran la Secretaría de las Mujeres y el Estado de Guanajuato, que tiene por objeto adicionar un último párrafo a la Cláusula Cuarta. Forma de entrega de los recursos, para incrementar el monto asignado al Proyecto para la Implementación de la Estrategia de Atención Integral.",
+      "title_available": true
     },
     {
-      "canonical_url": "https://dof.gob.mx/nota_detalle.php?codigo=5807424&fecha=11/12/2026",
+      "canonical_url": "https://sidof.segob.gob.mx/notas/5807424",
       "code": "5807424",
+      "has_document": true,
+      "has_html": true,
+      "has_image": true,
       "issuer_primary": "PODER EJECUTIVO",
       "issuer_secondary": "SECRETARIA DE LAS MUJERES",
-      "record_sha256": "a732f764b2f68f4857800a0c7b0996d0e0b23dd1e6f2be7a853e2de517975148",
-      "section": "UNICA SECCION",
+      "journal_code": "331445",
+      "page_end": 0,
+      "page_start": 67,
+      "record_sha256": "35059c9f2d500a970f8b4c2658783dd3c135bd24899acc21e87145119c67b1c4",
+      "section": "UNICA",
+      "source_api_url": "https://sidof.segob.gob.mx/dof/sidof/notas/nota/5807424",
+      "source_id": "sidof",
       "tags": [
         {
           "confidence": "rule_match",
           "evidence": "convenio",
           "name": "document_type",
           "rule_id": "document_type.convenio",
-          "rule_version": "1.0",
+          "rule_version": "1.5",
           "value": "convenio"
         },
         {
@@ -517,7 +869,7 @@
           "evidence": "modificatorio",
           "name": "signal",
           "rule_id": "signal.possible_modification",
-          "rule_version": "1.0",
+          "rule_version": "1.5",
           "value": "possible_modification"
         },
         {
@@ -525,115 +877,216 @@
           "evidence": "adicionar",
           "name": "signal",
           "rule_id": "signal.possible_addition",
-          "rule_version": "1.0",
+          "rule_version": "1.5",
           "value": "possible_addition"
         },
         {
-          "confidence": "low",
-          "evidence": "Convenio Modificatorio al Convenio de Colaboración que celebran la Secretaría de las Mujeres y el Estado de Jalisco, que tiene por objeto adicionar un último párrafo a la Cláusula Cuarta. Forma de entrega de los recursos, para incrementar el monto asignado al Proyecto para la Implementación de la Estrategia de Atención Integral.",
+          "confidence": "rule_match",
+          "evidence": "convenio",
           "name": "topic",
-          "rule_id": "topic.other",
-          "rule_version": "1.0",
-          "value": "other"
+          "rule_id": "topic.intergovernmental",
+          "rule_version": "1.5",
+          "value": "intergovernmental"
+        },
+        {
+          "confidence": "rule_match",
+          "evidence": "mujeres",
+          "name": "topic",
+          "rule_id": "topic.gender",
+          "rule_version": "1.5",
+          "value": "gender"
         }
       ],
-      "title": "Convenio Modificatorio al Convenio de Colaboración que celebran la Secretaría de las Mujeres y el Estado de Jalisco, que tiene por objeto adicionar un último párrafo a la Cláusula Cuarta. Forma de entrega de los recursos, para incrementar el monto asignado al Proyecto para la Implementación de la Estrategia de Atención Integral."
+      "title": "Convenio Modificatorio al Convenio de Colaboración que celebran la Secretaría de las Mujeres y el Estado de Jalisco, que tiene por objeto adicionar un último párrafo a la Cláusula Cuarta. Forma de entrega de los recursos, para incrementar el monto asignado al Proyecto para la Implementación de la Estrategia de Atención Integral.",
+      "title_available": true
     },
     {
-      "canonical_url": "https://dof.gob.mx/nota_detalle.php?codigo=5807426&fecha=11/12/2026",
-      "code": "5807426",
+      "canonical_url": "https://sidof.segob.gob.mx/notas/5807425",
+      "code": "5807425",
+      "has_document": false,
+      "has_html": true,
+      "has_image": true,
       "issuer_primary": "PODER EJECUTIVO",
       "issuer_secondary": "AGENCIA DE TRANSFORMACION DIGITAL Y TELECOMUNICACIONES",
-      "record_sha256": "d2393b4b12018a56cd89049219bc56f250d3a2c6c15c3203f9a3333b7aa43b85",
-      "section": "UNICA SECCION",
+      "journal_code": "331445",
+      "page_end": 0,
+      "page_start": 70,
+      "record_sha256": "e3a06dab8fa21ffb825daaa25f9d50eb57aebec7c831870b01f10dc74d9a01e2",
+      "section": "UNICA",
+      "source_api_url": "https://sidof.segob.gob.mx/dof/sidof/notas/nota/5807425",
+      "source_id": "sidof",
+      "tags": [],
+      "title": "Nota DOF 5807425",
+      "title_available": false
+    },
+    {
+      "canonical_url": "https://sidof.segob.gob.mx/notas/5807426",
+      "code": "5807426",
+      "has_document": true,
+      "has_html": true,
+      "has_image": true,
+      "issuer_primary": "PODER EJECUTIVO",
+      "issuer_secondary": "AGENCIA DE TRANSFORMACION DIGITAL Y TELECOMUNICACIONES",
+      "journal_code": "331445",
+      "page_end": 0,
+      "page_start": 70,
+      "record_sha256": "2672878b2c77dac5045a4273e914516a13023eebaa4a27f96feec812f51e131a",
+      "section": "UNICA",
+      "source_api_url": "https://sidof.segob.gob.mx/dof/sidof/notas/nota/5807426",
+      "source_id": "sidof",
       "tags": [
         {
           "confidence": "rule_match",
           "evidence": "aviso",
           "name": "document_type",
           "rule_id": "document_type.aviso",
-          "rule_version": "1.0",
+          "rule_version": "1.5",
           "value": "aviso"
         },
         {
-          "confidence": "low",
-          "evidence": "Aviso por el que se da a conocer al público en general el Código de Conducta de INFOTEC Centro de Investigación e Innovación en Tecnologías de la Información y Comunicación.",
+          "confidence": "rule_match",
+          "evidence": "codigo de conducta",
           "name": "topic",
-          "rule_id": "topic.other",
-          "rule_version": "1.0",
-          "value": "other"
+          "rule_id": "topic.public_integrity",
+          "rule_version": "1.5",
+          "value": "public_integrity"
         }
       ],
-      "title": "Aviso por el que se da a conocer al público en general el Código de Conducta de INFOTEC Centro de Investigación e Innovación en Tecnologías de la Información y Comunicación."
+      "title": "Aviso por el que se da a conocer al público en general el Código de Conducta de INFOTEC Centro de Investigación e Innovación en Tecnologías de la Información y Comunicación.",
+      "title_available": true
     },
     {
-      "canonical_url": "https://dof.gob.mx/nota_detalle.php?codigo=5807428&fecha=11/12/2026",
-      "code": "5807428",
+      "canonical_url": "https://sidof.segob.gob.mx/notas/5807427",
+      "code": "5807427",
+      "has_document": false,
+      "has_html": true,
+      "has_image": true,
       "issuer_primary": "PODER JUDICIAL",
       "issuer_secondary": "SUPREMA CORTE DE JUSTICIA DE LA NACION",
-      "record_sha256": "3075ec5c1087fdb4f8706d156fb2c89b2e2e5f21e6b8e53a1bcee0363dd67ddb",
-      "section": "UNICA SECCION",
+      "journal_code": "331445",
+      "page_end": 0,
+      "page_start": 71,
+      "record_sha256": "3fbf55eca0fa7ea44aec9e20a1a3dc3acb955bd458630950c6b073598154bf4a",
+      "section": "UNICA",
+      "source_api_url": "https://sidof.segob.gob.mx/dof/sidof/notas/nota/5807427",
+      "source_id": "sidof",
+      "tags": [],
+      "title": "Nota DOF 5807427",
+      "title_available": false
+    },
+    {
+      "canonical_url": "https://sidof.segob.gob.mx/notas/5807428",
+      "code": "5807428",
+      "has_document": true,
+      "has_html": true,
+      "has_image": true,
+      "issuer_primary": "PODER JUDICIAL",
+      "issuer_secondary": "SUPREMA CORTE DE JUSTICIA DE LA NACION",
+      "journal_code": "331445",
+      "page_end": 0,
+      "page_start": 71,
+      "record_sha256": "fa619c4c910e4c044ea516820f3b9575d2d1aaa79b990bc94cdd239cc4674cdc",
+      "section": "UNICA",
+      "source_api_url": "https://sidof.segob.gob.mx/dof/sidof/notas/nota/5807428",
+      "source_id": "sidof",
       "tags": [
         {
           "confidence": "rule_match",
           "evidence": "acuerdo",
           "name": "document_type",
           "rule_id": "document_type.acuerdo",
-          "rule_version": "1.0",
+          "rule_version": "1.5",
           "value": "acuerdo"
         },
         {
-          "confidence": "low",
-          "evidence": "Acuerdo General número 15/2026, del Pleno de la Suprema Corte de Justicia de la Nación, de diecinueve de noviembre de dos mil veintiséis, por el que se reforma el Acuerdo General número 8/2020, de veintiuno de mayo de dos mil veinte, por el que se regula la integración de los expedientes impreso y electrónico en Controversias Constitucionales y en Acciones de Inconstitucionalidad, así como el uso del Sistema Electrónico de este Alto Tribunal para la promoción, trámite, consulta, resolución y notificaciones por vía electrónica en los expedientes respectivos.",
+          "confidence": "rule_match",
+          "evidence": "suprema corte",
           "name": "topic",
-          "rule_id": "topic.other",
-          "rule_version": "1.0",
-          "value": "other"
+          "rule_id": "topic.judicial",
+          "rule_version": "1.5",
+          "value": "judicial"
         }
       ],
-      "title": "Acuerdo General número 15/2026, del Pleno de la Suprema Corte de Justicia de la Nación, de diecinueve de noviembre de dos mil veintiséis, por el que se reforma el Acuerdo General número 8/2020, de veintiuno de mayo de dos mil veinte, por el que se regula la integración de los expedientes impreso y electrónico en Controversias Constitucionales y en Acciones de Inconstitucionalidad, así como el uso del Sistema Electrónico de este Alto Tribunal para la promoción, trámite, consulta, resolución y notificaciones por vía electrónica en los expedientes respectivos."
+      "title": "Acuerdo General número 15/2026, del Pleno de la Suprema Corte de Justicia de la Nación, de diecinueve de noviembre de dos mil veintiséis, por el que se reforma el Acuerdo General número 8/2020, de veintiuno de mayo de dos mil veinte, por el que se regula la integración de los expedientes impreso y electrónico en Controversias Constitucionales y en Acciones de Inconstitucionalidad, así como el uso del Sistema Electrónico de este Alto Tribunal para la promoción, trámite, consulta, resolución y notificaciones por vía electrónica en los expedientes respectivos.",
+      "title_available": true
     },
     {
-      "canonical_url": "https://dof.gob.mx/nota_detalle.php?codigo=5807429&fecha=11/12/2026",
+      "canonical_url": "https://sidof.segob.gob.mx/notas/5807429",
       "code": "5807429",
+      "has_document": true,
+      "has_html": true,
+      "has_image": true,
       "issuer_primary": "PODER JUDICIAL",
       "issuer_secondary": "SUPREMA CORTE DE JUSTICIA DE LA NACION",
-      "record_sha256": "c6e52c6c53c3676acdbcb1a8fb85c2e178850e9e1fd5f71c813a965c751c00bc",
-      "section": "UNICA SECCION",
+      "journal_code": "331445",
+      "page_end": 0,
+      "page_start": 74,
+      "record_sha256": "6024041567d11e8ad7d6b013db4ad994f9c67c28ad958aa655ed34b3c57d833d",
+      "section": "UNICA",
+      "source_api_url": "https://sidof.segob.gob.mx/dof/sidof/notas/nota/5807429",
+      "source_id": "sidof",
       "tags": [
         {
           "confidence": "rule_match",
           "evidence": "sentencia",
           "name": "document_type",
           "rule_id": "document_type.sentencia",
-          "rule_version": "1.0",
+          "rule_version": "1.5",
           "value": "sentencia"
         },
         {
-          "confidence": "low",
-          "evidence": "Sentencia dictada por el Tribunal Pleno de la Suprema Corte de Justicia de la Nación en la Controversia Constitucional 125/2026, así como los Votos Concurrentes de las señoras Ministras Sara Irene Herrerías Guerra y Lenia Batres Guadarrama.",
+          "confidence": "rule_match",
+          "evidence": "sentencia",
           "name": "topic",
-          "rule_id": "topic.other",
-          "rule_version": "1.0",
-          "value": "other"
+          "rule_id": "topic.judicial",
+          "rule_version": "1.5",
+          "value": "judicial"
         }
       ],
-      "title": "Sentencia dictada por el Tribunal Pleno de la Suprema Corte de Justicia de la Nación en la Controversia Constitucional 125/2026, así como los Votos Concurrentes de las señoras Ministras Sara Irene Herrerías Guerra y Lenia Batres Guadarrama."
+      "title": "Sentencia dictada por el Tribunal Pleno de la Suprema Corte de Justicia de la Nación en la Controversia Constitucional 125/2026, así como los Votos Concurrentes de las señoras Ministras Sara Irene Herrerías Guerra y Lenia Batres Guadarrama.",
+      "title_available": true
     },
     {
-      "canonical_url": "https://dof.gob.mx/nota_detalle.php?codigo=5807431&fecha=11/12/2026",
-      "code": "5807431",
+      "canonical_url": "https://sidof.segob.gob.mx/notas/5807430",
+      "code": "5807430",
+      "has_document": false,
+      "has_html": true,
+      "has_image": true,
       "issuer_primary": "PODER JUDICIAL",
       "issuer_secondary": "ORGANO DE ADMINISTRACION JUDICIAL",
-      "record_sha256": "d2bf13c73468ac7a14164faa99bf44f7537434d0f5aad19d6ffac7477b7bd8dc",
-      "section": "UNICA SECCION",
+      "journal_code": "331445",
+      "page_end": 0,
+      "page_start": 100,
+      "record_sha256": "240f14693cc0f194e39b8fb5e76a722c5b6c2ba9d151b96df6888c11e9fef154",
+      "section": "UNICA",
+      "source_api_url": "https://sidof.segob.gob.mx/dof/sidof/notas/nota/5807430",
+      "source_id": "sidof",
+      "tags": [],
+      "title": "Nota DOF 5807430",
+      "title_available": false
+    },
+    {
+      "canonical_url": "https://sidof.segob.gob.mx/notas/5807431",
+      "code": "5807431",
+      "has_document": true,
+      "has_html": true,
+      "has_image": true,
+      "issuer_primary": "PODER JUDICIAL",
+      "issuer_secondary": "ORGANO DE ADMINISTRACION JUDICIAL",
+      "journal_code": "331445",
+      "page_end": 0,
+      "page_start": 100,
+      "record_sha256": "43e33b477da2dc2326b0e5cb23cbd1e8c59946f3c52f979bc0b5618a4d7b6b03",
+      "section": "UNICA",
+      "source_api_url": "https://sidof.segob.gob.mx/dof/sidof/notas/nota/5807431",
+      "source_id": "sidof",
       "tags": [
         {
           "confidence": "rule_match",
           "evidence": "aviso",
           "name": "document_type",
           "rule_id": "document_type.aviso",
-          "rule_version": "1.0",
+          "rule_version": "1.5",
           "value": "aviso"
         },
         {
@@ -641,115 +1094,194 @@
           "evidence": "derogan",
           "name": "signal",
           "rule_id": "signal.possible_repeal",
-          "rule_version": "1.0",
+          "rule_version": "1.5",
           "value": "possible_repeal"
         },
         {
-          "confidence": "low",
-          "evidence": "Aviso mediante el cual se informa de la publicación en la página electrónica del Órgano de Administración Judicial del Poder Judicial de la Federación del Acuerdo por el que se derogan y reforman diversas disposiciones del Reglamento Interno del Consejo Nacional de Mecanismos Alternativos de Solución de Controversias.",
+          "confidence": "rule_match",
+          "evidence": "administracion judicial",
           "name": "topic",
-          "rule_id": "topic.other",
-          "rule_version": "1.0",
-          "value": "other"
+          "rule_id": "topic.judicial",
+          "rule_version": "1.5",
+          "value": "judicial"
         }
       ],
-      "title": "Aviso mediante el cual se informa de la publicación en la página electrónica del Órgano de Administración Judicial del Poder Judicial de la Federación del Acuerdo por el que se derogan y reforman diversas disposiciones del Reglamento Interno del Consejo Nacional de Mecanismos Alternativos de Solución de Controversias."
+      "title": "Aviso mediante el cual se informa de la publicación en la página electrónica del Órgano de Administración Judicial del Poder Judicial de la Federación del Acuerdo por el que se derogan y reforman diversas disposiciones del Reglamento Interno del Consejo Nacional de Mecanismos Alternativos de Solución de Controversias.",
+      "title_available": true
     },
     {
-      "canonical_url": "https://dof.gob.mx/nota_detalle.php?codigo=5807433&fecha=11/12/2026",
+      "canonical_url": "https://sidof.segob.gob.mx/notas/5807432",
+      "code": "5807432",
+      "has_document": false,
+      "has_html": true,
+      "has_image": true,
+      "issuer_primary": "ORGANISMOS AUTONOMOS",
+      "issuer_secondary": "BANCO DE MEXICO",
+      "journal_code": "331445",
+      "page_end": 0,
+      "page_start": 102,
+      "record_sha256": "2439d345fc3df1d3d973955f3ac61705f5b80767d660b5c88e094a67a0056787",
+      "section": "UNICA",
+      "source_api_url": "https://sidof.segob.gob.mx/dof/sidof/notas/nota/5807432",
+      "source_id": "sidof",
+      "tags": [],
+      "title": "Nota DOF 5807432",
+      "title_available": false
+    },
+    {
+      "canonical_url": "https://sidof.segob.gob.mx/notas/5807433",
       "code": "5807433",
+      "has_document": true,
+      "has_html": true,
+      "has_image": true,
       "issuer_primary": "ORGANISMOS AUTONOMOS",
       "issuer_secondary": "BANCO DE MEXICO",
-      "record_sha256": "72922a256ce226f69bd8e9756f4d5d30e7f887d7da3cf0aa9221a10bd76ced9c",
-      "section": "UNICA SECCION",
+      "journal_code": "331445",
+      "page_end": 0,
+      "page_start": 102,
+      "record_sha256": "6650e832eda3b2e36d5b6928a2dab4968595f0d880cb6fd2155cb2c74e24b9fa",
+      "section": "UNICA",
+      "source_api_url": "https://sidof.segob.gob.mx/dof/sidof/notas/nota/5807433",
+      "source_id": "sidof",
       "tags": [
         {
           "confidence": "low",
           "evidence": "Tipo de cambio para solventar obligaciones denominadas en moneda extranjera pagaderas en la República Mexicana.",
           "name": "document_type",
           "rule_id": "document_type.other",
-          "rule_version": "1.0",
+          "rule_version": "1.5",
           "value": "otro"
         },
         {
-          "confidence": "low",
-          "evidence": "Tipo de cambio para solventar obligaciones denominadas en moneda extranjera pagaderas en la República Mexicana.",
+          "confidence": "rule_match",
+          "evidence": "tipo de cambio para solventar",
+          "name": "signal",
+          "rule_id": "signal.routine_publication",
+          "rule_version": "1.5",
+          "value": "routine_publication"
+        },
+        {
+          "confidence": "rule_match",
+          "evidence": "tipo de cambio",
           "name": "topic",
-          "rule_id": "topic.other",
-          "rule_version": "1.0",
-          "value": "other"
+          "rule_id": "topic.financial",
+          "rule_version": "1.5",
+          "value": "financial"
         }
       ],
-      "title": "Tipo de cambio para solventar obligaciones denominadas en moneda extranjera pagaderas en la República Mexicana."
+      "title": "Tipo de cambio para solventar obligaciones denominadas en moneda extranjera pagaderas en la República Mexicana.",
+      "title_available": true
     },
     {
-      "canonical_url": "https://dof.gob.mx/nota_detalle.php?codigo=5807434&fecha=11/12/2026",
+      "canonical_url": "https://sidof.segob.gob.mx/notas/5807434",
       "code": "5807434",
+      "has_document": true,
+      "has_html": true,
+      "has_image": true,
       "issuer_primary": "ORGANISMOS AUTONOMOS",
       "issuer_secondary": "BANCO DE MEXICO",
-      "record_sha256": "7fc3c696829b1d6fab7f40395a43a5877bdf98586943660e5c78d400cc045814",
-      "section": "UNICA SECCION",
+      "journal_code": "331445",
+      "page_end": 0,
+      "page_start": 102,
+      "record_sha256": "db5cc1dfaca5378df19c2d05c51a4860ef37952531354a3c436e308bc7deb557",
+      "section": "UNICA",
+      "source_api_url": "https://sidof.segob.gob.mx/dof/sidof/notas/nota/5807434",
+      "source_id": "sidof",
       "tags": [
         {
           "confidence": "low",
           "evidence": "Tasas de interés interbancarias de equilibrio.",
           "name": "document_type",
           "rule_id": "document_type.other",
-          "rule_version": "1.0",
+          "rule_version": "1.5",
           "value": "otro"
         },
         {
-          "confidence": "low",
-          "evidence": "Tasas de interés interbancarias de equilibrio.",
+          "confidence": "rule_match",
+          "evidence": "tasas de interes interbancarias de equilibrio",
+          "name": "signal",
+          "rule_id": "signal.routine_publication",
+          "rule_version": "1.5",
+          "value": "routine_publication"
+        },
+        {
+          "confidence": "rule_match",
+          "evidence": "tasas de interes",
           "name": "topic",
-          "rule_id": "topic.other",
-          "rule_version": "1.0",
-          "value": "other"
+          "rule_id": "topic.financial",
+          "rule_version": "1.5",
+          "value": "financial"
         }
       ],
-      "title": "Tasas de interés interbancarias de equilibrio."
+      "title": "Tasas de interés interbancarias de equilibrio.",
+      "title_available": true
     },
     {
-      "canonical_url": "https://dof.gob.mx/nota_detalle.php?codigo=5807435&fecha=11/12/2026",
+      "canonical_url": "https://sidof.segob.gob.mx/notas/5807435",
       "code": "5807435",
+      "has_document": true,
+      "has_html": true,
+      "has_image": true,
       "issuer_primary": "ORGANISMOS AUTONOMOS",
       "issuer_secondary": "BANCO DE MEXICO",
-      "record_sha256": "79c7d8b7237eedd13f0ad72a1a7a8279ec46e17744f1491d35f3f2e51481ad4d",
-      "section": "UNICA SECCION",
+      "journal_code": "331445",
+      "page_end": 0,
+      "page_start": 102,
+      "record_sha256": "c6e295c21ffc7736a236f28b17a70f04463bf845c5cff4953076cf058de397b1",
+      "section": "UNICA",
+      "source_api_url": "https://sidof.segob.gob.mx/dof/sidof/notas/nota/5807435",
+      "source_id": "sidof",
       "tags": [
         {
           "confidence": "low",
           "evidence": "Tasa de interés interbancaria de equilibrio de fondeo a un día hábil bancario.",
           "name": "document_type",
           "rule_id": "document_type.other",
-          "rule_version": "1.0",
+          "rule_version": "1.5",
           "value": "otro"
+        },
+        {
+          "confidence": "rule_match",
+          "evidence": "tasa de interes interbancaria de equilibrio",
+          "name": "signal",
+          "rule_id": "signal.routine_publication",
+          "rule_version": "1.5",
+          "value": "routine_publication"
         },
         {
           "confidence": "rule_match",
           "evidence": "tasa de interes",
           "name": "topic",
           "rule_id": "topic.financial",
-          "rule_version": "1.0",
+          "rule_version": "1.5",
           "value": "financial"
         }
       ],
-      "title": "Tasa de interés interbancaria de equilibrio de fondeo a un día hábil bancario."
+      "title": "Tasa de interés interbancaria de equilibrio de fondeo a un día hábil bancario.",
+      "title_available": true
     },
     {
-      "canonical_url": "https://dof.gob.mx/nota_detalle.php?codigo=5807436&fecha=11/12/2026",
+      "canonical_url": "https://sidof.segob.gob.mx/notas/5807436",
       "code": "5807436",
+      "has_document": true,
+      "has_html": true,
+      "has_image": true,
       "issuer_primary": "ORGANISMOS AUTONOMOS",
       "issuer_secondary": "BANCO DE MEXICO",
-      "record_sha256": "398d2717f9ab52f75cb2b2ce1a4c6c8f63f2ece80936c79ad18e20d7c43df48f",
-      "section": "UNICA SECCION",
+      "journal_code": "331445",
+      "page_end": 0,
+      "page_start": 103,
+      "record_sha256": "6ddccdbe84ef1f6e0fcdf73554220bacf19d9f1a7830964edbb3a6152c8e47f4",
+      "section": "UNICA",
+      "source_api_url": "https://sidof.segob.gob.mx/dof/sidof/notas/nota/5807436",
+      "source_id": "sidof",
       "tags": [
         {
           "confidence": "rule_match",
           "evidence": "circular",
           "name": "document_type",
           "rule_id": "document_type.circular",
-          "rule_version": "1.0",
+          "rule_version": "1.5",
           "value": "circular"
         },
         {
@@ -757,45 +1289,1695 @@
           "evidence": "financieras",
           "name": "topic",
           "rule_id": "topic.financial",
-          "rule_version": "1.0",
+          "rule_version": "1.5",
           "value": "financial"
         }
       ],
-      "title": "Circular 16/2026 dirigida a los administradores de los sistemas de pagos; almacenes generales de depósito; asesores en inversiones; bolsas de valores; cámaras de compensación; casas de bolsa; casas de cambio; centros cambiarios; contrapartes centrales de valores; fondos de inversión; instituciones calificadoras de valores; instituciones de crédito; instituciones de financiamiento colectivo; instituciones de fondos de pago electrónico; instituciones de seguros; instituciones para el depósito de valores; personas prestadoras de los servicios a que alude el artículo 32 de la Ley de Fondos de Inversión; proveedores de precios; sociedades cooperativas de ahorro y préstamo; sociedades de información crediticia; sociedades de inversión especializadas en fondos para el retiro; sociedades financieras de objeto múltiple reguladas; sociedades financieras de objeto múltiple no reguladas; sociedades financieras populares; sociedades que administran sistemas para facilitar operaciones con valores; transmisores de dinero, y uniones de crédito, relativa a las Reglas para el Suministro de Información al Banco de México."
+      "title": "Circular 16/2026 dirigida a los administradores de los sistemas de pagos; almacenes generales de depósito; asesores en inversiones; bolsas de valores; cámaras de compensación; casas de bolsa; casas de cambio; centros cambiarios; contrapartes centrales de valores; fondos de inversión; instituciones calificadoras de valores; instituciones de crédito; instituciones de financiamiento colectivo; instituciones de fondos de pago electrónico; instituciones de seguros; instituciones para el depósito de valores; personas prestadoras de los servicios a que alude el artículo 32 de la Ley de Fondos de Inversión; proveedores de precios; sociedades cooperativas de ahorro y préstamo; sociedades de información crediticia; sociedades de inversión especializadas en fondos para el retiro; sociedades financieras de objeto múltiple reguladas; sociedades financieras de objeto múltiple no reguladas; sociedades financieras populares; sociedades que administran sistemas para facilitar operaciones con valores; transmisores de dinero, y uniones de crédito, relativa a las Reglas para el Suministro de Información al Banco de México.",
+      "title_available": true
     },
     {
-      "canonical_url": "https://dof.gob.mx/nota_detalle.php?codigo=5807438&fecha=11/12/2026",
-      "code": "5807438",
+      "canonical_url": "https://sidof.segob.gob.mx/notas/5807437",
+      "code": "5807437",
+      "has_document": false,
+      "has_html": true,
+      "has_image": true,
       "issuer_primary": "ORGANISMOS AUTONOMOS",
       "issuer_secondary": "INSTITUTO NACIONAL ELECTORAL",
-      "record_sha256": "415759ece170f7d74bde0b626b75a04c7396c373c234a38c5f2c9a0e68953a16",
-      "section": "UNICA SECCION",
+      "journal_code": "331445",
+      "page_end": 0,
+      "page_start": 118,
+      "record_sha256": "1d2e163af9c1812230697b0c2bfb3a0b5db339ded99dc2b4eb1a8e7e6a3d877a",
+      "section": "UNICA",
+      "source_api_url": "https://sidof.segob.gob.mx/dof/sidof/notas/nota/5807437",
+      "source_id": "sidof",
+      "tags": [],
+      "title": "Nota DOF 5807437",
+      "title_available": false
+    },
+    {
+      "canonical_url": "https://sidof.segob.gob.mx/notas/5807438",
+      "code": "5807438",
+      "has_document": true,
+      "has_html": true,
+      "has_image": true,
+      "issuer_primary": "ORGANISMOS AUTONOMOS",
+      "issuer_secondary": "INSTITUTO NACIONAL ELECTORAL",
+      "journal_code": "331445",
+      "page_end": 0,
+      "page_start": 118,
+      "record_sha256": "dc5df9534ad94d13f348fd5a4a542617d2fb5a15a1def9ec3a57e838b83dda22",
+      "section": "UNICA",
+      "source_api_url": "https://sidof.segob.gob.mx/dof/sidof/notas/nota/5807438",
+      "source_id": "sidof",
       "tags": [
         {
           "confidence": "rule_match",
           "evidence": "acuerdo",
           "name": "document_type",
           "rule_id": "document_type.acuerdo",
-          "rule_version": "1.0",
+          "rule_version": "1.5",
           "value": "acuerdo"
         },
         {
+          "confidence": "rule_match",
+          "evidence": "electoral",
+          "name": "topic",
+          "rule_id": "topic.electoral",
+          "rule_version": "1.5",
+          "value": "electoral"
+        }
+      ],
+      "title": "Acuerdo del Consejo General del Instituto Nacional Electoral por el que se emiten los criterios aplicables para el registro de candidaturas a diputaciones federales que soliciten los partidos políticos nacionales y, en su caso, las coaliciones, ante los Consejos del Instituto en el Proceso Electoral Federal 2026-2027.",
+      "title_available": true
+    },
+    {
+      "canonical_url": "https://sidof.segob.gob.mx/notas/5807439",
+      "code": "5807439",
+      "has_document": true,
+      "has_html": true,
+      "has_image": true,
+      "issuer_primary": "AVISOS JUDICIALES Y GENERALES",
+      "issuer_secondary": null,
+      "journal_code": "331445",
+      "page_end": 0,
+      "page_start": 239,
+      "record_sha256": "9d2ff6f84eac0938aa33f273066fd3d9bc8b5d259954248edbd29271ccee20e8",
+      "section": "UNICA",
+      "source_api_url": "https://sidof.segob.gob.mx/dof/sidof/notas/nota/5807439",
+      "source_id": "sidof",
+      "tags": [
+        {
+          "confidence": "rule_match",
+          "evidence": "aviso",
+          "name": "document_type",
+          "rule_id": "document_type.aviso",
+          "rule_version": "1.5",
+          "value": "aviso"
+        },
+        {
           "confidence": "low",
-          "evidence": "Acuerdo del Consejo General del Instituto Nacional Electoral por el que se emiten los criterios aplicables para el registro de candidaturas a diputaciones federales que soliciten los partidos políticos nacionales y, en su caso, las coaliciones, ante los Consejos del Instituto en el Proceso Electoral Federal 2026-2027.",
+          "evidence": "Aviso REF:582808",
           "name": "topic",
           "rule_id": "topic.other",
-          "rule_version": "1.0",
+          "rule_version": "1.5",
           "value": "other"
         }
       ],
-      "title": "Acuerdo del Consejo General del Instituto Nacional Electoral por el que se emiten los criterios aplicables para el registro de candidaturas a diputaciones federales que soliciten los partidos políticos nacionales y, en su caso, las coaliciones, ante los Consejos del Instituto en el Proceso Electoral Federal 2026-2027."
+      "title": "Aviso REF:582808",
+      "title_available": true
+    },
+    {
+      "canonical_url": "https://sidof.segob.gob.mx/notas/5807440",
+      "code": "5807440",
+      "has_document": true,
+      "has_html": true,
+      "has_image": true,
+      "issuer_primary": "AVISOS JUDICIALES Y GENERALES",
+      "issuer_secondary": null,
+      "journal_code": "331445",
+      "page_end": 0,
+      "page_start": 239,
+      "record_sha256": "214fd602fafe43884555d7d6611a8273da6e24d3cd54ccd8433af9a738cd089e",
+      "section": "UNICA",
+      "source_api_url": "https://sidof.segob.gob.mx/dof/sidof/notas/nota/5807440",
+      "source_id": "sidof",
+      "tags": [
+        {
+          "confidence": "rule_match",
+          "evidence": "aviso",
+          "name": "document_type",
+          "rule_id": "document_type.aviso",
+          "rule_version": "1.5",
+          "value": "aviso"
+        },
+        {
+          "confidence": "low",
+          "evidence": "Aviso REF:583160",
+          "name": "topic",
+          "rule_id": "topic.other",
+          "rule_version": "1.5",
+          "value": "other"
+        }
+      ],
+      "title": "Aviso REF:583160",
+      "title_available": true
+    },
+    {
+      "canonical_url": "https://sidof.segob.gob.mx/notas/5807441",
+      "code": "5807441",
+      "has_document": true,
+      "has_html": true,
+      "has_image": true,
+      "issuer_primary": "AVISOS JUDICIALES Y GENERALES",
+      "issuer_secondary": null,
+      "journal_code": "331445",
+      "page_end": 0,
+      "page_start": 239,
+      "record_sha256": "35946ee6a9e74087764489b2192c93a9aff2995de49c9300050d341c7f34fc02",
+      "section": "UNICA",
+      "source_api_url": "https://sidof.segob.gob.mx/dof/sidof/notas/nota/5807441",
+      "source_id": "sidof",
+      "tags": [
+        {
+          "confidence": "rule_match",
+          "evidence": "aviso",
+          "name": "document_type",
+          "rule_id": "document_type.aviso",
+          "rule_version": "1.5",
+          "value": "aviso"
+        },
+        {
+          "confidence": "low",
+          "evidence": "Aviso REF:582804",
+          "name": "topic",
+          "rule_id": "topic.other",
+          "rule_version": "1.5",
+          "value": "other"
+        }
+      ],
+      "title": "Aviso REF:582804",
+      "title_available": true
+    },
+    {
+      "canonical_url": "https://sidof.segob.gob.mx/notas/5807442",
+      "code": "5807442",
+      "has_document": true,
+      "has_html": true,
+      "has_image": true,
+      "issuer_primary": "AVISOS JUDICIALES Y GENERALES",
+      "issuer_secondary": null,
+      "journal_code": "331445",
+      "page_end": 0,
+      "page_start": 239,
+      "record_sha256": "6cec65b84898c5941e9ec97834bd896d26d37794c6212fbf441fe280fbb0159a",
+      "section": "UNICA",
+      "source_api_url": "https://sidof.segob.gob.mx/dof/sidof/notas/nota/5807442",
+      "source_id": "sidof",
+      "tags": [
+        {
+          "confidence": "rule_match",
+          "evidence": "aviso",
+          "name": "document_type",
+          "rule_id": "document_type.aviso",
+          "rule_version": "1.5",
+          "value": "aviso"
+        },
+        {
+          "confidence": "low",
+          "evidence": "Aviso REF:582765",
+          "name": "topic",
+          "rule_id": "topic.other",
+          "rule_version": "1.5",
+          "value": "other"
+        }
+      ],
+      "title": "Aviso REF:582765",
+      "title_available": true
+    },
+    {
+      "canonical_url": "https://sidof.segob.gob.mx/notas/5807443",
+      "code": "5807443",
+      "has_document": true,
+      "has_html": true,
+      "has_image": true,
+      "issuer_primary": "AVISOS JUDICIALES Y GENERALES",
+      "issuer_secondary": null,
+      "journal_code": "331445",
+      "page_end": 0,
+      "page_start": 239,
+      "record_sha256": "532a899afb335c502a6ca237f6618d86281e4126d39e5e28530703e2ee69877b",
+      "section": "UNICA",
+      "source_api_url": "https://sidof.segob.gob.mx/dof/sidof/notas/nota/5807443",
+      "source_id": "sidof",
+      "tags": [
+        {
+          "confidence": "rule_match",
+          "evidence": "aviso",
+          "name": "document_type",
+          "rule_id": "document_type.aviso",
+          "rule_version": "1.5",
+          "value": "aviso"
+        },
+        {
+          "confidence": "low",
+          "evidence": "Aviso REF:583135",
+          "name": "topic",
+          "rule_id": "topic.other",
+          "rule_version": "1.5",
+          "value": "other"
+        }
+      ],
+      "title": "Aviso REF:583135",
+      "title_available": true
+    },
+    {
+      "canonical_url": "https://sidof.segob.gob.mx/notas/5807444",
+      "code": "5807444",
+      "has_document": true,
+      "has_html": true,
+      "has_image": true,
+      "issuer_primary": "AVISOS JUDICIALES Y GENERALES",
+      "issuer_secondary": null,
+      "journal_code": "331445",
+      "page_end": 0,
+      "page_start": 239,
+      "record_sha256": "5adb85205e45a92fda4b654d85026d9868a757a69dbf12818ab93904094cd9e6",
+      "section": "UNICA",
+      "source_api_url": "https://sidof.segob.gob.mx/dof/sidof/notas/nota/5807444",
+      "source_id": "sidof",
+      "tags": [
+        {
+          "confidence": "rule_match",
+          "evidence": "aviso",
+          "name": "document_type",
+          "rule_id": "document_type.aviso",
+          "rule_version": "1.5",
+          "value": "aviso"
+        },
+        {
+          "confidence": "low",
+          "evidence": "Aviso REF:583473",
+          "name": "topic",
+          "rule_id": "topic.other",
+          "rule_version": "1.5",
+          "value": "other"
+        }
+      ],
+      "title": "Aviso REF:583473",
+      "title_available": true
+    },
+    {
+      "canonical_url": "https://sidof.segob.gob.mx/notas/5807445",
+      "code": "5807445",
+      "has_document": true,
+      "has_html": true,
+      "has_image": true,
+      "issuer_primary": "AVISOS JUDICIALES Y GENERALES",
+      "issuer_secondary": null,
+      "journal_code": "331445",
+      "page_end": 0,
+      "page_start": 239,
+      "record_sha256": "a62bf1da9d4053ec9343116638b3aab0ca363260e74b3dd47744cb823dfc1656",
+      "section": "UNICA",
+      "source_api_url": "https://sidof.segob.gob.mx/dof/sidof/notas/nota/5807445",
+      "source_id": "sidof",
+      "tags": [
+        {
+          "confidence": "rule_match",
+          "evidence": "aviso",
+          "name": "document_type",
+          "rule_id": "document_type.aviso",
+          "rule_version": "1.5",
+          "value": "aviso"
+        },
+        {
+          "confidence": "low",
+          "evidence": "Aviso REF:583145",
+          "name": "topic",
+          "rule_id": "topic.other",
+          "rule_version": "1.5",
+          "value": "other"
+        }
+      ],
+      "title": "Aviso REF:583145",
+      "title_available": true
+    },
+    {
+      "canonical_url": "https://sidof.segob.gob.mx/notas/5807446",
+      "code": "5807446",
+      "has_document": true,
+      "has_html": true,
+      "has_image": true,
+      "issuer_primary": "AVISOS JUDICIALES Y GENERALES",
+      "issuer_secondary": null,
+      "journal_code": "331445",
+      "page_end": 0,
+      "page_start": 239,
+      "record_sha256": "e6414dfba2de1ff66c12cf3e9a2b6978c33eb0b201c634ee7d652797f8987980",
+      "section": "UNICA",
+      "source_api_url": "https://sidof.segob.gob.mx/dof/sidof/notas/nota/5807446",
+      "source_id": "sidof",
+      "tags": [
+        {
+          "confidence": "rule_match",
+          "evidence": "aviso",
+          "name": "document_type",
+          "rule_id": "document_type.aviso",
+          "rule_version": "1.5",
+          "value": "aviso"
+        },
+        {
+          "confidence": "low",
+          "evidence": "Aviso REF:583158",
+          "name": "topic",
+          "rule_id": "topic.other",
+          "rule_version": "1.5",
+          "value": "other"
+        }
+      ],
+      "title": "Aviso REF:583158",
+      "title_available": true
+    },
+    {
+      "canonical_url": "https://sidof.segob.gob.mx/notas/5807447",
+      "code": "5807447",
+      "has_document": true,
+      "has_html": true,
+      "has_image": true,
+      "issuer_primary": "AVISOS JUDICIALES Y GENERALES",
+      "issuer_secondary": null,
+      "journal_code": "331445",
+      "page_end": 0,
+      "page_start": 239,
+      "record_sha256": "82b53f286f519f82b17c415f52505eadc49bf1e308d5f77953daddc802275dcc",
+      "section": "UNICA",
+      "source_api_url": "https://sidof.segob.gob.mx/dof/sidof/notas/nota/5807447",
+      "source_id": "sidof",
+      "tags": [
+        {
+          "confidence": "rule_match",
+          "evidence": "aviso",
+          "name": "document_type",
+          "rule_id": "document_type.aviso",
+          "rule_version": "1.5",
+          "value": "aviso"
+        },
+        {
+          "confidence": "low",
+          "evidence": "Aviso REF:583511",
+          "name": "topic",
+          "rule_id": "topic.other",
+          "rule_version": "1.5",
+          "value": "other"
+        }
+      ],
+      "title": "Aviso REF:583511",
+      "title_available": true
+    },
+    {
+      "canonical_url": "https://sidof.segob.gob.mx/notas/5807448",
+      "code": "5807448",
+      "has_document": true,
+      "has_html": true,
+      "has_image": true,
+      "issuer_primary": "AVISOS JUDICIALES Y GENERALES",
+      "issuer_secondary": null,
+      "journal_code": "331445",
+      "page_end": 0,
+      "page_start": 239,
+      "record_sha256": "5488e85512bfb2795ba64c619da89e2ca32008a427bda8c02e8acb6eb56a82f7",
+      "section": "UNICA",
+      "source_api_url": "https://sidof.segob.gob.mx/dof/sidof/notas/nota/5807448",
+      "source_id": "sidof",
+      "tags": [
+        {
+          "confidence": "rule_match",
+          "evidence": "aviso",
+          "name": "document_type",
+          "rule_id": "document_type.aviso",
+          "rule_version": "1.5",
+          "value": "aviso"
+        },
+        {
+          "confidence": "low",
+          "evidence": "Aviso REF:582777",
+          "name": "topic",
+          "rule_id": "topic.other",
+          "rule_version": "1.5",
+          "value": "other"
+        }
+      ],
+      "title": "Aviso REF:582777",
+      "title_available": true
+    },
+    {
+      "canonical_url": "https://sidof.segob.gob.mx/notas/5807449",
+      "code": "5807449",
+      "has_document": true,
+      "has_html": true,
+      "has_image": true,
+      "issuer_primary": "AVISOS JUDICIALES Y GENERALES",
+      "issuer_secondary": null,
+      "journal_code": "331445",
+      "page_end": 0,
+      "page_start": 239,
+      "record_sha256": "3f740d805a90a84cef5eca2dbc044c098d4ddec1dc46a89e684edccc2cefca69",
+      "section": "UNICA",
+      "source_api_url": "https://sidof.segob.gob.mx/dof/sidof/notas/nota/5807449",
+      "source_id": "sidof",
+      "tags": [
+        {
+          "confidence": "rule_match",
+          "evidence": "aviso",
+          "name": "document_type",
+          "rule_id": "document_type.aviso",
+          "rule_version": "1.5",
+          "value": "aviso"
+        },
+        {
+          "confidence": "low",
+          "evidence": "Aviso REF:582763",
+          "name": "topic",
+          "rule_id": "topic.other",
+          "rule_version": "1.5",
+          "value": "other"
+        }
+      ],
+      "title": "Aviso REF:582763",
+      "title_available": true
+    },
+    {
+      "canonical_url": "https://sidof.segob.gob.mx/notas/5807450",
+      "code": "5807450",
+      "has_document": true,
+      "has_html": true,
+      "has_image": true,
+      "issuer_primary": "AVISOS JUDICIALES Y GENERALES",
+      "issuer_secondary": null,
+      "journal_code": "331445",
+      "page_end": 0,
+      "page_start": 239,
+      "record_sha256": "7c4d035d309c7244228a89a87f2adb46430d878b7f6da9405bdde9c8b5d34261",
+      "section": "UNICA",
+      "source_api_url": "https://sidof.segob.gob.mx/dof/sidof/notas/nota/5807450",
+      "source_id": "sidof",
+      "tags": [
+        {
+          "confidence": "rule_match",
+          "evidence": "aviso",
+          "name": "document_type",
+          "rule_id": "document_type.aviso",
+          "rule_version": "1.5",
+          "value": "aviso"
+        },
+        {
+          "confidence": "low",
+          "evidence": "Aviso REF:583170",
+          "name": "topic",
+          "rule_id": "topic.other",
+          "rule_version": "1.5",
+          "value": "other"
+        }
+      ],
+      "title": "Aviso REF:583170",
+      "title_available": true
+    },
+    {
+      "canonical_url": "https://sidof.segob.gob.mx/notas/5807451",
+      "code": "5807451",
+      "has_document": true,
+      "has_html": true,
+      "has_image": true,
+      "issuer_primary": "AVISOS JUDICIALES Y GENERALES",
+      "issuer_secondary": null,
+      "journal_code": "331445",
+      "page_end": 0,
+      "page_start": 239,
+      "record_sha256": "c866109ac842049bd962cc726aa513071ae8e78f33a1702a309bea6629cfddeb",
+      "section": "UNICA",
+      "source_api_url": "https://sidof.segob.gob.mx/dof/sidof/notas/nota/5807451",
+      "source_id": "sidof",
+      "tags": [
+        {
+          "confidence": "rule_match",
+          "evidence": "aviso",
+          "name": "document_type",
+          "rule_id": "document_type.aviso",
+          "rule_version": "1.5",
+          "value": "aviso"
+        },
+        {
+          "confidence": "low",
+          "evidence": "Aviso REF:583510",
+          "name": "topic",
+          "rule_id": "topic.other",
+          "rule_version": "1.5",
+          "value": "other"
+        }
+      ],
+      "title": "Aviso REF:583510",
+      "title_available": true
+    },
+    {
+      "canonical_url": "https://sidof.segob.gob.mx/notas/5807452",
+      "code": "5807452",
+      "has_document": true,
+      "has_html": true,
+      "has_image": true,
+      "issuer_primary": "AVISOS JUDICIALES Y GENERALES",
+      "issuer_secondary": null,
+      "journal_code": "331445",
+      "page_end": 0,
+      "page_start": 239,
+      "record_sha256": "41b588eaf8f701fafc0845af76c9041343cd825b62166503d414c356e7e7bee3",
+      "section": "UNICA",
+      "source_api_url": "https://sidof.segob.gob.mx/dof/sidof/notas/nota/5807452",
+      "source_id": "sidof",
+      "tags": [
+        {
+          "confidence": "rule_match",
+          "evidence": "aviso",
+          "name": "document_type",
+          "rule_id": "document_type.aviso",
+          "rule_version": "1.5",
+          "value": "aviso"
+        },
+        {
+          "confidence": "low",
+          "evidence": "Aviso REF:582228",
+          "name": "topic",
+          "rule_id": "topic.other",
+          "rule_version": "1.5",
+          "value": "other"
+        }
+      ],
+      "title": "Aviso REF:582228",
+      "title_available": true
+    },
+    {
+      "canonical_url": "https://sidof.segob.gob.mx/notas/5807453",
+      "code": "5807453",
+      "has_document": true,
+      "has_html": true,
+      "has_image": true,
+      "issuer_primary": "AVISOS JUDICIALES Y GENERALES",
+      "issuer_secondary": null,
+      "journal_code": "331445",
+      "page_end": 0,
+      "page_start": 239,
+      "record_sha256": "2b34093db49a33b2d4afa9a223036b6615780a5036ab0ffc67b56974208fa3ce",
+      "section": "UNICA",
+      "source_api_url": "https://sidof.segob.gob.mx/dof/sidof/notas/nota/5807453",
+      "source_id": "sidof",
+      "tags": [
+        {
+          "confidence": "rule_match",
+          "evidence": "aviso",
+          "name": "document_type",
+          "rule_id": "document_type.aviso",
+          "rule_version": "1.5",
+          "value": "aviso"
+        },
+        {
+          "confidence": "low",
+          "evidence": "Aviso REF:583518",
+          "name": "topic",
+          "rule_id": "topic.other",
+          "rule_version": "1.5",
+          "value": "other"
+        }
+      ],
+      "title": "Aviso REF:583518",
+      "title_available": true
+    },
+    {
+      "canonical_url": "https://sidof.segob.gob.mx/notas/5807454",
+      "code": "5807454",
+      "has_document": true,
+      "has_html": true,
+      "has_image": true,
+      "issuer_primary": "AVISOS JUDICIALES Y GENERALES",
+      "issuer_secondary": null,
+      "journal_code": "331445",
+      "page_end": 0,
+      "page_start": 239,
+      "record_sha256": "989f61a6093f3b151185c30a7f0dd6e98382a05ded6224db4f3f4c6150da7893",
+      "section": "UNICA",
+      "source_api_url": "https://sidof.segob.gob.mx/dof/sidof/notas/nota/5807454",
+      "source_id": "sidof",
+      "tags": [
+        {
+          "confidence": "rule_match",
+          "evidence": "aviso",
+          "name": "document_type",
+          "rule_id": "document_type.aviso",
+          "rule_version": "1.5",
+          "value": "aviso"
+        },
+        {
+          "confidence": "low",
+          "evidence": "Aviso REF:583155",
+          "name": "topic",
+          "rule_id": "topic.other",
+          "rule_version": "1.5",
+          "value": "other"
+        }
+      ],
+      "title": "Aviso REF:583155",
+      "title_available": true
+    },
+    {
+      "canonical_url": "https://sidof.segob.gob.mx/notas/5807455",
+      "code": "5807455",
+      "has_document": true,
+      "has_html": true,
+      "has_image": true,
+      "issuer_primary": "AVISOS JUDICIALES Y GENERALES",
+      "issuer_secondary": null,
+      "journal_code": "331445",
+      "page_end": 0,
+      "page_start": 239,
+      "record_sha256": "fc4f95669e8a4c99edd89e35e76130918f0217b1896e24fc1c7a08cd74ed2c00",
+      "section": "UNICA",
+      "source_api_url": "https://sidof.segob.gob.mx/dof/sidof/notas/nota/5807455",
+      "source_id": "sidof",
+      "tags": [
+        {
+          "confidence": "rule_match",
+          "evidence": "aviso",
+          "name": "document_type",
+          "rule_id": "document_type.aviso",
+          "rule_version": "1.5",
+          "value": "aviso"
+        },
+        {
+          "confidence": "low",
+          "evidence": "Aviso REF:583140",
+          "name": "topic",
+          "rule_id": "topic.other",
+          "rule_version": "1.5",
+          "value": "other"
+        }
+      ],
+      "title": "Aviso REF:583140",
+      "title_available": true
+    },
+    {
+      "canonical_url": "https://sidof.segob.gob.mx/notas/5807456",
+      "code": "5807456",
+      "has_document": true,
+      "has_html": true,
+      "has_image": true,
+      "issuer_primary": "AVISOS JUDICIALES Y GENERALES",
+      "issuer_secondary": null,
+      "journal_code": "331445",
+      "page_end": 0,
+      "page_start": 239,
+      "record_sha256": "3cf5bd8a3ad873983fe60752c0b5cbb49508671e621207c3c2cc0a242d5cd2fb",
+      "section": "UNICA",
+      "source_api_url": "https://sidof.segob.gob.mx/dof/sidof/notas/nota/5807456",
+      "source_id": "sidof",
+      "tags": [
+        {
+          "confidence": "rule_match",
+          "evidence": "aviso",
+          "name": "document_type",
+          "rule_id": "document_type.aviso",
+          "rule_version": "1.5",
+          "value": "aviso"
+        },
+        {
+          "confidence": "low",
+          "evidence": "Aviso REF:583143",
+          "name": "topic",
+          "rule_id": "topic.other",
+          "rule_version": "1.5",
+          "value": "other"
+        }
+      ],
+      "title": "Aviso REF:583143",
+      "title_available": true
+    },
+    {
+      "canonical_url": "https://sidof.segob.gob.mx/notas/5807457",
+      "code": "5807457",
+      "has_document": true,
+      "has_html": true,
+      "has_image": true,
+      "issuer_primary": "AVISOS JUDICIALES Y GENERALES",
+      "issuer_secondary": null,
+      "journal_code": "331445",
+      "page_end": 0,
+      "page_start": 239,
+      "record_sha256": "2325eb754d29e3f1830443d32880ef2049ce1fa26dca1473bacbb3a74867329b",
+      "section": "UNICA",
+      "source_api_url": "https://sidof.segob.gob.mx/dof/sidof/notas/nota/5807457",
+      "source_id": "sidof",
+      "tags": [
+        {
+          "confidence": "rule_match",
+          "evidence": "aviso",
+          "name": "document_type",
+          "rule_id": "document_type.aviso",
+          "rule_version": "1.5",
+          "value": "aviso"
+        },
+        {
+          "confidence": "low",
+          "evidence": "Aviso REF:583515",
+          "name": "topic",
+          "rule_id": "topic.other",
+          "rule_version": "1.5",
+          "value": "other"
+        }
+      ],
+      "title": "Aviso REF:583515",
+      "title_available": true
+    },
+    {
+      "canonical_url": "https://sidof.segob.gob.mx/notas/5807458",
+      "code": "5807458",
+      "has_document": true,
+      "has_html": true,
+      "has_image": true,
+      "issuer_primary": "AVISOS JUDICIALES Y GENERALES",
+      "issuer_secondary": null,
+      "journal_code": "331445",
+      "page_end": 0,
+      "page_start": 239,
+      "record_sha256": "0cb170f9ddbd06464a31638940bb24a0fb93c8b5b294f779bda6e6cad1bae385",
+      "section": "UNICA",
+      "source_api_url": "https://sidof.segob.gob.mx/dof/sidof/notas/nota/5807458",
+      "source_id": "sidof",
+      "tags": [
+        {
+          "confidence": "rule_match",
+          "evidence": "aviso",
+          "name": "document_type",
+          "rule_id": "document_type.aviso",
+          "rule_version": "1.5",
+          "value": "aviso"
+        },
+        {
+          "confidence": "low",
+          "evidence": "Aviso REF:583156",
+          "name": "topic",
+          "rule_id": "topic.other",
+          "rule_version": "1.5",
+          "value": "other"
+        }
+      ],
+      "title": "Aviso REF:583156",
+      "title_available": true
+    },
+    {
+      "canonical_url": "https://sidof.segob.gob.mx/notas/5807459",
+      "code": "5807459",
+      "has_document": true,
+      "has_html": true,
+      "has_image": true,
+      "issuer_primary": "AVISOS JUDICIALES Y GENERALES",
+      "issuer_secondary": null,
+      "journal_code": "331445",
+      "page_end": 0,
+      "page_start": 239,
+      "record_sha256": "4a688aadfe4334b72ef496549783e26649ac759fa16cb558bef0d2802ccb3c93",
+      "section": "UNICA",
+      "source_api_url": "https://sidof.segob.gob.mx/dof/sidof/notas/nota/5807459",
+      "source_id": "sidof",
+      "tags": [
+        {
+          "confidence": "rule_match",
+          "evidence": "aviso",
+          "name": "document_type",
+          "rule_id": "document_type.aviso",
+          "rule_version": "1.5",
+          "value": "aviso"
+        },
+        {
+          "confidence": "low",
+          "evidence": "Aviso REF:583173",
+          "name": "topic",
+          "rule_id": "topic.other",
+          "rule_version": "1.5",
+          "value": "other"
+        }
+      ],
+      "title": "Aviso REF:583173",
+      "title_available": true
+    },
+    {
+      "canonical_url": "https://sidof.segob.gob.mx/notas/5807460",
+      "code": "5807460",
+      "has_document": true,
+      "has_html": true,
+      "has_image": true,
+      "issuer_primary": "AVISOS JUDICIALES Y GENERALES",
+      "issuer_secondary": null,
+      "journal_code": "331445",
+      "page_end": 0,
+      "page_start": 239,
+      "record_sha256": "88eebc5849fb174a914b33525ce79aee8009e2e9e0fb85cfb949d3b6e7b60596",
+      "section": "UNICA",
+      "source_api_url": "https://sidof.segob.gob.mx/dof/sidof/notas/nota/5807460",
+      "source_id": "sidof",
+      "tags": [
+        {
+          "confidence": "rule_match",
+          "evidence": "aviso",
+          "name": "document_type",
+          "rule_id": "document_type.aviso",
+          "rule_version": "1.5",
+          "value": "aviso"
+        },
+        {
+          "confidence": "low",
+          "evidence": "Aviso REF:583169",
+          "name": "topic",
+          "rule_id": "topic.other",
+          "rule_version": "1.5",
+          "value": "other"
+        }
+      ],
+      "title": "Aviso REF:583169",
+      "title_available": true
+    },
+    {
+      "canonical_url": "https://sidof.segob.gob.mx/notas/5807461",
+      "code": "5807461",
+      "has_document": true,
+      "has_html": true,
+      "has_image": true,
+      "issuer_primary": "AVISOS JUDICIALES Y GENERALES",
+      "issuer_secondary": null,
+      "journal_code": "331445",
+      "page_end": 0,
+      "page_start": 239,
+      "record_sha256": "0a9342ec23f9431ec0ab7c5cdc99bf2c0d8872d816841df45c8d9434fe84043e",
+      "section": "UNICA",
+      "source_api_url": "https://sidof.segob.gob.mx/dof/sidof/notas/nota/5807461",
+      "source_id": "sidof",
+      "tags": [
+        {
+          "confidence": "rule_match",
+          "evidence": "aviso",
+          "name": "document_type",
+          "rule_id": "document_type.aviso",
+          "rule_version": "1.5",
+          "value": "aviso"
+        },
+        {
+          "confidence": "low",
+          "evidence": "Aviso REF:583129",
+          "name": "topic",
+          "rule_id": "topic.other",
+          "rule_version": "1.5",
+          "value": "other"
+        }
+      ],
+      "title": "Aviso REF:583129",
+      "title_available": true
+    },
+    {
+      "canonical_url": "https://sidof.segob.gob.mx/notas/5807462",
+      "code": "5807462",
+      "has_document": true,
+      "has_html": true,
+      "has_image": true,
+      "issuer_primary": "AVISOS JUDICIALES Y GENERALES",
+      "issuer_secondary": null,
+      "journal_code": "331445",
+      "page_end": 0,
+      "page_start": 239,
+      "record_sha256": "bc9855fb277cee56177e6ca1199ceec1ab008684852e0c19dad04e92ece99d8a",
+      "section": "UNICA",
+      "source_api_url": "https://sidof.segob.gob.mx/dof/sidof/notas/nota/5807462",
+      "source_id": "sidof",
+      "tags": [
+        {
+          "confidence": "rule_match",
+          "evidence": "aviso",
+          "name": "document_type",
+          "rule_id": "document_type.aviso",
+          "rule_version": "1.5",
+          "value": "aviso"
+        },
+        {
+          "confidence": "low",
+          "evidence": "Aviso REF:582024",
+          "name": "topic",
+          "rule_id": "topic.other",
+          "rule_version": "1.5",
+          "value": "other"
+        }
+      ],
+      "title": "Aviso REF:582024",
+      "title_available": true
+    },
+    {
+      "canonical_url": "https://sidof.segob.gob.mx/notas/5807463",
+      "code": "5807463",
+      "has_document": true,
+      "has_html": true,
+      "has_image": true,
+      "issuer_primary": "AVISOS JUDICIALES Y GENERALES",
+      "issuer_secondary": null,
+      "journal_code": "331445",
+      "page_end": 0,
+      "page_start": 239,
+      "record_sha256": "579dbba85af9ac5b99240693cd01c5394b1dc9d128123c45c6c842c3b4282f44",
+      "section": "UNICA",
+      "source_api_url": "https://sidof.segob.gob.mx/dof/sidof/notas/nota/5807463",
+      "source_id": "sidof",
+      "tags": [
+        {
+          "confidence": "rule_match",
+          "evidence": "aviso",
+          "name": "document_type",
+          "rule_id": "document_type.aviso",
+          "rule_version": "1.5",
+          "value": "aviso"
+        },
+        {
+          "confidence": "low",
+          "evidence": "Aviso REF:583163",
+          "name": "topic",
+          "rule_id": "topic.other",
+          "rule_version": "1.5",
+          "value": "other"
+        }
+      ],
+      "title": "Aviso REF:583163",
+      "title_available": true
+    },
+    {
+      "canonical_url": "https://sidof.segob.gob.mx/notas/5807464",
+      "code": "5807464",
+      "has_document": true,
+      "has_html": true,
+      "has_image": true,
+      "issuer_primary": "AVISOS JUDICIALES Y GENERALES",
+      "issuer_secondary": null,
+      "journal_code": "331445",
+      "page_end": 0,
+      "page_start": 239,
+      "record_sha256": "412137bd5b2a72ea04a95d6edd6470e48caa8bac7c7fb96fe14b5f47fe777cab",
+      "section": "UNICA",
+      "source_api_url": "https://sidof.segob.gob.mx/dof/sidof/notas/nota/5807464",
+      "source_id": "sidof",
+      "tags": [
+        {
+          "confidence": "rule_match",
+          "evidence": "aviso",
+          "name": "document_type",
+          "rule_id": "document_type.aviso",
+          "rule_version": "1.5",
+          "value": "aviso"
+        },
+        {
+          "confidence": "low",
+          "evidence": "Aviso REF:583161",
+          "name": "topic",
+          "rule_id": "topic.other",
+          "rule_version": "1.5",
+          "value": "other"
+        }
+      ],
+      "title": "Aviso REF:583161",
+      "title_available": true
+    },
+    {
+      "canonical_url": "https://sidof.segob.gob.mx/notas/5807465",
+      "code": "5807465",
+      "has_document": true,
+      "has_html": true,
+      "has_image": true,
+      "issuer_primary": "AVISOS JUDICIALES Y GENERALES",
+      "issuer_secondary": null,
+      "journal_code": "331445",
+      "page_end": 0,
+      "page_start": 239,
+      "record_sha256": "5e757580381943f1fee9266863b0c73f9a2ac15984fc7f63fe269f07c279582b",
+      "section": "UNICA",
+      "source_api_url": "https://sidof.segob.gob.mx/dof/sidof/notas/nota/5807465",
+      "source_id": "sidof",
+      "tags": [
+        {
+          "confidence": "rule_match",
+          "evidence": "aviso",
+          "name": "document_type",
+          "rule_id": "document_type.aviso",
+          "rule_version": "1.5",
+          "value": "aviso"
+        },
+        {
+          "confidence": "low",
+          "evidence": "Aviso REF:583174",
+          "name": "topic",
+          "rule_id": "topic.other",
+          "rule_version": "1.5",
+          "value": "other"
+        }
+      ],
+      "title": "Aviso REF:583174",
+      "title_available": true
+    },
+    {
+      "canonical_url": "https://sidof.segob.gob.mx/notas/5807466",
+      "code": "5807466",
+      "has_document": true,
+      "has_html": true,
+      "has_image": true,
+      "issuer_primary": "AVISOS JUDICIALES Y GENERALES",
+      "issuer_secondary": null,
+      "journal_code": "331445",
+      "page_end": 0,
+      "page_start": 239,
+      "record_sha256": "71f866c93f9c41a90308be68e5cd82571d7ad1aa6c4af47ea7675b95a5eaca76",
+      "section": "UNICA",
+      "source_api_url": "https://sidof.segob.gob.mx/dof/sidof/notas/nota/5807466",
+      "source_id": "sidof",
+      "tags": [
+        {
+          "confidence": "rule_match",
+          "evidence": "aviso",
+          "name": "document_type",
+          "rule_id": "document_type.aviso",
+          "rule_version": "1.5",
+          "value": "aviso"
+        },
+        {
+          "confidence": "low",
+          "evidence": "Aviso REF:583172",
+          "name": "topic",
+          "rule_id": "topic.other",
+          "rule_version": "1.5",
+          "value": "other"
+        }
+      ],
+      "title": "Aviso REF:583172",
+      "title_available": true
+    },
+    {
+      "canonical_url": "https://sidof.segob.gob.mx/notas/5807467",
+      "code": "5807467",
+      "has_document": true,
+      "has_html": true,
+      "has_image": true,
+      "issuer_primary": "AVISOS JUDICIALES Y GENERALES",
+      "issuer_secondary": null,
+      "journal_code": "331445",
+      "page_end": 0,
+      "page_start": 239,
+      "record_sha256": "7fcc3d6d2fc5b88857745fad514dbcdd24c8f2f962d5258d745106a700d5bcfc",
+      "section": "UNICA",
+      "source_api_url": "https://sidof.segob.gob.mx/dof/sidof/notas/nota/5807467",
+      "source_id": "sidof",
+      "tags": [
+        {
+          "confidence": "rule_match",
+          "evidence": "aviso",
+          "name": "document_type",
+          "rule_id": "document_type.aviso",
+          "rule_version": "1.5",
+          "value": "aviso"
+        },
+        {
+          "confidence": "low",
+          "evidence": "Aviso REF:582792",
+          "name": "topic",
+          "rule_id": "topic.other",
+          "rule_version": "1.5",
+          "value": "other"
+        }
+      ],
+      "title": "Aviso REF:582792",
+      "title_available": true
+    },
+    {
+      "canonical_url": "https://sidof.segob.gob.mx/notas/5807468",
+      "code": "5807468",
+      "has_document": true,
+      "has_html": true,
+      "has_image": true,
+      "issuer_primary": "AVISOS JUDICIALES Y GENERALES",
+      "issuer_secondary": null,
+      "journal_code": "331445",
+      "page_end": 0,
+      "page_start": 239,
+      "record_sha256": "e9c1a3ac86cad09acccc4840bd9632dda084424e2acbe4ff99914c4c22b6d9d7",
+      "section": "UNICA",
+      "source_api_url": "https://sidof.segob.gob.mx/dof/sidof/notas/nota/5807468",
+      "source_id": "sidof",
+      "tags": [
+        {
+          "confidence": "rule_match",
+          "evidence": "aviso",
+          "name": "document_type",
+          "rule_id": "document_type.aviso",
+          "rule_version": "1.5",
+          "value": "aviso"
+        },
+        {
+          "confidence": "low",
+          "evidence": "Aviso REF:582790",
+          "name": "topic",
+          "rule_id": "topic.other",
+          "rule_version": "1.5",
+          "value": "other"
+        }
+      ],
+      "title": "Aviso REF:582790",
+      "title_available": true
+    },
+    {
+      "canonical_url": "https://sidof.segob.gob.mx/notas/5807469",
+      "code": "5807469",
+      "has_document": true,
+      "has_html": true,
+      "has_image": true,
+      "issuer_primary": "AVISOS JUDICIALES Y GENERALES",
+      "issuer_secondary": null,
+      "journal_code": "331445",
+      "page_end": 0,
+      "page_start": 239,
+      "record_sha256": "45c91c386e2d1380ad819f91f202b381cdaaaddec0ca42a6212335e7a797e036",
+      "section": "UNICA",
+      "source_api_url": "https://sidof.segob.gob.mx/dof/sidof/notas/nota/5807469",
+      "source_id": "sidof",
+      "tags": [
+        {
+          "confidence": "rule_match",
+          "evidence": "aviso",
+          "name": "document_type",
+          "rule_id": "document_type.aviso",
+          "rule_version": "1.5",
+          "value": "aviso"
+        },
+        {
+          "confidence": "low",
+          "evidence": "Aviso REF:583124",
+          "name": "topic",
+          "rule_id": "topic.other",
+          "rule_version": "1.5",
+          "value": "other"
+        }
+      ],
+      "title": "Aviso REF:583124",
+      "title_available": true
+    },
+    {
+      "canonical_url": "https://sidof.segob.gob.mx/notas/5807470",
+      "code": "5807470",
+      "has_document": true,
+      "has_html": true,
+      "has_image": true,
+      "issuer_primary": "AVISOS JUDICIALES Y GENERALES",
+      "issuer_secondary": null,
+      "journal_code": "331445",
+      "page_end": 0,
+      "page_start": 239,
+      "record_sha256": "6d926d75a86dbb83120c9a3f711d195560201331c5354ecaf6fa21bfbf64629c",
+      "section": "UNICA",
+      "source_api_url": "https://sidof.segob.gob.mx/dof/sidof/notas/nota/5807470",
+      "source_id": "sidof",
+      "tags": [
+        {
+          "confidence": "rule_match",
+          "evidence": "aviso",
+          "name": "document_type",
+          "rule_id": "document_type.aviso",
+          "rule_version": "1.5",
+          "value": "aviso"
+        },
+        {
+          "confidence": "low",
+          "evidence": "Aviso REF:583540",
+          "name": "topic",
+          "rule_id": "topic.other",
+          "rule_version": "1.5",
+          "value": "other"
+        }
+      ],
+      "title": "Aviso REF:583540",
+      "title_available": true
+    },
+    {
+      "canonical_url": "https://sidof.segob.gob.mx/notas/5807471",
+      "code": "5807471",
+      "has_document": true,
+      "has_html": true,
+      "has_image": true,
+      "issuer_primary": "AVISOS JUDICIALES Y GENERALES",
+      "issuer_secondary": null,
+      "journal_code": "331445",
+      "page_end": 0,
+      "page_start": 239,
+      "record_sha256": "9383bb67efba19f76f1f53a0801aeabb4fe65ba1f668e3e5feb8abc8568f377c",
+      "section": "UNICA",
+      "source_api_url": "https://sidof.segob.gob.mx/dof/sidof/notas/nota/5807471",
+      "source_id": "sidof",
+      "tags": [
+        {
+          "confidence": "rule_match",
+          "evidence": "aviso",
+          "name": "document_type",
+          "rule_id": "document_type.aviso",
+          "rule_version": "1.5",
+          "value": "aviso"
+        },
+        {
+          "confidence": "low",
+          "evidence": "Aviso REF:583175",
+          "name": "topic",
+          "rule_id": "topic.other",
+          "rule_version": "1.5",
+          "value": "other"
+        }
+      ],
+      "title": "Aviso REF:583175",
+      "title_available": true
+    },
+    {
+      "canonical_url": "https://sidof.segob.gob.mx/notas/5807472",
+      "code": "5807472",
+      "has_document": true,
+      "has_html": true,
+      "has_image": true,
+      "issuer_primary": "AVISOS JUDICIALES Y GENERALES",
+      "issuer_secondary": null,
+      "journal_code": "331445",
+      "page_end": 0,
+      "page_start": 239,
+      "record_sha256": "9b5d6babdbc6013d4f8a27ef0659c5821880a1680514f04df23c7628eea09959",
+      "section": "UNICA",
+      "source_api_url": "https://sidof.segob.gob.mx/dof/sidof/notas/nota/5807472",
+      "source_id": "sidof",
+      "tags": [
+        {
+          "confidence": "rule_match",
+          "evidence": "aviso",
+          "name": "document_type",
+          "rule_id": "document_type.aviso",
+          "rule_version": "1.5",
+          "value": "aviso"
+        },
+        {
+          "confidence": "low",
+          "evidence": "Aviso REF:583146",
+          "name": "topic",
+          "rule_id": "topic.other",
+          "rule_version": "1.5",
+          "value": "other"
+        }
+      ],
+      "title": "Aviso REF:583146",
+      "title_available": true
+    },
+    {
+      "canonical_url": "https://sidof.segob.gob.mx/notas/5807473",
+      "code": "5807473",
+      "has_document": true,
+      "has_html": true,
+      "has_image": true,
+      "issuer_primary": "AVISOS JUDICIALES Y GENERALES",
+      "issuer_secondary": null,
+      "journal_code": "331445",
+      "page_end": 0,
+      "page_start": 239,
+      "record_sha256": "2e15bef4479dc62ea8ce50da11fc6de258d0fc2610867e1ea33fcff3a5727111",
+      "section": "UNICA",
+      "source_api_url": "https://sidof.segob.gob.mx/dof/sidof/notas/nota/5807473",
+      "source_id": "sidof",
+      "tags": [
+        {
+          "confidence": "rule_match",
+          "evidence": "aviso",
+          "name": "document_type",
+          "rule_id": "document_type.aviso",
+          "rule_version": "1.5",
+          "value": "aviso"
+        },
+        {
+          "confidence": "low",
+          "evidence": "Aviso REF:583165",
+          "name": "topic",
+          "rule_id": "topic.other",
+          "rule_version": "1.5",
+          "value": "other"
+        }
+      ],
+      "title": "Aviso REF:583165",
+      "title_available": true
+    },
+    {
+      "canonical_url": "https://sidof.segob.gob.mx/notas/5807474",
+      "code": "5807474",
+      "has_document": true,
+      "has_html": true,
+      "has_image": true,
+      "issuer_primary": "AVISOS JUDICIALES Y GENERALES",
+      "issuer_secondary": null,
+      "journal_code": "331445",
+      "page_end": 0,
+      "page_start": 239,
+      "record_sha256": "756f65a07acff6ea34ee504dce0cc04278e6c9b55a23e3dc490e654f24270d87",
+      "section": "UNICA",
+      "source_api_url": "https://sidof.segob.gob.mx/dof/sidof/notas/nota/5807474",
+      "source_id": "sidof",
+      "tags": [
+        {
+          "confidence": "rule_match",
+          "evidence": "aviso",
+          "name": "document_type",
+          "rule_id": "document_type.aviso",
+          "rule_version": "1.5",
+          "value": "aviso"
+        },
+        {
+          "confidence": "low",
+          "evidence": "Aviso REF:582799",
+          "name": "topic",
+          "rule_id": "topic.other",
+          "rule_version": "1.5",
+          "value": "other"
+        }
+      ],
+      "title": "Aviso REF:582799",
+      "title_available": true
+    },
+    {
+      "canonical_url": "https://sidof.segob.gob.mx/notas/5807475",
+      "code": "5807475",
+      "has_document": true,
+      "has_html": true,
+      "has_image": true,
+      "issuer_primary": "AVISOS JUDICIALES Y GENERALES",
+      "issuer_secondary": null,
+      "journal_code": "331445",
+      "page_end": 0,
+      "page_start": 239,
+      "record_sha256": "d0efe71a5d34c801a34425b268387930578b75b533819d6318b1fa163ed8ed26",
+      "section": "UNICA",
+      "source_api_url": "https://sidof.segob.gob.mx/dof/sidof/notas/nota/5807475",
+      "source_id": "sidof",
+      "tags": [
+        {
+          "confidence": "rule_match",
+          "evidence": "aviso",
+          "name": "document_type",
+          "rule_id": "document_type.aviso",
+          "rule_version": "1.5",
+          "value": "aviso"
+        },
+        {
+          "confidence": "low",
+          "evidence": "Aviso REF:583521",
+          "name": "topic",
+          "rule_id": "topic.other",
+          "rule_version": "1.5",
+          "value": "other"
+        }
+      ],
+      "title": "Aviso REF:583521",
+      "title_available": true
+    },
+    {
+      "canonical_url": "https://sidof.segob.gob.mx/notas/5807476",
+      "code": "5807476",
+      "has_document": true,
+      "has_html": true,
+      "has_image": true,
+      "issuer_primary": "AVISOS JUDICIALES Y GENERALES",
+      "issuer_secondary": null,
+      "journal_code": "331445",
+      "page_end": 0,
+      "page_start": 239,
+      "record_sha256": "2b889daa8f53a128e68fccc568e1ba85419418fa5e9e017a7585e6ff26937ec1",
+      "section": "UNICA",
+      "source_api_url": "https://sidof.segob.gob.mx/dof/sidof/notas/nota/5807476",
+      "source_id": "sidof",
+      "tags": [
+        {
+          "confidence": "rule_match",
+          "evidence": "aviso",
+          "name": "document_type",
+          "rule_id": "document_type.aviso",
+          "rule_version": "1.5",
+          "value": "aviso"
+        },
+        {
+          "confidence": "low",
+          "evidence": "Aviso REF:582534",
+          "name": "topic",
+          "rule_id": "topic.other",
+          "rule_version": "1.5",
+          "value": "other"
+        }
+      ],
+      "title": "Aviso REF:582534",
+      "title_available": true
+    },
+    {
+      "canonical_url": "https://sidof.segob.gob.mx/notas/5807477",
+      "code": "5807477",
+      "has_document": true,
+      "has_html": true,
+      "has_image": true,
+      "issuer_primary": "AVISOS JUDICIALES Y GENERALES",
+      "issuer_secondary": null,
+      "journal_code": "331445",
+      "page_end": 0,
+      "page_start": 239,
+      "record_sha256": "3a040f85ab37fc5f66e8c83e7a740ada4eb402afbdbb145d1f5c9a9d239e215b",
+      "section": "UNICA",
+      "source_api_url": "https://sidof.segob.gob.mx/dof/sidof/notas/nota/5807477",
+      "source_id": "sidof",
+      "tags": [
+        {
+          "confidence": "rule_match",
+          "evidence": "aviso",
+          "name": "document_type",
+          "rule_id": "document_type.aviso",
+          "rule_version": "1.5",
+          "value": "aviso"
+        },
+        {
+          "confidence": "low",
+          "evidence": "Aviso REF:583123",
+          "name": "topic",
+          "rule_id": "topic.other",
+          "rule_version": "1.5",
+          "value": "other"
+        }
+      ],
+      "title": "Aviso REF:583123",
+      "title_available": true
+    },
+    {
+      "canonical_url": "https://sidof.segob.gob.mx/notas/5807478",
+      "code": "5807478",
+      "has_document": true,
+      "has_html": true,
+      "has_image": true,
+      "issuer_primary": "AVISOS JUDICIALES Y GENERALES",
+      "issuer_secondary": null,
+      "journal_code": "331445",
+      "page_end": 0,
+      "page_start": 239,
+      "record_sha256": "0b13a5ecf1a3cc5efe7e66d66ccdb03bb7c8b3dac0ffb67604554be806e93bd3",
+      "section": "UNICA",
+      "source_api_url": "https://sidof.segob.gob.mx/dof/sidof/notas/nota/5807478",
+      "source_id": "sidof",
+      "tags": [
+        {
+          "confidence": "rule_match",
+          "evidence": "aviso",
+          "name": "document_type",
+          "rule_id": "document_type.aviso",
+          "rule_version": "1.5",
+          "value": "aviso"
+        },
+        {
+          "confidence": "low",
+          "evidence": "Aviso REF:582759",
+          "name": "topic",
+          "rule_id": "topic.other",
+          "rule_version": "1.5",
+          "value": "other"
+        }
+      ],
+      "title": "Aviso REF:582759",
+      "title_available": true
+    },
+    {
+      "canonical_url": "https://sidof.segob.gob.mx/notas/5807479",
+      "code": "5807479",
+      "has_document": true,
+      "has_html": true,
+      "has_image": true,
+      "issuer_primary": "AVISOS JUDICIALES Y GENERALES",
+      "issuer_secondary": null,
+      "journal_code": "331445",
+      "page_end": 0,
+      "page_start": 239,
+      "record_sha256": "9b78a46d36271f7a7ee958fea308055fe85c0908d1c66cc024eb91be3dee7d56",
+      "section": "UNICA",
+      "source_api_url": "https://sidof.segob.gob.mx/dof/sidof/notas/nota/5807479",
+      "source_id": "sidof",
+      "tags": [
+        {
+          "confidence": "rule_match",
+          "evidence": "aviso",
+          "name": "document_type",
+          "rule_id": "document_type.aviso",
+          "rule_version": "1.5",
+          "value": "aviso"
+        },
+        {
+          "confidence": "low",
+          "evidence": "Aviso REF:583164",
+          "name": "topic",
+          "rule_id": "topic.other",
+          "rule_version": "1.5",
+          "value": "other"
+        }
+      ],
+      "title": "Aviso REF:583164",
+      "title_available": true
+    },
+    {
+      "canonical_url": "https://sidof.segob.gob.mx/notas/5807480",
+      "code": "5807480",
+      "has_document": true,
+      "has_html": true,
+      "has_image": true,
+      "issuer_primary": "AVISOS JUDICIALES Y GENERALES",
+      "issuer_secondary": null,
+      "journal_code": "331445",
+      "page_end": 0,
+      "page_start": 239,
+      "record_sha256": "5b00a25ed74d674ba1b8e33c699c1694eb41b1c3c223672582e8b8f82b5ed94b",
+      "section": "UNICA",
+      "source_api_url": "https://sidof.segob.gob.mx/dof/sidof/notas/nota/5807480",
+      "source_id": "sidof",
+      "tags": [
+        {
+          "confidence": "rule_match",
+          "evidence": "aviso",
+          "name": "document_type",
+          "rule_id": "document_type.aviso",
+          "rule_version": "1.5",
+          "value": "aviso"
+        },
+        {
+          "confidence": "low",
+          "evidence": "Aviso REF:583535",
+          "name": "topic",
+          "rule_id": "topic.other",
+          "rule_version": "1.5",
+          "value": "other"
+        }
+      ],
+      "title": "Aviso REF:583535",
+      "title_available": true
+    },
+    {
+      "canonical_url": "https://sidof.segob.gob.mx/notas/5807481",
+      "code": "5807481",
+      "has_document": true,
+      "has_html": true,
+      "has_image": true,
+      "issuer_primary": "AVISOS JUDICIALES Y GENERALES",
+      "issuer_secondary": null,
+      "journal_code": "331445",
+      "page_end": 0,
+      "page_start": 239,
+      "record_sha256": "6481b453c53c8a95804f35992126e8301fa166cfac02ef9e0712a23bc3a12377",
+      "section": "UNICA",
+      "source_api_url": "https://sidof.segob.gob.mx/dof/sidof/notas/nota/5807481",
+      "source_id": "sidof",
+      "tags": [
+        {
+          "confidence": "rule_match",
+          "evidence": "aviso",
+          "name": "document_type",
+          "rule_id": "document_type.aviso",
+          "rule_version": "1.5",
+          "value": "aviso"
+        },
+        {
+          "confidence": "low",
+          "evidence": "Aviso REF:582766",
+          "name": "topic",
+          "rule_id": "topic.other",
+          "rule_version": "1.5",
+          "value": "other"
+        }
+      ],
+      "title": "Aviso REF:582766",
+      "title_available": true
+    },
+    {
+      "canonical_url": "https://sidof.segob.gob.mx/notas/5807482",
+      "code": "5807482",
+      "has_document": true,
+      "has_html": true,
+      "has_image": true,
+      "issuer_primary": "AVISOS JUDICIALES Y GENERALES",
+      "issuer_secondary": null,
+      "journal_code": "331445",
+      "page_end": 0,
+      "page_start": 239,
+      "record_sha256": "186cbe2e0ee0db80411f79e522bc429b5261ee1b1fa6f5e986517813e2bf4da6",
+      "section": "UNICA",
+      "source_api_url": "https://sidof.segob.gob.mx/dof/sidof/notas/nota/5807482",
+      "source_id": "sidof",
+      "tags": [
+        {
+          "confidence": "rule_match",
+          "evidence": "aviso",
+          "name": "document_type",
+          "rule_id": "document_type.aviso",
+          "rule_version": "1.5",
+          "value": "aviso"
+        },
+        {
+          "confidence": "low",
+          "evidence": "Aviso REF:583503",
+          "name": "topic",
+          "rule_id": "topic.other",
+          "rule_version": "1.5",
+          "value": "other"
+        }
+      ],
+      "title": "Aviso REF:583503",
+      "title_available": true
+    },
+    {
+      "canonical_url": "https://sidof.segob.gob.mx/notas/5807483",
+      "code": "5807483",
+      "has_document": true,
+      "has_html": true,
+      "has_image": true,
+      "issuer_primary": "AVISOS JUDICIALES Y GENERALES",
+      "issuer_secondary": null,
+      "journal_code": "331445",
+      "page_end": 0,
+      "page_start": 239,
+      "record_sha256": "6acd22c4693f680c6534ee2055a79b85452cb24fe2e3b0d82abb8571f67f8656",
+      "section": "UNICA",
+      "source_api_url": "https://sidof.segob.gob.mx/dof/sidof/notas/nota/5807483",
+      "source_id": "sidof",
+      "tags": [
+        {
+          "confidence": "rule_match",
+          "evidence": "aviso",
+          "name": "document_type",
+          "rule_id": "document_type.aviso",
+          "rule_version": "1.5",
+          "value": "aviso"
+        },
+        {
+          "confidence": "low",
+          "evidence": "Aviso REF:583542",
+          "name": "topic",
+          "rule_id": "topic.other",
+          "rule_version": "1.5",
+          "value": "other"
+        }
+      ],
+      "title": "Aviso REF:583542",
+      "title_available": true
     }
   ],
   "schema_version": "1.1",
   "source": {
     "edition": "matutina",
-    "index_url": "https://dof.gob.mx/index_113.php?year=2026&month=12&day=11",
-    "name": "DOF official index",
-    "publication_date": "2026-12-11"
+    "index_url": "https://sidof.segob.gob.mx/dof/sidof/notas/11-12-2026",
+    "name": "SIDOF open data",
+    "publication_date": "2026-12-11",
+    "source_id": "sidof"
   }
 }

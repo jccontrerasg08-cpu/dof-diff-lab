@@ -1,10 +1,10 @@
 {
   "edition": "matutina",
-  "generated_at": "2026-11-30T13:32:24+00:00",
+  "generated_at": "2026-12-23T02:07:55+00:00",
   "insights": {
     "by_document_type": {
       "acuerdo": 2,
-      "aviso": 8,
+      "aviso": 51,
       "circular": 2,
       "convenio": 5,
       "norma": 1,
@@ -13,39 +13,47 @@
       "sentencia": 1
     },
     "by_issuer": {
-      "BANCO DE MEXICO": 3,
-      "COMISION FEDERAL DE ELECTRICIDAD": 1,
-      "FISCALIA GENERAL DE LA REPUBLICA": 1,
-      "INSTITUTO NACIONAL ELECTORAL": 1,
-      "SECRETARIA ANTICORRUPCION Y BUEN GOBIERNO": 1,
-      "SECRETARIA DE DESARROLLO AGRARIO, TERRITORIAL Y URBANO": 1,
-      "SECRETARIA DE ECONOMIA": 2,
-      "SECRETARIA DE ENERGIA": 1,
-      "SECRETARIA DE GOBERNACION": 6,
-      "SECRETARIA DE LAS MUJERES": 5,
-      "SECRETARIA DE SALUD": 2,
-      "SUPREMA CORTE DE JUSTICIA DE LA NACION": 1
+      "AVISOS JUDICIALES Y GENERALES": 43,
+      "BANCO DE MEXICO": 4,
+      "COMISION FEDERAL DE ELECTRICIDAD": 2,
+      "FISCALIA GENERAL DE LA REPUBLICA": 2,
+      "INSTITUTO NACIONAL ELECTORAL": 2,
+      "SECRETARIA ANTICORRUPCION Y BUEN GOBIERNO": 2,
+      "SECRETARIA DE DESARROLLO AGRARIO, TERRITORIAL Y URBANO": 2,
+      "SECRETARIA DE ECONOMIA": 3,
+      "SECRETARIA DE ENERGIA": 2,
+      "SECRETARIA DE GOBERNACION": 7,
+      "SECRETARIA DE LAS MUJERES": 6,
+      "SECRETARIA DE SALUD": 3,
+      "SUPREMA CORTE DE JUSTICIA DE LA NACION": 2
     },
     "by_topic": {
+      "electoral": 1,
       "energy": 1,
       "environment": 1,
-      "financial": 1,
-      "other": 22
+      "financial": 3,
+      "gender": 7,
+      "health": 1,
+      "intergovernmental": 5,
+      "judicial": 4,
+      "land": 1,
+      "other": 44,
+      "public_integrity": 2,
+      "religious_affairs": 5,
+      "standards": 1,
+      "trade": 2
     }
   },
   "normalized_path": "data/normalized/2026-11-30/matutina.json",
-  "normalized_sha256": "f6b2e6fd276e572285fa6d818b262783fa96478e4b22421f6bdde05382d13984",
-  "note_count": 25,
-  "parser_version": "1.1",
+  "normalized_sha256": "a2e46e2435e794baeaaca51efa1f303ff0200731950b1c75dd491285f4b3ec03",
+  "note_count": 80,
+  "parser_version": "sidof-1.1",
   "publication_date": "2026-11-30",
   "schema_version": "1.1",
   "source": {
-    "content_type": "text/html",
-    "http_status": 200,
-    "index_url": "https://dof.gob.mx/index_113.php?year=2026&month=11&day=30",
-    "raw_retained": false,
-    "raw_sha256": "6eb806eaf4ad40cc74676dd68ba14cffa50036c2eddee0ce1f41522d1289bdd9",
-    "raw_size": 98061
+    "authority": "primary",
+    "source_id": "sidof",
+    "url": "https://sidof.segob.gob.mx/dof/sidof/notas/30-11-2026"
   },
   "status": "changed"
 }

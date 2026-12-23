@@ -1,51 +1,62 @@
 {
   "edition": "matutina",
-  "generated_at": "2026-12-09T16:34:57+00:00",
+  "generated_at": "2026-12-23T01:57:59+00:00",
   "insights": {
     "by_document_type": {
       "acuerdo": 2,
-      "aviso": 5,
+      "aviso": 49,
       "circular": 2,
       "convenio": 6,
       "norma": 4,
-      "otro": 7,
+      "otro": 19,
       "resolucion": 1,
       "sentencia": 1
     },
     "by_issuer": {
-      "BANCO DE MEXICO": 3,
-      "INSTITUTO MEXICANO DE LA PROPIEDAD INDUSTRIAL": 2,
-      "INSTITUTO NACIONAL DE ECOLOGIA Y CAMBIO CLIMATICO": 1,
-      "INSTITUTO NACIONAL ELECTORAL": 1,
-      "SECRETARIA DE CULTURA": 1,
-      "SECRETARIA DE DESARROLLO AGRARIO, TERRITORIAL Y URBANO": 1,
-      "SECRETARIA DE ECONOMIA": 5,
-      "SECRETARIA DE HACIENDA Y CREDITO PUBLICO": 2,
-      "SECRETARIA DE INFRAESTRUCTURA, COMUNICACIONES Y TRANSPORTES": 1,
-      "SECRETARIA DE LAS MUJERES": 5,
-      "SECRETARIA DE MARINA": 1,
-      "SECRETARIA DE RELACIONES EXTERIORES": 4,
-      "SUPREMA CORTE DE JUSTICIA DE LA NACION": 1
+      "AVISOS JUDICIALES Y GENERALES": 44,
+      "BANCO DE MEXICO": 4,
+      "CONVOCATORIAS PARA CONCURSOS DE PLAZAS VACANTES DEL SERVICIO PROFESIONAL DE CARRERA EN LA ADMINISTRACION PUBLICA FEDERAL": 12,
+      "INSTITUTO MEXICANO DE LA PROPIEDAD INDUSTRIAL": 3,
+      "INSTITUTO NACIONAL DE ECOLOGIA Y CAMBIO CLIMATICO": 2,
+      "INSTITUTO NACIONAL ELECTORAL": 2,
+      "SECRETARIA DE CULTURA": 2,
+      "SECRETARIA DE DESARROLLO AGRARIO, TERRITORIAL Y URBANO": 2,
+      "SECRETARIA DE ECONOMIA": 6,
+      "SECRETARIA DE HACIENDA Y CREDITO PUBLICO": 3,
+      "SECRETARIA DE INFRAESTRUCTURA, COMUNICACIONES Y TRANSPORTES": 2,
+      "SECRETARIA DE LAS MUJERES": 6,
+      "SECRETARIA DE MARINA": 2,
+      "SECRETARIA DE RELACIONES EXTERIORES": 5,
+      "SUPREMA CORTE DE JUSTICIA DE LA NACION": 2
     },
     "by_topic": {
-      "environment": 2,
-      "financial": 1,
-      "other": 25
+      "electoral": 1,
+      "environment": 3,
+      "financial": 5,
+      "fiscal": 2,
+      "foreign_affairs": 4,
+      "gender": 5,
+      "health": 1,
+      "intellectual_property": 2,
+      "intergovernmental": 6,
+      "judicial": 2,
+      "other": 50,
+      "public_integrity": 2,
+      "standards": 4,
+      "trade": 1,
+      "transport": 4
     }
   },
   "normalized_path": "data/normalized/2026-12-09/matutina.json",
-  "normalized_sha256": "5b1e5c9bde3227ca284257bdb2103fd94dc4095580762e29236bec2f61987e7d",
-  "note_count": 28,
-  "parser_version": "1.1",
+  "normalized_sha256": "5dbfa60bf73f91bbf8311699d82b1db75b30e6a9edacb0ab221961095a05eda7",
+  "note_count": 97,
+  "parser_version": "sidof-1.1",
   "publication_date": "2026-12-09",
   "schema_version": "1.1",
   "source": {
-    "content_type": "text/html",
-    "http_status": 200,
-    "index_url": "https://dof.gob.mx/index_113.php?year=2026&month=12&day=09",
-    "raw_retained": false,
-    "raw_sha256": "56bc4229404671c934751ba1897e2ee414a477ed98d65b6846acc72ee32f820d",
-    "raw_size": 98170
+    "authority": "primary",
+    "source_id": "sidof",
+    "url": "https://sidof.segob.gob.mx/dof/sidof/notas/09-12-2026"
   },
-  "status": "no_change"
+  "status": "changed"
 }
