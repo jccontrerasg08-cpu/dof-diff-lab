@@ -19,7 +19,7 @@ import sys
 from typing import Callable
 
 from .monitor import derive_tags
-from .web_watch import SourceError, SourceResponse, _fetch_url
+from .web_watch import ResponseTooLarge, SourceError, SourceResponse, _fetch_url
 
 DISCLAIMER = "En el documento que usted está visualizando"
 MIN_NOTES_FOR_LAYOUT_CHECK = 3
@@ -131,6 +131,11 @@ def fetch_day(
             url = note_url(code, publication_date)
             try:
                 text = extract_note_text(_decode(fetcher(url)))
+            except ResponseTooLarge:
+                # Notas de más de 20 MB (casi siempre anexos escaneados): no
+                # cambian al reintentar, así que no deben dejar el día sin subir.
+                without_html.append(code)
+                continue
             except SourceError as exc:
                 failures.append(f"{code}: {exc}")
                 continue
@@ -185,7 +190,7 @@ def main(argv: list[str] | None = None) -> int:
         write_jsonl_gz(records, out)
     print(f"{len(records)} notas con texto en {out}; {len(without_html)} sin texto HTML; {len(failures)} fallas")
     if without_html:
-        print("Sin texto HTML (p. ej. solo imagen): " + ", ".join(without_html))
+        print("Sin texto HTML (p. ej. solo imagen o nota de más de 20 MB): " + ", ".join(without_html))
     for failure in failures:
         print(failure, file=sys.stderr)
     return 1 if failures else 0

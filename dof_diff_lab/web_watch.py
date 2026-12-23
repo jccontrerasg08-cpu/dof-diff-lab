@@ -79,6 +79,10 @@ class SourceError(ValueError):
     """A source response could not be safely interpreted as evidence."""
 
 
+class ResponseTooLarge(SourceError):
+    """The response is bigger than MAX_RESPONSE_BYTES; retrying will not help."""
+
+
 class _OfficialRedirectHandler(HTTPRedirectHandler):
     def redirect_request(
         self,
@@ -324,7 +328,7 @@ def _fetch_url(
     if _official_https_url(final_url) is None:
         raise SourceError(f"redirected to a non-official URL: {final_url}")
     if len(body) > MAX_RESPONSE_BYTES:
-        raise SourceError(f"response exceeds {MAX_RESPONSE_BYTES} bytes")
+        raise ResponseTooLarge(f"response exceeds {MAX_RESPONSE_BYTES} bytes")
     return SourceResponse(status, content_type, charset, final_url, body)
 
 
@@ -542,7 +546,7 @@ def parse_response(source: WatchSource, response: SourceResponse) -> dict[str, o
     if _official_https_url(response.final_url) is None:
         raise SourceError(f"non-official or invalid final response URL: {response.final_url}")
     if len(response.body) > MAX_RESPONSE_BYTES:
-        raise SourceError(f"response exceeds {MAX_RESPONSE_BYTES} bytes")
+        raise ResponseTooLarge(f"response exceeds {MAX_RESPONSE_BYTES} bytes")
 
     if source.format == "html":
         parsed = _html_content(source, response)
