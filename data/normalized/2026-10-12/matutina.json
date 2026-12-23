@@ -1,46 +1,82 @@
 {
   "notes": [
     {
-      "canonical_url": "https://dof.gob.mx/nota_detalle.php?codigo=5800937&fecha=12/10/2026",
-      "code": "5800937",
+      "canonical_url": "https://sidof.segob.gob.mx/notas/5800936",
+      "code": "5800936",
+      "has_document": false,
+      "has_html": true,
+      "has_image": true,
       "issuer_primary": "PODER EJECUTIVO",
       "issuer_secondary": "SECRETARIA DE MARINA",
-      "record_sha256": "69b3505998b2a095a5ee099d0284539d4fa32458317831264b4d321ff2d19a43",
-      "section": "UNICA SECCION",
+      "journal_code": "330165",
+      "page_end": 0,
+      "page_start": 4,
+      "record_sha256": "54911f4aa72b5436f2164f702f9e748c64553fd670b883feed57c5f27173d216",
+      "section": "UNICA",
+      "source_api_url": "https://sidof.segob.gob.mx/dof/sidof/notas/nota/5800936",
+      "source_id": "sidof",
+      "tags": [],
+      "title": "Nota DOF 5800936",
+      "title_available": false
+    },
+    {
+      "canonical_url": "https://sidof.segob.gob.mx/notas/5800937",
+      "code": "5800937",
+      "has_document": true,
+      "has_html": true,
+      "has_image": true,
+      "issuer_primary": "PODER EJECUTIVO",
+      "issuer_secondary": "SECRETARIA DE MARINA",
+      "journal_code": "330165",
+      "page_end": 0,
+      "page_start": 4,
+      "record_sha256": "6313ef52ebaeed9472626c614dcb62417cc7413fb1daa5b3633858a238f38dd0",
+      "section": "UNICA",
+      "source_api_url": "https://sidof.segob.gob.mx/dof/sidof/notas/nota/5800937",
+      "source_id": "sidof",
       "tags": [
         {
           "confidence": "rule_match",
           "evidence": "acuerdo",
           "name": "document_type",
           "rule_id": "document_type.acuerdo",
-          "rule_version": "1.0",
+          "rule_version": "1.5",
           "value": "acuerdo"
         },
         {
-          "confidence": "low",
-          "evidence": "Acuerdo de delimitación y determinación del Recinto Portuario del Puerto de San Felipe, Municipio de San Felipe, Estado de Baja California.",
+          "confidence": "rule_match",
+          "evidence": "portuario",
           "name": "topic",
-          "rule_id": "topic.other",
-          "rule_version": "1.0",
-          "value": "other"
+          "rule_id": "topic.transport",
+          "rule_version": "1.5",
+          "value": "transport"
         }
       ],
-      "title": "Acuerdo de delimitación y determinación del Recinto Portuario del Puerto de San Felipe, Municipio de San Felipe, Estado de Baja California."
+      "title": "Acuerdo de delimitación y determinación del Recinto Portuario del Puerto de San Felipe, Municipio de San Felipe, Estado de Baja California.",
+      "title_available": true
     },
     {
-      "canonical_url": "https://dof.gob.mx/nota_detalle.php?codigo=5800938&fecha=12/10/2026",
+      "canonical_url": "https://sidof.segob.gob.mx/notas/5800938",
       "code": "5800938",
+      "has_document": true,
+      "has_html": true,
+      "has_image": true,
       "issuer_primary": "PODER EJECUTIVO",
       "issuer_secondary": "SECRETARIA DE MARINA",
-      "record_sha256": "df3c9a1972a21f2f462b275fa662bf5c87aa0c218e7a722684d8387319018d98",
-      "section": "UNICA SECCION",
+      "journal_code": "330165",
+      "page_end": 0,
+      "page_start": 20,
+      "record_sha256": "894d0b89400df012f47f3041e778e11e674ec62ccbd907614c43d99de96cdf52",
+      "section": "UNICA",
+      "source_api_url": "https://sidof.segob.gob.mx/dof/sidof/notas/nota/5800938",
+      "source_id": "sidof",
       "tags": [
         {
           "confidence": "low",
           "evidence": "Título de Concesión que otorga la Secretaría de Marina a favor de la persona moral Conjunto Desarrollo Marina Mar, S.A. de C.V., para usar, aprovechar y explotar bienes del dominio público de la Federación, consistentes en zona de agua de mar territorial, para la construcción, mantenimiento y operación de una marina artificial, de uso particular, colindante con el Lote 11, Villa 8 del Fraccionamiento Náutico Turístico Nuevo Vallarta, Puerto Nuevo Vallarta, Municipio de Bahía de Banderas, Estado de Nayarit.",
           "name": "document_type",
           "rule_id": "document_type.other",
-          "rule_version": "1.0",
+          "rule_version": "1.5",
           "value": "otro"
         },
         {
@@ -48,188 +84,359 @@
           "evidence": "agua",
           "name": "topic",
           "rule_id": "topic.environment",
-          "rule_version": "1.0",
+          "rule_version": "1.5",
           "value": "environment"
+        },
+        {
+          "confidence": "rule_match",
+          "evidence": "puerto",
+          "name": "topic",
+          "rule_id": "topic.transport",
+          "rule_version": "1.5",
+          "value": "transport"
         }
       ],
-      "title": "Título de Concesión que otorga la Secretaría de Marina a favor de la persona moral Conjunto Desarrollo Marina Mar, S.A. de C.V., para usar, aprovechar y explotar bienes del dominio público de la Federación, consistentes en zona de agua de mar territorial, para la construcción, mantenimiento y operación de una marina artificial, de uso particular, colindante con el Lote 11, Villa 8 del Fraccionamiento Náutico Turístico Nuevo Vallarta, Puerto Nuevo Vallarta, Municipio de Bahía de Banderas, Estado de Nayarit."
+      "title": "Título de Concesión que otorga la Secretaría de Marina a favor de la persona moral Conjunto Desarrollo Marina Mar, S.A. de C.V., para usar, aprovechar y explotar bienes del dominio público de la Federación, consistentes en zona de agua de mar territorial, para la construcción, mantenimiento y operación de una marina artificial, de uso particular, colindante con el Lote 11, Villa 8 del Fraccionamiento Náutico Turístico Nuevo Vallarta, Puerto Nuevo Vallarta, Municipio de Bahía de Banderas, Estado de Nayarit.",
+      "title_available": true
     },
     {
-      "canonical_url": "https://dof.gob.mx/nota_detalle.php?codigo=5800940&fecha=12/10/2026",
-      "code": "5800940",
+      "canonical_url": "https://sidof.segob.gob.mx/notas/5800939",
+      "code": "5800939",
+      "has_document": false,
+      "has_html": true,
+      "has_image": true,
       "issuer_primary": "PODER EJECUTIVO",
       "issuer_secondary": "SECRETARIA DE ECONOMIA",
-      "record_sha256": "4fe07faef32a31198e5f5652f21629a2c1e90cd4f730c0aeb02484369632a2e3",
-      "section": "UNICA SECCION",
+      "journal_code": "330165",
+      "page_end": 0,
+      "page_start": 36,
+      "record_sha256": "882974efef56240e857f337dc7852312998554b52b3d97abfe082e0071d1115e",
+      "section": "UNICA",
+      "source_api_url": "https://sidof.segob.gob.mx/dof/sidof/notas/nota/5800939",
+      "source_id": "sidof",
+      "tags": [],
+      "title": "Nota DOF 5800939",
+      "title_available": false
+    },
+    {
+      "canonical_url": "https://sidof.segob.gob.mx/notas/5800940",
+      "code": "5800940",
+      "has_document": true,
+      "has_html": true,
+      "has_image": true,
+      "issuer_primary": "PODER EJECUTIVO",
+      "issuer_secondary": "SECRETARIA DE ECONOMIA",
+      "journal_code": "330165",
+      "page_end": 0,
+      "page_start": 36,
+      "record_sha256": "0db285960dc17a0161b74df9db821906fa81205033f244f3e4a2cac307e8bc92",
+      "section": "UNICA",
+      "source_api_url": "https://sidof.segob.gob.mx/dof/sidof/notas/nota/5800940",
+      "source_id": "sidof",
       "tags": [
         {
           "confidence": "rule_match",
           "evidence": "resolucion",
           "name": "document_type",
           "rule_id": "document_type.resolucion",
-          "rule_version": "1.0",
+          "rule_version": "1.5",
           "value": "resolucion"
         },
         {
-          "confidence": "low",
-          "evidence": "Resolución preliminar del procedimiento administrativo de investigación antidumping sobre las importaciones de bicicletas para adulto originarias de la República Popular China, independientemente del país de procedencia.",
+          "confidence": "rule_match",
+          "evidence": "importaciones",
           "name": "topic",
-          "rule_id": "topic.other",
-          "rule_version": "1.0",
-          "value": "other"
+          "rule_id": "topic.trade",
+          "rule_version": "1.5",
+          "value": "trade"
         }
       ],
-      "title": "Resolución preliminar del procedimiento administrativo de investigación antidumping sobre las importaciones de bicicletas para adulto originarias de la República Popular China, independientemente del país de procedencia."
+      "title": "Resolución preliminar del procedimiento administrativo de investigación antidumping sobre las importaciones de bicicletas para adulto originarias de la República Popular China, independientemente del país de procedencia.",
+      "title_available": true
     },
     {
-      "canonical_url": "https://dof.gob.mx/nota_detalle.php?codigo=5800942&fecha=12/10/2026",
-      "code": "5800942",
+      "canonical_url": "https://sidof.segob.gob.mx/notas/5800941",
+      "code": "5800941",
+      "has_document": false,
+      "has_html": true,
+      "has_image": true,
       "issuer_primary": "PODER EJECUTIVO",
       "issuer_secondary": "SECRETARIA DE SALUD",
-      "record_sha256": "964c6ae439f0258abb12cbf0c7498787f8b0b491a3345f9f8d801987e1ab2ba3",
-      "section": "UNICA SECCION",
+      "journal_code": "330165",
+      "page_end": 0,
+      "page_start": 107,
+      "record_sha256": "efae34987913b1100b2c8d1873b962e3d7545dff6d4ac9eaa87e867a2ae1156f",
+      "section": "UNICA",
+      "source_api_url": "https://sidof.segob.gob.mx/dof/sidof/notas/nota/5800941",
+      "source_id": "sidof",
+      "tags": [],
+      "title": "Nota DOF 5800941",
+      "title_available": false
+    },
+    {
+      "canonical_url": "https://sidof.segob.gob.mx/notas/5800942",
+      "code": "5800942",
+      "has_document": true,
+      "has_html": true,
+      "has_image": true,
+      "issuer_primary": "PODER EJECUTIVO",
+      "issuer_secondary": "SECRETARIA DE SALUD",
+      "journal_code": "330165",
+      "page_end": 0,
+      "page_start": 107,
+      "record_sha256": "ddb07f6a24c518585615567f19c16e0736679f05498cca9352d38818781f26ca",
+      "section": "UNICA",
+      "source_api_url": "https://sidof.segob.gob.mx/dof/sidof/notas/nota/5800942",
+      "source_id": "sidof",
       "tags": [
         {
           "confidence": "rule_match",
           "evidence": "norma",
           "name": "document_type",
           "rule_id": "document_type.norma",
-          "rule_version": "1.0",
+          "rule_version": "1.5",
           "value": "norma"
         },
         {
-          "confidence": "low",
-          "evidence": "Norma Oficial Mexicana NOM-253-SSA1-2025, Para la disposición de sangre humana y sus componentes con fines terapéuticos.",
+          "confidence": "rule_match",
+          "evidence": "norma oficial mexicana",
           "name": "topic",
-          "rule_id": "topic.other",
-          "rule_version": "1.0",
-          "value": "other"
+          "rule_id": "topic.standards",
+          "rule_version": "1.5",
+          "value": "standards"
         }
       ],
-      "title": "Norma Oficial Mexicana NOM-253-SSA1-2025, Para la disposición de sangre humana y sus componentes con fines terapéuticos."
+      "title": "Norma Oficial Mexicana NOM-253-SSA1-2025, Para la disposición de sangre humana y sus componentes con fines terapéuticos.",
+      "title_available": true
     },
     {
-      "canonical_url": "https://dof.gob.mx/nota_detalle.php?codigo=5800944&fecha=12/10/2026",
-      "code": "5800944",
+      "canonical_url": "https://sidof.segob.gob.mx/notas/5800943",
+      "code": "5800943",
+      "has_document": false,
+      "has_html": true,
+      "has_image": true,
       "issuer_primary": "PODER JUDICIAL",
       "issuer_secondary": "SUPREMA CORTE DE JUSTICIA DE LA NACION",
-      "record_sha256": "bc8d7664e0ff3ccc770d30391ca501badef1a4962a6391f1738b2e1dfe7dd842",
-      "section": "UNICA SECCION",
+      "journal_code": "330165",
+      "page_end": 0,
+      "page_start": 235,
+      "record_sha256": "1461c31947cc127f60d8abcf5ff892190e887768bcb730b320c1bd24384fde9b",
+      "section": "UNICA",
+      "source_api_url": "https://sidof.segob.gob.mx/dof/sidof/notas/nota/5800943",
+      "source_id": "sidof",
+      "tags": [],
+      "title": "Nota DOF 5800943",
+      "title_available": false
+    },
+    {
+      "canonical_url": "https://sidof.segob.gob.mx/notas/5800944",
+      "code": "5800944",
+      "has_document": true,
+      "has_html": true,
+      "has_image": true,
+      "issuer_primary": "PODER JUDICIAL",
+      "issuer_secondary": "SUPREMA CORTE DE JUSTICIA DE LA NACION",
+      "journal_code": "330165",
+      "page_end": 0,
+      "page_start": 235,
+      "record_sha256": "544e9d873eab8cc50bd38ecc283a34ca542210876861007d7809ccabb071fadb",
+      "section": "UNICA",
+      "source_api_url": "https://sidof.segob.gob.mx/dof/sidof/notas/nota/5800944",
+      "source_id": "sidof",
       "tags": [
         {
           "confidence": "rule_match",
           "evidence": "sentencia",
           "name": "document_type",
           "rule_id": "document_type.sentencia",
-          "rule_version": "1.0",
+          "rule_version": "1.5",
           "value": "sentencia"
         },
         {
-          "confidence": "low",
-          "evidence": "Sentencia dictada por el Tribunal Pleno de la Suprema Corte de Justicia de la Nación en la Controversia Constitucional 191/2026, así como el Voto Concurrente de la señora Ministra Sara Irene Herrerías Guerra.",
+          "confidence": "rule_match",
+          "evidence": "sentencia",
           "name": "topic",
-          "rule_id": "topic.other",
-          "rule_version": "1.0",
-          "value": "other"
+          "rule_id": "topic.judicial",
+          "rule_version": "1.5",
+          "value": "judicial"
         }
       ],
-      "title": "Sentencia dictada por el Tribunal Pleno de la Suprema Corte de Justicia de la Nación en la Controversia Constitucional 191/2026, así como el Voto Concurrente de la señora Ministra Sara Irene Herrerías Guerra."
+      "title": "Sentencia dictada por el Tribunal Pleno de la Suprema Corte de Justicia de la Nación en la Controversia Constitucional 191/2026, así como el Voto Concurrente de la señora Ministra Sara Irene Herrerías Guerra.",
+      "title_available": true
     },
     {
-      "canonical_url": "https://dof.gob.mx/nota_detalle.php?codigo=5800946&fecha=12/10/2026",
+      "canonical_url": "https://sidof.segob.gob.mx/notas/5800945",
+      "code": "5800945",
+      "has_document": false,
+      "has_html": true,
+      "has_image": true,
+      "issuer_primary": "ORGANISMOS AUTONOMOS",
+      "issuer_secondary": "BANCO DE MEXICO",
+      "journal_code": "330165",
+      "page_end": 0,
+      "page_start": 260,
+      "record_sha256": "5161cabfa21da44635d1d0e21fbbe17a952bddc4fad5b5688cb3301cd6f53840",
+      "section": "UNICA",
+      "source_api_url": "https://sidof.segob.gob.mx/dof/sidof/notas/nota/5800945",
+      "source_id": "sidof",
+      "tags": [],
+      "title": "Nota DOF 5800945",
+      "title_available": false
+    },
+    {
+      "canonical_url": "https://sidof.segob.gob.mx/notas/5800946",
       "code": "5800946",
+      "has_document": true,
+      "has_html": true,
+      "has_image": true,
       "issuer_primary": "ORGANISMOS AUTONOMOS",
       "issuer_secondary": "BANCO DE MEXICO",
-      "record_sha256": "b5526cbf4d957ed41414318560d27570bcc76c54b114a7e34cdfe608fc7d3f20",
-      "section": "UNICA SECCION",
+      "journal_code": "330165",
+      "page_end": 0,
+      "page_start": 260,
+      "record_sha256": "564a61342d3bd45f29bbaed79d202b721e734e87a5c5cccfe09624f41e2dd11c",
+      "section": "UNICA",
+      "source_api_url": "https://sidof.segob.gob.mx/dof/sidof/notas/nota/5800946",
+      "source_id": "sidof",
       "tags": [
         {
           "confidence": "low",
           "evidence": "Tipo de cambio para solventar obligaciones denominadas en moneda extranjera pagaderas en la República Mexicana.",
           "name": "document_type",
           "rule_id": "document_type.other",
-          "rule_version": "1.0",
+          "rule_version": "1.5",
           "value": "otro"
         },
         {
-          "confidence": "low",
-          "evidence": "Tipo de cambio para solventar obligaciones denominadas en moneda extranjera pagaderas en la República Mexicana.",
+          "confidence": "rule_match",
+          "evidence": "tipo de cambio para solventar",
+          "name": "signal",
+          "rule_id": "signal.routine_publication",
+          "rule_version": "1.5",
+          "value": "routine_publication"
+        },
+        {
+          "confidence": "rule_match",
+          "evidence": "tipo de cambio",
           "name": "topic",
-          "rule_id": "topic.other",
-          "rule_version": "1.0",
-          "value": "other"
+          "rule_id": "topic.financial",
+          "rule_version": "1.5",
+          "value": "financial"
         }
       ],
-      "title": "Tipo de cambio para solventar obligaciones denominadas en moneda extranjera pagaderas en la República Mexicana."
+      "title": "Tipo de cambio para solventar obligaciones denominadas en moneda extranjera pagaderas en la República Mexicana.",
+      "title_available": true
     },
     {
-      "canonical_url": "https://dof.gob.mx/nota_detalle.php?codigo=5800947&fecha=12/10/2026",
+      "canonical_url": "https://sidof.segob.gob.mx/notas/5800947",
       "code": "5800947",
+      "has_document": true,
+      "has_html": true,
+      "has_image": true,
       "issuer_primary": "ORGANISMOS AUTONOMOS",
       "issuer_secondary": "BANCO DE MEXICO",
-      "record_sha256": "f45ca9332807871ac9047fca080d684a796047c582c52b5922ab26349a65e87e",
-      "section": "UNICA SECCION",
+      "journal_code": "330165",
+      "page_end": 0,
+      "page_start": 261,
+      "record_sha256": "33eedf62dbe239e4c77222e1f5883f7c8963d38d8c6c0bb14fabb8cd9242a5cd",
+      "section": "UNICA",
+      "source_api_url": "https://sidof.segob.gob.mx/dof/sidof/notas/nota/5800947",
+      "source_id": "sidof",
       "tags": [
         {
           "confidence": "low",
           "evidence": "Tasas de interés interbancarias de equilibrio.",
           "name": "document_type",
           "rule_id": "document_type.other",
-          "rule_version": "1.0",
+          "rule_version": "1.5",
           "value": "otro"
         },
         {
-          "confidence": "low",
-          "evidence": "Tasas de interés interbancarias de equilibrio.",
+          "confidence": "rule_match",
+          "evidence": "tasas de interes interbancarias de equilibrio",
+          "name": "signal",
+          "rule_id": "signal.routine_publication",
+          "rule_version": "1.5",
+          "value": "routine_publication"
+        },
+        {
+          "confidence": "rule_match",
+          "evidence": "tasas de interes",
           "name": "topic",
-          "rule_id": "topic.other",
-          "rule_version": "1.0",
-          "value": "other"
+          "rule_id": "topic.financial",
+          "rule_version": "1.5",
+          "value": "financial"
         }
       ],
-      "title": "Tasas de interés interbancarias de equilibrio."
+      "title": "Tasas de interés interbancarias de equilibrio.",
+      "title_available": true
     },
     {
-      "canonical_url": "https://dof.gob.mx/nota_detalle.php?codigo=5800948&fecha=12/10/2026",
+      "canonical_url": "https://sidof.segob.gob.mx/notas/5800948",
       "code": "5800948",
+      "has_document": true,
+      "has_html": true,
+      "has_image": true,
       "issuer_primary": "ORGANISMOS AUTONOMOS",
       "issuer_secondary": "BANCO DE MEXICO",
-      "record_sha256": "04cd040160dfdcd29ecb30cdc4e4cc97de8630d21c0eae3d81b12ab508bb2e60",
-      "section": "UNICA SECCION",
+      "journal_code": "330165",
+      "page_end": 0,
+      "page_start": 261,
+      "record_sha256": "cef4e9e2435585e6a796214fc3b780675d32efc8be9f8f3e51ab0815423cce22",
+      "section": "UNICA",
+      "source_api_url": "https://sidof.segob.gob.mx/dof/sidof/notas/nota/5800948",
+      "source_id": "sidof",
       "tags": [
         {
           "confidence": "low",
           "evidence": "Tasa de interés interbancaria de equilibrio de fondeo a un día hábil bancario.",
           "name": "document_type",
           "rule_id": "document_type.other",
-          "rule_version": "1.0",
+          "rule_version": "1.5",
           "value": "otro"
+        },
+        {
+          "confidence": "rule_match",
+          "evidence": "tasa de interes interbancaria de equilibrio",
+          "name": "signal",
+          "rule_id": "signal.routine_publication",
+          "rule_version": "1.5",
+          "value": "routine_publication"
         },
         {
           "confidence": "rule_match",
           "evidence": "tasa de interes",
           "name": "topic",
           "rule_id": "topic.financial",
-          "rule_version": "1.0",
+          "rule_version": "1.5",
           "value": "financial"
         }
       ],
-      "title": "Tasa de interés interbancaria de equilibrio de fondeo a un día hábil bancario."
+      "title": "Tasa de interés interbancaria de equilibrio de fondeo a un día hábil bancario.",
+      "title_available": true
     },
     {
-      "canonical_url": "https://dof.gob.mx/nota_detalle.php?codigo=5800949&fecha=12/10/2026",
+      "canonical_url": "https://sidof.segob.gob.mx/notas/5800949",
       "code": "5800949",
+      "has_document": true,
+      "has_html": true,
+      "has_image": true,
       "issuer_primary": "ORGANISMOS AUTONOMOS",
       "issuer_secondary": "BANCO DE MEXICO",
-      "record_sha256": "be11c3f208fef45acd452dc72b8a1727c0e4ea3628a6e6f83cbbf47a5204bcfe",
-      "section": "UNICA SECCION",
+      "journal_code": "330165",
+      "page_end": 0,
+      "page_start": 261,
+      "record_sha256": "f45cc6eff2a80408be79c070d0f42d7ee8c1aaae42318669f6b6d6d125a1c0c7",
+      "section": "UNICA",
+      "source_api_url": "https://sidof.segob.gob.mx/dof/sidof/notas/nota/5800949",
+      "source_id": "sidof",
       "tags": [
         {
           "confidence": "low",
           "evidence": "Costo de captación a plazo de pasivos denominados en dólares de Estados Unidos de América, a cargo de las instituciones de banca múltiple del país (CCP- Dólares).",
           "name": "document_type",
           "rule_id": "document_type.other",
-          "rule_version": "1.0",
+          "rule_version": "1.5",
           "value": "otro"
         },
         {
@@ -237,34 +444,62 @@
           "evidence": "plazo",
           "name": "signal",
           "rule_id": "signal.contains_deadline",
-          "rule_version": "1.0",
+          "rule_version": "1.5",
           "value": "contains_deadline"
         },
         {
-          "confidence": "low",
-          "evidence": "Costo de captación a plazo de pasivos denominados en dólares de Estados Unidos de América, a cargo de las instituciones de banca múltiple del país (CCP- Dólares).",
+          "confidence": "rule_match",
+          "evidence": "captacion",
           "name": "topic",
-          "rule_id": "topic.other",
-          "rule_version": "1.0",
-          "value": "other"
+          "rule_id": "topic.financial",
+          "rule_version": "1.5",
+          "value": "financial"
         }
       ],
-      "title": "Costo de captación a plazo de pasivos denominados en dólares de Estados Unidos de América, a cargo de las instituciones de banca múltiple del país (CCP- Dólares)."
+      "title": "Costo de captación a plazo de pasivos denominados en dólares de Estados Unidos de América, a cargo de las instituciones de banca múltiple del país (CCP- Dólares).",
+      "title_available": true
     },
     {
-      "canonical_url": "https://dof.gob.mx/nota_detalle.php?codigo=5800951&fecha=12/10/2026",
-      "code": "5800951",
+      "canonical_url": "https://sidof.segob.gob.mx/notas/5800950",
+      "code": "5800950",
+      "has_document": false,
+      "has_html": true,
+      "has_image": true,
       "issuer_primary": "ORGANISMOS AUTONOMOS",
       "issuer_secondary": "INSTITUTO NACIONAL ELECTORAL",
-      "record_sha256": "06781d53881d29a730fe44cdb45397eec1b71f81c5d327c5203066fead22d22d",
-      "section": "UNICA SECCION",
+      "journal_code": "330165",
+      "page_end": 0,
+      "page_start": 262,
+      "record_sha256": "d1a0bca903d37a822bcbe005780ed5bc0203584540c393f00aa434ca3ca8b122",
+      "section": "UNICA",
+      "source_api_url": "https://sidof.segob.gob.mx/dof/sidof/notas/nota/5800950",
+      "source_id": "sidof",
+      "tags": [],
+      "title": "Nota DOF 5800950",
+      "title_available": false
+    },
+    {
+      "canonical_url": "https://sidof.segob.gob.mx/notas/5800951",
+      "code": "5800951",
+      "has_document": true,
+      "has_html": true,
+      "has_image": true,
+      "issuer_primary": "ORGANISMOS AUTONOMOS",
+      "issuer_secondary": "INSTITUTO NACIONAL ELECTORAL",
+      "journal_code": "330165",
+      "page_end": 0,
+      "page_start": 262,
+      "record_sha256": "32b6c4bd8b248a6b34031e9807d872be5efa91d02f3838eb2158e25ed2542bd1",
+      "section": "UNICA",
+      "source_api_url": "https://sidof.segob.gob.mx/dof/sidof/notas/nota/5800951",
+      "source_id": "sidof",
       "tags": [
         {
           "confidence": "rule_match",
           "evidence": "acuerdo",
           "name": "document_type",
           "rule_id": "document_type.acuerdo",
-          "rule_version": "1.0",
+          "rule_version": "1.5",
           "value": "acuerdo"
         },
         {
@@ -272,45 +507,443 @@
           "evidence": "datos personales",
           "name": "topic",
           "rule_id": "topic.data_protection",
-          "rule_version": "1.0",
+          "rule_version": "1.5",
           "value": "data_protection"
+        },
+        {
+          "confidence": "rule_match",
+          "evidence": "electoral",
+          "name": "topic",
+          "rule_id": "topic.electoral",
+          "rule_version": "1.5",
+          "value": "electoral"
         }
       ],
-      "title": "Acuerdo del Consejo General del Instituto Nacional Electoral por el que se aprueba la nueva integración y presidencias de las Comisiones Permanentes, así como de los demás órganos auxiliares del Consejo General del Instituto Nacional Electoral y la creación de las Comisiones Temporales del Voto de las y los Mexicanos Residentes en el Extranjero, así como de Transparencia, Acceso a la Información y Protección de Datos Personales."
+      "title": "Acuerdo del Consejo General del Instituto Nacional Electoral por el que se aprueba la nueva integración y presidencias de las Comisiones Permanentes, así como de los demás órganos auxiliares del Consejo General del Instituto Nacional Electoral y la creación de las Comisiones Temporales del Voto de las y los Mexicanos Residentes en el Extranjero, así como de Transparencia, Acceso a la Información y Protección de Datos Personales.",
+      "title_available": true
     },
     {
-      "canonical_url": "https://dof.gob.mx/nota_detalle.php?codigo=5800953&fecha=12/10/2026",
+      "canonical_url": "https://sidof.segob.gob.mx/notas/5800952",
+      "code": "5800952",
+      "has_document": false,
+      "has_html": true,
+      "has_image": true,
+      "issuer_primary": "ORGANISMOS AUTONOMOS",
+      "issuer_secondary": "TRIBUNAL FEDERAL DE JUSTICIA ADMINISTRATIVA",
+      "journal_code": "330165",
+      "page_end": 0,
+      "page_start": 286,
+      "record_sha256": "d57fba81922aef593bc71155eb4057a063561a0999d4751037cbbc14a2cd65ce",
+      "section": "UNICA",
+      "source_api_url": "https://sidof.segob.gob.mx/dof/sidof/notas/nota/5800952",
+      "source_id": "sidof",
+      "tags": [],
+      "title": "Nota DOF 5800952",
+      "title_available": false
+    },
+    {
+      "canonical_url": "https://sidof.segob.gob.mx/notas/5800953",
       "code": "5800953",
-      "issuer_primary": "TRIBUNAL FEDERAL DE JUSTICIA ADMINISTRATIVA",
-      "issuer_secondary": null,
-      "record_sha256": "2b5867a8aec2e1088b1614bcafb8684526aa7eaacfc13d1831bcdfc3f3d1ee89",
-      "section": "UNICA SECCION",
+      "has_document": true,
+      "has_html": true,
+      "has_image": true,
+      "issuer_primary": "ORGANISMOS AUTONOMOS",
+      "issuer_secondary": "TRIBUNAL FEDERAL DE JUSTICIA ADMINISTRATIVA",
+      "journal_code": "330165",
+      "page_end": 0,
+      "page_start": 286,
+      "record_sha256": "4d0d25623adfafd9ce3aab6fd74793fde23307e67795d74cd59b76607cdad060",
+      "section": "UNICA",
+      "source_api_url": "https://sidof.segob.gob.mx/dof/sidof/notas/nota/5800953",
+      "source_id": "sidof",
       "tags": [
         {
           "confidence": "rule_match",
           "evidence": "acuerdo",
           "name": "document_type",
           "rule_id": "document_type.acuerdo",
-          "rule_version": "1.0",
+          "rule_version": "1.5",
           "value": "acuerdo"
         },
         {
           "confidence": "low",
-          "evidence": "Acuerdo SRNL/1/2026 mediante el cual se da a conocer la suspensión de actividades jurisdiccionales en las Salas Regionales en Nuevo León del Tribunal Federal de Justicia Administrativa por causa de fuerza mayor.",
+          "evidence": "TRIBUNAL FEDERAL DE JUSTICIA ADMINISTRATIVA",
+          "name": "topic",
+          "rule_id": "topic.issuer.judicial",
+          "rule_version": "1.5",
+          "value": "judicial"
+        }
+      ],
+      "title": "Acuerdo SRNL/1/2026 mediante el cual se da a conocer la suspensión de actividades jurisdiccionales en las Salas Regionales en Nuevo León del Tribunal Federal de Justicia Administrativa por causa de fuerza mayor.",
+      "title_available": true
+    },
+    {
+      "canonical_url": "https://sidof.segob.gob.mx/notas/5800954",
+      "code": "5800954",
+      "has_document": true,
+      "has_html": true,
+      "has_image": true,
+      "issuer_primary": "AVISOS JUDICIALES Y GENERALES",
+      "issuer_secondary": null,
+      "journal_code": "330165",
+      "page_end": 0,
+      "page_start": 287,
+      "record_sha256": "1a5b23e15390fae6429e650e0b2e08005b20cfaa7a3c28b738452be3e279fae1",
+      "section": "UNICA",
+      "source_api_url": "https://sidof.segob.gob.mx/dof/sidof/notas/nota/5800954",
+      "source_id": "sidof",
+      "tags": [
+        {
+          "confidence": "rule_match",
+          "evidence": "aviso",
+          "name": "document_type",
+          "rule_id": "document_type.aviso",
+          "rule_version": "1.5",
+          "value": "aviso"
+        },
+        {
+          "confidence": "low",
+          "evidence": "Aviso REF:580574",
           "name": "topic",
           "rule_id": "topic.other",
-          "rule_version": "1.0",
+          "rule_version": "1.5",
           "value": "other"
         }
       ],
-      "title": "Acuerdo SRNL/1/2026 mediante el cual se da a conocer la suspensión de actividades jurisdiccionales en las Salas Regionales en Nuevo León del Tribunal Federal de Justicia Administrativa por causa de fuerza mayor."
+      "title": "Aviso REF:580574",
+      "title_available": true
+    },
+    {
+      "canonical_url": "https://sidof.segob.gob.mx/notas/5800955",
+      "code": "5800955",
+      "has_document": true,
+      "has_html": true,
+      "has_image": true,
+      "issuer_primary": "AVISOS JUDICIALES Y GENERALES",
+      "issuer_secondary": null,
+      "journal_code": "330165",
+      "page_end": 0,
+      "page_start": 287,
+      "record_sha256": "7e38cfb0ca996c0d2b8526ea5b5404affeafdbef56b93988e0c3c8e00cfa34d0",
+      "section": "UNICA",
+      "source_api_url": "https://sidof.segob.gob.mx/dof/sidof/notas/nota/5800955",
+      "source_id": "sidof",
+      "tags": [
+        {
+          "confidence": "rule_match",
+          "evidence": "aviso",
+          "name": "document_type",
+          "rule_id": "document_type.aviso",
+          "rule_version": "1.5",
+          "value": "aviso"
+        },
+        {
+          "confidence": "low",
+          "evidence": "Aviso REF:581082",
+          "name": "topic",
+          "rule_id": "topic.other",
+          "rule_version": "1.5",
+          "value": "other"
+        }
+      ],
+      "title": "Aviso REF:581082",
+      "title_available": true
+    },
+    {
+      "canonical_url": "https://sidof.segob.gob.mx/notas/5800956",
+      "code": "5800956",
+      "has_document": true,
+      "has_html": true,
+      "has_image": true,
+      "issuer_primary": "AVISOS JUDICIALES Y GENERALES",
+      "issuer_secondary": null,
+      "journal_code": "330165",
+      "page_end": 0,
+      "page_start": 287,
+      "record_sha256": "b9ac03cd518b6d9b754ecf7464f475d1c3b0df093cfa7ee41f9a34cb6d2d4dd8",
+      "section": "UNICA",
+      "source_api_url": "https://sidof.segob.gob.mx/dof/sidof/notas/nota/5800956",
+      "source_id": "sidof",
+      "tags": [
+        {
+          "confidence": "rule_match",
+          "evidence": "aviso",
+          "name": "document_type",
+          "rule_id": "document_type.aviso",
+          "rule_version": "1.5",
+          "value": "aviso"
+        },
+        {
+          "confidence": "low",
+          "evidence": "Aviso REF:581073",
+          "name": "topic",
+          "rule_id": "topic.other",
+          "rule_version": "1.5",
+          "value": "other"
+        }
+      ],
+      "title": "Aviso REF:581073",
+      "title_available": true
+    },
+    {
+      "canonical_url": "https://sidof.segob.gob.mx/notas/5800957",
+      "code": "5800957",
+      "has_document": true,
+      "has_html": true,
+      "has_image": true,
+      "issuer_primary": "AVISOS JUDICIALES Y GENERALES",
+      "issuer_secondary": null,
+      "journal_code": "330165",
+      "page_end": 0,
+      "page_start": 287,
+      "record_sha256": "09d2af7b14fd076af3b4e2cdd9c56e43acdeecc8c86d6f6efe3af779b4cd180a",
+      "section": "UNICA",
+      "source_api_url": "https://sidof.segob.gob.mx/dof/sidof/notas/nota/5800957",
+      "source_id": "sidof",
+      "tags": [
+        {
+          "confidence": "rule_match",
+          "evidence": "aviso",
+          "name": "document_type",
+          "rule_id": "document_type.aviso",
+          "rule_version": "1.5",
+          "value": "aviso"
+        },
+        {
+          "confidence": "low",
+          "evidence": "Aviso REF:580560",
+          "name": "topic",
+          "rule_id": "topic.other",
+          "rule_version": "1.5",
+          "value": "other"
+        }
+      ],
+      "title": "Aviso REF:580560",
+      "title_available": true
+    },
+    {
+      "canonical_url": "https://sidof.segob.gob.mx/notas/5800958",
+      "code": "5800958",
+      "has_document": true,
+      "has_html": true,
+      "has_image": true,
+      "issuer_primary": "AVISOS JUDICIALES Y GENERALES",
+      "issuer_secondary": null,
+      "journal_code": "330165",
+      "page_end": 0,
+      "page_start": 287,
+      "record_sha256": "61c4fc4f95d2855a01f156a17be53bc2b6909c92b11d5d9169390ee337484664",
+      "section": "UNICA",
+      "source_api_url": "https://sidof.segob.gob.mx/dof/sidof/notas/nota/5800958",
+      "source_id": "sidof",
+      "tags": [
+        {
+          "confidence": "rule_match",
+          "evidence": "aviso",
+          "name": "document_type",
+          "rule_id": "document_type.aviso",
+          "rule_version": "1.5",
+          "value": "aviso"
+        },
+        {
+          "confidence": "low",
+          "evidence": "Aviso REF:580448",
+          "name": "topic",
+          "rule_id": "topic.other",
+          "rule_version": "1.5",
+          "value": "other"
+        }
+      ],
+      "title": "Aviso REF:580448",
+      "title_available": true
+    },
+    {
+      "canonical_url": "https://sidof.segob.gob.mx/notas/5800959",
+      "code": "5800959",
+      "has_document": true,
+      "has_html": true,
+      "has_image": true,
+      "issuer_primary": "AVISOS JUDICIALES Y GENERALES",
+      "issuer_secondary": null,
+      "journal_code": "330165",
+      "page_end": 0,
+      "page_start": 287,
+      "record_sha256": "e92fc60f0c520d358e9a64a83a382e5287fa8c7120820d758b5e1d5cab61aee9",
+      "section": "UNICA",
+      "source_api_url": "https://sidof.segob.gob.mx/dof/sidof/notas/nota/5800959",
+      "source_id": "sidof",
+      "tags": [
+        {
+          "confidence": "rule_match",
+          "evidence": "aviso",
+          "name": "document_type",
+          "rule_id": "document_type.aviso",
+          "rule_version": "1.5",
+          "value": "aviso"
+        },
+        {
+          "confidence": "low",
+          "evidence": "Aviso REF:581089",
+          "name": "topic",
+          "rule_id": "topic.other",
+          "rule_version": "1.5",
+          "value": "other"
+        }
+      ],
+      "title": "Aviso REF:581089",
+      "title_available": true
+    },
+    {
+      "canonical_url": "https://sidof.segob.gob.mx/notas/5800960",
+      "code": "5800960",
+      "has_document": true,
+      "has_html": true,
+      "has_image": true,
+      "issuer_primary": "AVISOS JUDICIALES Y GENERALES",
+      "issuer_secondary": null,
+      "journal_code": "330165",
+      "page_end": 0,
+      "page_start": 287,
+      "record_sha256": "2362f3420867df07b50485d8dad1bddf5923f7980347b14419f3713938ae0d64",
+      "section": "UNICA",
+      "source_api_url": "https://sidof.segob.gob.mx/dof/sidof/notas/nota/5800960",
+      "source_id": "sidof",
+      "tags": [
+        {
+          "confidence": "rule_match",
+          "evidence": "aviso",
+          "name": "document_type",
+          "rule_id": "document_type.aviso",
+          "rule_version": "1.5",
+          "value": "aviso"
+        },
+        {
+          "confidence": "low",
+          "evidence": "Aviso REF:581086",
+          "name": "topic",
+          "rule_id": "topic.other",
+          "rule_version": "1.5",
+          "value": "other"
+        }
+      ],
+      "title": "Aviso REF:581086",
+      "title_available": true
+    },
+    {
+      "canonical_url": "https://sidof.segob.gob.mx/notas/5800961",
+      "code": "5800961",
+      "has_document": true,
+      "has_html": true,
+      "has_image": true,
+      "issuer_primary": "AVISOS JUDICIALES Y GENERALES",
+      "issuer_secondary": null,
+      "journal_code": "330165",
+      "page_end": 0,
+      "page_start": 287,
+      "record_sha256": "03bc262c1c35c8a414885b3391f9a78c3c12c5d1cf319bd112f7cfc482f26809",
+      "section": "UNICA",
+      "source_api_url": "https://sidof.segob.gob.mx/dof/sidof/notas/nota/5800961",
+      "source_id": "sidof",
+      "tags": [
+        {
+          "confidence": "rule_match",
+          "evidence": "aviso",
+          "name": "document_type",
+          "rule_id": "document_type.aviso",
+          "rule_version": "1.5",
+          "value": "aviso"
+        },
+        {
+          "confidence": "low",
+          "evidence": "Aviso REF:581013",
+          "name": "topic",
+          "rule_id": "topic.other",
+          "rule_version": "1.5",
+          "value": "other"
+        }
+      ],
+      "title": "Aviso REF:581013",
+      "title_available": true
+    },
+    {
+      "canonical_url": "https://sidof.segob.gob.mx/notas/5800962",
+      "code": "5800962",
+      "has_document": true,
+      "has_html": true,
+      "has_image": true,
+      "issuer_primary": "AVISOS JUDICIALES Y GENERALES",
+      "issuer_secondary": null,
+      "journal_code": "330165",
+      "page_end": 0,
+      "page_start": 287,
+      "record_sha256": "6407516283b30e64d243a152b15d076e8ff9566644431be2dbbccc3715acaf1e",
+      "section": "UNICA",
+      "source_api_url": "https://sidof.segob.gob.mx/dof/sidof/notas/nota/5800962",
+      "source_id": "sidof",
+      "tags": [
+        {
+          "confidence": "rule_match",
+          "evidence": "aviso",
+          "name": "document_type",
+          "rule_id": "document_type.aviso",
+          "rule_version": "1.5",
+          "value": "aviso"
+        },
+        {
+          "confidence": "low",
+          "evidence": "Aviso REF:580450",
+          "name": "topic",
+          "rule_id": "topic.other",
+          "rule_version": "1.5",
+          "value": "other"
+        }
+      ],
+      "title": "Aviso REF:580450",
+      "title_available": true
+    },
+    {
+      "canonical_url": "https://sidof.segob.gob.mx/notas/5800963",
+      "code": "5800963",
+      "has_document": true,
+      "has_html": true,
+      "has_image": true,
+      "issuer_primary": "AVISOS JUDICIALES Y GENERALES",
+      "issuer_secondary": null,
+      "journal_code": "330165",
+      "page_end": 0,
+      "page_start": 287,
+      "record_sha256": "ad19598e90562673d7417c07eaa0a0b48726b5f5350aaa69b1b1a04017ded970",
+      "section": "UNICA",
+      "source_api_url": "https://sidof.segob.gob.mx/dof/sidof/notas/nota/5800963",
+      "source_id": "sidof",
+      "tags": [
+        {
+          "confidence": "rule_match",
+          "evidence": "aviso",
+          "name": "document_type",
+          "rule_id": "document_type.aviso",
+          "rule_version": "1.5",
+          "value": "aviso"
+        },
+        {
+          "confidence": "low",
+          "evidence": "Aviso REF:580444",
+          "name": "topic",
+          "rule_id": "topic.other",
+          "rule_version": "1.5",
+          "value": "other"
+        }
+      ],
+      "title": "Aviso REF:580444",
+      "title_available": true
     }
   ],
   "schema_version": "1.1",
   "source": {
     "edition": "matutina",
-    "index_url": "https://dof.gob.mx/index_113.php?year=2026&month=10&day=12",
-    "name": "DOF official index",
-    "publication_date": "2026-10-12"
+    "index_url": "https://sidof.segob.gob.mx/dof/sidof/notas/12-10-2026",
+    "name": "SIDOF open data",
+    "publication_date": "2026-10-12",
+    "source_id": "sidof"
   }
 }

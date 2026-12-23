@@ -1,51 +1,58 @@
 {
   "edition": "matutina",
-  "generated_at": "2026-10-30T01:58:46+00:00",
+  "generated_at": "2026-12-23T17:33:23+00:00",
   "insights": {
     "by_document_type": {
       "acuerdo": 7,
-      "aviso": 1,
+      "aviso": 41,
       "circular": 2,
       "convenio": 1,
-      "otro": 8,
+      "otro": 73,
       "sentencia": 1
     },
     "by_issuer": {
-      "AUDITORIA SUPERIOR DE LA FEDERACION": 1,
-      "BANCO DE MEXICO": 3,
-      "FISCALIA GENERAL DE LA REPUBLICA": 1,
-      "INSTITUTO NACIONAL ELECTORAL": 3,
-      "SECRETARIA ANTICORRUPCION Y BUEN GOBIERNO": 2,
-      "SECRETARIA DE CIENCIA, HUMANIDADES, TECNOLOGIA E INNOVACION": 1,
-      "SECRETARIA DE ECONOMIA": 1,
-      "SECRETARIA DE ENERGIA": 1,
-      "SECRETARIA DE HACIENDA Y CREDITO PUBLICO": 2,
-      "SECRETARIA DE MARINA": 2,
-      "SECRETARIA DEL TRABAJO Y PREVISION SOCIAL": 1,
-      "SUPREMA CORTE DE JUSTICIA DE LA NACION": 2
+      "AUDITORIA SUPERIOR DE LA FEDERACION": 2,
+      "AVISOS JUDICIALES Y GENERALES": 40,
+      "BANCO DE MEXICO": 4,
+      "CONVOCATORIAS PARA CONCURSOS DE ADQUISICIONES, ARRENDAMIENTOS, OBRAS Y SERVICIOS DEL SECTOR PUBLICO": 65,
+      "FISCALIA GENERAL DE LA REPUBLICA": 2,
+      "INSTITUTO NACIONAL ELECTORAL": 4,
+      "SECRETARIA ANTICORRUPCION Y BUEN GOBIERNO": 3,
+      "SECRETARIA DE CIENCIA, HUMANIDADES, TECNOLOGIA E INNOVACION": 2,
+      "SECRETARIA DE ECONOMIA": 2,
+      "SECRETARIA DE ENERGIA": 2,
+      "SECRETARIA DE HACIENDA Y CREDITO PUBLICO": 3,
+      "SECRETARIA DE MARINA": 3,
+      "SECRETARIA DEL TRABAJO Y PREVISION SOCIAL": 2,
+      "SUPREMA CORTE DE JUSTICIA DE LA NACION": 3
     },
     "by_topic": {
-      "energy": 1,
-      "environment": 2,
-      "financial": 1,
+      "administrative_organization": 1,
+      "electoral": 3,
+      "energy": 15,
+      "environment": 3,
+      "financial": 7,
+      "fiscal": 2,
+      "health": 3,
+      "intergovernmental": 1,
+      "judicial": 3,
       "labor": 2,
-      "other": 14,
-      "trade": 1
+      "other": 81,
+      "public_integrity": 3,
+      "trade": 1,
+      "transport": 7
     }
   },
   "normalized_path": "data/normalized/2026-10-29/matutina.json",
-  "normalized_sha256": "acc0b27749dab6e604cba9202add0e47664d214b39ff265ac5fe4e34956bde48",
-  "note_count": 20,
-  "parser_version": "1.1",
+  "normalized_sha256": "6b4ad066d9663cd299be6e4f9675a660d7fde5712d5db36178d5e72233daa411",
+  "note_count": 137,
+  "parser_version": "sidof-1.1",
   "publication_date": "2026-10-29",
   "schema_version": "1.1",
   "source": {
-    "content_type": "text/html",
-    "http_status": 200,
-    "index_url": "https://dof.gob.mx/index_113.php?year=2026&month=10&day=29",
-    "raw_retained": false,
-    "raw_sha256": "f59cb8b7a108ecf39f3b5b20b3f6c8f2d72ff237312f1a23a084b19997440d03",
-    "raw_size": 90827
+    "authority": "primary",
+    "source_id": "sidof",
+    "url": "https://sidof.segob.gob.mx/dof/sidof/notas/29-10-2026"
   },
-  "status": "no_change"
+  "status": "changed"
 }

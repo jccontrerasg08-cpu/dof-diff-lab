@@ -1,42 +1,46 @@
 {
   "edition": "matutina",
-  "generated_at": "2026-10-20T01:06:07+00:00",
+  "generated_at": "2026-12-23T17:50:15+00:00",
   "insights": {
     "by_document_type": {
       "acuerdo": 3,
+      "aviso": 33,
       "convenio": 1,
       "otro": 5,
       "sentencia": 1
     },
     "by_issuer": {
-      "BANCO DE MEXICO": 3,
-      "INSTITUTO NACIONAL DE ESTADISTICA Y GEOGRAFIA": 1,
-      "INSTITUTO NACIONAL ELECTORAL": 1,
-      "SECRETARIA DE ECONOMIA": 1,
-      "SECRETARIA DE MARINA": 1,
-      "SECRETARIA DE SALUD": 1,
-      "SECRETARIA DEL TRABAJO Y PREVISION SOCIAL": 1,
-      "SUPREMA CORTE DE JUSTICIA DE LA NACION": 1
+      "AVISOS JUDICIALES Y GENERALES": 33,
+      "BANCO DE MEXICO": 4,
+      "INSTITUTO NACIONAL DE ESTADISTICA Y GEOGRAFIA": 2,
+      "INSTITUTO NACIONAL ELECTORAL": 2,
+      "SECRETARIA DE ECONOMIA": 2,
+      "SECRETARIA DE MARINA": 2,
+      "SECRETARIA DE SALUD": 2,
+      "SECRETARIA DEL TRABAJO Y PREVISION SOCIAL": 2,
+      "SUPREMA CORTE DE JUSTICIA DE LA NACION": 2
     },
     "by_topic": {
-      "financial": 1,
+      "electoral": 1,
+      "financial": 4,
       "health": 1,
-      "other": 8
+      "intergovernmental": 1,
+      "judicial": 1,
+      "other": 33,
+      "public_integrity": 1,
+      "transport": 1
     }
   },
   "normalized_path": "data/normalized/2026-10-19/matutina.json",
-  "normalized_sha256": "acb80080f9d3c63293753b865cb72bc75a9fe4427cbe31f33a0e00b39c19af51",
-  "note_count": 10,
-  "parser_version": "1.1",
+  "normalized_sha256": "5abbdd65a23cf5fabebb6dbd1247f35eb0da66e8fd2dea6c96745f6c7e805410",
+  "note_count": 51,
+  "parser_version": "sidof-1.1",
   "publication_date": "2026-10-19",
   "schema_version": "1.1",
   "source": {
-    "content_type": "text/html",
-    "http_status": 200,
-    "index_url": "https://dof.gob.mx/index_113.php?year=2026&month=10&day=19",
-    "raw_retained": false,
-    "raw_sha256": "b9c1efb37b946791ef894d6498d09a107cb5cd257a4c50a0946d843e4d87902b",
-    "raw_size": 68317
+    "authority": "primary",
+    "source_id": "sidof",
+    "url": "https://sidof.segob.gob.mx/dof/sidof/notas/19-10-2026"
   },
-  "status": "no_change"
+  "status": "changed"
 }

@@ -1,32 +1,58 @@
 {
   "edition": "matutina",
-  "generated_at": "2026-10-15T00:33:14+00:00",
+  "generated_at": "2026-12-23T17:52:59+00:00",
   "insights": {
     "by_document_type": {
-      "acuerdo": 1,
-      "decreto": 2
+      "acuerdo": 4,
+      "aviso": 33,
+      "circular": 1,
+      "convenio": 1,
+      "decreto": 2,
+      "otro": 18,
+      "resolucion": 1,
+      "sentencia": 1
     },
     "by_issuer": {
-      "PRESIDENCIA DE LA REPUBLICA": 2,
-      "SECRETARIA DE MEDIO AMBIENTE Y RECURSOS NATURALES": 1
+      "AVISOS JUDICIALES Y GENERALES": 33,
+      "BANCO DE MEXICO": 4,
+      "COMISION NACIONAL ANTIMONOPOLIO": 2,
+      "CONVOCATORIAS PARA CONCURSOS DE PLAZAS VACANTES DEL SERVICIO PROFESIONAL DE CARRERA EN LA ADMINISTRACION PUBLICA FEDERAL": 13,
+      "INSTITUTO NACIONAL ELECTORAL": 2,
+      "ORGANO DE ADMINISTRACION JUDICIAL": 2,
+      "PETROLEOS MEXICANOS": 2,
+      "PRESIDENCIA DE LA REPUBLICA": 3,
+      "SECRETARIA ANTICORRUPCION Y BUEN GOBIERNO": 2,
+      "SECRETARIA DE ENERGIA": 2,
+      "SECRETARIA DE GOBERNACION": 2,
+      "SECRETARIA DE HACIENDA Y CREDITO PUBLICO": 2,
+      "SECRETARIA DE SALUD": 2,
+      "SUPREMA CORTE DE JUSTICIA DE LA NACION": 2
     },
     "by_topic": {
-      "other": 3
+      "administrative_organization": 1,
+      "electoral": 1,
+      "energy": 3,
+      "environment": 4,
+      "financial": 3,
+      "fiscal": 1,
+      "health": 1,
+      "intergovernmental": 1,
+      "judicial": 3,
+      "labor": 1,
+      "land": 2,
+      "other": 41
     }
   },
   "normalized_path": "data/normalized/2026-10-14/matutina.json",
-  "normalized_sha256": "fd892ae16658da9b1239491d2496eed696caccf02b7f7c3c56960f15db3a5fdc",
-  "note_count": 3,
-  "parser_version": "1.1",
+  "normalized_sha256": "caafba0aaa6f0391e908265d32e24c0ed45757997c157a62796703a3c29c4c6f",
+  "note_count": 73,
+  "parser_version": "sidof-1.1",
   "publication_date": "2026-10-14",
   "schema_version": "1.1",
   "source": {
-    "content_type": "text/html",
-    "http_status": 200,
-    "index_url": "https://dof.gob.mx/index_113.php?year=2026&month=10&day=14",
-    "raw_retained": false,
-    "raw_sha256": "6a1b9aafa4cfd4af6912c1c4378f7ee5196f525babd18683eb8edf3260413516",
-    "raw_size": 53366
+    "authority": "primary",
+    "source_id": "sidof",
+    "url": "https://sidof.segob.gob.mx/dof/sidof/notas/14-10-2026"
   },
   "status": "changed"
 }

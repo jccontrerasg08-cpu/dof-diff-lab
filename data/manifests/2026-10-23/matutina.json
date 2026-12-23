@@ -1,34 +1,47 @@
 {
   "edition": "matutina",
-  "generated_at": "2026-10-24T00:44:41+00:00",
+  "generated_at": "2026-12-23T17:41:17+00:00",
   "insights": {
     "by_document_type": {
-      "acuerdo": 3,
-      "decreto": 4
+      "aviso": 46,
+      "otro": 13,
+      "resolucion": 1,
+      "sentencia": 1
     },
     "by_issuer": {
-      "PRESIDENCIA DE LA REPUBLICA": 4,
-      "SECRETARIA DE HACIENDA Y CREDITO PUBLICO": 3
+      "AVISOS JUDICIALES Y GENERALES": 45,
+      "BANCO DE MEXICO": 5,
+      "FISCALIA GENERAL DE LA REPUBLICA": 3,
+      "INSTITUTO NACIONAL DE ESTADISTICA Y GEOGRAFIA": 2,
+      "INSTITUTO NACIONAL ELECTORAL": 3,
+      "SECRETARIA DE CIENCIA, HUMANIDADES, TECNOLOGIA E INNOVACION": 2,
+      "SECRETARIA DE ECONOMIA": 2,
+      "SECRETARIA DE HACIENDA Y CREDITO PUBLICO": 4,
+      "SECRETARIA DE SALUD": 2,
+      "SUPREMA CORTE DE JUSTICIA DE LA NACION": 2
     },
     "by_topic": {
-      "fiscal": 2,
-      "other": 4,
+      "electoral": 2,
+      "environment": 1,
+      "financial": 5,
+      "fiscal": 3,
+      "health": 1,
+      "judicial": 3,
+      "other": 45,
+      "public_integrity": 1,
       "trade": 1
     }
   },
   "normalized_path": "data/normalized/2026-10-23/matutina.json",
-  "normalized_sha256": "06129158d086b4ca0b692035cd3ce5969de0571482f5915e37e6e02a4c7a98e8",
-  "note_count": 7,
-  "parser_version": "1.1",
+  "normalized_sha256": "360186b800f5ee3c9c3bb294fafb6d3cea2225be1fcb17e7d40b0bb2497c9a0e",
+  "note_count": 70,
+  "parser_version": "sidof-1.1",
   "publication_date": "2026-10-23",
   "schema_version": "1.1",
   "source": {
-    "content_type": "text/html",
-    "http_status": 200,
-    "index_url": "https://dof.gob.mx/index_113.php?year=2026&month=10&day=23",
-    "raw_retained": false,
-    "raw_sha256": "3d23a56167dc179f51f04a3f6ddb01b4c46302721962b8cf8f8eed475710b2b4",
-    "raw_size": 61446
+    "authority": "primary",
+    "source_id": "sidof",
+    "url": "https://sidof.segob.gob.mx/dof/sidof/notas/23-10-2026"
   },
   "status": "changed"
 }

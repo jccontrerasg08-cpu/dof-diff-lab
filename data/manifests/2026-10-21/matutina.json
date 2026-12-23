@@ -1,30 +1,54 @@
 {
   "edition": "matutina",
-  "generated_at": "2026-10-22T00:42:00+00:00",
+  "generated_at": "2026-12-23T17:47:40+00:00",
   "insights": {
     "by_document_type": {
-      "decreto": 1
+      "acuerdo": 4,
+      "aviso": 81,
+      "convenio": 1,
+      "norma": 2,
+      "otro": 21,
+      "resolucion": 1,
+      "sentencia": 1
     },
     "by_issuer": {
-      "PRESIDENCIA DE LA REPUBLICA": 1
+      "AVISOS JUDICIALES Y GENERALES": 81,
+      "BANCO DE MEXICO": 4,
+      "COMISION NACIONAL ANTIMONOPOLIO": 2,
+      "COMISION REGULADORA DE TELECOMUNICACIONES": 2,
+      "CONVOCATORIAS PARA CONCURSOS DE PLAZAS VACANTES DEL SERVICIO PROFESIONAL DE CARRERA EN LA ADMINISTRACION PUBLICA FEDERAL": 16,
+      "INSTITUTO MEXICANO DE LA PROPIEDAD INDUSTRIAL": 2,
+      "INSTITUTO MEXICANO DEL SEGURO SOCIAL": 2,
+      "INSTITUTO NACIONAL ELECTORAL": 2,
+      "ORGANO DE ADMINISTRACION JUDICIAL": 3,
+      "SECRETARIA DE SALUD": 3,
+      "SECRETARIA DEL TRABAJO Y PREVISION SOCIAL": 2,
+      "SUPREMA CORTE DE JUSTICIA DE LA NACION": 2
     },
     "by_topic": {
-      "other": 1
+      "electoral": 1,
+      "environment": 1,
+      "financial": 5,
+      "fiscal": 1,
+      "health": 5,
+      "intellectual_property": 1,
+      "intergovernmental": 1,
+      "judicial": 1,
+      "labor": 1,
+      "other": 95,
+      "standards": 2
     }
   },
   "normalized_path": "data/normalized/2026-10-21/matutina.json",
-  "normalized_sha256": "fec5b4677b6d958ca90c42f623f8dc0d749788a0e9fb49c6492a33b1d9f93aed",
-  "note_count": 1,
-  "parser_version": "1.1",
+  "normalized_sha256": "9c2e9c8f23afe435816ac7a4d8be181cdf02c8862acda0d989a894282878b9c6",
+  "note_count": 121,
+  "parser_version": "sidof-1.1",
   "publication_date": "2026-10-21",
   "schema_version": "1.1",
   "source": {
-    "content_type": "text/html",
-    "http_status": 200,
-    "index_url": "https://dof.gob.mx/index_113.php?year=2026&month=10&day=21",
-    "raw_retained": false,
-    "raw_sha256": "89bbdc4fa9c6332efb8c140b865754f8b78928b9a45299545c280a3ed90ef099",
-    "raw_size": 52385
+    "authority": "primary",
+    "source_id": "sidof",
+    "url": "https://sidof.segob.gob.mx/dof/sidof/notas/21-10-2026"
   },
   "status": "changed"
 }

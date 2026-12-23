@@ -1,31 +1,48 @@
 {
   "edition": "matutina",
-  "generated_at": "2026-10-17T00:31:11+00:00",
+  "generated_at": "2026-12-23T17:50:59+00:00",
   "insights": {
     "by_document_type": {
-      "acuerdo": 3
+      "acuerdo": 4,
+      "aviso": 42,
+      "circular": 1,
+      "otro": 6,
+      "sentencia": 1
     },
     "by_issuer": {
-      "SECRETARIA DE HACIENDA Y CREDITO PUBLICO": 3
+      "AVISOS JUDICIALES Y GENERALES": 38,
+      "BANCO DE MEXICO": 4,
+      "INSTITUTO NACIONAL DE ESTADISTICA Y GEOGRAFIA": 2,
+      "INSTITUTO NACIONAL ELECTORAL": 2,
+      "ORGANO DE ADMINISTRACION JUDICIAL": 2,
+      "SECRETARIA ANTICORRUPCION Y BUEN GOBIERNO": 2,
+      "SECRETARIA DE HACIENDA Y CREDITO PUBLICO": 2,
+      "SECRETARIA DE SALUD": 5,
+      "SECRETARIA DE SEGURIDAD Y PROTECCION CIUDADANA": 2,
+      "SUPREMA CORTE DE JUSTICIA DE LA NACION": 2,
+      "TRIBUNAL FEDERAL DE JUSTICIA ADMINISTRATIVA": 3
     },
     "by_topic": {
+      "administrative_organization": 1,
+      "electoral": 1,
+      "financial": 4,
       "fiscal": 1,
-      "other": 2
+      "health": 4,
+      "judicial": 3,
+      "other": 40,
+      "public_integrity": 1
     }
   },
   "normalized_path": "data/normalized/2026-10-16/matutina.json",
-  "normalized_sha256": "8b4c7632dcb1c73613a920fee76a25690db0e0e59ce01ca01f52675bbd5689cd",
-  "note_count": 3,
-  "parser_version": "1.1",
+  "normalized_sha256": "590a9b02908ec5c2f153670b9ce3a43ec823858d38947c5eb255968d2d55d0d9",
+  "note_count": 64,
+  "parser_version": "sidof-1.1",
   "publication_date": "2026-10-16",
   "schema_version": "1.1",
   "source": {
-    "content_type": "text/html",
-    "http_status": 200,
-    "index_url": "https://dof.gob.mx/index_113.php?year=2026&month=10&day=16",
-    "raw_retained": false,
-    "raw_sha256": "7e36190d3c6dc8530f719b345888983ca84905ec9a5f902b3db748e71049b078",
-    "raw_size": 53250
+    "authority": "primary",
+    "source_id": "sidof",
+    "url": "https://sidof.segob.gob.mx/dof/sidof/notas/16-10-2026"
   },
   "status": "changed"
 }

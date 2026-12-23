@@ -1,33 +1,48 @@
 {
   "edition": "matutina",
-  "generated_at": "2026-10-31T01:36:59+00:00",
+  "generated_at": "2026-12-23T17:32:12+00:00",
   "insights": {
     "by_document_type": {
-      "acuerdo": 4
+      "acuerdo": 4,
+      "aviso": 69,
+      "circular": 2,
+      "norma": 1,
+      "otro": 5,
+      "sentencia": 1
     },
     "by_issuer": {
-      "ORGANO DE ADMINISTRACION JUDICIAL": 1,
-      "SECRETARIA DE HACIENDA Y CREDITO PUBLICO": 3
+      "AVISOS JUDICIALES Y GENERALES": 67,
+      "BANCO DE MEXICO": 4,
+      "INSTITUTO NACIONAL ELECTORAL": 2,
+      "SECRETARIA ANTICORRUPCION Y BUEN GOBIERNO": 3,
+      "SECRETARIA DE ECONOMIA": 3,
+      "SECRETARIA DE HACIENDA Y CREDITO PUBLICO": 3,
+      "SECRETARIA DE MEDIO AMBIENTE Y RECURSOS NATURALES": 4,
+      "SECRETARIA DE SALUD": 2,
+      "SUPREMA CORTE DE JUSTICIA DE LA NACION": 2
     },
     "by_topic": {
-      "fiscal": 1,
-      "other": 2,
-      "public_procurement": 1
+      "electoral": 1,
+      "environment": 3,
+      "financial": 3,
+      "fiscal": 2,
+      "judicial": 1,
+      "other": 68,
+      "public_integrity": 2,
+      "standards": 1,
+      "trade": 1
     }
   },
   "normalized_path": "data/normalized/2026-10-30/matutina.json",
-  "normalized_sha256": "b0d21fa688e87720eb94f2c608a0865c24c8a5e35cf830efb7d4ff0ba007fa92",
-  "note_count": 4,
-  "parser_version": "1.1",
+  "normalized_sha256": "dae6adc157a728b994334433f5c3b6a1c947638f613d4b48ab3413ec922fb744",
+  "note_count": 90,
+  "parser_version": "sidof-1.1",
   "publication_date": "2026-10-30",
   "schema_version": "1.1",
   "source": {
-    "content_type": "text/html",
-    "http_status": 200,
-    "index_url": "https://dof.gob.mx/index_113.php?year=2026&month=10&day=30",
-    "raw_retained": false,
-    "raw_sha256": "18e5a5d138871b35d739d442d7b4b5bd689500421180f69fb621ac94b083cecb",
-    "raw_size": 59985
+    "authority": "primary",
+    "source_id": "sidof",
+    "url": "https://sidof.segob.gob.mx/dof/sidof/notas/30-10-2026"
   },
   "status": "changed"
 }
