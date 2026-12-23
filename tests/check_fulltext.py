@@ -9,6 +9,7 @@ import tempfile
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 
+from dof_diff_lab.web_watch import ResponseTooLarge
 from dof_diff_lab.fulltext import references, extract_note_text, fetch_day, note_url, write_jsonl_gz
 from dof_diff_lab.web_watch import SourceError, SourceResponse
 
@@ -63,12 +64,15 @@ def main() -> None:
         root = Path(tmp)
         folder = root / "data" / "normalized" / day.isoformat()
         folder.mkdir(parents=True)
-        notes = [{"code": "5808277", "title": "Decreto"}, {"code": "1", "title": "Imagen"}, {"code": "2", "title": "Caída"}]
+        notes = [{"code": "5808277", "title": "Decreto"}, {"code": "1", "title": "Imagen"}, {"code": "2", "title": "Caída"},
+                 {"code": "3", "title": "Anexo enorme"}]
         (folder / "matutina.json").write_text(json.dumps({"notes": notes}), encoding="utf-8")
 
         def fake(url: str) -> SourceResponse:
             if "codigo=2&" in url:
                 raise SourceError("request failed after 3 attempts")
+            if "codigo=3&" in url:
+                raise ResponseTooLarge("response exceeds 20971520 bytes")
             body = PAGE if "5808277" in url else "<html></html>"
             return SourceResponse(200, "text/html", "utf-8", url, body.encode("utf-8"))
 
@@ -82,14 +86,14 @@ def main() -> None:
         for key, rule in schema["properties"].items():
             if "pattern" in rule:
                 assert re.match(rule["pattern"], records[0][key]), key
-        assert without_html == ["1"]
+        assert without_html == ["1", "3"]
         assert len(failures) == 1 and failures[0].startswith("2:")
 
         # Tres notas y ninguna con cuerpo: posible cambio de página, es falla.
         changed = lambda url: SourceResponse(200, "text/html", "utf-8", url, b"<html><div id='Nuevo'></div></html>")
         (folder / "vespertina.json").write_text(json.dumps({"notes": [{"code": c} for c in "789"]}), encoding="utf-8")
         records_v, without_v, failures_v = fetch_day(day, root, fetcher=changed)
-        assert records_v == [] and len(without_v) == 6 and failures_v and "cambio de página" in failures_v[-1]
+        assert records_v == [] and len(without_v) == 7 and failures_v and "cambio de página" in failures_v[-1]
         (folder / "vespertina.json").unlink()
 
         first, second = root / "a.jsonl.gz", root / "b.jsonl.gz"
