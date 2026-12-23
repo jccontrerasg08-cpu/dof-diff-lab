@@ -1,0 +1,52 @@
+# Dataset: texto completo del DOF
+
+Texto del cuerpo de cada nota del Diario Oficial de la Federación, con sus metadatos y etiquetas, pensado para búsqueda, análisis y entrenamiento de modelos.
+
+## Dónde está
+
+- Un archivo por día: `AAAA-MM-DD.jsonl.gz`, en el release mensual `texto-AAAA-MM` de este repositorio.
+- El monitor diario sube el día en curso y repone los 6 días anteriores que falten.
+- El workflow `historial.yml` completa hacia atrás hasta 20 fechas por día, desde el 1 de enero de 2020 (cuando entraron la LIGIE y los NICO vigentes y el T-MEC) salvo que se indique otra fecha. De 2025 en adelante guarda también los metadatos en git; antes de 2025 solo sube el texto al release, para no inflar el repositorio (un día con SIDOF pesa unos 400 KB de metadatos). Además: recupera las que no tienen manifiesto y sube el texto de las que ya lo tienen pero no tienen archivo (incluidos los días capturados antes de que existiera el texto).
+- Solo se sube un día completo: si una nota falla, el día se reintenta en la siguiente corrida. Un día cuyas notas son todas imagen queda como archivo vacío. Si 3 o más notas de un día llegan sin cuerpo, se toma como posible cambio de página del DOF y el día queda pendiente.
+
+## Qué cubre
+
+Todas las notas que publica SIDOF para cada día y edición (matutina, vespertina, extraordinaria), incluidos los avisos judiciales y generales. Hasta el 21-12-2026 el monitor caía siempre al índice HTML del DOF porque SIDOF le respondía 406; ese índice solo trae las notas principales (por ejemplo, 17 de 175 el 13-10-2026). El historial vuelve a capturar con SIDOF esos días.
+
+## Campos (una nota por línea)
+
+Esquema JSON (draft 2020-12): [`dataset.schema.json`](dataset.schema.json). Las pruebas fallan si un registro deja de coincidir con él.
+
+| Campo | Contenido |
+|---|---|
+| `code` | Código de la nota en el DOF. |
+| `publication_date` | Fecha de publicación (AAAA-MM-DD). |
+| `edition` | `matutina`, `vespertina` o `extraordinaria`. |
+| `title` | Título oficial. |
+| `issuer_primary`, `issuer_secondary` | Poder u organismo y dependencia emisora. |
+| `tags` | Etiquetas por reglas sobre el título (tipo de documento, señales, tema), con la versión de reglas. Un tema que sale del emisor y no del título lleva `confidence: low` y `rule_id` `topic.issuer.*`. |
+| `url` | Página oficial de la nota en `dof.gob.mx`. |
+| `text` | Texto del cuerpo, un párrafo por línea, sin el aviso legal del pie. |
+| `text_sha256` | SHA-256 del texto, para verificar integridad. |
+| `tariff_items` | Fracciones arancelarias de la TIGIE citadas en el texto (8 dígitos, p. ej. `8471.30.01`). |
+| `noms` | Claves de Normas Oficiales Mexicanas citadas en el texto (p. ej. `NOM-051-SCFI/SSA1-2010`). |
+| `cited_dof_dates` | Fechas (AAAA-MM-DD) de publicaciones anteriores del DOF que el texto cita, para enlazar una nota con lo que modifica. |
+
+## Cargarlo
+
+```python
+import gzip, json
+with gzip.open("2026-12-21.jsonl.gz", "rt", encoding="utf-8") as f:
+    notas = [json.loads(linea) for linea in f]
+```
+
+## Límites
+
+- Las notas publicadas solo como imagen no tienen texto HTML y no aparecen; antes de 2025 tampoco quedan en git, así que de esos años solo existen las notas con texto. Un día de esos años sin notas queda como archivo vacío.
+- El texto viene de la conversión a HTML del DOF; el propio DOF advierte que puede haber caracteres u objetos mal convertidos y que la referencia es la imagen o el PDF de la edición.
+- Las etiquetas son coincidencias de reglas sobre el título, no una clasificación jurídica. Las fracciones, NOM y fechas citadas son coincidencias de patrón sobre el texto: una cita no implica que la nota las modifique.
+- Es un derivado técnico sin afiliación con el DOF. Antes de redistribuir el dataset conviene confirmar los términos de reutilización de las publicaciones oficiales.
+
+## Cómo citarlo
+
+GitHub muestra "Cite this repository" con los datos de [`CITATION.cff`](../CITATION.cff). Para un archivo concreto, cita el release y el día, por ejemplo `texto-2026-12/2026-12-21.jsonl.gz`, y usa `text_sha256` para comprobar que el texto es el mismo.

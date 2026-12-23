@@ -19,7 +19,7 @@ from .site import render_site
 
 SCHEMA_VERSION = "1.1"
 PARSER_VERSION = "1.1"
-RULE_VERSION = "1.0"
+RULE_VERSION = "1.5"
 EDITION = "matutina"
 
 
@@ -180,7 +180,22 @@ def first_match(text: str, expressions: tuple[str, ...]) -> str | None:
     return None
 
 
-def derive_tags(title: str) -> list[dict[str, str]]:
+# Tema de respaldo por emisor, solo cuando el título no da ninguno.
+ISSUER_TOPICS = (
+    ("fiscal", "hacienda y credito publico"),
+    ("financial", "banco de mexico"),
+    ("judicial", "fiscalia general"),
+    ("judicial", "tribunal"),
+    ("judicial", "poder judicial"),
+    ("health", "seguro social"),
+    ("health", "secretaria de salud"),
+    ("environment", "medio ambiente"),
+    ("electoral", "instituto nacional electoral"),
+    ("land", "desarrollo agrario"),
+)
+
+
+def derive_tags(title: str, issuer: str | None = None) -> list[dict[str, str]]:
     folded = folded_text(title)
     tags: list[dict[str, str]] = []
     document_types = (
@@ -210,6 +225,20 @@ def derive_tags(title: str) -> list[dict[str, str]]:
         ("contains_effective_date", (r"\bentra en vigor\b", r"\bvigencia\b")),
         ("contains_deadline", (r"\bplazo\b", r"\bfecha limite\b")),
         ("contains_call_for_bids", (r"\bconvocatoria\b", r"\blicitacion\b")),
+        # Fe de erratas y notas aclaratorias corrigen una publicación anterior.
+        ("correction", (r"^nota aclaratoria\b", r"^fe de erratas\b", r"^aclaracion\b")),
+        # Proyectos abiertos a comentarios: hay un plazo para participar.
+        ("public_consultation", (r"\bconsulta publica\b", r"^proyecto de norma\b")),
+        # Indicadores y avisos que salen igual casi todos los días (tipo de cambio,
+        # TIIE, INPC, UDI, CPP, estímulos a gasolinas). Marcarlos separa la rutina
+        # de lo nuevo y ayuda a quitar duplicados al entrenar modelos.
+        ("routine_publication", (
+            r"^tipo de cambio para solventar\b", r"^tasas? de interes interbancarias? de equilibrio\b",
+            r"^indice nacional de precios\b", r"^valor de la unidad de inversion\b",
+            r"^costo porcentual promedio de captacion\b", r"^equivalencia de las monedas\b",
+            r"\bestimulos? fiscal\w* aplicables? a la enajenacion de gasolinas\b",
+            r"\bcuotas disminuidas del impuesto especial sobre produccion y servicios\b",
+        )),
     )
     for value, expressions in signals:
         evidence = first_match(folded, expressions)
@@ -217,20 +246,64 @@ def derive_tags(title: str) -> list[dict[str, str]]:
             tags.append(tag("signal", value, evidence, f"signal.{value}"))
 
     topics = (
-        ("fiscal", (r"\bfiscal\b", r"\bhacienda\b", r"\bimpuesto\w*\b", r"\btributari\w*\b")),
-        ("trade", (r"\bcomercio exterior\b", r"\baduan\w*\b", r"\barancel\w*\b", r"\bimportacion\b", r"\bexportacion\b")),
-        ("labor", (r"\blaboral\b", r"\btrabajad\w*\b", r"\bempleo\b")),
+        ("fiscal", (r"\bfiscal(?:es)?\b", r"\bhacienda\b", r"\bimpuesto\w*\b", r"\btributari\w*\b", r"\bparticipaciones federales\b")),
+        ("trade", (
+            r"\bcomercio exterior\b", r"\baduan\w*\b", r"\barancel\w*\b", r"\bimportacion(?:es)?\b",
+            r"\bexportacion(?:es)?\b", r"\bcuotas? compensatorias?\b", r"\b(?:anti)?dumping\b", r"\bligie\b",
+            r"\breglas? de origen\b", r"\bcertificados? de origen\b", r"\btratado de libre comercio\b",
+            r"\bt-mec\b", r"\bimmex\b", r"\bprosec\b", r"\bpadron de importadores\b",
+            r"\bnumeros? de identificacion comercial\b", r"\bnico\b",
+        )),
+        ("labor", (r"\blaboral\b", r"\btrabajad\w*\b", r"\bempleo\b", r"\bsalarios? minimos?\b", r"\bcontrato ley\b")),
         ("health", (r"\bsalud\b", r"\bsanitari\w*\b", r"\bcofepris\b")),
         ("environment", (r"\bambient\w*\b", r"\becologi\w*\b", r"\bagua\w*\b")),
-        ("energy", (r"\benergia\b", r"\bpetrol\w*\b", r"\belectric\w*\b")),
-        ("financial", (r"\bfinancier\w*\b", r"\bbanco\b", r"\btiie\b", r"\btasa de interes\b")),
+        ("energy", (r"\benergia\b", r"\bpetrol\w*\b", r"\belectric\w*\b", r"\bgasolin\w*\b", r"\bdiesel\b", r"\bcombustibles?\b")),
+        ("financial", (
+            r"\bfinancier\w*\b", r"\bbanco\b", r"\btiie\b", r"\btasas? de interes\b",
+            r"\btipo de cambio\b", r"\bcaptacion\b", r"\bunidad(?:es)? de inversion\b",
+            r"\bindice nacional de precios\b", r"\bseguros y fianzas\b", r"\bemisoras de valores\b",
+            r"\bmercado de valores\b", r"\bahorro y prestamo\b", r"\binstituciones de credito\b",
+            r"\buni(?:on|ones) de credito\b", r"\bbanca multiple\b", r"\bahorro para el retiro\b",
+        )),
         ("public_procurement", (r"\blicitacion\b", r"\badquisicion\w*\b", r"\bcontratacion\b")),
         ("data_protection", (r"\bdatos personales\b", r"\bprivacidad\b")),
+        ("judicial", (
+            r"\bsentencia\b", r"\bsuprema corte\b", r"\bjuzgados?\b", r"\badministracion judicial\b", r"\bjuicio de amparo\b",
+            r"\baccion de inconstitucionalidad\b", r"\bcontroversia constitucional\b", r"\bedicto\b",
+        )),
+        ("electoral", (r"\belectoral\w*\b",)),
+        ("land", (
+            r"\bexpropia\w*\b", r"\bejido\b", r"\bjuicio agrario\b", r"\bdotacion de tierras\b",
+            r"\bterreno\w* nacional\w*\b", r"\bpropiedad nacional\b", r"\bocupacion temporal\b",
+        )),
+        ("intergovernmental", (r"^convenio\b",)),
+        ("standards", (r"\bnorma oficial mexicana\b", r"\bnom-\d", r"\bnormas? mexicanas?\b")),
+        ("gender", (r"\bmujeres\b", r"\bigualdad sustantiva\b", r"\bgenero\b")),
+        ("public_integrity", (
+            r"\banticorrupcion\b", r"\binhabilita\w*\b", r"\bservidor\w* public\w*\b",
+            r"\bcodigo de (?:conducta|etica)\b", r"\babstenerse de aceptar\b",
+        )),
+        ("religious_affairs", (r"\basociacion(?:es)? religios\w*\b",)),
+        ("transport", (
+            r"\bportuari\w*\b", r"\bpuertos?\b", r"\baeropuert\w*\b", r"\baeroportuari\w*\b",
+            r"\bcarreter\w*\b", r"\bferroviari\w*\b", r"\bautotransporte\b", r"\bcomunicaciones y transportes\b",
+        )),
+        ("intellectual_property", (r"\bdenominacion de origen\b", r"\bpropiedad industrial\b", r"\bderechos? de autor\b")),
+        ("foreign_affairs", (r"\bconsul\b", r"\bexequatur\b", r"\bembajad\w*\b")),
+        ("administrative_organization", (r"\bmanual (?:general )?de organizacion\b", r"\bestatuto organico\b", r"\breglamento interior\b")),
+        ("administrative_calendar", (r"\binhabiles\b", r"\bno seran considerados como habiles\b", r"\bno se consideran habiles\b")),
     )
     for value, expressions in topics:
         evidence = first_match(folded, expressions)
         if evidence:
             tags.append(tag("topic", value, evidence, f"topic.{value}"))
+    if not any(item["name"] == "topic" for item in tags) and issuer:
+        # Si el título no dice el tema, el emisor suele decirlo; confianza baja.
+        folded_issuer = folded_text(issuer)
+        for value, fragment in ISSUER_TOPICS:
+            if fragment in folded_issuer:
+                tags.append(tag("topic", value, issuer, f"topic.issuer.{value}", "low"))
+                break
     if not any(item["name"] == "topic" for item in tags):
         tags.append(tag("topic", "other", title, "topic.other", "low"))
     return tags
@@ -250,7 +323,7 @@ def build_note(raw_note: dict[str, object]) -> dict[str, object]:
         "section": raw_note.get("section"),
         "issuer_primary": raw_note.get("issuer_primary"),
         "issuer_secondary": raw_note.get("issuer_secondary"),
-        "tags": derive_tags(title),
+        "tags": derive_tags(title, str(raw_note.get("issuer_secondary") or raw_note.get("issuer_primary") or "") or None),
     }
     note["record_sha256"] = sha256_bytes(canonical_bytes(note))
     return note

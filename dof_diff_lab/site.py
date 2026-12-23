@@ -190,6 +190,8 @@ def _card(note: dict[str, object]) -> str:
         for item in note["tags"]
     )
     topic_pill = f"<span class=\"pill\">{escape(_label(TOPIC_LABELS, topic))}</span>" if topic and topic != "other" else ""
+    if _is_routine(note):
+        topic_pill += "<span class=\"pill\">Rutina diaria</span>"
     where_html = f"<p class=\"where\">{escape(where)}</p>" if where else ""
     details = f"<details><summary>Coincidencias de reglas ({len(note['tags'])})</summary><ul>{tags}</ul></details>" if tags else ""
     return (
@@ -198,6 +200,10 @@ def _card(note: dict[str, object]) -> str:
         f"<span class=\"pill\">{escape(_label(TYPE_LABELS, doc_type))}</span>{topic_pill}</div>"
         f"<h3>{escape(title)}</h3>{where_html}{details}</li>"
     )
+
+
+def _is_routine(note: dict[str, object]) -> bool:
+    return any(item["name"] == "signal" and item["value"] == "routine_publication" for item in note["tags"])
 
 
 def _fold(text: str) -> str:
@@ -246,7 +252,8 @@ def render_site(manifest: dict[str, object], notes: list[dict[str, object]]) -> 
             "<input id=\"q\" type=\"search\" placeholder=\"Buscar por código, título o emisor\" autocomplete=\"off\">"
             f"<div class=\"chips\" role=\"group\" aria-label=\"Filtrar por tipo documental\">{chips}</div></div>"
             "<p class=\"count\" id=\"count\" role=\"status\" aria-live=\"polite\" hidden></p>"
-            f"<ul class=\"cards\">{''.join(_card(n) for n in notes)}</ul></section>"
+            "<p class=\"notes-intro\">Primero van las notas nuevas; al final, las que se publican igual casi todos los días (tipo de cambio, tasas, índices).</p>"
+            f"<ul class=\"cards\">{''.join(_card(n) for n in sorted(notes, key=_is_routine))}</ul></section>"
         )
     edition = manifest.get("edition")
     edition_html = f"<span>Edición {escape(str(edition))}</span>" if edition else ""

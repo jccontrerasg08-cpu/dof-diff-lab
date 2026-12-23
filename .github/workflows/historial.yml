@@ -1,0 +1,107 @@
+name: Recuperar historial del DOF
+
+# Cada día completa hasta 20 fechas pasadas, de la más reciente a la más vieja,
+# hasta la fecha de inicio: recupera la fecha si no tiene manifiesto y sube su
+# texto al release mensual si falta. Guarda solo los metadatos (data/normalized y
+# data/manifests) en git. No toca el estado del día ni el sitio publicado.
+
+on:
+  workflow_dispatch:
+    inputs:
+      start:
+        description: Fecha más vieja a recuperar (AAAA-MM-DD).
+        required: false
+        type: string
+  schedule:
+    - cron: "41 10 * * *"
+
+permissions:
+  contents: read
+
+concurrency:
+  group: dof-monitor-publication
+  cancel-in-progress: false
+
+jobs:
+  backfill:
+    runs-on: ubuntu-latest
+    # Con SIDOF un día puede traer más de 150 notas (incluye avisos); 10 días
+    # con su texto son ~1,500 descargas de una en una; 20 días, el doble.
+    timeout-minutes: 180
+    permissions:
+      contents: write
+    steps:
+      - name: Recuperar repositorio
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+
+      - name: Recuperar fechas faltantes y su texto
+        id: recover
+        shell: bash
+        env:
+          GH_TOKEN: ${{ github.token }}
+          START: ${{ inputs.start || '2020-01-01' }}
+          # Desde esta fecha los metadatos van a git; antes, solo el texto a releases.
+          GIT_START: '2025-01-01'
+        run: |
+          today="$(TZ=America/Mexico_City date +%F)"
+          mkdir -p tmp
+          gh api "repos/${GITHUB_REPOSITORY}/releases?per_page=100" --paginate \
+            --jq '.[] | select(.tag_name | startswith("texto-")) | .assets[].name' > tmp/have-text.txt
+          days="$(python3 -m dof_diff_lab.backfill --start "$START" --today "$today" --limit 20 --have-text tmp/have-text.txt --git-start "$GIT_START")"
+          if [[ -z "$days" ]]; then
+            echo "No faltan fechas desde ${START}."
+            exit 0
+          fi
+          failed=0
+          for day in $days; do
+            if [[ "$day" < "$GIT_START" ]]; then
+              # Archivo: se captura en una carpeta aparte y solo se sube el texto.
+              root="tmp/archivo/${day}"
+              if ! python3 -m dof_diff_lab.intelligence sync --date "$day" --root "$root"; then
+                echo "No se pudo recuperar ${day}; se intentará en la próxima corrida." >&2
+                failed=1
+                continue
+              fi
+              python3 -m dof_diff_lab.fulltext --date "$day" --root "$root" --output tmp/texto --mark-empty || failed=1
+            elif { [[ ! -d "data/manifests/${day}" ]] || ! grep -qs '"source_id": "sidof' data/manifests/"${day}"/*.json; } &&
+               ! python3 -m dof_diff_lab.intelligence sync --date "$day" --root .; then
+              echo "No se pudo recuperar ${day}; se intentará en la próxima corrida." >&2
+              failed=1
+              continue
+            else
+              python3 -m dof_diff_lab.fulltext --date "$day" --root . --output tmp/texto || failed=1
+            fi
+            file="tmp/texto/${day}.jsonl.gz"
+            [[ -s "$file" ]] || continue
+            tag="texto-${day:0:7}"
+            gh release view "$tag" >/dev/null 2>&1 || gh release create "$tag" \
+              --title "Texto completo DOF ${day:0:7}" \
+              --notes "Un archivo JSONL comprimido por día con el texto de cada nota, tomado de dof.gob.mx. Derivado técnico: la fuente oficial es la publicación en el DOF."
+            gh release upload "$tag" "$file" --clobber
+          done
+          # El paso siguiente guarda lo que sí se recuperó; esta marca deja la
+          # corrida en rojo para que se vea qué fechas faltaron.
+          echo "failed=${failed}" >> "$GITHUB_OUTPUT"
+
+      - name: Guardar solo los metadatos recuperados
+        shell: bash
+        run: |
+          # El sync de una fecha vieja reescribe data/state y puede generar diffs
+          # contra el día actual: no se publican; solo normalized y manifests.
+          git add -- data/normalized data/manifests
+          if git diff --cached --quiet; then
+            echo "No hubo fechas nuevas que guardar."
+            exit 0
+          fi
+          git config user.name "dof-monitor[bot]"
+          git config user.email "dof-monitor[bot]@users.noreply.github.com"
+          git commit -m "data: recuperar historial del DOF"
+          git stash --include-untracked --quiet || true
+          git pull --rebase origin main
+          git push
+
+      - name: Avisar si alguna fecha falló
+        if: steps.recover.outputs.failed == '1'
+        run: |
+          echo "Algunas fechas o notas no se pudieron recuperar; se reintentan en la próxima corrida." >&2
+          exit 1

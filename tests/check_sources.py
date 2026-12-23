@@ -23,8 +23,10 @@ def test_fetch_json_retries_transient_io() -> None:
 
     attempts: list[int] = []
 
-    def opener(_request: object, timeout: int) -> Response:
+    def opener(request: object, timeout: int) -> Response:
         attempts.append(timeout)
+        # SIDOF responde 406 a "Accept: application/json" a secas.
+        assert request.get_header("Accept") == "application/json, text/plain, */*"
         if len(attempts) == 1:
             raise TimeoutError("temporary SIDOF timeout")
         return Response()

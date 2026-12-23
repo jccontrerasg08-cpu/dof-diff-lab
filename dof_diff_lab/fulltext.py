@@ -1,0 +1,195 @@
+"""Texto completo de las notas del DOF para un día, como JSONL comprimido.
+
+Lee las notas ya normalizadas en data/normalized/AAAA-MM-DD/, baja la página
+oficial de cada nota en dof.gob.mx y guarda solo el texto del cuerpo
+(div#DivDetalleNota). El resultado va fuera de git, pensado para subirse como
+asset de un release.
+"""
+from __future__ import annotations
+
+import argparse
+from datetime import date
+import gzip
+from hashlib import sha256
+from html.parser import HTMLParser
+import json
+from pathlib import Path
+import re
+import sys
+from typing import Callable
+
+from .monitor import derive_tags
+from .web_watch import SourceError, SourceResponse, _fetch_url
+
+DISCLAIMER = "En el documento que usted está visualizando"
+MIN_NOTES_FOR_LAYOUT_CHECK = 3
+_BLOCK_TAGS = {"p", "br", "div", "tr", "table", "h1", "h2", "h3", "h4", "h5", "h6", "li"}
+
+
+# Fracción arancelaria de la TIGIE (8 dígitos, p. ej. 8471.30.01) y clave de
+# Norma Oficial Mexicana o su proyecto (p. ej. NOM-051-SCFI/SSA1-2010,
+# NOM-EM-001-SE-2026, PROY-NOM-019-SICT2/2026).
+_TARIFF_ITEM = re.compile(r"(?<![\d.])\d{4}\.\d{2}\.\d{2}(?![\d.])")
+_NOM = re.compile(r"\b(?:PROY-)?NOM-(?:EM-)?\d{3}-[A-Z0-9]+(?:/[A-Z0-9]+)*[-/]\d{4}\b")
+
+# Fechas de publicaciones anteriores citadas como "Diario Oficial de la
+# Federación el 7 de junio de 2022", para enlazar una nota con las que modifica.
+_MONTHS = ("enero", "febrero", "marzo", "abril", "mayo", "junio", "julio", "agosto",
+           "septiembre", "octubre", "noviembre", "diciembre")
+_DOF_DATE = re.compile(
+    r"Diario Oficial de la Federaci[oó]n[^.;]{0,40}?\b(\d{1,2}) de (" + "|".join(_MONTHS) + r") de (\d{4})",
+    re.IGNORECASE,
+)
+
+
+def _iso(day: str, month: str, year: str) -> str | None:
+    try:
+        return date(int(year), _MONTHS.index(month.lower()) + 1, int(day)).isoformat()
+    except ValueError:
+        return None
+
+
+def references(text: str) -> dict[str, list[str]]:
+    """Fracciones arancelarias, NOM y fechas del DOF citadas en el texto, sin repetir y ordenadas."""
+    return {
+        "tariff_items": sorted(set(_TARIFF_ITEM.findall(text))),
+        "noms": sorted(set(_NOM.findall(text))),
+        "cited_dof_dates": sorted({d for m in _DOF_DATE.findall(text) if (d := _iso(*m))}),
+    }
+
+
+def note_url(code: str, publication_date: date) -> str:
+    return f"https://dof.gob.mx/nota_detalle.php?codigo={code}&fecha={publication_date:%d/%m/%Y}"
+
+
+class _NoteParser(HTMLParser):
+    # El cuerpo vive en divs anidados dentro de #DivDetalleNota. El texto suelto
+    # en el primer nivel es un título recortado y el aviso legal va en una tabla
+    # de primer nivel, así que solo se toma texto desde el segundo nivel de div.
+    def __init__(self) -> None:
+        super().__init__(convert_charrefs=True)
+        self.found = False
+        self.depth = 0
+        self.hidden = 0
+        self.parts: list[str] = []
+
+    def handle_starttag(self, tag: str, attrs: list[tuple[str, str | None]]) -> None:
+        if tag in ("script", "style"):
+            self.hidden += 1
+        if tag == "div":
+            if self.depth:
+                self.depth += 1
+            elif dict(attrs).get("id") == "DivDetalleNota":
+                self.found = True
+                self.depth = 1
+        if self.depth >= 2 and tag in _BLOCK_TAGS:
+            self.parts.append("\n")
+        elif self.depth >= 2 and tag == "td":
+            self.parts.append("\t")
+
+    def handle_endtag(self, tag: str) -> None:
+        if tag in ("script", "style") and self.hidden:
+            self.hidden -= 1
+        if tag == "div" and self.depth:
+            self.depth -= 1
+
+    def handle_data(self, data: str) -> None:
+        if self.depth >= 2 and not self.hidden:
+            self.parts.append(data)
+
+
+def extract_note_text(html: str) -> str | None:
+    """Texto del cuerpo de la nota, o None si la página no trae cuerpo en HTML
+    (por ejemplo, notas publicadas solo como imagen)."""
+    parser = _NoteParser()
+    parser.feed(html)
+    lines = (" ".join(line.split()) for line in "".join(parser.parts).splitlines())
+    text = "\n".join(line for line in lines if line).split(DISCLAIMER, 1)[0].strip()
+    return text or None
+
+
+def _decode(response: SourceResponse) -> str:
+    try:
+        return response.body.decode(response.charset or "utf-8")
+    except (LookupError, UnicodeDecodeError):
+        return response.body.decode("latin-1")
+
+
+def fetch_day(
+    publication_date: date,
+    root: Path,
+    fetcher: Callable[[str], SourceResponse] = lambda url: _fetch_url(url, timeout=30, attempts=3),
+) -> tuple[list[dict[str, object]], list[str], list[str]]:
+    """Devuelve (registros, códigos sin texto HTML, fallas de red o HTTP)."""
+    day = root / "data" / "normalized" / publication_date.isoformat()
+    records: list[dict[str, object]] = []
+    without_html: list[str] = []
+    failures: list[str] = []
+    for path in sorted(day.glob("*.json")):
+        for note in json.loads(path.read_text(encoding="utf-8")).get("notes", []):
+            code = str(note["code"])
+            url = note_url(code, publication_date)
+            try:
+                text = extract_note_text(_decode(fetcher(url)))
+            except SourceError as exc:
+                failures.append(f"{code}: {exc}")
+                continue
+            if text is None:
+                without_html.append(code)
+                continue
+            records.append({
+                "code": code,
+                "publication_date": publication_date.isoformat(),
+                "edition": path.stem,
+                "title": note.get("title"),
+                # Etiquetas con las reglas actuales, para que el dataset no dependa
+                # de la versión de reglas con que se capturó la nota.
+                "tags": derive_tags(str(note.get("title") or ""), note.get("issuer_secondary") or note.get("issuer_primary")),
+                "issuer_primary": note.get("issuer_primary"),
+                "issuer_secondary": note.get("issuer_secondary"),
+                "url": url,
+                "text": text,
+                **references(text),
+                "text_sha256": sha256(text.encode("utf-8")).hexdigest(),
+            })
+    # Si ninguna de varias notas trae cuerpo, lo probable es que dof.gob.mx
+    # cambió su página, no que todas sean imagen: se trata como falla para no
+    # sellar el día con un archivo vacío.
+    if not records and len(without_html) >= MIN_NOTES_FOR_LAYOUT_CHECK:
+        failures.append(f"ninguna de {len(without_html)} notas trajo cuerpo HTML; posible cambio de página")
+    return records, without_html, failures
+
+
+def write_jsonl_gz(records: list[dict[str, object]], path: Path) -> None:
+    path.parent.mkdir(parents=True, exist_ok=True)
+    lines = "".join(json.dumps(r, ensure_ascii=False, sort_keys=True) + "\n" for r in records)
+    # Sin nombre ni fecha en la cabecera: mismo contenido, mismos bytes.
+    with open(path, "wb") as raw, gzip.GzipFile(filename="", fileobj=raw, mode="wb", mtime=0) as out:
+        out.write(lines.encode("utf-8"))
+
+
+def main(argv: list[str] | None = None) -> int:
+    parser = argparse.ArgumentParser(description="Texto completo de las notas del DOF de un día.")
+    parser.add_argument("--date", required=True, type=date.fromisoformat)
+    parser.add_argument("--root", type=Path, default=Path("."))
+    parser.add_argument("--output", type=Path, default=Path("tmp/texto"))
+    parser.add_argument("--mark-empty", action="store_true", help="Escribir el archivo aunque el día no tenga notas (marca el día como hecho en el historial).")
+    args = parser.parse_args(argv)
+    records, without_html, failures = fetch_day(args.date, args.root)
+    out = args.output / f"{args.date.isoformat()}.jsonl.gz"
+    # Solo días completos: si una nota falló no se escribe el archivo, así su
+    # ausencia en el release hace que la próxima corrida lo vuelva a intentar.
+    # Un día con notas pero todas solo imagen deja un archivo vacío, para no
+    # reintentarlo para siempre.
+    if not failures and (records or without_html or args.mark_empty):
+        write_jsonl_gz(records, out)
+    print(f"{len(records)} notas con texto en {out}; {len(without_html)} sin texto HTML; {len(failures)} fallas")
+    if without_html:
+        print("Sin texto HTML (p. ej. solo imagen): " + ", ".join(without_html))
+    for failure in failures:
+        print(failure, file=sys.stderr)
+    return 1 if failures else 0
+
+
+if __name__ == "__main__":
+    raise SystemExit(main())

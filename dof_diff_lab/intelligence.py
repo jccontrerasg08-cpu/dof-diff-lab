@@ -55,7 +55,7 @@ def _canonical_sidof_note(note: dict[str, object]) -> dict[str, object]:
         "page_start": note.get("page_start"),
         "page_end": note.get("page_end"),
         "journal_code": note.get("journal_code"),
-        "tags": derive_tags(title) if title_available else [],
+        "tags": derive_tags(title, str(note.get("issuer_secondary") or note.get("issuer_primary") or "") or None) if title_available else [],
     }
     value["record_sha256"] = sha256_bytes(canonical_bytes(value))
     return value
@@ -286,6 +286,12 @@ def _parser() -> argparse.ArgumentParser:
     triage.add_argument("--start", type=parse_iso_date, default=None)
     triage.add_argument("--end", type=parse_iso_date, default=None)
     triage.add_argument("--limit", type=int, default=1000)
+    triage.add_argument(
+        "--text-dir",
+        type=Path,
+        default=None,
+        help="Folder with AAAA-MM-DD.jsonl.gz files from the texto-AAAA-MM releases; adds notes whose body cites tariff items.",
+    )
 
     discover = sub.add_parser("discover", help="Optional Tavily discovery restricted to official DOF/SIDOF domains.")
     discover.add_argument("query")
@@ -308,6 +314,7 @@ def main() -> int:
                 start=args.start,
                 end=args.end,
                 limit=args.limit,
+                text_dir=args.text_dir,
             )
         else:
             result = {"urls": tavily_search(args.query)}

@@ -1,0 +1,125 @@
+from __future__ import annotations
+
+from datetime import date
+import gzip
+import json
+from pathlib import Path
+import sys
+import tempfile
+
+sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+
+from dof_diff_lab.fulltext import references, extract_note_text, fetch_day, note_url, write_jsonl_gz
+from dof_diff_lab.web_watch import SourceError, SourceResponse
+
+# Misma forma que una nota real de dof.gob.mx (21/12/2026, código 5808277), recortada.
+PAGE = """<html><body><table><tr><td>DOF: 21/12/2026</td></tr><tr><td>
+<div id="DivDetalleNota" align="justify">
+  DECRETO por el que se expropia ... a favor de Tren Maya, S
+  <div style=""> <h1> DECRETO por el que se expropia la superficie del ejido "Maxcanú".</h1>
+    <p class="Texto"> 1. Que, mediante resolución presidencial ...</p>
+    <table><tr><td><p>Núm.</p></td><td><p>Acción</p></td></tr></table>
+  </div>
+  <div style=""><p class="Texto"> PRIMERO. Se expropia &quot;Maxcanú&quot;.</p><script>x()</script></div>
+  <table><tr><td>En el documento que usted está visualizando puede haber texto ...</td></tr></table>
+</div></td></tr></table></body></html>"""
+
+# Otras notas traen un documento HTML completo dentro del div (21/12/2026, código 5808314).
+EMBEDDED = """<div id="DivDetalleNota"><!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01//EN">
+<html><head><title>TASAS de interés interbancarias de equilibrio</title></head><body>
+<div style=""><h1><span>TASAS</span><span> </span><span>de interés interbancarias de equilibrio.</span></h1>
+<div class="Texto"><span>la TIIE a 28 días fue de 6.5047%;</span><span> </span><span>a 91 días, 6.5391%.</span></div>
+</div></body></html><br/><table><tr><td>En el documento que usted está visualizando ...</td></tr></table></div>"""
+
+
+def main() -> None:
+    text = extract_note_text(PAGE)
+    assert text.startswith('DECRETO por el que se expropia la superficie del ejido "Maxcanú".'), text
+    assert "Tren Maya, S\n" not in text  # título recortado de primer nivel fuera
+    assert "PRIMERO. Se expropia \"Maxcanú\"." in text
+    assert "usted está visualizando" not in text
+    assert "x()" not in text
+    assert extract_note_text(EMBEDDED) == (
+        "TASAS de interés interbancarias de equilibrio.\n"
+        "la TIIE a 28 días fue de 6.5047%; a 91 días, 6.5391%."
+    ), extract_note_text(EMBEDDED)
+    for empty in ("<html><body>sin cuerpo</body></html>", '<div id="DivDetalleNota"> solo título </div>'):
+        assert extract_note_text(empty) is None
+
+    refs = references(
+        "Se modifica la fracción arancelaria 8471.30.01 y la 0201.10.01; la 8471.30.01 otra vez. "
+        "Aplica la NOM-051-SCFI/SSA1-2010, la NOM-EM-001-SE-2026 y el PROY-NOM-019-SICT2/2026. No son fracciones: 1,234.56, 12.3456.78.90 ni 2026-12-21. "
+        "Publicado en el Diario Oficial de la Federación el 7 de junio de 2022 y en el DIARIO OFICIAL DE LA FEDERACION del 31 de febrero de 2020."
+    )
+    assert refs == {
+        "tariff_items": ["0201.10.01", "8471.30.01"],
+        "noms": ["NOM-051-SCFI/SSA1-2010", "NOM-EM-001-SE-2026", "PROY-NOM-019-SICT2/2026"],
+        "cited_dof_dates": ["2022-06-07"],
+    }, refs
+
+    day = date(2026, 12, 21)
+    assert note_url("5808277", day) == "https://dof.gob.mx/nota_detalle.php?codigo=5808277&fecha=21/12/2026"
+    with tempfile.TemporaryDirectory() as tmp:
+        root = Path(tmp)
+        folder = root / "data" / "normalized" / day.isoformat()
+        folder.mkdir(parents=True)
+        notes = [{"code": "5808277", "title": "Decreto"}, {"code": "1", "title": "Imagen"}, {"code": "2", "title": "Caída"}]
+        (folder / "matutina.json").write_text(json.dumps({"notes": notes}), encoding="utf-8")
+
+        def fake(url: str) -> SourceResponse:
+            if "codigo=2&" in url:
+                raise SourceError("request failed after 3 attempts")
+            body = PAGE if "5808277" in url else "<html></html>"
+            return SourceResponse(200, "text/html", "utf-8", url, body.encode("utf-8"))
+
+        records, without_html, failures = fetch_day(day, root, fetcher=fake)
+        assert [r["code"] for r in records] == ["5808277"]
+        assert records[0]["edition"] == "matutina" and len(records[0]["text_sha256"]) == 64
+        # El registro coincide con el esquema publicado en docs/dataset.schema.json.
+        import re
+        schema = json.loads((Path(__file__).resolve().parents[1] / "docs" / "dataset.schema.json").read_text(encoding="utf-8"))
+        assert set(records[0]) == set(schema["required"]) == set(schema["properties"])
+        for key, rule in schema["properties"].items():
+            if "pattern" in rule:
+                assert re.match(rule["pattern"], records[0][key]), key
+        assert without_html == ["1"]
+        assert len(failures) == 1 and failures[0].startswith("2:")
+
+        # Tres notas y ninguna con cuerpo: posible cambio de página, es falla.
+        changed = lambda url: SourceResponse(200, "text/html", "utf-8", url, b"<html><div id='Nuevo'></div></html>")
+        (folder / "vespertina.json").write_text(json.dumps({"notes": [{"code": c} for c in "789"]}), encoding="utf-8")
+        records_v, without_v, failures_v = fetch_day(day, root, fetcher=changed)
+        assert records_v == [] and len(without_v) == 6 and failures_v and "cambio de página" in failures_v[-1]
+        (folder / "vespertina.json").unlink()
+
+        first, second = root / "a.jsonl.gz", root / "b.jsonl.gz"
+        write_jsonl_gz(records, first)
+        write_jsonl_gz(records, second)
+        assert first.read_bytes() == second.read_bytes()
+        assert json.loads(gzip.decompress(first.read_bytes()))["code"] == "5808277"
+
+        # Día incompleto: no se escribe archivo, para reintentarlo después.
+        # Día con notas solo imagen: archivo vacío. Día sin notas: nada.
+        import dof_diff_lab.fulltext as fulltext
+        real = fulltext.fetch_day
+        for result, exit_code, written in (
+            ((records, [], ["2: caída"]), 1, False),
+            (([], ["1"], []), 0, True),
+            (([], [], []), 0, False),
+        ):
+            fulltext.fetch_day = lambda *args, _r=result, **kwargs: _r
+            out = root / "salida"
+            assert fulltext.main(["--date", "2026-12-21", "--root", str(root), "--output", str(out)]) == exit_code
+            assert (out / "2026-12-21.jsonl.gz").exists() is written, result
+            if written:
+                (out / "2026-12-21.jsonl.gz").unlink()
+        # --mark-empty: el historial marca como hecho un día viejo sin notas.
+        fulltext.fetch_day = lambda *args, **kwargs: ([], [], [])
+        out = root / "vacio"
+        assert fulltext.main(["--date", "2020-01-01", "--root", str(root), "--output", str(out), "--mark-empty"]) == 0
+        assert gzip.decompress((out / "2020-01-01.jsonl.gz").read_bytes()) == b""
+        fulltext.fetch_day = real
+
+
+if __name__ == "__main__":
+    main()
