@@ -1,0 +1,103 @@
+{
+  "notes": [
+    {
+      "canonical_url": "https://sidof.segob.gob.mx/notas/5803016",
+      "code": "5803016",
+      "has_document": false,
+      "has_html": true,
+      "has_image": true,
+      "issuer_primary": "PODER EJECUTIVO",
+      "issuer_secondary": "PRESIDENCIA DE LA REPUBLICA",
+      "journal_code": "330625",
+      "page_end": 0,
+      "page_start": 2,
+      "record_sha256": "f1a9a0b233c1c6b7f229d3f60d496ec7f0ba75bf9380ffa57975e97f384e3228",
+      "section": "UNICA",
+      "source_api_url": "https://sidof.segob.gob.mx/dof/sidof/notas/nota/5803016",
+      "source_id": "sidof",
+      "tags": [],
+      "title": "Nota DOF 5803016",
+      "title_available": false
+    },
+    {
+      "canonical_url": "https://sidof.segob.gob.mx/notas/5803017",
+      "code": "5803017",
+      "has_document": true,
+      "has_html": true,
+      "has_image": true,
+      "issuer_primary": "PODER EJECUTIVO",
+      "issuer_secondary": "PRESIDENCIA DE LA REPUBLICA",
+      "journal_code": "330625",
+      "page_end": 0,
+      "page_start": 2,
+      "record_sha256": "dad329ee31f3ebe59790519ce758dd131a9ecedddb7da8a55fed8d26986d612e",
+      "section": "UNICA",
+      "source_api_url": "https://sidof.segob.gob.mx/dof/sidof/notas/nota/5803017",
+      "source_id": "sidof",
+      "tags": [
+        {
+          "confidence": "rule_match",
+          "evidence": "decreto",
+          "name": "document_type",
+          "rule_id": "document_type.decreto",
+          "rule_version": "1.5",
+          "value": "decreto"
+        },
+        {
+          "confidence": "low",
+          "evidence": "Decreto por el que se expide la Ley de Economía Digital para Pagos Digitales y Electrónicos.",
+          "name": "topic",
+          "rule_id": "topic.other",
+          "rule_version": "1.5",
+          "value": "other"
+        }
+      ],
+      "title": "Decreto por el que se expide la Ley de Economía Digital para Pagos Digitales y Electrónicos.",
+      "title_available": true
+    },
+    {
+      "canonical_url": "https://sidof.segob.gob.mx/notas/5803018",
+      "code": "5803018",
+      "has_document": true,
+      "has_html": true,
+      "has_image": true,
+      "issuer_primary": "PODER EJECUTIVO",
+      "issuer_secondary": "PRESIDENCIA DE LA REPUBLICA",
+      "journal_code": "330625",
+      "page_end": 0,
+      "page_start": 7,
+      "record_sha256": "4599a70fe40fe624fe98b001c39713f453384a66f85d2a989003e115d474a12e",
+      "section": "UNICA",
+      "source_api_url": "https://sidof.segob.gob.mx/dof/sidof/notas/nota/5803018",
+      "source_id": "sidof",
+      "tags": [
+        {
+          "confidence": "rule_match",
+          "evidence": "decreto",
+          "name": "document_type",
+          "rule_id": "document_type.decreto",
+          "rule_version": "1.5",
+          "value": "decreto"
+        },
+        {
+          "confidence": "rule_match",
+          "evidence": "mujeres",
+          "name": "topic",
+          "rule_id": "topic.gender",
+          "rule_version": "1.5",
+          "value": "gender"
+        }
+      ],
+      "title": "Decreto por el que se declara el 4 de noviembre de cada año, como el \"Día Nacional de las Mujeres Afromexicanas\".",
+      "title_available": true
+    }
+  ],
+  "schema_version": "1.1",
+  "source": {
+    "edition": "vespertina",
+    "index_url": "https://sidof.segob.gob.mx/dof/sidof/notas/04-11-2026",
+    "name": "SIDOF open data",
+    "publication_date": "2026-11-04",
+    "source_id": "sidof"
+  }
+}

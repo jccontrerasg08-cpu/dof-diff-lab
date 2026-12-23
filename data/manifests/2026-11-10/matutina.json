@@ -1,43 +1,48 @@
 {
   "edition": "matutina",
-  "generated_at": "2026-11-11T01:57:35+00:00",
+  "generated_at": "2026-12-23T07:11:04+00:00",
   "insights": {
     "by_document_type": {
       "acuerdo": 1,
-      "aviso": 1,
+      "aviso": 49,
       "circular": 1,
-      "otro": 6,
+      "otro": 127,
       "sentencia": 1
     },
     "by_issuer": {
-      "BANCO DE MEXICO": 4,
-      "CONSEJO DE SALUBRIDAD GENERAL": 1,
-      "INSTITUTO NACIONAL DE ESTADISTICA Y GEOGRAFIA": 1,
-      "ORGANO DE ADMINISTRACION JUDICIAL": 1,
-      "SECRETARIA DE MARINA": 1,
-      "SUPREMA CORTE DE JUSTICIA DE LA NACION": 1,
-      "TRIBUNAL FEDERAL DE JUSTICIA ADMINISTRATIVA": 1
+      "AVISOS JUDICIALES Y GENERALES": 48,
+      "BANCO DE MEXICO": 5,
+      "CONSEJO DE SALUBRIDAD GENERAL": 2,
+      "CONVOCATORIAS PARA CONCURSOS DE ADQUISICIONES, ARRENDAMIENTOS, OBRAS Y SERVICIOS DEL SECTOR PUBLICO": 121,
+      "INSTITUTO NACIONAL DE ESTADISTICA Y GEOGRAFIA": 2,
+      "ORGANO DE ADMINISTRACION JUDICIAL": 2,
+      "SECRETARIA DE MARINA": 2,
+      "SUPREMA CORTE DE JUSTICIA DE LA NACION": 2,
+      "TRIBUNAL FEDERAL DE JUSTICIA ADMINISTRATIVA": 2
     },
     "by_topic": {
-      "financial": 1,
-      "health": 1,
-      "other": 7,
-      "public_procurement": 1
+      "electoral": 1,
+      "energy": 11,
+      "environment": 2,
+      "financial": 5,
+      "health": 5,
+      "judicial": 1,
+      "other": 146,
+      "public_integrity": 1,
+      "public_procurement": 1,
+      "transport": 9
     }
   },
   "normalized_path": "data/normalized/2026-11-10/matutina.json",
-  "normalized_sha256": "298408e7976a409fe513897e16f916127bb02de1e0af6feac2387c1a2745d987",
-  "note_count": 10,
-  "parser_version": "1.1",
+  "normalized_sha256": "d638f984e62e38e386ce6c94a01e34cb51b51fd272cd6e6b01dcb27b189bf270",
+  "note_count": 186,
+  "parser_version": "sidof-1.1",
   "publication_date": "2026-11-10",
   "schema_version": "1.1",
   "source": {
-    "content_type": "text/html",
-    "http_status": 200,
-    "index_url": "https://dof.gob.mx/index_113.php?year=2026&month=11&day=10",
-    "raw_retained": false,
-    "raw_sha256": "e6cf0f9b39cca8bac961f1e2b4f38bb35f6834ea61a101db5a44c895e032e84f",
-    "raw_size": 65433
+    "authority": "primary",
+    "source_id": "sidof",
+    "url": "https://sidof.segob.gob.mx/dof/sidof/notas/10-11-2026"
   },
-  "status": "no_change"
+  "status": "changed"
 }

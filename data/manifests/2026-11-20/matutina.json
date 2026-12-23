@@ -1,31 +1,43 @@
 {
   "edition": "matutina",
-  "generated_at": "2026-11-21T03:14:02+00:00",
+  "generated_at": "2026-12-23T07:00:23+00:00",
   "insights": {
     "by_document_type": {
-      "acuerdo": 3
+      "acuerdo": 6,
+      "aviso": 12,
+      "decreto": 2,
+      "otro": 8
     },
     "by_issuer": {
-      "SECRETARIA DE HACIENDA Y CREDITO PUBLICO": 3
+      "AVISOS JUDICIALES Y GENERALES": 12,
+      "BANCO DE MEXICO": 4,
+      "CAMARA DE SENADORES": 2,
+      "INSTITUTO NACIONAL DE ESTADISTICA Y GEOGRAFIA": 2,
+      "INSTITUTO NACIONAL ELECTORAL": 3,
+      "PRESIDENCIA DE LA REPUBLICA": 2,
+      "SECRETARIA DE ECONOMIA": 3,
+      "SECRETARIA DE HACIENDA Y CREDITO PUBLICO": 5,
+      "SECRETARIA DE RELACIONES EXTERIORES": 3
     },
     "by_topic": {
-      "fiscal": 1,
-      "other": 2
+      "electoral": 2,
+      "environment": 1,
+      "financial": 4,
+      "fiscal": 4,
+      "other": 17,
+      "trade": 1
     }
   },
   "normalized_path": "data/normalized/2026-11-20/matutina.json",
-  "normalized_sha256": "856c80a275bc3c22b20d695af8ec3d9ba46ac97040d6b9fcd75318d09c1bcadf",
-  "note_count": 3,
-  "parser_version": "1.1",
+  "normalized_sha256": "5204f4fef9d5b5ee8c7f90078baca8a1cbe0a732c2a16484f1f6e1e1d02492ce",
+  "note_count": 36,
+  "parser_version": "sidof-1.1",
   "publication_date": "2026-11-20",
   "schema_version": "1.1",
   "source": {
-    "content_type": "text/html",
-    "http_status": 200,
-    "index_url": "https://dof.gob.mx/index_113.php?year=2026&month=11&day=20",
-    "raw_retained": false,
-    "raw_sha256": "1dc3428e99ae0cd3d006bebb9fafc2a4aef70a2a35b8f90db79c78e4c1f0a11f",
-    "raw_size": 53618
+    "authority": "primary",
+    "source_id": "sidof",
+    "url": "https://sidof.segob.gob.mx/dof/sidof/notas/20-11-2026"
   },
   "status": "changed"
 }

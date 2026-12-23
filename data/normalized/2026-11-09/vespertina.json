@@ -1,0 +1,75 @@
+{
+  "notes": [
+    {
+      "canonical_url": "https://sidof.segob.gob.mx/notas/5803336",
+      "code": "5803336",
+      "has_document": false,
+      "has_html": true,
+      "has_image": true,
+      "issuer_primary": "PODER JUDICIAL",
+      "issuer_secondary": "ORGANO DE ADMINISTRACION JUDICIAL",
+      "journal_code": "330725",
+      "page_end": 0,
+      "page_start": 2,
+      "record_sha256": "157e9a24f81cc700edfa3065f168a99eda4d3fb4c78578c0acd551a702e39e4c",
+      "section": "UNICA",
+      "source_api_url": "https://sidof.segob.gob.mx/dof/sidof/notas/nota/5803336",
+      "source_id": "sidof",
+      "tags": [],
+      "title": "Nota DOF 5803336",
+      "title_available": false
+    },
+    {
+      "canonical_url": "https://sidof.segob.gob.mx/notas/5803337",
+      "code": "5803337",
+      "has_document": true,
+      "has_html": true,
+      "has_image": true,
+      "issuer_primary": "PODER JUDICIAL",
+      "issuer_secondary": "ORGANO DE ADMINISTRACION JUDICIAL",
+      "journal_code": "330725",
+      "page_end": 0,
+      "page_start": 2,
+      "record_sha256": "fb23f2a457bf9a4533e49b1f42ecca6734ec86ea87b85a9f386bf848a4364517",
+      "section": "UNICA",
+      "source_api_url": "https://sidof.segob.gob.mx/dof/sidof/notas/nota/5803337",
+      "source_id": "sidof",
+      "tags": [
+        {
+          "confidence": "rule_match",
+          "evidence": "acuerdo",
+          "name": "document_type",
+          "rule_id": "document_type.acuerdo",
+          "rule_version": "1.5",
+          "value": "acuerdo"
+        },
+        {
+          "confidence": "rule_match",
+          "evidence": "abroga",
+          "name": "signal",
+          "rule_id": "signal.possible_abrogation",
+          "rule_version": "1.5",
+          "value": "possible_abrogation"
+        },
+        {
+          "confidence": "rule_match",
+          "evidence": "administracion judicial",
+          "name": "topic",
+          "rule_id": "topic.judicial",
+          "rule_version": "1.5",
+          "value": "judicial"
+        }
+      ],
+      "title": "Acuerdo General del Pleno del Órgano de Administración Judicial que abroga el similar por el que se regula el Proceso de Evaluación del Desempeño del Personal de Carrera Judicial del Poder Judicial de la Federación.",
+      "title_available": true
+    }
+  ],
+  "schema_version": "1.1",
+  "source": {
+    "edition": "vespertina",
+    "index_url": "https://sidof.segob.gob.mx/dof/sidof/notas/09-11-2026",
+    "name": "SIDOF open data",
+    "publication_date": "2026-11-09",
+    "source_id": "sidof"
+  }
+}

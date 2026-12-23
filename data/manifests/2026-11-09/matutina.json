@@ -1,30 +1,44 @@
 {
   "edition": "matutina",
-  "generated_at": "2026-11-10T04:08:47+00:00",
+  "generated_at": "2026-12-23T07:12:50+00:00",
   "insights": {
     "by_document_type": {
-      "acuerdo": 1
+      "aviso": 36,
+      "circular": 1,
+      "convenio": 1,
+      "decreto": 1,
+      "otro": 3,
+      "resolucion": 1
     },
     "by_issuer": {
-      "ORGANO DE ADMINISTRACION JUDICIAL": 1
+      "AVISOS JUDICIALES Y GENERALES": 34,
+      "BANCO DE MEXICO": 4,
+      "INSTITUTO NACIONAL ELECTORAL": 2,
+      "PRESIDENCIA DE LA REPUBLICA": 2,
+      "SECRETARIA ANTICORRUPCION Y BUEN GOBIERNO": 2,
+      "SECRETARIA DE MARINA": 3,
+      "SERVICIOS DE SALUD DEL INSTITUTO MEXICANO DEL SEGURO SOCIAL PARA EL BIENESTAR (IMSS-BIENESTAR)": 2
     },
     "by_topic": {
-      "other": 1
+      "electoral": 1,
+      "financial": 3,
+      "health": 1,
+      "intergovernmental": 1,
+      "other": 35,
+      "public_integrity": 1,
+      "transport": 2
     }
   },
   "normalized_path": "data/normalized/2026-11-09/matutina.json",
-  "normalized_sha256": "56522bdf2877259b457c1fa72092c42e71969dc9aec49bcd0755625f97d43f4c",
-  "note_count": 1,
-  "parser_version": "1.1",
+  "normalized_sha256": "d6ff812bb6c02ed61c3dbe034a374f5e319edc57305698bb8de128bf64f97786",
+  "note_count": 49,
+  "parser_version": "sidof-1.1",
   "publication_date": "2026-11-09",
   "schema_version": "1.1",
   "source": {
-    "content_type": "text/html",
-    "http_status": 200,
-    "index_url": "https://dof.gob.mx/index_113.php?year=2026&month=11&day=09",
-    "raw_retained": false,
-    "raw_sha256": "3f2051cd859a5b213acb530972c38edc86797926cabac213cefb5dcc51ce165b",
-    "raw_size": 48204
+    "authority": "primary",
+    "source_id": "sidof",
+    "url": "https://sidof.segob.gob.mx/dof/sidof/notas/09-11-2026"
   },
-  "status": "no_change"
+  "status": "changed"
 }

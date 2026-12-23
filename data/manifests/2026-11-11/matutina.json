@@ -1,30 +1,51 @@
 {
   "edition": "matutina",
-  "generated_at": "2026-11-12T03:03:38+00:00",
+  "generated_at": "2026-12-23T07:10:24+00:00",
   "insights": {
     "by_document_type": {
-      "decreto": 2
+      "acuerdo": 3,
+      "aviso": 32,
+      "circular": 2,
+      "convocatoria": 1,
+      "otro": 19,
+      "resolucion": 1
     },
     "by_issuer": {
-      "PRESIDENCIA DE LA REPUBLICA": 2
+      "AVISOS JUDICIALES Y GENERALES": 31,
+      "BANCO DE MEXICO": 4,
+      "CONVOCATORIAS PARA CONCURSOS DE PLAZAS VACANTES DEL SERVICIO PROFESIONAL DE CARRERA EN LA ADMINISTRACION PUBLICA FEDERAL": 14,
+      "FISCALIA GENERAL DE LA REPUBLICA": 2,
+      "INSTITUTO DE SEGURIDAD Y SERVICIOS SOCIALES DE LOS TRABAJADORES DEL ESTADO": 3,
+      "SECRETARIA ANTICORRUPCION Y BUEN GOBIERNO": 3,
+      "SECRETARIA DE ECONOMIA": 2,
+      "SECRETARIA DE HACIENDA Y CREDITO PUBLICO": 2,
+      "SECRETARIA DE MARINA": 3,
+      "SECRETARIA DE SALUD": 2
     },
     "by_topic": {
-      "other": 2
+      "administrative_calendar": 1,
+      "data_protection": 1,
+      "energy": 1,
+      "financial": 3,
+      "fiscal": 2,
+      "health": 2,
+      "judicial": 1,
+      "labor": 2,
+      "other": 40,
+      "public_integrity": 3,
+      "transport": 3
     }
   },
   "normalized_path": "data/normalized/2026-11-11/matutina.json",
-  "normalized_sha256": "118a529cc08cf1bea2fd95336d3c1086da24118de9345820c5053a8c353e4478",
-  "note_count": 2,
-  "parser_version": "1.1",
+  "normalized_sha256": "c4fd62401b7b6702e5d196b31b032b843b2b7cb73800a027aac9658b34e24664",
+  "note_count": 66,
+  "parser_version": "sidof-1.1",
   "publication_date": "2026-11-11",
   "schema_version": "1.1",
   "source": {
-    "content_type": "text/html",
-    "http_status": 200,
-    "index_url": "https://dof.gob.mx/index_113.php?year=2026&month=11&day=11",
-    "raw_retained": false,
-    "raw_sha256": "2232ff6942fcc1cf5df6ac1971121f0c2e2918fcb9d192b752506274181dda73",
-    "raw_size": 49785
+    "authority": "primary",
+    "source_id": "sidof",
+    "url": "https://sidof.segob.gob.mx/dof/sidof/notas/11-11-2026"
   },
   "status": "changed"
 }

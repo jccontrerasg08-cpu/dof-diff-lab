@@ -1,43 +1,45 @@
 {
   "edition": "matutina",
-  "generated_at": "2026-11-03T03:28:47+00:00",
+  "generated_at": "2026-12-23T07:18:13+00:00",
   "insights": {
     "by_document_type": {
       "acuerdo": 3,
-      "aviso": 2,
+      "aviso": 19,
       "convocatoria": 2,
       "norma": 1,
       "otro": 2
     },
     "by_issuer": {
-      "CENTRO FEDERAL DE CONCILIACION Y REGISTRO LABORAL": 2,
-      "INSTITUTO NACIONAL ELECTORAL": 1,
-      "SECRETARIA DE CIENCIA, HUMANIDADES, TECNOLOGIA E INNOVACION": 1,
-      "SECRETARIA DE ECONOMIA": 1,
-      "SECRETARIA DE EDUCACION PUBLICA": 1,
-      "SECRETARIA DE GOBERNACION": 1,
-      "SECRETARIA DE MEDIO AMBIENTE Y RECURSOS NATURALES": 1,
-      "SECRETARIA DE SALUD": 2
+      "AVISOS JUDICIALES Y GENERALES": 17,
+      "CENTRO FEDERAL DE CONCILIACION Y REGISTRO LABORAL": 3,
+      "INSTITUTO NACIONAL ELECTORAL": 2,
+      "SECRETARIA DE CIENCIA, HUMANIDADES, TECNOLOGIA E INNOVACION": 2,
+      "SECRETARIA DE ECONOMIA": 2,
+      "SECRETARIA DE EDUCACION PUBLICA": 2,
+      "SECRETARIA DE GOBERNACION": 2,
+      "SECRETARIA DE MEDIO AMBIENTE Y RECURSOS NATURALES": 2,
+      "SECRETARIA DE SALUD": 3
     },
     "by_topic": {
+      "electoral": 1,
       "environment": 1,
-      "health": 1,
-      "other": 8
+      "health": 2,
+      "labor": 2,
+      "other": 19,
+      "public_integrity": 1,
+      "standards": 1
     }
   },
   "normalized_path": "data/normalized/2026-11-02/matutina.json",
-  "normalized_sha256": "a6f29b8fd094478064e99b3a062fb6c37b4e4a7f7c75d692c866cf34f27e749e",
-  "note_count": 10,
-  "parser_version": "1.1",
+  "normalized_sha256": "aaff54e68b9569a7964c25ca578abd735a95fbeb2490785da773653a3bc124cf",
+  "note_count": 35,
+  "parser_version": "sidof-1.1",
   "publication_date": "2026-11-02",
   "schema_version": "1.1",
   "source": {
-    "content_type": "text/html",
-    "http_status": 200,
-    "index_url": "https://dof.gob.mx/index_113.php?year=2026&month=11&day=02",
-    "raw_retained": false,
-    "raw_sha256": "0bd9b819eb8cf83b4560be58021cd26528cd04d8f4e0b600aba6fc04ff53fc36",
-    "raw_size": 64294
+    "authority": "primary",
+    "source_id": "sidof",
+    "url": "https://sidof.segob.gob.mx/dof/sidof/notas/02-11-2026"
   },
-  "status": "no_change"
+  "status": "changed"
 }

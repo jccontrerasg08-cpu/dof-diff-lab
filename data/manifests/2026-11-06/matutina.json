@@ -1,31 +1,41 @@
 {
   "edition": "matutina",
-  "generated_at": "2026-11-07T01:57:29+00:00",
+  "generated_at": "2026-12-23T07:13:25+00:00",
   "insights": {
     "by_document_type": {
-      "acuerdo": 3
+      "acuerdo": 1,
+      "aviso": 60,
+      "decreto": 1,
+      "otro": 12,
+      "resolucion": 2
     },
     "by_issuer": {
-      "SECRETARIA DE HACIENDA Y CREDITO PUBLICO": 3
+      "AVISOS JUDICIALES Y GENERALES": 60,
+      "BANCO DE MEXICO": 5,
+      "FISCALIA GENERAL DE LA REPUBLICA": 2,
+      "INSTITUTO NACIONAL ELECTORAL": 5,
+      "PRESIDENCIA DE LA REPUBLICA": 2,
+      "SECRETARIA DE HACIENDA Y CREDITO PUBLICO": 7
     },
     "by_topic": {
-      "fiscal": 1,
-      "other": 2
+      "electoral": 4,
+      "financial": 5,
+      "fiscal": 4,
+      "judicial": 1,
+      "other": 61,
+      "trade": 1
     }
   },
   "normalized_path": "data/normalized/2026-11-06/matutina.json",
-  "normalized_sha256": "c321074c0b4c51938342bc1fe390a64dfef6d8546732af2383a081a53e02c74b",
-  "note_count": 3,
-  "parser_version": "1.1",
+  "normalized_sha256": "3e80201e33de56e7df1cc712bc1e7e598fdf556951ba325bcca584ac3da00442",
+  "note_count": 81,
+  "parser_version": "sidof-1.1",
   "publication_date": "2026-11-06",
   "schema_version": "1.1",
   "source": {
-    "content_type": "text/html",
-    "http_status": 200,
-    "index_url": "https://dof.gob.mx/index_113.php?year=2026&month=11&day=06",
-    "raw_retained": false,
-    "raw_sha256": "e2845082f11317f5993e7d424b065e6f1736b8b1f4eabf6527cec1228ca93529",
-    "raw_size": 50268
+    "authority": "primary",
+    "source_id": "sidof",
+    "url": "https://sidof.segob.gob.mx/dof/sidof/notas/06-11-2026"
   },
   "status": "changed"
 }

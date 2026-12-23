@@ -1,30 +1,55 @@
 {
   "edition": "matutina",
-  "generated_at": "2026-11-05T02:30:20+00:00",
+  "generated_at": "2026-12-23T07:15:30+00:00",
   "insights": {
     "by_document_type": {
-      "decreto": 2
+      "acuerdo": 3,
+      "aviso": 31,
+      "convenio": 1,
+      "convocatoria": 1,
+      "otro": 20,
+      "sentencia": 1
     },
     "by_issuer": {
-      "PRESIDENCIA DE LA REPUBLICA": 2
+      "AVISOS JUDICIALES Y GENERALES": 30,
+      "BANCO DE MEXICO": 4,
+      "CONVOCATORIAS PARA CONCURSOS DE PLAZAS VACANTES DEL SERVICIO PROFESIONAL DE CARRERA EN LA ADMINISTRACION PUBLICA FEDERAL": 13,
+      "INSTITUTO MEXICANO DEL SEGURO SOCIAL": 2,
+      "INSTITUTO NACIONAL DE ESTADISTICA Y GEOGRAFIA": 2,
+      "INSTITUTO NACIONAL ELECTORAL": 2,
+      "SECRETARIA DE DESARROLLO AGRARIO, TERRITORIAL Y URBANO": 3,
+      "SECRETARIA DE ECONOMIA": 2,
+      "SECRETARIA DE HACIENDA Y CREDITO PUBLICO": 3,
+      "SECRETARIA DE INFRAESTRUCTURA, COMUNICACIONES Y TRANSPORTES": 2,
+      "SECRETARIA DE SALUD": 2,
+      "SUPREMA CORTE DE JUSTICIA DE LA NACION": 2
     },
     "by_topic": {
-      "other": 2
+      "administrative_organization": 2,
+      "electoral": 1,
+      "energy": 2,
+      "financial": 3,
+      "fiscal": 3,
+      "gender": 1,
+      "health": 4,
+      "intergovernmental": 1,
+      "judicial": 1,
+      "labor": 1,
+      "other": 36,
+      "public_integrity": 1,
+      "transport": 3
     }
   },
   "normalized_path": "data/normalized/2026-11-04/matutina.json",
-  "normalized_sha256": "180222edacc0576030677fbe8fbaeef66efb949da672e00cd8788ef3169c8229",
-  "note_count": 2,
-  "parser_version": "1.1",
+  "normalized_sha256": "60c0a3e885625758f07cf031c5849fc7367c76c190da185893fb5fbe3e323703",
+  "note_count": 67,
+  "parser_version": "sidof-1.1",
   "publication_date": "2026-11-04",
   "schema_version": "1.1",
   "source": {
-    "content_type": "text/html",
-    "http_status": 200,
-    "index_url": "https://dof.gob.mx/index_113.php?year=2026&month=11&day=04",
-    "raw_retained": false,
-    "raw_sha256": "9e5505c8a00a9167085cb23f4ae822f0c92112ac1d6ee91f440e4ebb31f9ab32",
-    "raw_size": 48014
+    "authority": "primary",
+    "source_id": "sidof",
+    "url": "https://sidof.segob.gob.mx/dof/sidof/notas/04-11-2026"
   },
   "status": "changed"
 }
