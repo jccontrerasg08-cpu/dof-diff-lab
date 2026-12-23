@@ -4,6 +4,7 @@ from __future__ import annotations
 from datetime import datetime, timezone
 import json
 from pathlib import Path
+import ssl
 import sys
 import tempfile
 from urllib.error import HTTPError
@@ -13,6 +14,7 @@ ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT))
 
 from dof_diff_lab.web_watch import (
+    SOURCES,
     SourceError,
     SourceResponse,
     WatchSource,
@@ -21,6 +23,7 @@ from dof_diff_lab.web_watch import (
     fetch_source,
     parse_response,
     run_watch,
+    tls_context,
 )
 
 HTML_SOURCE = WatchSource(
@@ -510,6 +513,23 @@ def main() -> None:
         else:
             raise AssertionError("an unsafe source id must fail the run")
         assert invalid_source_calls == 0
+    check_legacy_tls()
+
+
+def check_legacy_tls() -> None:
+    strict = tls_context()
+    legacy = tls_context(legacy=True)
+    for context in (strict, legacy):
+        assert context.verify_mode == ssl.CERT_REQUIRED
+        assert context.check_hostname is True
+    if hasattr(legacy, "security_level"):
+        assert legacy.security_level == 1
+        assert strict.security_level >= legacy.security_level
+
+    legacy_sources = [source.source_id for source in SOURCES if source.legacy_tls]
+    assert legacy_sources == ["vucem-home"], legacy_sources
+    vucem = next(source for source in SOURCES if source.source_id == "vucem-home")
+    assert "Diffie-Hellman" in vucem.coverage_note
 
 
 if __name__ == "__main__":

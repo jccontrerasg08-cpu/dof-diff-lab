@@ -13,6 +13,7 @@ from html.parser import HTMLParser
 import json
 from pathlib import Path
 import re
+import ssl
 import sys
 import time
 from typing import Callable, Literal
@@ -20,6 +21,7 @@ from urllib.error import HTTPError, URLError
 from urllib.parse import urljoin, urlsplit, urlunsplit
 from urllib.request import (
     HTTPRedirectHandler,
+    HTTPSHandler,
     Request,
     build_opener,
 )
@@ -49,6 +51,10 @@ class WatchSource:
     format: Literal["html", "rss", "pdf"]
     coverage_note: str
     include_keywords: tuple[str, ...] = ()
+    # Solo para portales oficiales que aún negocian DH de 1024 bits. Mantiene la
+    # verificación de certificado y de nombre; únicamente baja el nivel de
+    # seguridad de OpenSSL de 2 a 1 para esa fuente.
+    legacy_tls: bool = False
 
 
 @dataclass(frozen=True)
@@ -172,9 +178,19 @@ SOURCES = (
         "VUCEM: avisos visibles en el portal",
         "https://www.ventanillaunica.gob.mx/vucem/",
         "html",
-        "Monitorea cambios de la portada; no se confirmó un catálogo público estable de Anexo 22.",
+        "Monitorea cambios de la portada; no se confirmó un catálogo público estable de Anexo 22. "
+        "El portal negocia una clave Diffie-Hellman corta: solo esta fuente acepta "
+        "el nivel de seguridad 1 de OpenSSL, con verificación de certificado.",
+        legacy_tls=True,
     ),
 )
+
+def tls_context(*, legacy: bool = False) -> ssl.SSLContext:
+    """Return a verifying TLS context; ``legacy`` only relaxes the key-size floor."""
+    context = ssl.create_default_context()
+    if legacy:
+        context.set_ciphers("DEFAULT:@SECLEVEL=1")
+    return context
 
 
 def _official_host(hostname: str | None) -> bool:
@@ -256,6 +272,7 @@ def _fetch_url(
     attempts: int,
     opener: Callable[..., object] | None = None,
     sleeper: Callable[[float], None] = time.sleep,
+    legacy_tls: bool = False,
 ) -> SourceResponse:
     request_url = _official_https_url(url)
     if request_url is None:
@@ -271,7 +288,10 @@ def _fetch_url(
     for attempt in range(attempts):
         try:
             if opener is None:
-                response_opener = build_opener(_OfficialRedirectHandler()).open
+                response_opener = build_opener(
+                    HTTPSHandler(context=tls_context(legacy=legacy_tls)),
+                    _OfficialRedirectHandler(),
+                ).open
             else:
                 response_opener = opener
             with response_opener(request, timeout=timeout) as response:
@@ -332,6 +352,7 @@ def fetch_source(
             attempts=attempts,
             opener=opener,
             sleeper=sleeper,
+            legacy_tls=source.legacy_tls,
         )
         if response.content_type not in ("text/html", "application/xhtml+xml"):
             return response
