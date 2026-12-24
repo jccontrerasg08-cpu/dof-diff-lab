@@ -1,31 +1,53 @@
 {
   "edition": "matutina",
-  "generated_at": "2026-09-29T02:00:06+00:00",
+  "generated_at": "2026-12-24T17:33:52+00:00",
   "insights": {
     "by_document_type": {
-      "acuerdo": 1
+      "acuerdo": 3,
+      "aviso": 37,
+      "circular": 1,
+      "convenio": 5,
+      "otro": 4,
+      "resolucion": 3,
+      "sentencia": 1
     },
     "by_issuer": {
-      "SECRETARIA DE SALUD": 1
+      "AGENCIA DE TRANSFORMACION DIGITAL Y TELECOMUNICACIONES": 2,
+      "AVISOS JUDICIALES Y GENERALES": 36,
+      "BANCO DE MEXICO": 4,
+      "INSTITUTO DEL FONDO NACIONAL DE LA VIVIENDA PARA LOS TRABAJADORES": 2,
+      "INSTITUTO MEXICANO DE LA PROPIEDAD INDUSTRIAL": 3,
+      "INSTITUTO NACIONAL ELECTORAL": 2,
+      "SECRETARIA ANTICORRUPCION Y BUEN GOBIERNO": 2,
+      "SECRETARIA DE ECONOMIA": 4,
+      "SECRETARIA DE INFRAESTRUCTURA, COMUNICACIONES Y TRANSPORTES": 3,
+      "SECRETARIA DE LAS MUJERES": 4,
+      "SUPREMA CORTE DE JUSTICIA DE LA NACION": 2
     },
     "by_topic": {
-      "fiscal": 1,
-      "health": 1
+      "electoral": 1,
+      "financial": 3,
+      "gender": 3,
+      "intellectual_property": 2,
+      "intergovernmental": 5,
+      "judicial": 1,
+      "labor": 1,
+      "other": 37,
+      "public_integrity": 1,
+      "trade": 3,
+      "transport": 2
     }
   },
   "normalized_path": "data/normalized/2026-09-28/matutina.json",
-  "normalized_sha256": "0f650c08154b493b9e747b4721c86c92fae8ccaefc270ca83993a5e83c482790",
-  "note_count": 1,
-  "parser_version": "1.1",
+  "normalized_sha256": "f199a448768ce1112f4b4a0a952a75eaad13c8a5974f4c77a056f9d94c4e5d99",
+  "note_count": 64,
+  "parser_version": "sidof-1.1",
   "publication_date": "2026-09-28",
   "schema_version": "1.1",
   "source": {
-    "content_type": "text/html",
-    "http_status": 200,
-    "index_url": "https://dof.gob.mx/index_113.php?year=2026&month=09&day=28",
-    "raw_retained": false,
-    "raw_sha256": "0d3a3138ba0f972d8883b4e76e8bad95805a3c630bbf2242e598caf1770397b8",
-    "raw_size": 53176
+    "authority": "primary",
+    "source_id": "sidof",
+    "url": "https://sidof.segob.gob.mx/dof/sidof/notas/28-09-2026"
   },
   "status": "changed"
 }

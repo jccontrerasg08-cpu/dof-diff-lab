@@ -1,0 +1,122 @@
+{
+  "notes": [
+    {
+      "canonical_url": "https://sidof.segob.gob.mx/notas/5800036",
+      "code": "5800036",
+      "has_document": false,
+      "has_html": true,
+      "has_image": true,
+      "issuer_primary": "PODER EJECUTIVO",
+      "issuer_secondary": "SECRETARIA DE GOBERNACION",
+      "journal_code": "329945",
+      "page_end": 0,
+      "page_start": 2,
+      "record_sha256": "9173c8c16b349f350b456013ec034055da3afcce6ee5cb0135cf6a9da2272028",
+      "section": "UNICA",
+      "source_api_url": "https://sidof.segob.gob.mx/dof/sidof/notas/nota/5800036",
+      "source_id": "sidof",
+      "tags": [],
+      "title": "Nota DOF 5800036",
+      "title_available": false
+    },
+    {
+      "canonical_url": "https://sidof.segob.gob.mx/notas/5800037",
+      "code": "5800037",
+      "has_document": true,
+      "has_html": true,
+      "has_image": true,
+      "issuer_primary": "PODER EJECUTIVO",
+      "issuer_secondary": "SECRETARIA DE GOBERNACION",
+      "journal_code": "329945",
+      "page_end": 0,
+      "page_start": 2,
+      "record_sha256": "89ceba696c42465d6a559b0a7ab8e040588e6941e4fd372a582a04bda41cd57d",
+      "section": "UNICA",
+      "source_api_url": "https://sidof.segob.gob.mx/dof/sidof/notas/nota/5800037",
+      "source_id": "sidof",
+      "tags": [
+        {
+          "confidence": "rule_match",
+          "evidence": "aviso",
+          "name": "document_type",
+          "rule_id": "document_type.aviso",
+          "rule_version": "1.5",
+          "value": "aviso"
+        },
+        {
+          "confidence": "rule_match",
+          "evidence": "asociacion religiosa",
+          "name": "topic",
+          "rule_id": "topic.religious_affairs",
+          "rule_version": "1.5",
+          "value": "religious_affairs"
+        }
+      ],
+      "title": "Aviso por el que se da a conocer el extracto de la solicitud de registro constitutivo como asociación religiosa de una entidad interna de Arquidiócesis de Monterrey, A.R., denominada Parroquia Sagrado Corazón de Jesús en General Escobedo, N.L.",
+      "title_available": true
+    },
+    {
+      "canonical_url": "https://sidof.segob.gob.mx/notas/5800038",
+      "code": "5800038",
+      "has_document": false,
+      "has_html": true,
+      "has_image": true,
+      "issuer_primary": "EMPRESAS PUBLICAS DEL ESTADO MEXICANO",
+      "issuer_secondary": "COMISION FEDERAL DE ELECTRICIDAD",
+      "journal_code": "329945",
+      "page_end": 0,
+      "page_start": 5,
+      "record_sha256": "0f15c522dcbb4317a6c83ce138ffc0c8097d7a87be04afb909213922a14ae5f2",
+      "section": "UNICA",
+      "source_api_url": "https://sidof.segob.gob.mx/dof/sidof/notas/nota/5800038",
+      "source_id": "sidof",
+      "tags": [],
+      "title": "Nota DOF 5800038",
+      "title_available": false
+    },
+    {
+      "canonical_url": "https://sidof.segob.gob.mx/notas/5800039",
+      "code": "5800039",
+      "has_document": true,
+      "has_html": true,
+      "has_image": true,
+      "issuer_primary": "EMPRESAS PUBLICAS DEL ESTADO MEXICANO",
+      "issuer_secondary": "COMISION FEDERAL DE ELECTRICIDAD",
+      "journal_code": "329945",
+      "page_end": 0,
+      "page_start": 5,
+      "record_sha256": "ec177158c66d2fb227a186c2c926bc3190530f47c1b9a932b934a399da1aa051",
+      "section": "UNICA",
+      "source_api_url": "https://sidof.segob.gob.mx/dof/sidof/notas/nota/5800039",
+      "source_id": "sidof",
+      "tags": [
+        {
+          "confidence": "low",
+          "evidence": "Tarifas Finales del Suministro Básico que deberá aplicar la Comisión Federal de Electricidad, en la modalidad de Suministradora de Servicios Básicos a sus usuarios, a partir del 1 de septiembre de 2026.",
+          "name": "document_type",
+          "rule_id": "document_type.other",
+          "rule_version": "1.5",
+          "value": "otro"
+        },
+        {
+          "confidence": "rule_match",
+          "evidence": "electricidad",
+          "name": "topic",
+          "rule_id": "topic.energy",
+          "rule_version": "1.5",
+          "value": "energy"
+        }
+      ],
+      "title": "Tarifas Finales del Suministro Básico que deberá aplicar la Comisión Federal de Electricidad, en la modalidad de Suministradora de Servicios Básicos a sus usuarios, a partir del 1 de septiembre de 2026.",
+      "title_available": true
+    }
+  ],
+  "schema_version": "1.1",
+  "source": {
+    "edition": "vespertina",
+    "index_url": "https://sidof.segob.gob.mx/dof/sidof/notas/30-09-2026",
+    "name": "SIDOF open data",
+    "publication_date": "2026-09-30",
+    "source_id": "sidof"
+  }
+}

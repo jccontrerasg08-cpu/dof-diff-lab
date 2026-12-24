@@ -1,32 +1,47 @@
 {
   "edition": "matutina",
-  "generated_at": "2026-10-08T01:58:26+00:00",
+  "generated_at": "2026-12-24T17:26:59+00:00",
   "insights": {
     "by_document_type": {
-      "decreto": 1,
-      "otro": 1
+      "acuerdo": 5,
+      "aviso": 51,
+      "convenio": 1,
+      "otro": 12
     },
     "by_issuer": {
-      "PRESIDENCIA DE LA REPUBLICA": 1,
-      "SECRETARIA DE HACIENDA Y CREDITO PUBLICO": 1
+      "AVISOS JUDICIALES Y GENERALES": 47,
+      "BANCO DE MEXICO": 4,
+      "COMISION NACIONAL PARA LA PROTECCION Y DEFENSA DE LOS USUARIOS DE SERVICIOS FINANCIEROS": 3,
+      "COMISION REGULADORA DE TELECOMUNICACIONES": 2,
+      "CONVOCATORIAS PARA CONCURSOS DE PLAZAS VACANTES DEL SERVICIO PROFESIONAL DE CARRERA EN LA ADMINISTRACION PUBLICA FEDERAL": 6,
+      "INSTITUTO NACIONAL ELECTORAL": 2,
+      "SECRETARIA DE ECONOMIA": 2,
+      "SECRETARIA DE EDUCACION PUBLICA": 2,
+      "SECRETARIA DE GOBERNACION": 5,
+      "SECRETARIA DE HACIENDA Y CREDITO PUBLICO": 3,
+      "SECRETARIA DE INFRAESTRUCTURA, COMUNICACIONES Y TRANSPORTES": 2
     },
     "by_topic": {
-      "other": 2
+      "electoral": 1,
+      "financial": 5,
+      "fiscal": 2,
+      "health": 1,
+      "intergovernmental": 1,
+      "other": 55,
+      "public_procurement": 1,
+      "religious_affairs": 3
     }
   },
   "normalized_path": "data/normalized/2026-10-07/matutina.json",
-  "normalized_sha256": "9280c8e889cefca0a34ff8563a8f30b3a03a4deee8f705b7a60d88dda8e2b758",
-  "note_count": 2,
-  "parser_version": "1.1",
+  "normalized_sha256": "9ef0f0f50d0e0e765555d9e05a46a441f6828596fe9df86b6d4a68bc88b2220b",
+  "note_count": 78,
+  "parser_version": "sidof-1.1",
   "publication_date": "2026-10-07",
   "schema_version": "1.1",
   "source": {
-    "content_type": "text/html",
-    "http_status": 200,
-    "index_url": "https://dof.gob.mx/index_113.php?year=2026&month=10&day=07",
-    "raw_retained": false,
-    "raw_sha256": "b7c4b4be3e09e1031b6b9f05781fffe39508079a4c4539946037339b51701479",
-    "raw_size": 50200
+    "authority": "primary",
+    "source_id": "sidof",
+    "url": "https://sidof.segob.gob.mx/dof/sidof/notas/07-10-2026"
   },
   "status": "changed"
 }

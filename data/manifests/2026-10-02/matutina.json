@@ -1,32 +1,54 @@
 {
   "edition": "matutina",
-  "generated_at": "2026-10-03T01:13:06+00:00",
+  "generated_at": "2026-12-24T17:29:26+00:00",
   "insights": {
     "by_document_type": {
       "acuerdo": 3,
-      "otro": 1
+      "aviso": 50,
+      "circular": 2,
+      "convenio": 3,
+      "convocatoria": 1,
+      "norma": 1,
+      "otro": 7
     },
     "by_issuer": {
-      "SECRETARIA DE HACIENDA Y CREDITO PUBLICO": 4
+      "AVISOS JUDICIALES Y GENERALES": 50,
+      "BANCO DE MEXICO": 4,
+      "INSTITUTO MEXICANO DE LA PROPIEDAD INDUSTRIAL": 2,
+      "INSTITUTO NACIONAL ELECTORAL": 4,
+      "SECRETARIA ANTICORRUPCION Y BUEN GOBIERNO": 2,
+      "SECRETARIA DE GOBERNACION": 2,
+      "SECRETARIA DE HACIENDA Y CREDITO PUBLICO": 2,
+      "SECRETARIA DE INFRAESTRUCTURA, COMUNICACIONES Y TRANSPORTES": 3,
+      "SECRETARIA DE MEDIO AMBIENTE Y RECURSOS NATURALES": 2,
+      "SECRETARIA DE RELACIONES EXTERIORES": 4,
+      "SECRETARIA DE SALUD": 2
     },
     "by_topic": {
-      "fiscal": 2,
-      "other": 2
+      "electoral": 2,
+      "energy": 1,
+      "financial": 3,
+      "fiscal": 1,
+      "foreign_affairs": 1,
+      "health": 1,
+      "intellectual_property": 1,
+      "intergovernmental": 3,
+      "other": 52,
+      "public_integrity": 2,
+      "standards": 1,
+      "transport": 2
     }
   },
   "normalized_path": "data/normalized/2026-10-02/matutina.json",
-  "normalized_sha256": "f64452004889738fb0b7c37056c08aab27797ab76d8c3a7ccf705bd3ec102c69",
-  "note_count": 4,
-  "parser_version": "1.1",
+  "normalized_sha256": "fa5abe2cc2f384eabe073533a9ab81d7471520785a369064a66269334d7e4ed9",
+  "note_count": 77,
+  "parser_version": "sidof-1.1",
   "publication_date": "2026-10-02",
   "schema_version": "1.1",
   "source": {
-    "content_type": "text/html",
-    "http_status": 200,
-    "index_url": "https://dof.gob.mx/index_113.php?year=2026&month=10&day=02",
-    "raw_retained": false,
-    "raw_sha256": "1e60ef609de5fd95b435bd4b5aaa31feb4f60b1eba455a44ef014dbb7a6cf8f3",
-    "raw_size": 50930
+    "authority": "primary",
+    "source_id": "sidof",
+    "url": "https://sidof.segob.gob.mx/dof/sidof/notas/02-10-2026"
   },
   "status": "changed"
 }

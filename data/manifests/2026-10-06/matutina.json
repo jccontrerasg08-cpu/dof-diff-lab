@@ -1,52 +1,61 @@
 {
   "edition": "matutina",
-  "generated_at": "2026-10-07T01:34:52+00:00",
+  "generated_at": "2026-12-24T17:27:38+00:00",
   "insights": {
     "by_document_type": {
       "acuerdo": 8,
-      "aviso": 5,
+      "aviso": 50,
       "circular": 2,
       "convenio": 2,
-      "otro": 7
+      "otro": 78
     },
     "by_issuer": {
-      "BANCO DE MEXICO": 4,
-      "COMISION NACIONAL PARA LA PROTECCION Y DEFENSA DE LOS USUARIOS DE SERVICIOS FINANCIEROS": 1,
-      "FISCALIA GENERAL DE LA REPUBLICA": 1,
-      "INSTITUTO MEXICANO DE LA PROPIEDAD INDUSTRIAL": 1,
-      "INSTITUTO NACIONAL ELECTORAL": 1,
-      "PROCURADURIA DE LA DEFENSA DEL CONTRIBUYENTE": 1,
-      "SECRETARIA ANTICORRUPCION Y BUEN GOBIERNO": 2,
-      "SECRETARIA DE ECONOMIA": 1,
-      "SECRETARIA DE GOBERNACION": 4,
-      "SECRETARIA DE INFRAESTRUCTURA, COMUNICACIONES Y TRANSPORTES": 2,
-      "SECRETARIA DE LAS MUJERES": 1,
-      "SECRETARIA DE MARINA": 1,
-      "SECRETARIA DE MEDIO AMBIENTE Y RECURSOS NATURALES": 2,
-      "SECRETARIA DE SALUD": 1,
-      "TRIBUNAL FEDERAL DE JUSTICIA ADMINISTRATIVA": 1
+      "AVISOS JUDICIALES Y GENERALES": 45,
+      "BANCO DE MEXICO": 5,
+      "COMISION NACIONAL PARA LA PROTECCION Y DEFENSA DE LOS USUARIOS DE SERVICIOS FINANCIEROS": 2,
+      "CONVOCATORIAS PARA CONCURSOS DE ADQUISICIONES, ARRENDAMIENTOS, OBRAS Y SERVICIOS DEL SECTOR PUBLICO": 71,
+      "FISCALIA GENERAL DE LA REPUBLICA": 2,
+      "INSTITUTO MEXICANO DE LA PROPIEDAD INDUSTRIAL": 2,
+      "INSTITUTO NACIONAL ELECTORAL": 2,
+      "PROCURADURIA DE LA DEFENSA DEL CONTRIBUYENTE": 2,
+      "SECRETARIA ANTICORRUPCION Y BUEN GOBIERNO": 3,
+      "SECRETARIA DE ECONOMIA": 2,
+      "SECRETARIA DE GOBERNACION": 5,
+      "SECRETARIA DE INFRAESTRUCTURA, COMUNICACIONES Y TRANSPORTES": 3,
+      "SECRETARIA DE LAS MUJERES": 2,
+      "SECRETARIA DE MARINA": 2,
+      "SECRETARIA DE MEDIO AMBIENTE Y RECURSOS NATURALES": 3,
+      "SECRETARIA DE SALUD": 2,
+      "TRIBUNAL FEDERAL DE JUSTICIA ADMINISTRATIVA": 2
     },
     "by_topic": {
-      "environment": 1,
-      "financial": 2,
-      "health": 1,
+      "electoral": 1,
+      "energy": 14,
+      "environment": 4,
+      "financial": 8,
+      "fiscal": 1,
+      "gender": 2,
+      "health": 4,
+      "intellectual_property": 1,
+      "intergovernmental": 2,
+      "judicial": 3,
       "labor": 1,
-      "other": 19
+      "other": 87,
+      "public_integrity": 3,
+      "religious_affairs": 4,
+      "transport": 10
     }
   },
   "normalized_path": "data/normalized/2026-10-06/matutina.json",
-  "normalized_sha256": "18622586562972747975b9ae9971d2db63e4956c08526d33b86132b40d5cbac8",
-  "note_count": 24,
-  "parser_version": "1.1",
+  "normalized_sha256": "767fc1d0589b4661c98d46cb9b0be812bca128ded2efc38af27184832f5a9d16",
+  "note_count": 155,
+  "parser_version": "sidof-1.1",
   "publication_date": "2026-10-06",
   "schema_version": "1.1",
   "source": {
-    "content_type": "text/html",
-    "http_status": 200,
-    "index_url": "https://dof.gob.mx/index_113.php?year=2026&month=10&day=06",
-    "raw_retained": false,
-    "raw_sha256": "769fbc57b07850313fa6730d665beba3b7d5d30a4ba8730feb39200ff88fe1d5",
-    "raw_size": 92290
+    "authority": "primary",
+    "source_id": "sidof",
+    "url": "https://sidof.segob.gob.mx/dof/sidof/notas/06-10-2026"
   },
-  "status": "no_change"
+  "status": "changed"
 }

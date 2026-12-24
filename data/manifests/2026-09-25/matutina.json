@@ -1,34 +1,62 @@
 {
   "edition": "matutina",
-  "generated_at": "2026-09-26T00:38:35+00:00",
+  "generated_at": "2026-12-24T17:34:37+00:00",
   "insights": {
     "by_document_type": {
-      "acuerdo": 3,
-      "decreto": 1
+      "acuerdo": 5,
+      "aviso": 61,
+      "convenio": 4,
+      "decreto": 2,
+      "norma": 1,
+      "otro": 10,
+      "resolucion": 1,
+      "sentencia": 1
     },
     "by_issuer": {
-      "PRESIDENCIA DE LA REPUBLICA": 1,
-      "SECRETARIA DE HACIENDA Y CREDITO PUBLICO": 3
+      "AVISOS JUDICIALES Y GENERALES": 61,
+      "BANCO DE MEXICO": 8,
+      "CONSEJO DE SALUBRIDAD GENERAL": 2,
+      "INSTITUTO NACIONAL DE ESTADISTICA Y GEOGRAFIA": 2,
+      "PETROLEOS MEXICANOS": 2,
+      "PRESIDENCIA DE LA REPUBLICA": 3,
+      "SECRETARIA ANTICORRUPCION Y BUEN GOBIERNO": 2,
+      "SECRETARIA DE AGRICULTURA Y DESARROLLO RURAL": 2,
+      "SECRETARIA DE ECONOMIA": 2,
+      "SECRETARIA DE HACIENDA Y CREDITO PUBLICO": 2,
+      "SECRETARIA DE INFRAESTRUCTURA, COMUNICACIONES Y TRANSPORTES": 2,
+      "SECRETARIA DE LAS MUJERES": 4,
+      "SECRETARIA DE MEDIO AMBIENTE Y RECURSOS NATURALES": 2,
+      "SECRETARIA DE SALUD": 2,
+      "SECRETARIA DE SEGURIDAD Y PROTECCION CIUDADANA": 2,
+      "SUPREMA CORTE DE JUSTICIA DE LA NACION": 2
     },
     "by_topic": {
-      "fiscal": 2,
-      "other": 2,
-      "trade": 1
+      "administrative_organization": 1,
+      "energy": 2,
+      "environment": 2,
+      "financial": 8,
+      "fiscal": 1,
+      "gender": 3,
+      "health": 2,
+      "intergovernmental": 4,
+      "judicial": 1,
+      "land": 1,
+      "other": 63,
+      "standards": 1,
+      "trade": 1,
+      "transport": 1
     }
   },
   "normalized_path": "data/normalized/2026-09-25/matutina.json",
-  "normalized_sha256": "ca05ae9f56fb586ffad8d412a4b774826775669ccb21e1fd9b5b805177b405b9",
-  "note_count": 4,
-  "parser_version": "1.1",
+  "normalized_sha256": "9ac0e2cb1a9dd71d7da96a224d95b50ba892bd842e36879d9f096b72869e576c",
+  "note_count": 100,
+  "parser_version": "sidof-1.1",
   "publication_date": "2026-09-25",
   "schema_version": "1.1",
   "source": {
-    "content_type": "text/html",
-    "http_status": 200,
-    "index_url": "https://dof.gob.mx/index_113.php?year=2026&month=09&day=25",
-    "raw_retained": false,
-    "raw_sha256": "50973eeba7e0961e48fdf9b6c7c20429e883154bca37bb2ab4255d7dd537df8c",
-    "raw_size": 58258
+    "authority": "primary",
+    "source_id": "sidof",
+    "url": "https://sidof.segob.gob.mx/dof/sidof/notas/25-09-2026"
   },
   "status": "changed"
 }

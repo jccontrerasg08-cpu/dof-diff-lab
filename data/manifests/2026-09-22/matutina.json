@@ -1,42 +1,46 @@
 {
   "edition": "matutina",
-  "generated_at": "2026-09-23T00:37:13+00:00",
+  "generated_at": "2026-12-24T17:36:51+00:00",
   "insights": {
     "by_document_type": {
       "acuerdo": 2,
-      "aviso": 1,
+      "aviso": 51,
       "norma": 1,
-      "otro": 5
+      "otro": 50
     },
     "by_issuer": {
-      "BANCO DE MEXICO": 3,
-      "SECRETARIA DE ECONOMIA": 1,
-      "SECRETARIA DE EDUCACION PUBLICA": 1,
-      "SECRETARIA DE HACIENDA Y CREDITO PUBLICO": 1,
-      "SECRETARIA DE MARINA": 1,
-      "SECRETARIA DE SALUD": 1,
-      "SECRETARIA DE SEGURIDAD Y PROTECCION CIUDADANA": 1
+      "AVISOS JUDICIALES Y GENERALES": 50,
+      "BANCO DE MEXICO": 4,
+      "CONVOCATORIAS PARA CONCURSOS DE ADQUISICIONES, ARRENDAMIENTOS, OBRAS Y SERVICIOS DEL SECTOR PUBLICO": 45,
+      "SECRETARIA DE ECONOMIA": 2,
+      "SECRETARIA DE EDUCACION PUBLICA": 2,
+      "SECRETARIA DE HACIENDA Y CREDITO PUBLICO": 2,
+      "SECRETARIA DE MARINA": 2,
+      "SECRETARIA DE SALUD": 2,
+      "SECRETARIA DE SEGURIDAD Y PROTECCION CIUDADANA": 2
     },
     "by_topic": {
-      "financial": 1,
+      "energy": 11,
+      "environment": 1,
+      "financial": 3,
+      "gender": 1,
       "health": 1,
-      "other": 5,
-      "trade": 2
+      "other": 81,
+      "standards": 1,
+      "trade": 2,
+      "transport": 3
     }
   },
   "normalized_path": "data/normalized/2026-09-22/matutina.json",
-  "normalized_sha256": "c5d78ebc4b4bd9caf2bc846fed5ac9f65b58012bb95a9b595e0ef23f7839bf5f",
-  "note_count": 9,
-  "parser_version": "1.1",
+  "normalized_sha256": "906035ac938492b9f2012d729d09aeb80298a2764abd329e6b723d0db89921a3",
+  "note_count": 111,
+  "parser_version": "sidof-1.1",
   "publication_date": "2026-09-22",
   "schema_version": "1.1",
   "source": {
-    "content_type": "text/html",
-    "http_status": 200,
-    "index_url": "https://dof.gob.mx/index_113.php?year=2026&month=09&day=22",
-    "raw_retained": false,
-    "raw_sha256": "49f427e6fd268fa1bafa2543f26a9b91681db633d439aaa6cfbd784777c847f6",
-    "raw_size": 67314
+    "authority": "primary",
+    "source_id": "sidof",
+    "url": "https://sidof.segob.gob.mx/dof/sidof/notas/22-09-2026"
   },
-  "status": "no_change"
+  "status": "changed"
 }

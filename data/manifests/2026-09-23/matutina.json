@@ -1,44 +1,50 @@
 {
   "edition": "matutina",
-  "generated_at": "2026-09-24T00:31:31+00:00",
+  "generated_at": "2026-12-24T17:36:20+00:00",
   "insights": {
     "by_document_type": {
       "acuerdo": 1,
-      "aviso": 2,
+      "aviso": 30,
       "convenio": 4,
       "decreto": 1,
       "norma": 1,
-      "otro": 5
+      "otro": 27
     },
     "by_issuer": {
-      "BANCO DE MEXICO": 3,
-      "CAMARA DE DIPUTADOS": 1,
-      "INSTITUTO MEXICANO DEL SEGURO SOCIAL": 1,
-      "ORGANO DE ADMINISTRACION JUDICIAL": 1,
-      "SECRETARIA DE DESARROLLO AGRARIO, TERRITORIAL Y URBANO": 2,
-      "SECRETARIA DE INFRAESTRUCTURA, COMUNICACIONES Y TRANSPORTES": 3,
-      "SECRETARIA DE MARINA": 2,
-      "SECRETARIA DE SALUD": 1
+      "AVISOS JUDICIALES Y GENERALES": 28,
+      "BANCO DE MEXICO": 4,
+      "CAMARA DE DIPUTADOS": 2,
+      "CONVOCATORIAS PARA CONCURSOS DE PLAZAS VACANTES DEL SERVICIO PROFESIONAL DE CARRERA EN LA ADMINISTRACION PUBLICA FEDERAL": 22,
+      "INSTITUTO MEXICANO DEL SEGURO SOCIAL": 2,
+      "ORGANO DE ADMINISTRACION JUDICIAL": 2,
+      "SECRETARIA DE DESARROLLO AGRARIO, TERRITORIAL Y URBANO": 3,
+      "SECRETARIA DE INFRAESTRUCTURA, COMUNICACIONES Y TRANSPORTES": 4,
+      "SECRETARIA DE MARINA": 3,
+      "SECRETARIA DE SALUD": 2
     },
     "by_topic": {
-      "financial": 1,
-      "health": 1,
-      "other": 12
+      "environment": 1,
+      "financial": 3,
+      "fiscal": 4,
+      "health": 4,
+      "intergovernmental": 4,
+      "judicial": 1,
+      "other": 41,
+      "public_integrity": 1,
+      "standards": 1,
+      "transport": 6
     }
   },
   "normalized_path": "data/normalized/2026-09-23/matutina.json",
-  "normalized_sha256": "75786aab8400c7c710721150a0de228a921107bd1bd855c222ea32d5470ea2a1",
-  "note_count": 14,
-  "parser_version": "1.1",
+  "normalized_sha256": "41fcdde8879ea638e856f9f0b3b8d5b3d92bc2cfc0f3a74870708b92744537f6",
+  "note_count": 72,
+  "parser_version": "sidof-1.1",
   "publication_date": "2026-09-23",
   "schema_version": "1.1",
   "source": {
-    "content_type": "text/html",
-    "http_status": 200,
-    "index_url": "https://dof.gob.mx/index_113.php?year=2026&month=09&day=23",
-    "raw_retained": false,
-    "raw_sha256": "3473d9430e2a56e068d2a861a479f6b95cadf1c287bec624fddbe8d2d8dd200c",
-    "raw_size": 77489
+    "authority": "primary",
+    "source_id": "sidof",
+    "url": "https://sidof.segob.gob.mx/dof/sidof/notas/23-09-2026"
   },
-  "status": "no_change"
+  "status": "changed"
 }

@@ -1,30 +1,57 @@
 {
   "edition": "matutina",
-  "generated_at": "2026-10-06T02:19:34+00:00",
+  "generated_at": "2026-12-24T17:28:45+00:00",
   "insights": {
     "by_document_type": {
-      "decreto": 1
+      "acuerdo": 5,
+      "aviso": 63,
+      "circular": 1,
+      "convenio": 2,
+      "norma": 1,
+      "otro": 5,
+      "sentencia": 1
     },
     "by_issuer": {
-      "PRESIDENCIA DE LA REPUBLICA": 1
+      "AVISOS JUDICIALES Y GENERALES": 59,
+      "BANCO DE MEXICO": 4,
+      "COMISION REGULADORA DE TELECOMUNICACIONES": 3,
+      "FIDEICOMISOS INSTITUIDOS EN RELACION CON LA AGRICULTURA": 2,
+      "INSTITUTO MEXICANO DEL SEGURO SOCIAL": 2,
+      "INSTITUTO NACIONAL ELECTORAL": 3,
+      "SECRETARIA ANTICORRUPCION Y BUEN GOBIERNO": 2,
+      "SECRETARIA DE DESARROLLO AGRARIO, TERRITORIAL Y URBANO": 2,
+      "SECRETARIA DE GOBERNACION": 5,
+      "SECRETARIA DE INFRAESTRUCTURA, COMUNICACIONES Y TRANSPORTES": 2,
+      "SECRETARIA DE MEDIO AMBIENTE Y RECURSOS NATURALES": 2,
+      "SECRETARIA DE SALUD": 2,
+      "SUPREMA CORTE DE JUSTICIA DE LA NACION": 2
     },
     "by_topic": {
-      "other": 1
+      "administrative_organization": 1,
+      "electoral": 2,
+      "energy": 1,
+      "environment": 1,
+      "financial": 3,
+      "health": 2,
+      "intergovernmental": 2,
+      "judicial": 2,
+      "other": 60,
+      "public_procurement": 1,
+      "religious_affairs": 4,
+      "standards": 1,
+      "transport": 2
     }
   },
   "normalized_path": "data/normalized/2026-10-05/matutina.json",
-  "normalized_sha256": "caeeebaeaf69272853a16cacc6a0b0f864e67ed1c6d05eee6553f46eec3a1fa0",
-  "note_count": 1,
-  "parser_version": "1.1",
+  "normalized_sha256": "60394e2e2a442c9285499c6f09e13c7965f40b13f9999a704c8aae7681cfd4b0",
+  "note_count": 90,
+  "parser_version": "sidof-1.1",
   "publication_date": "2026-10-05",
   "schema_version": "1.1",
   "source": {
-    "content_type": "text/html",
-    "http_status": 200,
-    "index_url": "https://dof.gob.mx/index_113.php?year=2026&month=10&day=05",
-    "raw_retained": false,
-    "raw_sha256": "567e4e4930a831c40f3195cbd8535d4474d5229a9d268562b447a512f74684c4",
-    "raw_size": 47513
+    "authority": "primary",
+    "source_id": "sidof",
+    "url": "https://sidof.segob.gob.mx/dof/sidof/notas/05-10-2026"
   },
   "status": "changed"
 }
