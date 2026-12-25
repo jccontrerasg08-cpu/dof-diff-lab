@@ -1,316 +1,564 @@
 {
   "notes": [
     {
-      "canonical_url": "https://dof.gob.mx/nota_detalle.php?codigo=5797797&fecha=03/09/2026",
-      "code": "5797797",
+      "canonical_url": "https://sidof.segob.gob.mx/notas/5797796",
+      "code": "5797796",
+      "has_document": false,
+      "has_html": true,
+      "has_image": true,
       "issuer_primary": "PODER EJECUTIVO",
       "issuer_secondary": "PRESIDENCIA DE LA REPUBLICA",
-      "record_sha256": "eb5b9fe4a151d88815e58475cede9cae9da8048fab49e6f34dc1db639147e0f3",
-      "section": "UNICA SECCION",
+      "journal_code": "329445",
+      "page_end": 0,
+      "page_start": 5,
+      "record_sha256": "9fdd3974124a0ad6b63f4bacb993ebeca9eee15fea3f494ae8477196f5ece783",
+      "section": "UNICA",
+      "source_api_url": "https://sidof.segob.gob.mx/dof/sidof/notas/nota/5797796",
+      "source_id": "sidof",
+      "tags": [],
+      "title": "Nota DOF 5797796",
+      "title_available": false
+    },
+    {
+      "canonical_url": "https://sidof.segob.gob.mx/notas/5797797",
+      "code": "5797797",
+      "has_document": true,
+      "has_html": true,
+      "has_image": true,
+      "issuer_primary": "PODER EJECUTIVO",
+      "issuer_secondary": "PRESIDENCIA DE LA REPUBLICA",
+      "journal_code": "329445",
+      "page_end": 0,
+      "page_start": 5,
+      "record_sha256": "1ac010eb995b20486dc32cdfd108059d25b1bcfd5d0d92a396e849b205f29f85",
+      "section": "UNICA",
+      "source_api_url": "https://sidof.segob.gob.mx/dof/sidof/notas/nota/5797797",
+      "source_id": "sidof",
       "tags": [
         {
           "confidence": "rule_match",
           "evidence": "decreto",
           "name": "document_type",
           "rule_id": "document_type.decreto",
-          "rule_version": "1.0",
+          "rule_version": "1.5",
           "value": "decreto"
         },
         {
-          "confidence": "low",
-          "evidence": "Decreto por el que se expropia por causa de utilidad pública la superficie de 11-37-19 hectáreas del ejido \"San Luis Huamantla\", municipio de Huamantla, estado de Tlaxcala, a favor del Instituto Nacional del Suelo Sustentable.",
+          "confidence": "rule_match",
+          "evidence": "expropia",
           "name": "topic",
-          "rule_id": "topic.other",
-          "rule_version": "1.0",
-          "value": "other"
+          "rule_id": "topic.land",
+          "rule_version": "1.5",
+          "value": "land"
         }
       ],
-      "title": "Decreto por el que se expropia por causa de utilidad pública la superficie de 11-37-19 hectáreas del ejido \"San Luis Huamantla\", municipio de Huamantla, estado de Tlaxcala, a favor del Instituto Nacional del Suelo Sustentable."
+      "title": "Decreto por el que se expropia por causa de utilidad pública la superficie de 11-37-19 hectáreas del ejido \"San Luis Huamantla\", municipio de Huamantla, estado de Tlaxcala, a favor del Instituto Nacional del Suelo Sustentable.",
+      "title_available": true
     },
     {
-      "canonical_url": "https://dof.gob.mx/nota_detalle.php?codigo=5797799&fecha=03/09/2026",
+      "canonical_url": "https://sidof.segob.gob.mx/notas/5797798",
+      "code": "5797798",
+      "has_document": false,
+      "has_html": true,
+      "has_image": true,
+      "issuer_primary": "PODER EJECUTIVO",
+      "issuer_secondary": "SECRETARIA DE GOBERNACION",
+      "journal_code": "329445",
+      "page_end": 0,
+      "page_start": 15,
+      "record_sha256": "46b77e3e3e0f9738a42d12820a49db7eff36132a7ee8559bff2d71098c0ded2f",
+      "section": "UNICA",
+      "source_api_url": "https://sidof.segob.gob.mx/dof/sidof/notas/nota/5797798",
+      "source_id": "sidof",
+      "tags": [],
+      "title": "Nota DOF 5797798",
+      "title_available": false
+    },
+    {
+      "canonical_url": "https://sidof.segob.gob.mx/notas/5797799",
       "code": "5797799",
+      "has_document": true,
+      "has_html": true,
+      "has_image": true,
       "issuer_primary": "PODER EJECUTIVO",
       "issuer_secondary": "SECRETARIA DE GOBERNACION",
-      "record_sha256": "79a2ad4576726007fe5f76e4c6b922b98ce50b2abfd29d7df0c883a0e521ec4d",
-      "section": "UNICA SECCION",
+      "journal_code": "329445",
+      "page_end": 0,
+      "page_start": 15,
+      "record_sha256": "ef59658a0355f0d9f6d5c214ad92e41a425bf8dc1636b9fcf7d78deeae8488e7",
+      "section": "UNICA",
+      "source_api_url": "https://sidof.segob.gob.mx/dof/sidof/notas/nota/5797799",
+      "source_id": "sidof",
       "tags": [
         {
           "confidence": "rule_match",
           "evidence": "aviso",
           "name": "document_type",
           "rule_id": "document_type.aviso",
-          "rule_version": "1.0",
+          "rule_version": "1.5",
           "value": "aviso"
         },
         {
-          "confidence": "low",
-          "evidence": "Aviso por el que se da a conocer el extracto de la solicitud de registro constitutivo como asociación religiosa que presentó el C. Raúl Eduardo Nelli García y firmantes de la agrupación denominada Iglesia Alumbra México.",
+          "confidence": "rule_match",
+          "evidence": "asociacion religiosa",
           "name": "topic",
-          "rule_id": "topic.other",
-          "rule_version": "1.0",
-          "value": "other"
+          "rule_id": "topic.religious_affairs",
+          "rule_version": "1.5",
+          "value": "religious_affairs"
         }
       ],
-      "title": "Aviso por el que se da a conocer el extracto de la solicitud de registro constitutivo como asociación religiosa que presentó el C. Raúl Eduardo Nelli García y firmantes de la agrupación denominada Iglesia Alumbra México."
+      "title": "Aviso por el que se da a conocer el extracto de la solicitud de registro constitutivo como asociación religiosa que presentó el C. Raúl Eduardo Nelli García y firmantes de la agrupación denominada Iglesia Alumbra México.",
+      "title_available": true
     },
     {
-      "canonical_url": "https://dof.gob.mx/nota_detalle.php?codigo=5797800&fecha=03/09/2026",
+      "canonical_url": "https://sidof.segob.gob.mx/notas/5797800",
       "code": "5797800",
+      "has_document": true,
+      "has_html": true,
+      "has_image": true,
       "issuer_primary": "PODER EJECUTIVO",
       "issuer_secondary": "SECRETARIA DE GOBERNACION",
-      "record_sha256": "a82d74b15c93965a781e60fe656c3e8a30f2a0e7ff49604de14f0c0d4f604780",
-      "section": "UNICA SECCION",
+      "journal_code": "329445",
+      "page_end": 0,
+      "page_start": 17,
+      "record_sha256": "1fce8551586020232458f61a299151481bef14034871a03ec1def393c5984849",
+      "section": "UNICA",
+      "source_api_url": "https://sidof.segob.gob.mx/dof/sidof/notas/nota/5797800",
+      "source_id": "sidof",
       "tags": [
         {
           "confidence": "rule_match",
           "evidence": "aviso",
           "name": "document_type",
           "rule_id": "document_type.aviso",
-          "rule_version": "1.0",
+          "rule_version": "1.5",
           "value": "aviso"
         },
         {
-          "confidence": "low",
-          "evidence": "Aviso por el que se da a conocer el extracto de la solicitud de registro constitutivo como asociación religiosa que presentó el C. Roberto Ubaldo Jiménez Chávez y firmantes de la agrupación denominada Iglesia de Cristo Fuente de la Esperanza en San Francisco de Campeche México.",
+          "confidence": "rule_match",
+          "evidence": "asociacion religiosa",
           "name": "topic",
-          "rule_id": "topic.other",
-          "rule_version": "1.0",
-          "value": "other"
+          "rule_id": "topic.religious_affairs",
+          "rule_version": "1.5",
+          "value": "religious_affairs"
         }
       ],
-      "title": "Aviso por el que se da a conocer el extracto de la solicitud de registro constitutivo como asociación religiosa que presentó el C. Roberto Ubaldo Jiménez Chávez y firmantes de la agrupación denominada Iglesia de Cristo Fuente de la Esperanza en San Francisco de Campeche México."
+      "title": "Aviso por el que se da a conocer el extracto de la solicitud de registro constitutivo como asociación religiosa que presentó el C. Roberto Ubaldo Jiménez Chávez y firmantes de la agrupación denominada Iglesia de Cristo Fuente de la Esperanza en San Francisco de Campeche México.",
+      "title_available": true
     },
     {
-      "canonical_url": "https://dof.gob.mx/nota_detalle.php?codigo=5797801&fecha=03/09/2026",
+      "canonical_url": "https://sidof.segob.gob.mx/notas/5797801",
       "code": "5797801",
+      "has_document": true,
+      "has_html": true,
+      "has_image": true,
       "issuer_primary": "PODER EJECUTIVO",
       "issuer_secondary": "SECRETARIA DE GOBERNACION",
-      "record_sha256": "69f4d57562aeaf395e731c8d01a7bc717a7e4bc629588a5a2352678b9ba92d9a",
-      "section": "UNICA SECCION",
+      "journal_code": "329445",
+      "page_end": 0,
+      "page_start": 19,
+      "record_sha256": "136049e6505ad8885b824b88d9c3be76bf7b46704b0b5bdb553fba08249ac91a",
+      "section": "UNICA",
+      "source_api_url": "https://sidof.segob.gob.mx/dof/sidof/notas/nota/5797801",
+      "source_id": "sidof",
       "tags": [
         {
           "confidence": "rule_match",
           "evidence": "aviso",
           "name": "document_type",
           "rule_id": "document_type.aviso",
-          "rule_version": "1.0",
+          "rule_version": "1.5",
           "value": "aviso"
         },
         {
-          "confidence": "low",
-          "evidence": "Aviso por el que se da a conocer el extracto de la solicitud de registro constitutivo como asociación religiosa que presentó el C. Juan Manuel Mena Martínez y firmantes de la agrupación denominada Centro de Restauración El Kairos de Cristo te Llama.",
+          "confidence": "rule_match",
+          "evidence": "asociacion religiosa",
           "name": "topic",
-          "rule_id": "topic.other",
-          "rule_version": "1.0",
-          "value": "other"
+          "rule_id": "topic.religious_affairs",
+          "rule_version": "1.5",
+          "value": "religious_affairs"
         }
       ],
-      "title": "Aviso por el que se da a conocer el extracto de la solicitud de registro constitutivo como asociación religiosa que presentó el C. Juan Manuel Mena Martínez y firmantes de la agrupación denominada Centro de Restauración El Kairos de Cristo te Llama."
+      "title": "Aviso por el que se da a conocer el extracto de la solicitud de registro constitutivo como asociación religiosa que presentó el C. Juan Manuel Mena Martínez y firmantes de la agrupación denominada Centro de Restauración El Kairos de Cristo te Llama.",
+      "title_available": true
     },
     {
-      "canonical_url": "https://dof.gob.mx/nota_detalle.php?codigo=5797803&fecha=03/09/2026",
-      "code": "5797803",
+      "canonical_url": "https://sidof.segob.gob.mx/notas/5797802",
+      "code": "5797802",
+      "has_document": false,
+      "has_html": true,
+      "has_image": true,
       "issuer_primary": "PODER EJECUTIVO",
       "issuer_secondary": "SECRETARIA DE MARINA",
-      "record_sha256": "0ddd011ceec8e7f29b7bbb72d80c5d9388161f2b725b2f503a2e63127877eb8f",
-      "section": "UNICA SECCION",
+      "journal_code": "329445",
+      "page_end": 0,
+      "page_start": 21,
+      "record_sha256": "f86ccacf1824bee2c2f544e230f002fa6cb07f573bf230b3cda62e561ce75272",
+      "section": "UNICA",
+      "source_api_url": "https://sidof.segob.gob.mx/dof/sidof/notas/nota/5797802",
+      "source_id": "sidof",
+      "tags": [],
+      "title": "Nota DOF 5797802",
+      "title_available": false
+    },
+    {
+      "canonical_url": "https://sidof.segob.gob.mx/notas/5797803",
+      "code": "5797803",
+      "has_document": true,
+      "has_html": true,
+      "has_image": true,
+      "issuer_primary": "PODER EJECUTIVO",
+      "issuer_secondary": "SECRETARIA DE MARINA",
+      "journal_code": "329445",
+      "page_end": 0,
+      "page_start": 21,
+      "record_sha256": "a43704ab5dfbaac46365293636c605a06ec6d047e8d870d9293bfa0c9b1aea6a",
+      "section": "UNICA",
+      "source_api_url": "https://sidof.segob.gob.mx/dof/sidof/notas/nota/5797803",
+      "source_id": "sidof",
       "tags": [
         {
           "confidence": "low",
           "evidence": "Prórroga al Título de Concesión para la Administración Portuaria Integral del Puerto de Ensenada, que otorga la Secretaría de Marina en favor de la Administración del Sistema Portuario Nacional Ensenada, S.A. de C.V.",
           "name": "document_type",
           "rule_id": "document_type.other",
-          "rule_version": "1.0",
+          "rule_version": "1.5",
           "value": "otro"
         },
         {
-          "confidence": "low",
-          "evidence": "Prórroga al Título de Concesión para la Administración Portuaria Integral del Puerto de Ensenada, que otorga la Secretaría de Marina en favor de la Administración del Sistema Portuario Nacional Ensenada, S.A. de C.V.",
+          "confidence": "rule_match",
+          "evidence": "portuaria",
           "name": "topic",
-          "rule_id": "topic.other",
-          "rule_version": "1.0",
-          "value": "other"
+          "rule_id": "topic.transport",
+          "rule_version": "1.5",
+          "value": "transport"
         }
       ],
-      "title": "Prórroga al Título de Concesión para la Administración Portuaria Integral del Puerto de Ensenada, que otorga la Secretaría de Marina en favor de la Administración del Sistema Portuario Nacional Ensenada, S.A. de C.V."
+      "title": "Prórroga al Título de Concesión para la Administración Portuaria Integral del Puerto de Ensenada, que otorga la Secretaría de Marina en favor de la Administración del Sistema Portuario Nacional Ensenada, S.A. de C.V.",
+      "title_available": true
     },
     {
-      "canonical_url": "https://dof.gob.mx/nota_detalle.php?codigo=5797805&fecha=03/09/2026",
+      "canonical_url": "https://sidof.segob.gob.mx/notas/5797804",
+      "code": "5797804",
+      "has_document": false,
+      "has_html": true,
+      "has_image": true,
+      "issuer_primary": "PODER EJECUTIVO",
+      "issuer_secondary": "SECRETARIA DE HACIENDA Y CREDITO PUBLICO",
+      "journal_code": "329445",
+      "page_end": 0,
+      "page_start": 25,
+      "record_sha256": "1e914f49cf4ea952f20af4bc2a5d5191e8a9abd95b821dd059520b7c48877dda",
+      "section": "UNICA",
+      "source_api_url": "https://sidof.segob.gob.mx/dof/sidof/notas/nota/5797804",
+      "source_id": "sidof",
+      "tags": [],
+      "title": "Nota DOF 5797804",
+      "title_available": false
+    },
+    {
+      "canonical_url": "https://sidof.segob.gob.mx/notas/5797805",
       "code": "5797805",
+      "has_document": true,
+      "has_html": true,
+      "has_image": true,
       "issuer_primary": "PODER EJECUTIVO",
       "issuer_secondary": "SECRETARIA DE HACIENDA Y CREDITO PUBLICO",
-      "record_sha256": "e0ea1c4787daa53440cc87e764bf0f9f34ef213edcd831953108d5ebbbd0e07b",
-      "section": "UNICA SECCION",
+      "journal_code": "329445",
+      "page_end": 0,
+      "page_start": 25,
+      "record_sha256": "dd0c4f070b83afa2fe8cc36a1b3ec218faf90b8784aa608591e3c13bdd351c02",
+      "section": "UNICA",
+      "source_api_url": "https://sidof.segob.gob.mx/dof/sidof/notas/nota/5797805",
+      "source_id": "sidof",
       "tags": [
         {
           "confidence": "rule_match",
           "evidence": "acuerdo",
           "name": "document_type",
           "rule_id": "document_type.acuerdo",
-          "rule_version": "1.0",
+          "rule_version": "1.5",
           "value": "acuerdo"
         },
         {
           "confidence": "low",
-          "evidence": "Acuerdo por el que se destina a la Secretaría de Agricultura y Desarrollo Rural, el inmueble federal denominado \"DDR y CADER FRESNILLO\", con Registro Federal Inmobiliario 32-5568-0 y superficie de 3,339.211 metros cuadrados, ubicado en calle República de Costa Rica número 106, Colonia las Américas, Código Postal 99030, Municipio de Fresnillo, Estado de Zacatecas.",
+          "evidence": "SECRETARIA DE HACIENDA Y CREDITO PUBLICO",
           "name": "topic",
-          "rule_id": "topic.other",
-          "rule_version": "1.0",
-          "value": "other"
+          "rule_id": "topic.issuer.fiscal",
+          "rule_version": "1.5",
+          "value": "fiscal"
         }
       ],
-      "title": "Acuerdo por el que se destina a la Secretaría de Agricultura y Desarrollo Rural, el inmueble federal denominado \"DDR y CADER FRESNILLO\", con Registro Federal Inmobiliario 32-5568-0 y superficie de 3,339.211 metros cuadrados, ubicado en calle República de Costa Rica número 106, Colonia las Américas, Código Postal 99030, Municipio de Fresnillo, Estado de Zacatecas."
+      "title": "Acuerdo por el que se destina a la Secretaría de Agricultura y Desarrollo Rural, el inmueble federal denominado \"DDR y CADER FRESNILLO\", con Registro Federal Inmobiliario 32-5568-0 y superficie de 3,339.211 metros cuadrados, ubicado en calle República de Costa Rica número 106, Colonia las Américas, Código Postal 99030, Municipio de Fresnillo, Estado de Zacatecas.",
+      "title_available": true
     },
     {
-      "canonical_url": "https://dof.gob.mx/nota_detalle.php?codigo=5797806&fecha=03/09/2026",
+      "canonical_url": "https://sidof.segob.gob.mx/notas/5797806",
       "code": "5797806",
+      "has_document": true,
+      "has_html": true,
+      "has_image": true,
       "issuer_primary": "PODER EJECUTIVO",
       "issuer_secondary": "SECRETARIA DE HACIENDA Y CREDITO PUBLICO",
-      "record_sha256": "186b191025b93ec56324f4db44a1c8fe34216813cc7f7d26c19d8e9142f42054",
-      "section": "UNICA SECCION",
+      "journal_code": "329445",
+      "page_end": 0,
+      "page_start": 27,
+      "record_sha256": "4ef1e724cbb2479795903c6135f6d590a444969337763d62aaa2bc5eb2ab40a4",
+      "section": "UNICA",
+      "source_api_url": "https://sidof.segob.gob.mx/dof/sidof/notas/nota/5797806",
+      "source_id": "sidof",
       "tags": [
         {
           "confidence": "rule_match",
           "evidence": "acuerdo",
           "name": "document_type",
           "rule_id": "document_type.acuerdo",
-          "rule_version": "1.0",
+          "rule_version": "1.5",
           "value": "acuerdo"
         },
         {
           "confidence": "low",
-          "evidence": "Acuerdo por el que se destina a la Secretaría de Agricultura y Desarrollo Rural, el inmueble federal denominado \"Representación Estatal de Agricultura en Zacatecas\", con Registro Federal Inmobiliario 32-5567-1 y superficie de 6,800.492 metros cuadrados, que proviene de un inmueble de mayor extensión, ubicado en Avenida Secretaría de la Defensa Nacional número 88, Colonia Guadalupe Centro, Código Postal 98600, Municipio de Guadalupe, Estado de Zacatecas.",
+          "evidence": "SECRETARIA DE HACIENDA Y CREDITO PUBLICO",
           "name": "topic",
-          "rule_id": "topic.other",
-          "rule_version": "1.0",
-          "value": "other"
+          "rule_id": "topic.issuer.fiscal",
+          "rule_version": "1.5",
+          "value": "fiscal"
         }
       ],
-      "title": "Acuerdo por el que se destina a la Secretaría de Agricultura y Desarrollo Rural, el inmueble federal denominado \"Representación Estatal de Agricultura en Zacatecas\", con Registro Federal Inmobiliario 32-5567-1 y superficie de 6,800.492 metros cuadrados, que proviene de un inmueble de mayor extensión, ubicado en Avenida Secretaría de la Defensa Nacional número 88, Colonia Guadalupe Centro, Código Postal 98600, Municipio de Guadalupe, Estado de Zacatecas."
+      "title": "Acuerdo por el que se destina a la Secretaría de Agricultura y Desarrollo Rural, el inmueble federal denominado \"Representación Estatal de Agricultura en Zacatecas\", con Registro Federal Inmobiliario 32-5567-1 y superficie de 6,800.492 metros cuadrados, que proviene de un inmueble de mayor extensión, ubicado en Avenida Secretaría de la Defensa Nacional número 88, Colonia Guadalupe Centro, Código Postal 98600, Municipio de Guadalupe, Estado de Zacatecas.",
+      "title_available": true
     },
     {
-      "canonical_url": "https://dof.gob.mx/nota_detalle.php?codigo=5797807&fecha=03/09/2026",
+      "canonical_url": "https://sidof.segob.gob.mx/notas/5797807",
       "code": "5797807",
+      "has_document": true,
+      "has_html": true,
+      "has_image": true,
       "issuer_primary": "PODER EJECUTIVO",
       "issuer_secondary": "SECRETARIA DE HACIENDA Y CREDITO PUBLICO",
-      "record_sha256": "f4de440056a0d842c93807f046258f2e81788412eb7bbf591d3e27e315cb3709",
-      "section": "UNICA SECCION",
+      "journal_code": "329445",
+      "page_end": 0,
+      "page_start": 29,
+      "record_sha256": "c18e4e78b38a1f6665fc5442bf90ea4fd19eec004d8d41b3cbb5590845b6a9ae",
+      "section": "UNICA",
+      "source_api_url": "https://sidof.segob.gob.mx/dof/sidof/notas/nota/5797807",
+      "source_id": "sidof",
       "tags": [
         {
           "confidence": "rule_match",
           "evidence": "acuerdo",
           "name": "document_type",
           "rule_id": "document_type.acuerdo",
-          "rule_version": "1.0",
+          "rule_version": "1.5",
           "value": "acuerdo"
         },
         {
           "confidence": "low",
-          "evidence": "Acuerdo por el que se destina al Instituto Nacional de Estudios Históricos de las Revoluciones de México, el inmueble federal denominado \"Centro Cultural SHCP\", con Registro Federal Inmobiliario 9-6597-3 y superficie de 512.00 metros cuadrados, ubicado en Calle República de Guatemala número 80, Colonia Centro, Código Postal 06020, alcaldía Cuauhtémoc, Ciudad de México.",
+          "evidence": "SECRETARIA DE HACIENDA Y CREDITO PUBLICO",
           "name": "topic",
-          "rule_id": "topic.other",
-          "rule_version": "1.0",
-          "value": "other"
+          "rule_id": "topic.issuer.fiscal",
+          "rule_version": "1.5",
+          "value": "fiscal"
         }
       ],
-      "title": "Acuerdo por el que se destina al Instituto Nacional de Estudios Históricos de las Revoluciones de México, el inmueble federal denominado \"Centro Cultural SHCP\", con Registro Federal Inmobiliario 9-6597-3 y superficie de 512.00 metros cuadrados, ubicado en Calle República de Guatemala número 80, Colonia Centro, Código Postal 06020, alcaldía Cuauhtémoc, Ciudad de México."
+      "title": "Acuerdo por el que se destina al Instituto Nacional de Estudios Históricos de las Revoluciones de México, el inmueble federal denominado \"Centro Cultural SHCP\", con Registro Federal Inmobiliario 9-6597-3 y superficie de 512.00 metros cuadrados, ubicado en Calle República de Guatemala número 80, Colonia Centro, Código Postal 06020, alcaldía Cuauhtémoc, Ciudad de México.",
+      "title_available": true
     },
     {
-      "canonical_url": "https://dof.gob.mx/nota_detalle.php?codigo=5797809&fecha=03/09/2026",
-      "code": "5797809",
+      "canonical_url": "https://sidof.segob.gob.mx/notas/5797808",
+      "code": "5797808",
+      "has_document": false,
+      "has_html": true,
+      "has_image": true,
       "issuer_primary": "PODER EJECUTIVO",
       "issuer_secondary": "SECRETARIA DE ECONOMIA",
-      "record_sha256": "943cceefabd9284242c72d355700833c0c41c8b28c2d56dc4ecc063e8480e9c0",
-      "section": "UNICA SECCION",
+      "journal_code": "329445",
+      "page_end": 0,
+      "page_start": 32,
+      "record_sha256": "2bdedb9a56155d049fefea05a3f20fc5a7d124349ad5577047d261b8d71ddaab",
+      "section": "UNICA",
+      "source_api_url": "https://sidof.segob.gob.mx/dof/sidof/notas/nota/5797808",
+      "source_id": "sidof",
+      "tags": [],
+      "title": "Nota DOF 5797808",
+      "title_available": false
+    },
+    {
+      "canonical_url": "https://sidof.segob.gob.mx/notas/5797809",
+      "code": "5797809",
+      "has_document": true,
+      "has_html": true,
+      "has_image": true,
+      "issuer_primary": "PODER EJECUTIVO",
+      "issuer_secondary": "SECRETARIA DE ECONOMIA",
+      "journal_code": "329445",
+      "page_end": 0,
+      "page_start": 32,
+      "record_sha256": "5ae9e84d9d4a9829001a021be7765565aa2594838643acc92bf5c9835010bddf",
+      "section": "UNICA",
+      "source_api_url": "https://sidof.segob.gob.mx/dof/sidof/notas/nota/5797809",
+      "source_id": "sidof",
       "tags": [
         {
           "confidence": "rule_match",
           "evidence": "resolucion",
           "name": "document_type",
           "rule_id": "document_type.resolucion",
-          "rule_version": "1.0",
+          "rule_version": "1.5",
           "value": "resolucion"
         },
         {
-          "confidence": "low",
-          "evidence": "Resolución final del procedimiento administrativo de investigación antidumping sobre las importaciones de aceros laminados en caliente originarias de la República Popular China y la República Socialista de Vietnam, independientemente del país de procedencia.",
+          "confidence": "rule_match",
+          "evidence": "importaciones",
           "name": "topic",
-          "rule_id": "topic.other",
-          "rule_version": "1.0",
-          "value": "other"
+          "rule_id": "topic.trade",
+          "rule_version": "1.5",
+          "value": "trade"
         }
       ],
-      "title": "Resolución final del procedimiento administrativo de investigación antidumping sobre las importaciones de aceros laminados en caliente originarias de la República Popular China y la República Socialista de Vietnam, independientemente del país de procedencia."
+      "title": "Resolución final del procedimiento administrativo de investigación antidumping sobre las importaciones de aceros laminados en caliente originarias de la República Popular China y la República Socialista de Vietnam, independientemente del país de procedencia.",
+      "title_available": true
     },
     {
-      "canonical_url": "https://dof.gob.mx/nota_detalle.php?codigo=5797811&fecha=03/09/2026",
-      "code": "5797811",
+      "canonical_url": "https://sidof.segob.gob.mx/notas/5797810",
+      "code": "5797810",
+      "has_document": false,
+      "has_html": true,
+      "has_image": true,
       "issuer_primary": "PODER EJECUTIVO",
       "issuer_secondary": "SECRETARIA ANTICORRUPCION Y BUEN GOBIERNO",
-      "record_sha256": "f602dc79fde41c318646f72743cd99c03aae76efc1579718dd7880f8182c06e2",
-      "section": "UNICA SECCION",
+      "journal_code": "329445",
+      "page_end": 0,
+      "page_start": 140,
+      "record_sha256": "a5c0808fe7f26afc7930b582d2ec2762b5d271bb0177a671b9a30368e01d6899",
+      "section": "UNICA",
+      "source_api_url": "https://sidof.segob.gob.mx/dof/sidof/notas/nota/5797810",
+      "source_id": "sidof",
+      "tags": [],
+      "title": "Nota DOF 5797810",
+      "title_available": false
+    },
+    {
+      "canonical_url": "https://sidof.segob.gob.mx/notas/5797811",
+      "code": "5797811",
+      "has_document": true,
+      "has_html": true,
+      "has_image": true,
+      "issuer_primary": "PODER EJECUTIVO",
+      "issuer_secondary": "SECRETARIA ANTICORRUPCION Y BUEN GOBIERNO",
+      "journal_code": "329445",
+      "page_end": 0,
+      "page_start": 140,
+      "record_sha256": "1a38f58dc53133c9b3d0105a45c917d9d3691116c4aaad1d3fdf1dc9de646d84",
+      "section": "UNICA",
+      "source_api_url": "https://sidof.segob.gob.mx/dof/sidof/notas/nota/5797811",
+      "source_id": "sidof",
       "tags": [
         {
           "confidence": "low",
           "evidence": "Manual de Organización General de la Secretaría Anticorrupción y Buen Gobierno.",
           "name": "document_type",
           "rule_id": "document_type.other",
-          "rule_version": "1.0",
+          "rule_version": "1.5",
           "value": "otro"
         },
         {
-          "confidence": "low",
-          "evidence": "Manual de Organización General de la Secretaría Anticorrupción y Buen Gobierno.",
+          "confidence": "rule_match",
+          "evidence": "anticorrupcion",
           "name": "topic",
-          "rule_id": "topic.other",
-          "rule_version": "1.0",
-          "value": "other"
+          "rule_id": "topic.public_integrity",
+          "rule_version": "1.5",
+          "value": "public_integrity"
+        },
+        {
+          "confidence": "rule_match",
+          "evidence": "manual de organizacion",
+          "name": "topic",
+          "rule_id": "topic.administrative_organization",
+          "rule_version": "1.5",
+          "value": "administrative_organization"
         }
       ],
-      "title": "Manual de Organización General de la Secretaría Anticorrupción y Buen Gobierno."
+      "title": "Manual de Organización General de la Secretaría Anticorrupción y Buen Gobierno.",
+      "title_available": true
     },
     {
-      "canonical_url": "https://dof.gob.mx/nota_detalle.php?codigo=5797812&fecha=03/09/2026",
+      "canonical_url": "https://sidof.segob.gob.mx/notas/5797812",
       "code": "5797812",
+      "has_document": true,
+      "has_html": true,
+      "has_image": true,
       "issuer_primary": "PODER EJECUTIVO",
       "issuer_secondary": "SECRETARIA ANTICORRUPCION Y BUEN GOBIERNO",
-      "record_sha256": "37dabd331304ad5dfdbb8b6a19243d29cf2282c9e0bc270cf68097cba0041300",
-      "section": "UNICA SECCION",
+      "journal_code": "329445",
+      "page_end": 0,
+      "page_start": 272,
+      "record_sha256": "899c3eea1a52c51a3c33776277ddb9f6d03fc1bb728fbf04e03fd4e73d651dfd",
+      "section": "UNICA",
+      "source_api_url": "https://sidof.segob.gob.mx/dof/sidof/notas/nota/5797812",
+      "source_id": "sidof",
       "tags": [
         {
           "confidence": "rule_match",
           "evidence": "circular",
           "name": "document_type",
           "rule_id": "document_type.circular",
-          "rule_version": "1.0",
+          "rule_version": "1.5",
           "value": "circular"
         },
         {
-          "confidence": "low",
-          "evidence": "Circular por la que se comunica a las dependencias y entidades de la Administración Pública Federal, a la Fiscalía General de la República, así como a las entidades federativas y sus municipios, que deberán abstenerse de aceptar propuestas o celebrar contratos con la persona física Roy González Padilla.",
+          "confidence": "rule_match",
+          "evidence": "abstenerse de aceptar",
           "name": "topic",
-          "rule_id": "topic.other",
-          "rule_version": "1.0",
-          "value": "other"
+          "rule_id": "topic.public_integrity",
+          "rule_version": "1.5",
+          "value": "public_integrity"
         }
       ],
-      "title": "Circular por la que se comunica a las dependencias y entidades de la Administración Pública Federal, a la Fiscalía General de la República, así como a las entidades federativas y sus municipios, que deberán abstenerse de aceptar propuestas o celebrar contratos con la persona física Roy González Padilla."
+      "title": "Circular por la que se comunica a las dependencias y entidades de la Administración Pública Federal, a la Fiscalía General de la República, así como a las entidades federativas y sus municipios, que deberán abstenerse de aceptar propuestas o celebrar contratos con la persona física Roy González Padilla.",
+      "title_available": true
     },
     {
-      "canonical_url": "https://dof.gob.mx/nota_detalle.php?codigo=5797814&fecha=03/09/2026",
-      "code": "5797814",
+      "canonical_url": "https://sidof.segob.gob.mx/notas/5797813",
+      "code": "5797813",
+      "has_document": false,
+      "has_html": true,
+      "has_image": true,
       "issuer_primary": "PODER EJECUTIVO",
       "issuer_secondary": "SECRETARIA DE SALUD",
-      "record_sha256": "aaf541ced5d69a722a1e9c80129e2a60fcd5c4b2ff192b83675d367fa574e30f",
-      "section": "UNICA SECCION",
+      "journal_code": "329445",
+      "page_end": 0,
+      "page_start": 273,
+      "record_sha256": "dae99148278ba841bfe1082df48a4d8fbf362b2bc8c61a47226d5b0a3e3f634b",
+      "section": "UNICA",
+      "source_api_url": "https://sidof.segob.gob.mx/dof/sidof/notas/nota/5797813",
+      "source_id": "sidof",
+      "tags": [],
+      "title": "Nota DOF 5797813",
+      "title_available": false
+    },
+    {
+      "canonical_url": "https://sidof.segob.gob.mx/notas/5797814",
+      "code": "5797814",
+      "has_document": true,
+      "has_html": true,
+      "has_image": true,
+      "issuer_primary": "PODER EJECUTIVO",
+      "issuer_secondary": "SECRETARIA DE SALUD",
+      "journal_code": "329445",
+      "page_end": 0,
+      "page_start": 273,
+      "record_sha256": "016684df5569cf15bf9884a49ee2e10671146cda4470ae259cb3de6c9b371190",
+      "section": "UNICA",
+      "source_api_url": "https://sidof.segob.gob.mx/dof/sidof/notas/nota/5797814",
+      "source_id": "sidof",
       "tags": [
         {
           "confidence": "low",
           "evidence": "Segundo Convenio Modificatorio al Convenio Específico de Coordinación en materia de transferencia de insumos y ministración de recursos presupuestarios federales para realizar acciones en materia de salud pública en las entidades federativas, que celebran la Secretaría de Salud y el Estado de Durango.",
           "name": "document_type",
           "rule_id": "document_type.other",
-          "rule_version": "1.0",
+          "rule_version": "1.5",
           "value": "otro"
         },
         {
@@ -318,7 +566,7 @@
           "evidence": "modificatorio",
           "name": "signal",
           "rule_id": "signal.possible_modification",
-          "rule_version": "1.0",
+          "rule_version": "1.5",
           "value": "possible_modification"
         },
         {
@@ -326,26 +574,35 @@
           "evidence": "salud",
           "name": "topic",
           "rule_id": "topic.health",
-          "rule_version": "1.0",
+          "rule_version": "1.5",
           "value": "health"
         }
       ],
-      "title": "Segundo Convenio Modificatorio al Convenio Específico de Coordinación en materia de transferencia de insumos y ministración de recursos presupuestarios federales para realizar acciones en materia de salud pública en las entidades federativas, que celebran la Secretaría de Salud y el Estado de Durango."
+      "title": "Segundo Convenio Modificatorio al Convenio Específico de Coordinación en materia de transferencia de insumos y ministración de recursos presupuestarios federales para realizar acciones en materia de salud pública en las entidades federativas, que celebran la Secretaría de Salud y el Estado de Durango.",
+      "title_available": true
     },
     {
-      "canonical_url": "https://dof.gob.mx/nota_detalle.php?codigo=5797815&fecha=03/09/2026",
+      "canonical_url": "https://sidof.segob.gob.mx/notas/5797815",
       "code": "5797815",
+      "has_document": true,
+      "has_html": true,
+      "has_image": true,
       "issuer_primary": "PODER EJECUTIVO",
       "issuer_secondary": "SECRETARIA DE SALUD",
-      "record_sha256": "cb45658d52156eb2e5091f308496bd1f4499d1bb6c3a502c6e336f76d5c8e922",
-      "section": "UNICA SECCION",
+      "journal_code": "329445",
+      "page_end": 0,
+      "page_start": 298,
+      "record_sha256": "5ce86b7be8e7a697dd470b260af779cb9c93184c9b68996bdb44dbef345307b5",
+      "section": "UNICA",
+      "source_api_url": "https://sidof.segob.gob.mx/dof/sidof/notas/nota/5797815",
+      "source_id": "sidof",
       "tags": [
         {
           "confidence": "low",
           "evidence": "Segundo Convenio Modificatorio al Convenio Específico de Coordinación en materia de transferencia de insumos y ministración de recursos presupuestarios federales para realizar acciones en materia de salud pública en las entidades federativas, que celebran la Secretaría de Salud y el Estado de Guerrero.",
           "name": "document_type",
           "rule_id": "document_type.other",
-          "rule_version": "1.0",
+          "rule_version": "1.5",
           "value": "otro"
         },
         {
@@ -353,7 +610,7 @@
           "evidence": "modificatorio",
           "name": "signal",
           "rule_id": "signal.possible_modification",
-          "rule_version": "1.0",
+          "rule_version": "1.5",
           "value": "possible_modification"
         },
         {
@@ -361,53 +618,90 @@
           "evidence": "salud",
           "name": "topic",
           "rule_id": "topic.health",
-          "rule_version": "1.0",
+          "rule_version": "1.5",
           "value": "health"
         }
       ],
-      "title": "Segundo Convenio Modificatorio al Convenio Específico de Coordinación en materia de transferencia de insumos y ministración de recursos presupuestarios federales para realizar acciones en materia de salud pública en las entidades federativas, que celebran la Secretaría de Salud y el Estado de Guerrero."
+      "title": "Segundo Convenio Modificatorio al Convenio Específico de Coordinación en materia de transferencia de insumos y ministración de recursos presupuestarios federales para realizar acciones en materia de salud pública en las entidades federativas, que celebran la Secretaría de Salud y el Estado de Guerrero.",
+      "title_available": true
     },
     {
-      "canonical_url": "https://dof.gob.mx/nota_detalle.php?codigo=5797816&fecha=03/09/2026",
+      "canonical_url": "https://sidof.segob.gob.mx/notas/5797816",
       "code": "5797816",
+      "has_document": true,
+      "has_html": true,
+      "has_image": true,
       "issuer_primary": "PODER EJECUTIVO",
       "issuer_secondary": "SECRETARIA DE SALUD",
-      "record_sha256": "11181250671e7a34c0c87148886107cbbded8e13f5770c5d822e7b58ab022be4",
-      "section": "UNICA SECCION",
+      "journal_code": "329445",
+      "page_end": 0,
+      "page_start": 323,
+      "record_sha256": "592be2e478743fa47a9b694ba5a1098c32bb078a0c12214744f1613e6f7c0d67",
+      "section": "UNICA",
+      "source_api_url": "https://sidof.segob.gob.mx/dof/sidof/notas/nota/5797816",
+      "source_id": "sidof",
       "tags": [
         {
           "confidence": "rule_match",
           "evidence": "aviso",
           "name": "document_type",
           "rule_id": "document_type.aviso",
-          "rule_version": "1.0",
+          "rule_version": "1.5",
           "value": "aviso"
         },
         {
           "confidence": "low",
-          "evidence": "Aviso por el que se da a conocer el Acuerdo delegatorio para suscribir instrumentos jurídicos.",
+          "evidence": "SECRETARIA DE SALUD",
           "name": "topic",
-          "rule_id": "topic.other",
-          "rule_version": "1.0",
-          "value": "other"
+          "rule_id": "topic.issuer.health",
+          "rule_version": "1.5",
+          "value": "health"
         }
       ],
-      "title": "Aviso por el que se da a conocer el Acuerdo delegatorio para suscribir instrumentos jurídicos."
+      "title": "Aviso por el que se da a conocer el Acuerdo delegatorio para suscribir instrumentos jurídicos.",
+      "title_available": true
     },
     {
-      "canonical_url": "https://dof.gob.mx/nota_detalle.php?codigo=5797818&fecha=03/09/2026",
+      "canonical_url": "https://sidof.segob.gob.mx/notas/5797817",
+      "code": "5797817",
+      "has_document": false,
+      "has_html": true,
+      "has_image": true,
+      "issuer_primary": "PODER EJECUTIVO",
+      "issuer_secondary": "SECRETARIA DEL TRABAJO Y PREVISION SOCIAL",
+      "journal_code": "329445",
+      "page_end": 0,
+      "page_start": 324,
+      "record_sha256": "b74cc919cf687aafc47aef9c295168436b5571dd74336260cbcd38a8b144e66b",
+      "section": "UNICA",
+      "source_api_url": "https://sidof.segob.gob.mx/dof/sidof/notas/nota/5797817",
+      "source_id": "sidof",
+      "tags": [],
+      "title": "Nota DOF 5797817",
+      "title_available": false
+    },
+    {
+      "canonical_url": "https://sidof.segob.gob.mx/notas/5797818",
       "code": "5797818",
+      "has_document": true,
+      "has_html": true,
+      "has_image": true,
       "issuer_primary": "PODER EJECUTIVO",
       "issuer_secondary": "SECRETARIA DEL TRABAJO Y PREVISION SOCIAL",
-      "record_sha256": "45bcaded76b8f06aad10b79cb7e293ee7b7158dd1bfe02c91ed11e9930960f1e",
-      "section": "UNICA SECCION",
+      "journal_code": "329445",
+      "page_end": 0,
+      "page_start": 324,
+      "record_sha256": "c8b9e997db5b5fcad4b34a99b0886a1e539ee41d4ce53b5fa89f1ffa6cda1c93",
+      "section": "UNICA",
+      "source_api_url": "https://sidof.segob.gob.mx/dof/sidof/notas/nota/5797818",
+      "source_id": "sidof",
       "tags": [
         {
           "confidence": "rule_match",
           "evidence": "convenio",
           "name": "document_type",
           "rule_id": "document_type.convenio",
-          "rule_version": "1.0",
+          "rule_version": "1.5",
           "value": "convenio"
         },
         {
@@ -415,26 +709,43 @@
           "evidence": "empleo",
           "name": "topic",
           "rule_id": "topic.labor",
-          "rule_version": "1.0",
+          "rule_version": "1.5",
           "value": "labor"
+        },
+        {
+          "confidence": "rule_match",
+          "evidence": "convenio",
+          "name": "topic",
+          "rule_id": "topic.intergovernmental",
+          "rule_version": "1.5",
+          "value": "intergovernmental"
         }
       ],
-      "title": "Convenio de Coordinación para la operación del Programa de Apoyo al Empleo que, en el marco del Servicio Nacional de Empleo, celebran la Secretaría del Trabajo y Previsión Social y el Estado de Quintana Roo."
+      "title": "Convenio de Coordinación para la operación del Programa de Apoyo  al Empleo que, en el marco del Servicio Nacional de Empleo, celebran la Secretaría del Trabajo y Previsión Social y el Estado de Quintana Roo.",
+      "title_available": true
     },
     {
-      "canonical_url": "https://dof.gob.mx/nota_detalle.php?codigo=5797819&fecha=03/09/2026",
+      "canonical_url": "https://sidof.segob.gob.mx/notas/5797819",
       "code": "5797819",
+      "has_document": true,
+      "has_html": true,
+      "has_image": true,
       "issuer_primary": "PODER EJECUTIVO",
       "issuer_secondary": "SECRETARIA DEL TRABAJO Y PREVISION SOCIAL",
-      "record_sha256": "ae17de2b8c50f2dc11bbbd3a08cb818d3970118ecb383e93c69e73ac1b5c4aa7",
-      "section": "UNICA SECCION",
+      "journal_code": "329445",
+      "page_end": 0,
+      "page_start": 334,
+      "record_sha256": "c6a075fff3234f26375539778877c6c4bcb53f1a284a6de5509c359b14ef50df",
+      "section": "UNICA",
+      "source_api_url": "https://sidof.segob.gob.mx/dof/sidof/notas/nota/5797819",
+      "source_id": "sidof",
       "tags": [
         {
           "confidence": "rule_match",
           "evidence": "convenio",
           "name": "document_type",
           "rule_id": "document_type.convenio",
-          "rule_version": "1.0",
+          "rule_version": "1.5",
           "value": "convenio"
         },
         {
@@ -442,134 +753,257 @@
           "evidence": "empleo",
           "name": "topic",
           "rule_id": "topic.labor",
-          "rule_version": "1.0",
+          "rule_version": "1.5",
           "value": "labor"
+        },
+        {
+          "confidence": "rule_match",
+          "evidence": "convenio",
+          "name": "topic",
+          "rule_id": "topic.intergovernmental",
+          "rule_version": "1.5",
+          "value": "intergovernmental"
         }
       ],
-      "title": "Convenio de Coordinación para la operación del Programa de Apoyo al Empleo que, en el marco del Servicio Nacional de Empleo, celebran la Secretaría del Trabajo y Previsión Social y el Estado de San Luis Potosí."
+      "title": "Convenio de Coordinación para la operación del Programa de Apoyo al Empleo que, en el marco del Servicio Nacional de Empleo, celebran la Secretaría del Trabajo y Previsión Social y el Estado de San Luis Potosí.",
+      "title_available": true
     },
     {
-      "canonical_url": "https://dof.gob.mx/nota_detalle.php?codigo=5797820&fecha=03/09/2026",
+      "canonical_url": "https://sidof.segob.gob.mx/notas/5797820",
       "code": "5797820",
+      "has_document": true,
+      "has_html": true,
+      "has_image": true,
       "issuer_primary": "PODER EJECUTIVO",
       "issuer_secondary": "SECRETARIA DEL TRABAJO Y PREVISION SOCIAL",
-      "record_sha256": "23b995843acba6978bfd2cd19c7de509d9d36e5d1df253b634c15ef1ae9d2e1d",
-      "section": "UNICA SECCION",
+      "journal_code": "329445",
+      "page_end": 0,
+      "page_start": 343,
+      "record_sha256": "80f4581c26f525ad4284a7e7c8887de84928a3db6aa9cb91da522605a5b94e0f",
+      "section": "UNICA",
+      "source_api_url": "https://sidof.segob.gob.mx/dof/sidof/notas/nota/5797820",
+      "source_id": "sidof",
       "tags": [
         {
           "confidence": "low",
           "evidence": "Nota Aclaratoria al Convenio de Coordinación para el otorgamiento del subsidio para la creación, fortalecimiento y/o mejora de los Centros de Conciliación, que celebran la Secretaría del Trabajo y Previsión Social y el Estado de Baja California, publicado en el Diario Oficial de la Federación el 06 de agosto de 2026.",
           "name": "document_type",
           "rule_id": "document_type.other",
-          "rule_version": "1.0",
+          "rule_version": "1.5",
           "value": "otro"
+        },
+        {
+          "confidence": "rule_match",
+          "evidence": "nota aclaratoria",
+          "name": "signal",
+          "rule_id": "signal.correction",
+          "rule_version": "1.5",
+          "value": "correction"
         },
         {
           "confidence": "low",
           "evidence": "Nota Aclaratoria al Convenio de Coordinación para el otorgamiento del subsidio para la creación, fortalecimiento y/o mejora de los Centros de Conciliación, que celebran la Secretaría del Trabajo y Previsión Social y el Estado de Baja California, publicado en el Diario Oficial de la Federación el 06 de agosto de 2026.",
           "name": "topic",
           "rule_id": "topic.other",
-          "rule_version": "1.0",
+          "rule_version": "1.5",
           "value": "other"
         }
       ],
-      "title": "Nota Aclaratoria al Convenio de Coordinación para el otorgamiento del subsidio para la creación, fortalecimiento y/o mejora de los Centros de Conciliación, que celebran la Secretaría del Trabajo y Previsión Social y el Estado de Baja California, publicado en el Diario Oficial de la Federación el 06 de agosto de 2026."
+      "title": "Nota Aclaratoria al Convenio de Coordinación para el otorgamiento del subsidio para la creación, fortalecimiento y/o mejora de los Centros de Conciliación, que celebran la Secretaría del Trabajo y Previsión Social y el Estado de Baja California, publicado en el Diario Oficial de la Federación el 06 de agosto de 2026.",
+      "title_available": true
     },
     {
-      "canonical_url": "https://dof.gob.mx/nota_detalle.php?codigo=5797821&fecha=03/09/2026",
+      "canonical_url": "https://sidof.segob.gob.mx/notas/5797821",
       "code": "5797821",
+      "has_document": true,
+      "has_html": true,
+      "has_image": true,
       "issuer_primary": "PODER EJECUTIVO",
       "issuer_secondary": "SECRETARIA DEL TRABAJO Y PREVISION SOCIAL",
-      "record_sha256": "a58cf856523426570683feb4aac0b5f92f236b574923727ac8690ff1735a98ad",
-      "section": "UNICA SECCION",
+      "journal_code": "329445",
+      "page_end": 0,
+      "page_start": 344,
+      "record_sha256": "3dd450306e0638394a6e46ccdd8f3c2cb19de6f6f6f28052405b72a6a497c744",
+      "section": "UNICA",
+      "source_api_url": "https://sidof.segob.gob.mx/dof/sidof/notas/nota/5797821",
+      "source_id": "sidof",
       "tags": [
         {
           "confidence": "low",
           "evidence": "Nota Aclaratoria al Convenio de Coordinación para el otorgamiento del subsidio para la creación, fortalecimiento y/o mejora de los Tribunales Laborales, que celebran la Secretaría del Trabajo y Previsión Social y el Estado de Campeche, publicado en el Diario Oficial de la Federación el 07 de agosto de 2026.",
           "name": "document_type",
           "rule_id": "document_type.other",
-          "rule_version": "1.0",
+          "rule_version": "1.5",
           "value": "otro"
+        },
+        {
+          "confidence": "rule_match",
+          "evidence": "nota aclaratoria",
+          "name": "signal",
+          "rule_id": "signal.correction",
+          "rule_version": "1.5",
+          "value": "correction"
         },
         {
           "confidence": "low",
           "evidence": "Nota Aclaratoria al Convenio de Coordinación para el otorgamiento del subsidio para la creación, fortalecimiento y/o mejora de los Tribunales Laborales, que celebran la Secretaría del Trabajo y Previsión Social y el Estado de Campeche, publicado en el Diario Oficial de la Federación el 07 de agosto de 2026.",
           "name": "topic",
           "rule_id": "topic.other",
-          "rule_version": "1.0",
+          "rule_version": "1.5",
           "value": "other"
         }
       ],
-      "title": "Nota Aclaratoria al Convenio de Coordinación para el otorgamiento del subsidio para la creación, fortalecimiento y/o mejora de los Tribunales Laborales, que celebran la Secretaría del Trabajo y Previsión Social y el Estado de Campeche, publicado en el Diario Oficial de la Federación el 07 de agosto de 2026."
+      "title": "Nota Aclaratoria al Convenio de Coordinación para el otorgamiento del subsidio para la creación, fortalecimiento y/o mejora de los Tribunales Laborales, que celebran la Secretaría del Trabajo y Previsión Social y el Estado de Campeche, publicado en el Diario Oficial de la Federación el 07 de agosto de 2026.",
+      "title_available": true
     },
     {
-      "canonical_url": "https://dof.gob.mx/nota_detalle.php?codigo=5797823&fecha=03/09/2026",
+      "canonical_url": "https://sidof.segob.gob.mx/notas/5797822",
+      "code": "5797822",
+      "has_document": false,
+      "has_html": true,
+      "has_image": true,
+      "issuer_primary": "PODER EJECUTIVO",
+      "issuer_secondary": "SECRETARIA DE LAS MUJERES",
+      "journal_code": "329445",
+      "page_end": 0,
+      "page_start": 345,
+      "record_sha256": "e6e2df6707de18ca15a3ff1ef2a352031cbf830a87aac399553fc57033ad8345",
+      "section": "UNICA",
+      "source_api_url": "https://sidof.segob.gob.mx/dof/sidof/notas/nota/5797822",
+      "source_id": "sidof",
+      "tags": [],
+      "title": "Nota DOF 5797822",
+      "title_available": false
+    },
+    {
+      "canonical_url": "https://sidof.segob.gob.mx/notas/5797823",
       "code": "5797823",
+      "has_document": true,
+      "has_html": true,
+      "has_image": true,
       "issuer_primary": "PODER EJECUTIVO",
       "issuer_secondary": "SECRETARIA DE LAS MUJERES",
-      "record_sha256": "c478aa35dd366b74e9d701e2fee59c297ff2d7ebcb0e5ecaa156906b8382fb7b",
-      "section": "UNICA SECCION",
+      "journal_code": "329445",
+      "page_end": 0,
+      "page_start": 345,
+      "record_sha256": "df5ce62dfa692908c4c6f5357bfafcd1159c535ea70692dae9c657968ca74a36",
+      "section": "UNICA",
+      "source_api_url": "https://sidof.segob.gob.mx/dof/sidof/notas/nota/5797823",
+      "source_id": "sidof",
       "tags": [
         {
           "confidence": "rule_match",
           "evidence": "convenio",
           "name": "document_type",
           "rule_id": "document_type.convenio",
-          "rule_version": "1.0",
+          "rule_version": "1.5",
           "value": "convenio"
         },
         {
-          "confidence": "low",
-          "evidence": "Convenio de Coordinación y Adhesión que celebran la Secretaría de las Mujeres y el Estado de San Luis Potosí, que tiene por objeto el otorgamiento de subsidio para el Proyecto Centro de Justicia para las Mujeres de Matehuala, San Luis Potosí, que permita dar cumplimiento a la aplicación de recursos destinados al Componente A: Subsidio a los Centros de Justicia para las Mujeres.",
+          "confidence": "rule_match",
+          "evidence": "convenio",
           "name": "topic",
-          "rule_id": "topic.other",
-          "rule_version": "1.0",
-          "value": "other"
+          "rule_id": "topic.intergovernmental",
+          "rule_version": "1.5",
+          "value": "intergovernmental"
+        },
+        {
+          "confidence": "rule_match",
+          "evidence": "mujeres",
+          "name": "topic",
+          "rule_id": "topic.gender",
+          "rule_version": "1.5",
+          "value": "gender"
         }
       ],
-      "title": "Convenio de Coordinación y Adhesión que celebran la Secretaría de las Mujeres y el Estado de San Luis Potosí, que tiene por objeto el otorgamiento de subsidio para el Proyecto Centro de Justicia para las Mujeres de Matehuala, San Luis Potosí, que permita dar cumplimiento a la aplicación de recursos destinados al Componente A: Subsidio a los Centros de Justicia para las Mujeres."
+      "title": "Convenio de Coordinación y Adhesión que celebran la Secretaría de las Mujeres y el Estado de San Luis Potosí, que tiene por objeto el otorgamiento de subsidio para el Proyecto Centro de Justicia para las Mujeres de Matehuala, San Luis Potosí, que permita dar cumplimiento a la aplicación de recursos destinados al Componente A: Subsidio a los Centros de Justicia para las Mujeres.",
+      "title_available": true
     },
     {
-      "canonical_url": "https://dof.gob.mx/nota_detalle.php?codigo=5797824&fecha=03/09/2026",
+      "canonical_url": "https://sidof.segob.gob.mx/notas/5797824",
       "code": "5797824",
+      "has_document": true,
+      "has_html": true,
+      "has_image": true,
       "issuer_primary": "PODER EJECUTIVO",
       "issuer_secondary": "SECRETARIA DE LAS MUJERES",
-      "record_sha256": "e1b6a48a3f421ae245760e54f61ef7652ad2637fcbaa2ad3f58c0fc2663885ce",
-      "section": "UNICA SECCION",
+      "journal_code": "329445",
+      "page_end": 0,
+      "page_start": 361,
+      "record_sha256": "2c0d106789a7f855c712f210a9d617b5fdf6660c4e97060f7232ce4d008d213a",
+      "section": "UNICA",
+      "source_api_url": "https://sidof.segob.gob.mx/dof/sidof/notas/nota/5797824",
+      "source_id": "sidof",
       "tags": [
         {
           "confidence": "rule_match",
           "evidence": "convenio",
           "name": "document_type",
           "rule_id": "document_type.convenio",
-          "rule_version": "1.0",
+          "rule_version": "1.5",
           "value": "convenio"
         },
         {
-          "confidence": "low",
-          "evidence": "Convenio de Coordinación y Adhesión que celebran la Secretaría de las Mujeres y el Estado de San Luis Potosí, que tiene por objeto el otorgamiento de subsidio para el Proyecto Operación del Centro de Justicia de Rioverde, San Luis Potosí, que permita dar cumplimiento a la aplicación de recursos destinados al Componente A: Subsidio a los Centros de Justicia para las Mujeres.",
+          "confidence": "rule_match",
+          "evidence": "convenio",
           "name": "topic",
-          "rule_id": "topic.other",
-          "rule_version": "1.0",
-          "value": "other"
+          "rule_id": "topic.intergovernmental",
+          "rule_version": "1.5",
+          "value": "intergovernmental"
+        },
+        {
+          "confidence": "rule_match",
+          "evidence": "mujeres",
+          "name": "topic",
+          "rule_id": "topic.gender",
+          "rule_version": "1.5",
+          "value": "gender"
         }
       ],
-      "title": "Convenio de Coordinación y Adhesión que celebran la Secretaría de las Mujeres y el Estado de San Luis Potosí, que tiene por objeto el otorgamiento de subsidio para el Proyecto Operación del Centro de Justicia de Rioverde, San Luis Potosí, que permita dar cumplimiento a la aplicación de recursos destinados al Componente A: Subsidio a los Centros de Justicia para las Mujeres."
+      "title": "Convenio de Coordinación y Adhesión que celebran la Secretaría de las Mujeres y el Estado de San Luis Potosí, que tiene por objeto el otorgamiento de subsidio para el Proyecto Operación del Centro de Justicia de Rioverde, San Luis Potosí, que permita dar cumplimiento a la aplicación de recursos destinados al Componente A: Subsidio a los Centros de Justicia para las Mujeres.",
+      "title_available": true
     },
     {
-      "canonical_url": "https://dof.gob.mx/nota_detalle.php?codigo=5797826&fecha=03/09/2026",
-      "code": "5797826",
+      "canonical_url": "https://sidof.segob.gob.mx/notas/5797825",
+      "code": "5797825",
+      "has_document": false,
+      "has_html": true,
+      "has_image": true,
       "issuer_primary": "PODER EJECUTIVO",
       "issuer_secondary": "AGENCIA DE TRANSFORMACION DIGITAL Y TELECOMUNICACIONES",
-      "record_sha256": "2cf01b42c7079171df3c1453ddf7c229be8a033b3c50480021523911c32eb658",
-      "section": "UNICA SECCION",
+      "journal_code": "329445",
+      "page_end": 0,
+      "page_start": 378,
+      "record_sha256": "a8341e68e3b5c0269ae181267a600bf123dc3e03054502ca3de2473007d81d7a",
+      "section": "UNICA",
+      "source_api_url": "https://sidof.segob.gob.mx/dof/sidof/notas/nota/5797825",
+      "source_id": "sidof",
+      "tags": [],
+      "title": "Nota DOF 5797825",
+      "title_available": false
+    },
+    {
+      "canonical_url": "https://sidof.segob.gob.mx/notas/5797826",
+      "code": "5797826",
+      "has_document": true,
+      "has_html": true,
+      "has_image": true,
+      "issuer_primary": "PODER EJECUTIVO",
+      "issuer_secondary": "AGENCIA DE TRANSFORMACION DIGITAL Y TELECOMUNICACIONES",
+      "journal_code": "329445",
+      "page_end": 0,
+      "page_start": 378,
+      "record_sha256": "f8bba184c12a4375f55c93a1585b3caef01f3c4e9a1c1847597c09239be0c887",
+      "section": "UNICA",
+      "source_api_url": "https://sidof.segob.gob.mx/dof/sidof/notas/nota/5797826",
+      "source_id": "sidof",
       "tags": [
         {
           "confidence": "low",
           "evidence": "Lineamientos para la Implementación del Modelo Nacional de Atención Ciudadana.",
           "name": "document_type",
           "rule_id": "document_type.other",
-          "rule_version": "1.0",
+          "rule_version": "1.5",
           "value": "otro"
         },
         {
@@ -577,99 +1011,3375 @@
           "evidence": "Lineamientos para la Implementación del Modelo Nacional de Atención Ciudadana.",
           "name": "topic",
           "rule_id": "topic.other",
-          "rule_version": "1.0",
+          "rule_version": "1.5",
           "value": "other"
         }
       ],
-      "title": "Lineamientos para la Implementación del Modelo Nacional de Atención Ciudadana."
+      "title": "Lineamientos para la Implementación del Modelo Nacional de Atención Ciudadana.",
+      "title_available": true
     },
     {
-      "canonical_url": "https://dof.gob.mx/nota_detalle.php?codigo=5797829&fecha=03/09/2026",
+      "canonical_url": "https://sidof.segob.gob.mx/notas/5797828",
+      "code": "5797828",
+      "has_document": false,
+      "has_html": true,
+      "has_image": true,
+      "issuer_primary": "ORGANISMOS AUTONOMOS",
+      "issuer_secondary": "BANCO DE MEXICO",
+      "journal_code": "329445",
+      "page_end": 0,
+      "page_start": 397,
+      "record_sha256": "66fe22307f08692fb53eb999877b88c16531f4af2f809e60213d58c85b4495dd",
+      "section": "UNICA",
+      "source_api_url": "https://sidof.segob.gob.mx/dof/sidof/notas/nota/5797828",
+      "source_id": "sidof",
+      "tags": [],
+      "title": "Nota DOF 5797828",
+      "title_available": false
+    },
+    {
+      "canonical_url": "https://sidof.segob.gob.mx/notas/5797829",
       "code": "5797829",
+      "has_document": true,
+      "has_html": true,
+      "has_image": true,
       "issuer_primary": "ORGANISMOS AUTONOMOS",
       "issuer_secondary": "BANCO DE MEXICO",
-      "record_sha256": "e43312a34977e2f3c67bc43fca5d8efac67d699596af6633deca14dcc5488c85",
-      "section": "UNICA SECCION",
+      "journal_code": "329445",
+      "page_end": 0,
+      "page_start": 397,
+      "record_sha256": "e7700945962487c3b8c3349c69cf80f3ecc9a978d9e098d296e2fc4ce26c465d",
+      "section": "UNICA",
+      "source_api_url": "https://sidof.segob.gob.mx/dof/sidof/notas/nota/5797829",
+      "source_id": "sidof",
       "tags": [
         {
           "confidence": "low",
           "evidence": "Tipo de cambio para solventar obligaciones denominadas en moneda extranjera pagaderas en la República Mexicana.",
           "name": "document_type",
           "rule_id": "document_type.other",
-          "rule_version": "1.0",
+          "rule_version": "1.5",
           "value": "otro"
         },
         {
-          "confidence": "low",
-          "evidence": "Tipo de cambio para solventar obligaciones denominadas en moneda extranjera pagaderas en la República Mexicana.",
+          "confidence": "rule_match",
+          "evidence": "tipo de cambio para solventar",
+          "name": "signal",
+          "rule_id": "signal.routine_publication",
+          "rule_version": "1.5",
+          "value": "routine_publication"
+        },
+        {
+          "confidence": "rule_match",
+          "evidence": "tipo de cambio",
           "name": "topic",
-          "rule_id": "topic.other",
-          "rule_version": "1.0",
-          "value": "other"
+          "rule_id": "topic.financial",
+          "rule_version": "1.5",
+          "value": "financial"
         }
       ],
-      "title": "Tipo de cambio para solventar obligaciones denominadas en moneda extranjera pagaderas en la República Mexicana."
+      "title": "Tipo de cambio para solventar obligaciones denominadas en moneda extranjera pagaderas en la República Mexicana.",
+      "title_available": true
     },
     {
-      "canonical_url": "https://dof.gob.mx/nota_detalle.php?codigo=5797830&fecha=03/09/2026",
+      "canonical_url": "https://sidof.segob.gob.mx/notas/5797830",
       "code": "5797830",
+      "has_document": true,
+      "has_html": true,
+      "has_image": true,
       "issuer_primary": "ORGANISMOS AUTONOMOS",
       "issuer_secondary": "BANCO DE MEXICO",
-      "record_sha256": "7508e7ecacd70a2660c88d2104ff7d0b435ebd368341208dea417cbfe1d4e780",
-      "section": "UNICA SECCION",
+      "journal_code": "329445",
+      "page_end": 0,
+      "page_start": 397,
+      "record_sha256": "c02a0ac79293f9d1f67fb32fa6340d46eac67ed44517b09841edae767087e8ec",
+      "section": "UNICA",
+      "source_api_url": "https://sidof.segob.gob.mx/dof/sidof/notas/nota/5797830",
+      "source_id": "sidof",
       "tags": [
         {
           "confidence": "low",
           "evidence": "Tasas de interés interbancarias de equilibrio.",
           "name": "document_type",
           "rule_id": "document_type.other",
-          "rule_version": "1.0",
+          "rule_version": "1.5",
           "value": "otro"
         },
         {
-          "confidence": "low",
-          "evidence": "Tasas de interés interbancarias de equilibrio.",
+          "confidence": "rule_match",
+          "evidence": "tasas de interes interbancarias de equilibrio",
+          "name": "signal",
+          "rule_id": "signal.routine_publication",
+          "rule_version": "1.5",
+          "value": "routine_publication"
+        },
+        {
+          "confidence": "rule_match",
+          "evidence": "tasas de interes",
           "name": "topic",
-          "rule_id": "topic.other",
-          "rule_version": "1.0",
-          "value": "other"
+          "rule_id": "topic.financial",
+          "rule_version": "1.5",
+          "value": "financial"
         }
       ],
-      "title": "Tasas de interés interbancarias de equilibrio."
+      "title": "Tasas de interés interbancarias de equilibrio.",
+      "title_available": true
     },
     {
-      "canonical_url": "https://dof.gob.mx/nota_detalle.php?codigo=5797831&fecha=03/09/2026",
+      "canonical_url": "https://sidof.segob.gob.mx/notas/5797831",
       "code": "5797831",
+      "has_document": true,
+      "has_html": true,
+      "has_image": true,
       "issuer_primary": "ORGANISMOS AUTONOMOS",
       "issuer_secondary": "BANCO DE MEXICO",
-      "record_sha256": "0723b1d823eeb80511eef58746b9119d6e410121b3f6db44cdbf307df9bdec82",
-      "section": "UNICA SECCION",
+      "journal_code": "329445",
+      "page_end": 0,
+      "page_start": 397,
+      "record_sha256": "93aef70575cddb7f1f695f2641003b0fe100f257499bff7dc66955a15f84c660",
+      "section": "UNICA",
+      "source_api_url": "https://sidof.segob.gob.mx/dof/sidof/notas/nota/5797831",
+      "source_id": "sidof",
       "tags": [
         {
           "confidence": "low",
           "evidence": "Tasa de interés interbancaria de equilibrio de fondeo a un día hábil bancario.",
           "name": "document_type",
           "rule_id": "document_type.other",
-          "rule_version": "1.0",
+          "rule_version": "1.5",
           "value": "otro"
+        },
+        {
+          "confidence": "rule_match",
+          "evidence": "tasa de interes interbancaria de equilibrio",
+          "name": "signal",
+          "rule_id": "signal.routine_publication",
+          "rule_version": "1.5",
+          "value": "routine_publication"
         },
         {
           "confidence": "rule_match",
           "evidence": "tasa de interes",
           "name": "topic",
           "rule_id": "topic.financial",
-          "rule_version": "1.0",
+          "rule_version": "1.5",
           "value": "financial"
         }
       ],
-      "title": "Tasa de interés interbancaria de equilibrio de fondeo a un día hábil bancario."
+      "title": "Tasa de interés interbancaria de equilibrio de fondeo a un día hábil bancario.",
+      "title_available": true
+    },
+    {
+      "canonical_url": "https://sidof.segob.gob.mx/notas/5797832",
+      "code": "5797832",
+      "has_document": true,
+      "has_html": true,
+      "has_image": true,
+      "issuer_primary": "AVISOS JUDICIALES Y GENERALES",
+      "issuer_secondary": null,
+      "journal_code": "329445",
+      "page_end": 0,
+      "page_start": 434,
+      "record_sha256": "76e9ab298b3beffd318f6d67faffa086f9c3d6565ffba34a15f70518cdbfc87f",
+      "section": "UNICA",
+      "source_api_url": "https://sidof.segob.gob.mx/dof/sidof/notas/nota/5797832",
+      "source_id": "sidof",
+      "tags": [
+        {
+          "confidence": "rule_match",
+          "evidence": "aviso",
+          "name": "document_type",
+          "rule_id": "document_type.aviso",
+          "rule_version": "1.5",
+          "value": "aviso"
+        },
+        {
+          "confidence": "low",
+          "evidence": "Aviso REF:579951",
+          "name": "topic",
+          "rule_id": "topic.other",
+          "rule_version": "1.5",
+          "value": "other"
+        }
+      ],
+      "title": "Aviso REF:579951",
+      "title_available": true
+    },
+    {
+      "canonical_url": "https://sidof.segob.gob.mx/notas/5797833",
+      "code": "5797833",
+      "has_document": true,
+      "has_html": true,
+      "has_image": true,
+      "issuer_primary": "AVISOS JUDICIALES Y GENERALES",
+      "issuer_secondary": null,
+      "journal_code": "329445",
+      "page_end": 0,
+      "page_start": 434,
+      "record_sha256": "21fe69786ef5701d71a2c9b2c71721677607f6bde481e392f9d14f3072c54a20",
+      "section": "UNICA",
+      "source_api_url": "https://sidof.segob.gob.mx/dof/sidof/notas/nota/5797833",
+      "source_id": "sidof",
+      "tags": [
+        {
+          "confidence": "rule_match",
+          "evidence": "aviso",
+          "name": "document_type",
+          "rule_id": "document_type.aviso",
+          "rule_version": "1.5",
+          "value": "aviso"
+        },
+        {
+          "confidence": "low",
+          "evidence": "Aviso REF:579864",
+          "name": "topic",
+          "rule_id": "topic.other",
+          "rule_version": "1.5",
+          "value": "other"
+        }
+      ],
+      "title": "Aviso REF:579864",
+      "title_available": true
+    },
+    {
+      "canonical_url": "https://sidof.segob.gob.mx/notas/5797834",
+      "code": "5797834",
+      "has_document": true,
+      "has_html": true,
+      "has_image": true,
+      "issuer_primary": "AVISOS JUDICIALES Y GENERALES",
+      "issuer_secondary": null,
+      "journal_code": "329445",
+      "page_end": 0,
+      "page_start": 434,
+      "record_sha256": "718db9a5cc803056f27e20270c1b2d2284f0ccf4988ae15a8a5ebb79b7430796",
+      "section": "UNICA",
+      "source_api_url": "https://sidof.segob.gob.mx/dof/sidof/notas/nota/5797834",
+      "source_id": "sidof",
+      "tags": [
+        {
+          "confidence": "rule_match",
+          "evidence": "aviso",
+          "name": "document_type",
+          "rule_id": "document_type.aviso",
+          "rule_version": "1.5",
+          "value": "aviso"
+        },
+        {
+          "confidence": "low",
+          "evidence": "Aviso REF:579639",
+          "name": "topic",
+          "rule_id": "topic.other",
+          "rule_version": "1.5",
+          "value": "other"
+        }
+      ],
+      "title": "Aviso REF:579639",
+      "title_available": true
+    },
+    {
+      "canonical_url": "https://sidof.segob.gob.mx/notas/5797835",
+      "code": "5797835",
+      "has_document": true,
+      "has_html": true,
+      "has_image": true,
+      "issuer_primary": "AVISOS JUDICIALES Y GENERALES",
+      "issuer_secondary": null,
+      "journal_code": "329445",
+      "page_end": 0,
+      "page_start": 434,
+      "record_sha256": "ecbe9996a2c0b5d1ce229c1e9d0bf83e1507358338fe5e56d404dd442f155465",
+      "section": "UNICA",
+      "source_api_url": "https://sidof.segob.gob.mx/dof/sidof/notas/nota/5797835",
+      "source_id": "sidof",
+      "tags": [
+        {
+          "confidence": "rule_match",
+          "evidence": "aviso",
+          "name": "document_type",
+          "rule_id": "document_type.aviso",
+          "rule_version": "1.5",
+          "value": "aviso"
+        },
+        {
+          "confidence": "low",
+          "evidence": "Aviso REF:579609",
+          "name": "topic",
+          "rule_id": "topic.other",
+          "rule_version": "1.5",
+          "value": "other"
+        }
+      ],
+      "title": "Aviso REF:579609",
+      "title_available": true
+    },
+    {
+      "canonical_url": "https://sidof.segob.gob.mx/notas/5797836",
+      "code": "5797836",
+      "has_document": true,
+      "has_html": true,
+      "has_image": true,
+      "issuer_primary": "AVISOS JUDICIALES Y GENERALES",
+      "issuer_secondary": null,
+      "journal_code": "329445",
+      "page_end": 0,
+      "page_start": 434,
+      "record_sha256": "2e393cd0f894d4061dbf12905e61ca9ad4c0d28e3c092db8ce57df1ad835fe72",
+      "section": "UNICA",
+      "source_api_url": "https://sidof.segob.gob.mx/dof/sidof/notas/nota/5797836",
+      "source_id": "sidof",
+      "tags": [
+        {
+          "confidence": "rule_match",
+          "evidence": "aviso",
+          "name": "document_type",
+          "rule_id": "document_type.aviso",
+          "rule_version": "1.5",
+          "value": "aviso"
+        },
+        {
+          "confidence": "low",
+          "evidence": "Aviso REF:579682",
+          "name": "topic",
+          "rule_id": "topic.other",
+          "rule_version": "1.5",
+          "value": "other"
+        }
+      ],
+      "title": "Aviso REF:579682",
+      "title_available": true
+    },
+    {
+      "canonical_url": "https://sidof.segob.gob.mx/notas/5797837",
+      "code": "5797837",
+      "has_document": true,
+      "has_html": true,
+      "has_image": true,
+      "issuer_primary": "AVISOS JUDICIALES Y GENERALES",
+      "issuer_secondary": null,
+      "journal_code": "329445",
+      "page_end": 0,
+      "page_start": 434,
+      "record_sha256": "45e24342d3cbf6de5a9e19414ee312dd4ca527c8760a2cfb913d8f0506974622",
+      "section": "UNICA",
+      "source_api_url": "https://sidof.segob.gob.mx/dof/sidof/notas/nota/5797837",
+      "source_id": "sidof",
+      "tags": [
+        {
+          "confidence": "rule_match",
+          "evidence": "aviso",
+          "name": "document_type",
+          "rule_id": "document_type.aviso",
+          "rule_version": "1.5",
+          "value": "aviso"
+        },
+        {
+          "confidence": "low",
+          "evidence": "Aviso REF:579958",
+          "name": "topic",
+          "rule_id": "topic.other",
+          "rule_version": "1.5",
+          "value": "other"
+        }
+      ],
+      "title": "Aviso REF:579958",
+      "title_available": true
+    },
+    {
+      "canonical_url": "https://sidof.segob.gob.mx/notas/5797838",
+      "code": "5797838",
+      "has_document": true,
+      "has_html": true,
+      "has_image": true,
+      "issuer_primary": "AVISOS JUDICIALES Y GENERALES",
+      "issuer_secondary": null,
+      "journal_code": "329445",
+      "page_end": 0,
+      "page_start": 434,
+      "record_sha256": "50b705c6444ac32df1c080faa6eca23c3f3b8fa6bc53ee9046f501069544f4de",
+      "section": "UNICA",
+      "source_api_url": "https://sidof.segob.gob.mx/dof/sidof/notas/nota/5797838",
+      "source_id": "sidof",
+      "tags": [
+        {
+          "confidence": "rule_match",
+          "evidence": "aviso",
+          "name": "document_type",
+          "rule_id": "document_type.aviso",
+          "rule_version": "1.5",
+          "value": "aviso"
+        },
+        {
+          "confidence": "low",
+          "evidence": "Aviso REF:001081",
+          "name": "topic",
+          "rule_id": "topic.other",
+          "rule_version": "1.5",
+          "value": "other"
+        }
+      ],
+      "title": "Aviso REF:001081",
+      "title_available": true
+    },
+    {
+      "canonical_url": "https://sidof.segob.gob.mx/notas/5797839",
+      "code": "5797839",
+      "has_document": true,
+      "has_html": true,
+      "has_image": true,
+      "issuer_primary": "AVISOS JUDICIALES Y GENERALES",
+      "issuer_secondary": null,
+      "journal_code": "329445",
+      "page_end": 0,
+      "page_start": 434,
+      "record_sha256": "35d28dce79abf5eea932f30e007677ef50c5abfa792700e3222612e48e6c685f",
+      "section": "UNICA",
+      "source_api_url": "https://sidof.segob.gob.mx/dof/sidof/notas/nota/5797839",
+      "source_id": "sidof",
+      "tags": [
+        {
+          "confidence": "rule_match",
+          "evidence": "aviso",
+          "name": "document_type",
+          "rule_id": "document_type.aviso",
+          "rule_version": "1.5",
+          "value": "aviso"
+        },
+        {
+          "confidence": "low",
+          "evidence": "Aviso REF:001077",
+          "name": "topic",
+          "rule_id": "topic.other",
+          "rule_version": "1.5",
+          "value": "other"
+        }
+      ],
+      "title": "Aviso REF:001077",
+      "title_available": true
+    },
+    {
+      "canonical_url": "https://sidof.segob.gob.mx/notas/5797840",
+      "code": "5797840",
+      "has_document": true,
+      "has_html": true,
+      "has_image": true,
+      "issuer_primary": "AVISOS JUDICIALES Y GENERALES",
+      "issuer_secondary": null,
+      "journal_code": "329445",
+      "page_end": 0,
+      "page_start": 434,
+      "record_sha256": "d42ece2ac82ad46003832776e18b90107d3ffd5fac2e686c6b5c8522b21c844b",
+      "section": "UNICA",
+      "source_api_url": "https://sidof.segob.gob.mx/dof/sidof/notas/nota/5797840",
+      "source_id": "sidof",
+      "tags": [
+        {
+          "confidence": "rule_match",
+          "evidence": "aviso",
+          "name": "document_type",
+          "rule_id": "document_type.aviso",
+          "rule_version": "1.5",
+          "value": "aviso"
+        },
+        {
+          "confidence": "low",
+          "evidence": "Aviso REF:001085",
+          "name": "topic",
+          "rule_id": "topic.other",
+          "rule_version": "1.5",
+          "value": "other"
+        }
+      ],
+      "title": "Aviso REF:001085",
+      "title_available": true
+    },
+    {
+      "canonical_url": "https://sidof.segob.gob.mx/notas/5797841",
+      "code": "5797841",
+      "has_document": true,
+      "has_html": true,
+      "has_image": true,
+      "issuer_primary": "AVISOS JUDICIALES Y GENERALES",
+      "issuer_secondary": null,
+      "journal_code": "329445",
+      "page_end": 0,
+      "page_start": 434,
+      "record_sha256": "1b143fa1d90428eba4bc6554525f21416087512a8c47f817874403f5d7d9c65e",
+      "section": "UNICA",
+      "source_api_url": "https://sidof.segob.gob.mx/dof/sidof/notas/nota/5797841",
+      "source_id": "sidof",
+      "tags": [
+        {
+          "confidence": "rule_match",
+          "evidence": "aviso",
+          "name": "document_type",
+          "rule_id": "document_type.aviso",
+          "rule_version": "1.5",
+          "value": "aviso"
+        },
+        {
+          "confidence": "low",
+          "evidence": "Aviso REF:579302",
+          "name": "topic",
+          "rule_id": "topic.other",
+          "rule_version": "1.5",
+          "value": "other"
+        }
+      ],
+      "title": "Aviso REF:579302",
+      "title_available": true
+    },
+    {
+      "canonical_url": "https://sidof.segob.gob.mx/notas/5797842",
+      "code": "5797842",
+      "has_document": true,
+      "has_html": true,
+      "has_image": true,
+      "issuer_primary": "AVISOS JUDICIALES Y GENERALES",
+      "issuer_secondary": null,
+      "journal_code": "329445",
+      "page_end": 0,
+      "page_start": 434,
+      "record_sha256": "a3c91dd2f94b1c6a3ccae753da498ac23ee1c4da9b8bc6734bec74b0d32b50e3",
+      "section": "UNICA",
+      "source_api_url": "https://sidof.segob.gob.mx/dof/sidof/notas/nota/5797842",
+      "source_id": "sidof",
+      "tags": [
+        {
+          "confidence": "rule_match",
+          "evidence": "aviso",
+          "name": "document_type",
+          "rule_id": "document_type.aviso",
+          "rule_version": "1.5",
+          "value": "aviso"
+        },
+        {
+          "confidence": "low",
+          "evidence": "Aviso REF:579497",
+          "name": "topic",
+          "rule_id": "topic.other",
+          "rule_version": "1.5",
+          "value": "other"
+        }
+      ],
+      "title": "Aviso REF:579497",
+      "title_available": true
+    },
+    {
+      "canonical_url": "https://sidof.segob.gob.mx/notas/5797843",
+      "code": "5797843",
+      "has_document": true,
+      "has_html": true,
+      "has_image": true,
+      "issuer_primary": "AVISOS JUDICIALES Y GENERALES",
+      "issuer_secondary": null,
+      "journal_code": "329445",
+      "page_end": 0,
+      "page_start": 434,
+      "record_sha256": "7d78f17bd7af7b4cc44985943c34be7bd80f29c77f19d1a7dd53d5a2aa0ad832",
+      "section": "UNICA",
+      "source_api_url": "https://sidof.segob.gob.mx/dof/sidof/notas/nota/5797843",
+      "source_id": "sidof",
+      "tags": [
+        {
+          "confidence": "rule_match",
+          "evidence": "aviso",
+          "name": "document_type",
+          "rule_id": "document_type.aviso",
+          "rule_version": "1.5",
+          "value": "aviso"
+        },
+        {
+          "confidence": "low",
+          "evidence": "Aviso REF:578467",
+          "name": "topic",
+          "rule_id": "topic.other",
+          "rule_version": "1.5",
+          "value": "other"
+        }
+      ],
+      "title": "Aviso REF:578467",
+      "title_available": true
+    },
+    {
+      "canonical_url": "https://sidof.segob.gob.mx/notas/5797844",
+      "code": "5797844",
+      "has_document": true,
+      "has_html": true,
+      "has_image": true,
+      "issuer_primary": "AVISOS JUDICIALES Y GENERALES",
+      "issuer_secondary": null,
+      "journal_code": "329445",
+      "page_end": 0,
+      "page_start": 434,
+      "record_sha256": "166eff47b9d2582090ab583fb275d72fd75663b78ffc1278bac8a90c1f190143",
+      "section": "UNICA",
+      "source_api_url": "https://sidof.segob.gob.mx/dof/sidof/notas/nota/5797844",
+      "source_id": "sidof",
+      "tags": [
+        {
+          "confidence": "rule_match",
+          "evidence": "aviso",
+          "name": "document_type",
+          "rule_id": "document_type.aviso",
+          "rule_version": "1.5",
+          "value": "aviso"
+        },
+        {
+          "confidence": "low",
+          "evidence": "Aviso REF:579358",
+          "name": "topic",
+          "rule_id": "topic.other",
+          "rule_version": "1.5",
+          "value": "other"
+        }
+      ],
+      "title": "Aviso REF:579358",
+      "title_available": true
+    },
+    {
+      "canonical_url": "https://sidof.segob.gob.mx/notas/5797845",
+      "code": "5797845",
+      "has_document": true,
+      "has_html": true,
+      "has_image": true,
+      "issuer_primary": "AVISOS JUDICIALES Y GENERALES",
+      "issuer_secondary": null,
+      "journal_code": "329445",
+      "page_end": 0,
+      "page_start": 434,
+      "record_sha256": "674caeae93d8e081d856f7804d2200a359ba1aacd04fa69b62163b3ca9a44945",
+      "section": "UNICA",
+      "source_api_url": "https://sidof.segob.gob.mx/dof/sidof/notas/nota/5797845",
+      "source_id": "sidof",
+      "tags": [
+        {
+          "confidence": "rule_match",
+          "evidence": "aviso",
+          "name": "document_type",
+          "rule_id": "document_type.aviso",
+          "rule_version": "1.5",
+          "value": "aviso"
+        },
+        {
+          "confidence": "low",
+          "evidence": "Aviso REF:579702",
+          "name": "topic",
+          "rule_id": "topic.other",
+          "rule_version": "1.5",
+          "value": "other"
+        }
+      ],
+      "title": "Aviso REF:579702",
+      "title_available": true
+    },
+    {
+      "canonical_url": "https://sidof.segob.gob.mx/notas/5797846",
+      "code": "5797846",
+      "has_document": true,
+      "has_html": true,
+      "has_image": true,
+      "issuer_primary": "AVISOS JUDICIALES Y GENERALES",
+      "issuer_secondary": null,
+      "journal_code": "329445",
+      "page_end": 0,
+      "page_start": 434,
+      "record_sha256": "555ba4fdd30bb391692d8f92013f9757b5bffa5d79c6e2fbae0f59ba7d69ce2c",
+      "section": "UNICA",
+      "source_api_url": "https://sidof.segob.gob.mx/dof/sidof/notas/nota/5797846",
+      "source_id": "sidof",
+      "tags": [
+        {
+          "confidence": "rule_match",
+          "evidence": "aviso",
+          "name": "document_type",
+          "rule_id": "document_type.aviso",
+          "rule_version": "1.5",
+          "value": "aviso"
+        },
+        {
+          "confidence": "low",
+          "evidence": "Aviso REF:579541",
+          "name": "topic",
+          "rule_id": "topic.other",
+          "rule_version": "1.5",
+          "value": "other"
+        }
+      ],
+      "title": "Aviso REF:579541",
+      "title_available": true
+    },
+    {
+      "canonical_url": "https://sidof.segob.gob.mx/notas/5797847",
+      "code": "5797847",
+      "has_document": true,
+      "has_html": true,
+      "has_image": true,
+      "issuer_primary": "AVISOS JUDICIALES Y GENERALES",
+      "issuer_secondary": null,
+      "journal_code": "329445",
+      "page_end": 0,
+      "page_start": 434,
+      "record_sha256": "078c8689ad47dd05e2eeb68fcda2360d74efc2e3b8d232cbb725fb0c23516ae2",
+      "section": "UNICA",
+      "source_api_url": "https://sidof.segob.gob.mx/dof/sidof/notas/nota/5797847",
+      "source_id": "sidof",
+      "tags": [
+        {
+          "confidence": "rule_match",
+          "evidence": "aviso",
+          "name": "document_type",
+          "rule_id": "document_type.aviso",
+          "rule_version": "1.5",
+          "value": "aviso"
+        },
+        {
+          "confidence": "low",
+          "evidence": "Aviso REF:579696",
+          "name": "topic",
+          "rule_id": "topic.other",
+          "rule_version": "1.5",
+          "value": "other"
+        }
+      ],
+      "title": "Aviso REF:579696",
+      "title_available": true
+    },
+    {
+      "canonical_url": "https://sidof.segob.gob.mx/notas/5797848",
+      "code": "5797848",
+      "has_document": true,
+      "has_html": true,
+      "has_image": true,
+      "issuer_primary": "AVISOS JUDICIALES Y GENERALES",
+      "issuer_secondary": null,
+      "journal_code": "329445",
+      "page_end": 0,
+      "page_start": 434,
+      "record_sha256": "de6713a62a6d79f8ee28c2a72fd3e6e8d27aae1b20e10c08b5fb4ecf97972737",
+      "section": "UNICA",
+      "source_api_url": "https://sidof.segob.gob.mx/dof/sidof/notas/nota/5797848",
+      "source_id": "sidof",
+      "tags": [
+        {
+          "confidence": "rule_match",
+          "evidence": "aviso",
+          "name": "document_type",
+          "rule_id": "document_type.aviso",
+          "rule_version": "1.5",
+          "value": "aviso"
+        },
+        {
+          "confidence": "low",
+          "evidence": "Aviso REF:001076",
+          "name": "topic",
+          "rule_id": "topic.other",
+          "rule_version": "1.5",
+          "value": "other"
+        }
+      ],
+      "title": "Aviso REF:001076",
+      "title_available": true
+    },
+    {
+      "canonical_url": "https://sidof.segob.gob.mx/notas/5797849",
+      "code": "5797849",
+      "has_document": true,
+      "has_html": true,
+      "has_image": true,
+      "issuer_primary": "AVISOS JUDICIALES Y GENERALES",
+      "issuer_secondary": null,
+      "journal_code": "329445",
+      "page_end": 0,
+      "page_start": 434,
+      "record_sha256": "c60598d0842a8b1ec3149b66b0a46d32ec731fafea415658d9ecdb1b18654e99",
+      "section": "UNICA",
+      "source_api_url": "https://sidof.segob.gob.mx/dof/sidof/notas/nota/5797849",
+      "source_id": "sidof",
+      "tags": [
+        {
+          "confidence": "rule_match",
+          "evidence": "aviso",
+          "name": "document_type",
+          "rule_id": "document_type.aviso",
+          "rule_version": "1.5",
+          "value": "aviso"
+        },
+        {
+          "confidence": "low",
+          "evidence": "Aviso REF:579893",
+          "name": "topic",
+          "rule_id": "topic.other",
+          "rule_version": "1.5",
+          "value": "other"
+        }
+      ],
+      "title": "Aviso REF:579893",
+      "title_available": true
+    },
+    {
+      "canonical_url": "https://sidof.segob.gob.mx/notas/5797850",
+      "code": "5797850",
+      "has_document": true,
+      "has_html": true,
+      "has_image": true,
+      "issuer_primary": "AVISOS JUDICIALES Y GENERALES",
+      "issuer_secondary": null,
+      "journal_code": "329445",
+      "page_end": 0,
+      "page_start": 434,
+      "record_sha256": "259fec04b7e4c128e9b038657bb531a5b5555be0b730fd7aa0bd588e222cdf82",
+      "section": "UNICA",
+      "source_api_url": "https://sidof.segob.gob.mx/dof/sidof/notas/nota/5797850",
+      "source_id": "sidof",
+      "tags": [
+        {
+          "confidence": "rule_match",
+          "evidence": "aviso",
+          "name": "document_type",
+          "rule_id": "document_type.aviso",
+          "rule_version": "1.5",
+          "value": "aviso"
+        },
+        {
+          "confidence": "low",
+          "evidence": "Aviso REF:579953",
+          "name": "topic",
+          "rule_id": "topic.other",
+          "rule_version": "1.5",
+          "value": "other"
+        }
+      ],
+      "title": "Aviso REF:579953",
+      "title_available": true
+    },
+    {
+      "canonical_url": "https://sidof.segob.gob.mx/notas/5797851",
+      "code": "5797851",
+      "has_document": true,
+      "has_html": true,
+      "has_image": true,
+      "issuer_primary": "AVISOS JUDICIALES Y GENERALES",
+      "issuer_secondary": null,
+      "journal_code": "329445",
+      "page_end": 0,
+      "page_start": 434,
+      "record_sha256": "5d36ff8107b927c3f1df70a55a75a8d0ac5abbb484c858a2a171271182292238",
+      "section": "UNICA",
+      "source_api_url": "https://sidof.segob.gob.mx/dof/sidof/notas/nota/5797851",
+      "source_id": "sidof",
+      "tags": [
+        {
+          "confidence": "rule_match",
+          "evidence": "aviso",
+          "name": "document_type",
+          "rule_id": "document_type.aviso",
+          "rule_version": "1.5",
+          "value": "aviso"
+        },
+        {
+          "confidence": "low",
+          "evidence": "Aviso REF:001082",
+          "name": "topic",
+          "rule_id": "topic.other",
+          "rule_version": "1.5",
+          "value": "other"
+        }
+      ],
+      "title": "Aviso REF:001082",
+      "title_available": true
+    },
+    {
+      "canonical_url": "https://sidof.segob.gob.mx/notas/5797852",
+      "code": "5797852",
+      "has_document": true,
+      "has_html": true,
+      "has_image": true,
+      "issuer_primary": "AVISOS JUDICIALES Y GENERALES",
+      "issuer_secondary": null,
+      "journal_code": "329445",
+      "page_end": 0,
+      "page_start": 434,
+      "record_sha256": "64d4b316f9a7a7b71d0cc3f6eaa4de6682b5e5461c4507ea2896ef0dc31655f7",
+      "section": "UNICA",
+      "source_api_url": "https://sidof.segob.gob.mx/dof/sidof/notas/nota/5797852",
+      "source_id": "sidof",
+      "tags": [
+        {
+          "confidence": "rule_match",
+          "evidence": "aviso",
+          "name": "document_type",
+          "rule_id": "document_type.aviso",
+          "rule_version": "1.5",
+          "value": "aviso"
+        },
+        {
+          "confidence": "low",
+          "evidence": "Aviso REF:579879",
+          "name": "topic",
+          "rule_id": "topic.other",
+          "rule_version": "1.5",
+          "value": "other"
+        }
+      ],
+      "title": "Aviso REF:579879",
+      "title_available": true
+    },
+    {
+      "canonical_url": "https://sidof.segob.gob.mx/notas/5797853",
+      "code": "5797853",
+      "has_document": true,
+      "has_html": true,
+      "has_image": true,
+      "issuer_primary": "AVISOS JUDICIALES Y GENERALES",
+      "issuer_secondary": null,
+      "journal_code": "329445",
+      "page_end": 0,
+      "page_start": 434,
+      "record_sha256": "bb3fac6f2e8e67145d207b621b1661390dd61bf8d57acfbbd52238791313711e",
+      "section": "UNICA",
+      "source_api_url": "https://sidof.segob.gob.mx/dof/sidof/notas/nota/5797853",
+      "source_id": "sidof",
+      "tags": [
+        {
+          "confidence": "rule_match",
+          "evidence": "aviso",
+          "name": "document_type",
+          "rule_id": "document_type.aviso",
+          "rule_version": "1.5",
+          "value": "aviso"
+        },
+        {
+          "confidence": "low",
+          "evidence": "Aviso REF:579711",
+          "name": "topic",
+          "rule_id": "topic.other",
+          "rule_version": "1.5",
+          "value": "other"
+        }
+      ],
+      "title": "Aviso REF:579711",
+      "title_available": true
+    },
+    {
+      "canonical_url": "https://sidof.segob.gob.mx/notas/5797854",
+      "code": "5797854",
+      "has_document": true,
+      "has_html": true,
+      "has_image": true,
+      "issuer_primary": "AVISOS JUDICIALES Y GENERALES",
+      "issuer_secondary": null,
+      "journal_code": "329445",
+      "page_end": 0,
+      "page_start": 434,
+      "record_sha256": "e8da5f588ac73a3eea6ff3a192c64f1aa1045588af3b05ffe09a7e03e51d1b3e",
+      "section": "UNICA",
+      "source_api_url": "https://sidof.segob.gob.mx/dof/sidof/notas/nota/5797854",
+      "source_id": "sidof",
+      "tags": [
+        {
+          "confidence": "rule_match",
+          "evidence": "aviso",
+          "name": "document_type",
+          "rule_id": "document_type.aviso",
+          "rule_version": "1.5",
+          "value": "aviso"
+        },
+        {
+          "confidence": "low",
+          "evidence": "Aviso REF:001080",
+          "name": "topic",
+          "rule_id": "topic.other",
+          "rule_version": "1.5",
+          "value": "other"
+        }
+      ],
+      "title": "Aviso REF:001080",
+      "title_available": true
+    },
+    {
+      "canonical_url": "https://sidof.segob.gob.mx/notas/5797855",
+      "code": "5797855",
+      "has_document": true,
+      "has_html": true,
+      "has_image": true,
+      "issuer_primary": "AVISOS JUDICIALES Y GENERALES",
+      "issuer_secondary": null,
+      "journal_code": "329445",
+      "page_end": 0,
+      "page_start": 434,
+      "record_sha256": "e51c8ea56b45f40d5b559cda3c936cdb0cb75d25e2faaf108b402cf1a164f6bb",
+      "section": "UNICA",
+      "source_api_url": "https://sidof.segob.gob.mx/dof/sidof/notas/nota/5797855",
+      "source_id": "sidof",
+      "tags": [
+        {
+          "confidence": "rule_match",
+          "evidence": "aviso",
+          "name": "document_type",
+          "rule_id": "document_type.aviso",
+          "rule_version": "1.5",
+          "value": "aviso"
+        },
+        {
+          "confidence": "low",
+          "evidence": "Aviso REF:579543",
+          "name": "topic",
+          "rule_id": "topic.other",
+          "rule_version": "1.5",
+          "value": "other"
+        }
+      ],
+      "title": "Aviso REF:579543",
+      "title_available": true
+    },
+    {
+      "canonical_url": "https://sidof.segob.gob.mx/notas/5797856",
+      "code": "5797856",
+      "has_document": true,
+      "has_html": true,
+      "has_image": true,
+      "issuer_primary": "AVISOS JUDICIALES Y GENERALES",
+      "issuer_secondary": null,
+      "journal_code": "329445",
+      "page_end": 0,
+      "page_start": 434,
+      "record_sha256": "fca1b64ff31c1660a318867a56a595c25fd3969bf977808522313073274842a5",
+      "section": "UNICA",
+      "source_api_url": "https://sidof.segob.gob.mx/dof/sidof/notas/nota/5797856",
+      "source_id": "sidof",
+      "tags": [
+        {
+          "confidence": "rule_match",
+          "evidence": "aviso",
+          "name": "document_type",
+          "rule_id": "document_type.aviso",
+          "rule_version": "1.5",
+          "value": "aviso"
+        },
+        {
+          "confidence": "low",
+          "evidence": "Aviso REF:578450",
+          "name": "topic",
+          "rule_id": "topic.other",
+          "rule_version": "1.5",
+          "value": "other"
+        }
+      ],
+      "title": "Aviso REF:578450",
+      "title_available": true
+    },
+    {
+      "canonical_url": "https://sidof.segob.gob.mx/notas/5797857",
+      "code": "5797857",
+      "has_document": true,
+      "has_html": true,
+      "has_image": true,
+      "issuer_primary": "AVISOS JUDICIALES Y GENERALES",
+      "issuer_secondary": null,
+      "journal_code": "329445",
+      "page_end": 0,
+      "page_start": 434,
+      "record_sha256": "39e74cefa6ecfa94e662a961f4d4e739463a211bf98c4fd923b302a5ace63a33",
+      "section": "UNICA",
+      "source_api_url": "https://sidof.segob.gob.mx/dof/sidof/notas/nota/5797857",
+      "source_id": "sidof",
+      "tags": [
+        {
+          "confidence": "rule_match",
+          "evidence": "aviso",
+          "name": "document_type",
+          "rule_id": "document_type.aviso",
+          "rule_version": "1.5",
+          "value": "aviso"
+        },
+        {
+          "confidence": "low",
+          "evidence": "Aviso REF:579620",
+          "name": "topic",
+          "rule_id": "topic.other",
+          "rule_version": "1.5",
+          "value": "other"
+        }
+      ],
+      "title": "Aviso REF:579620",
+      "title_available": true
+    },
+    {
+      "canonical_url": "https://sidof.segob.gob.mx/notas/5797858",
+      "code": "5797858",
+      "has_document": true,
+      "has_html": true,
+      "has_image": true,
+      "issuer_primary": "AVISOS JUDICIALES Y GENERALES",
+      "issuer_secondary": null,
+      "journal_code": "329445",
+      "page_end": 0,
+      "page_start": 434,
+      "record_sha256": "7da4749311dac0c19897a30809f74e46a0686d78c93677ef3f4d90fb4fce035e",
+      "section": "UNICA",
+      "source_api_url": "https://sidof.segob.gob.mx/dof/sidof/notas/nota/5797858",
+      "source_id": "sidof",
+      "tags": [
+        {
+          "confidence": "rule_match",
+          "evidence": "aviso",
+          "name": "document_type",
+          "rule_id": "document_type.aviso",
+          "rule_version": "1.5",
+          "value": "aviso"
+        },
+        {
+          "confidence": "low",
+          "evidence": "Aviso REF:579637",
+          "name": "topic",
+          "rule_id": "topic.other",
+          "rule_version": "1.5",
+          "value": "other"
+        }
+      ],
+      "title": "Aviso REF:579637",
+      "title_available": true
+    },
+    {
+      "canonical_url": "https://sidof.segob.gob.mx/notas/5797859",
+      "code": "5797859",
+      "has_document": true,
+      "has_html": true,
+      "has_image": true,
+      "issuer_primary": "AVISOS JUDICIALES Y GENERALES",
+      "issuer_secondary": null,
+      "journal_code": "329445",
+      "page_end": 0,
+      "page_start": 434,
+      "record_sha256": "c2e79d53ab4230ba54a52c06266a20645a12f4c9ae1ee5d614ae614f3f67b24a",
+      "section": "UNICA",
+      "source_api_url": "https://sidof.segob.gob.mx/dof/sidof/notas/nota/5797859",
+      "source_id": "sidof",
+      "tags": [
+        {
+          "confidence": "rule_match",
+          "evidence": "aviso",
+          "name": "document_type",
+          "rule_id": "document_type.aviso",
+          "rule_version": "1.5",
+          "value": "aviso"
+        },
+        {
+          "confidence": "low",
+          "evidence": "Aviso REF:001075",
+          "name": "topic",
+          "rule_id": "topic.other",
+          "rule_version": "1.5",
+          "value": "other"
+        }
+      ],
+      "title": "Aviso REF:001075",
+      "title_available": true
+    },
+    {
+      "canonical_url": "https://sidof.segob.gob.mx/notas/5797860",
+      "code": "5797860",
+      "has_document": true,
+      "has_html": true,
+      "has_image": true,
+      "issuer_primary": "AVISOS JUDICIALES Y GENERALES",
+      "issuer_secondary": null,
+      "journal_code": "329445",
+      "page_end": 0,
+      "page_start": 434,
+      "record_sha256": "47c20c07155aa641ac25a535f17132ad56fcc362dc9de2bf0cb68b8fbe08a033",
+      "section": "UNICA",
+      "source_api_url": "https://sidof.segob.gob.mx/dof/sidof/notas/nota/5797860",
+      "source_id": "sidof",
+      "tags": [
+        {
+          "confidence": "rule_match",
+          "evidence": "aviso",
+          "name": "document_type",
+          "rule_id": "document_type.aviso",
+          "rule_version": "1.5",
+          "value": "aviso"
+        },
+        {
+          "confidence": "low",
+          "evidence": "Aviso REF:579759",
+          "name": "topic",
+          "rule_id": "topic.other",
+          "rule_version": "1.5",
+          "value": "other"
+        }
+      ],
+      "title": "Aviso REF:579759",
+      "title_available": true
+    },
+    {
+      "canonical_url": "https://sidof.segob.gob.mx/notas/5797861",
+      "code": "5797861",
+      "has_document": true,
+      "has_html": true,
+      "has_image": true,
+      "issuer_primary": "AVISOS JUDICIALES Y GENERALES",
+      "issuer_secondary": null,
+      "journal_code": "329445",
+      "page_end": 0,
+      "page_start": 434,
+      "record_sha256": "51db36bb4784d0e766b9c457b00db6877944b222accd55e2a51cca590898d511",
+      "section": "UNICA",
+      "source_api_url": "https://sidof.segob.gob.mx/dof/sidof/notas/nota/5797861",
+      "source_id": "sidof",
+      "tags": [
+        {
+          "confidence": "rule_match",
+          "evidence": "aviso",
+          "name": "document_type",
+          "rule_id": "document_type.aviso",
+          "rule_version": "1.5",
+          "value": "aviso"
+        },
+        {
+          "confidence": "low",
+          "evidence": "Aviso REF:579904",
+          "name": "topic",
+          "rule_id": "topic.other",
+          "rule_version": "1.5",
+          "value": "other"
+        }
+      ],
+      "title": "Aviso REF:579904",
+      "title_available": true
+    },
+    {
+      "canonical_url": "https://sidof.segob.gob.mx/notas/5797862",
+      "code": "5797862",
+      "has_document": true,
+      "has_html": true,
+      "has_image": true,
+      "issuer_primary": "AVISOS JUDICIALES Y GENERALES",
+      "issuer_secondary": null,
+      "journal_code": "329445",
+      "page_end": 0,
+      "page_start": 434,
+      "record_sha256": "7e23baba64f0643eeac3b248a8e057cfd4d83f95d6846a580abb063440cc2e28",
+      "section": "UNICA",
+      "source_api_url": "https://sidof.segob.gob.mx/dof/sidof/notas/nota/5797862",
+      "source_id": "sidof",
+      "tags": [
+        {
+          "confidence": "rule_match",
+          "evidence": "aviso",
+          "name": "document_type",
+          "rule_id": "document_type.aviso",
+          "rule_version": "1.5",
+          "value": "aviso"
+        },
+        {
+          "confidence": "low",
+          "evidence": "Aviso REF:578455",
+          "name": "topic",
+          "rule_id": "topic.other",
+          "rule_version": "1.5",
+          "value": "other"
+        }
+      ],
+      "title": "Aviso REF:578455",
+      "title_available": true
+    },
+    {
+      "canonical_url": "https://sidof.segob.gob.mx/notas/5797863",
+      "code": "5797863",
+      "has_document": true,
+      "has_html": true,
+      "has_image": true,
+      "issuer_primary": "AVISOS JUDICIALES Y GENERALES",
+      "issuer_secondary": null,
+      "journal_code": "329445",
+      "page_end": 0,
+      "page_start": 434,
+      "record_sha256": "4efb22b3c6dac331dc066f5fab6da6a390a432c0bbe147d58aa9e47c032337b0",
+      "section": "UNICA",
+      "source_api_url": "https://sidof.segob.gob.mx/dof/sidof/notas/nota/5797863",
+      "source_id": "sidof",
+      "tags": [
+        {
+          "confidence": "rule_match",
+          "evidence": "aviso",
+          "name": "document_type",
+          "rule_id": "document_type.aviso",
+          "rule_version": "1.5",
+          "value": "aviso"
+        },
+        {
+          "confidence": "low",
+          "evidence": "Aviso REF:579300",
+          "name": "topic",
+          "rule_id": "topic.other",
+          "rule_version": "1.5",
+          "value": "other"
+        }
+      ],
+      "title": "Aviso REF:579300",
+      "title_available": true
+    },
+    {
+      "canonical_url": "https://sidof.segob.gob.mx/notas/5797864",
+      "code": "5797864",
+      "has_document": true,
+      "has_html": true,
+      "has_image": true,
+      "issuer_primary": "AVISOS JUDICIALES Y GENERALES",
+      "issuer_secondary": null,
+      "journal_code": "329445",
+      "page_end": 0,
+      "page_start": 434,
+      "record_sha256": "4c808aef9740d9a80b1e1b119c0d9730121b85c43f1896a916482e5f4c5bd23f",
+      "section": "UNICA",
+      "source_api_url": "https://sidof.segob.gob.mx/dof/sidof/notas/nota/5797864",
+      "source_id": "sidof",
+      "tags": [
+        {
+          "confidence": "rule_match",
+          "evidence": "aviso",
+          "name": "document_type",
+          "rule_id": "document_type.aviso",
+          "rule_version": "1.5",
+          "value": "aviso"
+        },
+        {
+          "confidence": "low",
+          "evidence": "Aviso REF:001078",
+          "name": "topic",
+          "rule_id": "topic.other",
+          "rule_version": "1.5",
+          "value": "other"
+        }
+      ],
+      "title": "Aviso REF:001078",
+      "title_available": true
+    },
+    {
+      "canonical_url": "https://sidof.segob.gob.mx/notas/5797865",
+      "code": "5797865",
+      "has_document": true,
+      "has_html": true,
+      "has_image": true,
+      "issuer_primary": "AVISOS JUDICIALES Y GENERALES",
+      "issuer_secondary": null,
+      "journal_code": "329445",
+      "page_end": 0,
+      "page_start": 434,
+      "record_sha256": "02038dfb2e8b3319ef06b718bf31c73afa2b51d38ac1628e7020da5170b42f4d",
+      "section": "UNICA",
+      "source_api_url": "https://sidof.segob.gob.mx/dof/sidof/notas/nota/5797865",
+      "source_id": "sidof",
+      "tags": [
+        {
+          "confidence": "rule_match",
+          "evidence": "aviso",
+          "name": "document_type",
+          "rule_id": "document_type.aviso",
+          "rule_version": "1.5",
+          "value": "aviso"
+        },
+        {
+          "confidence": "low",
+          "evidence": "Aviso REF:001083",
+          "name": "topic",
+          "rule_id": "topic.other",
+          "rule_version": "1.5",
+          "value": "other"
+        }
+      ],
+      "title": "Aviso REF:001083",
+      "title_available": true
+    },
+    {
+      "canonical_url": "https://sidof.segob.gob.mx/notas/5797866",
+      "code": "5797866",
+      "has_document": true,
+      "has_html": true,
+      "has_image": true,
+      "issuer_primary": "AVISOS JUDICIALES Y GENERALES",
+      "issuer_secondary": null,
+      "journal_code": "329445",
+      "page_end": 0,
+      "page_start": 434,
+      "record_sha256": "cf7bb54cef1baaeac06ed9b6c55f39632234d8fa15c213cfdad44ca7f946d691",
+      "section": "UNICA",
+      "source_api_url": "https://sidof.segob.gob.mx/dof/sidof/notas/nota/5797866",
+      "source_id": "sidof",
+      "tags": [
+        {
+          "confidence": "rule_match",
+          "evidence": "aviso",
+          "name": "document_type",
+          "rule_id": "document_type.aviso",
+          "rule_version": "1.5",
+          "value": "aviso"
+        },
+        {
+          "confidence": "low",
+          "evidence": "Aviso REF:579301",
+          "name": "topic",
+          "rule_id": "topic.other",
+          "rule_version": "1.5",
+          "value": "other"
+        }
+      ],
+      "title": "Aviso REF:579301",
+      "title_available": true
+    },
+    {
+      "canonical_url": "https://sidof.segob.gob.mx/notas/5797867",
+      "code": "5797867",
+      "has_document": true,
+      "has_html": true,
+      "has_image": true,
+      "issuer_primary": "AVISOS JUDICIALES Y GENERALES",
+      "issuer_secondary": null,
+      "journal_code": "329445",
+      "page_end": 0,
+      "page_start": 434,
+      "record_sha256": "cbe5ee41e0fceefc7b9bf0ef3301abab1b5b2c4566dfe28ca69cddb7eb33b876",
+      "section": "UNICA",
+      "source_api_url": "https://sidof.segob.gob.mx/dof/sidof/notas/nota/5797867",
+      "source_id": "sidof",
+      "tags": [
+        {
+          "confidence": "rule_match",
+          "evidence": "aviso",
+          "name": "document_type",
+          "rule_id": "document_type.aviso",
+          "rule_version": "1.5",
+          "value": "aviso"
+        },
+        {
+          "confidence": "low",
+          "evidence": "Aviso REF:578460",
+          "name": "topic",
+          "rule_id": "topic.other",
+          "rule_version": "1.5",
+          "value": "other"
+        }
+      ],
+      "title": "Aviso REF:578460",
+      "title_available": true
+    },
+    {
+      "canonical_url": "https://sidof.segob.gob.mx/notas/5797868",
+      "code": "5797868",
+      "has_document": true,
+      "has_html": true,
+      "has_image": true,
+      "issuer_primary": "AVISOS JUDICIALES Y GENERALES",
+      "issuer_secondary": null,
+      "journal_code": "329445",
+      "page_end": 0,
+      "page_start": 434,
+      "record_sha256": "9125747ac1c0248fa52cc16275055808bde309ed7a213a6e55f4b4e199286b93",
+      "section": "UNICA",
+      "source_api_url": "https://sidof.segob.gob.mx/dof/sidof/notas/nota/5797868",
+      "source_id": "sidof",
+      "tags": [
+        {
+          "confidence": "rule_match",
+          "evidence": "aviso",
+          "name": "document_type",
+          "rule_id": "document_type.aviso",
+          "rule_version": "1.5",
+          "value": "aviso"
+        },
+        {
+          "confidence": "low",
+          "evidence": "Aviso REF:579669",
+          "name": "topic",
+          "rule_id": "topic.other",
+          "rule_version": "1.5",
+          "value": "other"
+        }
+      ],
+      "title": "Aviso REF:579669",
+      "title_available": true
+    },
+    {
+      "canonical_url": "https://sidof.segob.gob.mx/notas/5797869",
+      "code": "5797869",
+      "has_document": true,
+      "has_html": true,
+      "has_image": true,
+      "issuer_primary": "AVISOS JUDICIALES Y GENERALES",
+      "issuer_secondary": null,
+      "journal_code": "329445",
+      "page_end": 0,
+      "page_start": 434,
+      "record_sha256": "2a99ed554f42f374564d06a74997f61bd561273f78e74905e7b442505336c705",
+      "section": "UNICA",
+      "source_api_url": "https://sidof.segob.gob.mx/dof/sidof/notas/nota/5797869",
+      "source_id": "sidof",
+      "tags": [
+        {
+          "confidence": "rule_match",
+          "evidence": "aviso",
+          "name": "document_type",
+          "rule_id": "document_type.aviso",
+          "rule_version": "1.5",
+          "value": "aviso"
+        },
+        {
+          "confidence": "low",
+          "evidence": "Aviso REF:579699",
+          "name": "topic",
+          "rule_id": "topic.other",
+          "rule_version": "1.5",
+          "value": "other"
+        }
+      ],
+      "title": "Aviso REF:579699",
+      "title_available": true
+    },
+    {
+      "canonical_url": "https://sidof.segob.gob.mx/notas/5797870",
+      "code": "5797870",
+      "has_document": true,
+      "has_html": true,
+      "has_image": true,
+      "issuer_primary": "AVISOS JUDICIALES Y GENERALES",
+      "issuer_secondary": null,
+      "journal_code": "329445",
+      "page_end": 0,
+      "page_start": 434,
+      "record_sha256": "749e0a09cdcb4f2b2a1c95d828437e03d8149dcd1266d8cceea588c847fb7757",
+      "section": "UNICA",
+      "source_api_url": "https://sidof.segob.gob.mx/dof/sidof/notas/nota/5797870",
+      "source_id": "sidof",
+      "tags": [
+        {
+          "confidence": "rule_match",
+          "evidence": "aviso",
+          "name": "document_type",
+          "rule_id": "document_type.aviso",
+          "rule_version": "1.5",
+          "value": "aviso"
+        },
+        {
+          "confidence": "low",
+          "evidence": "Aviso REF:579750",
+          "name": "topic",
+          "rule_id": "topic.other",
+          "rule_version": "1.5",
+          "value": "other"
+        }
+      ],
+      "title": "Aviso REF:579750",
+      "title_available": true
+    },
+    {
+      "canonical_url": "https://sidof.segob.gob.mx/notas/5797871",
+      "code": "5797871",
+      "has_document": true,
+      "has_html": true,
+      "has_image": true,
+      "issuer_primary": "AVISOS JUDICIALES Y GENERALES",
+      "issuer_secondary": null,
+      "journal_code": "329445",
+      "page_end": 0,
+      "page_start": 434,
+      "record_sha256": "d5ca2af672df52dbbfe6375b70e7ecf6ea72738255190b1798723f8b023e9616",
+      "section": "UNICA",
+      "source_api_url": "https://sidof.segob.gob.mx/dof/sidof/notas/nota/5797871",
+      "source_id": "sidof",
+      "tags": [
+        {
+          "confidence": "rule_match",
+          "evidence": "aviso",
+          "name": "document_type",
+          "rule_id": "document_type.aviso",
+          "rule_version": "1.5",
+          "value": "aviso"
+        },
+        {
+          "confidence": "low",
+          "evidence": "Aviso REF:001079",
+          "name": "topic",
+          "rule_id": "topic.other",
+          "rule_version": "1.5",
+          "value": "other"
+        }
+      ],
+      "title": "Aviso REF:001079",
+      "title_available": true
+    },
+    {
+      "canonical_url": "https://sidof.segob.gob.mx/notas/5797872",
+      "code": "5797872",
+      "has_document": true,
+      "has_html": true,
+      "has_image": true,
+      "issuer_primary": "AVISOS JUDICIALES Y GENERALES",
+      "issuer_secondary": null,
+      "journal_code": "329445",
+      "page_end": 0,
+      "page_start": 434,
+      "record_sha256": "d57864feb769914a7d3564b5cbd035bf182d1f826484f12230a9e239b8651af9",
+      "section": "UNICA",
+      "source_api_url": "https://sidof.segob.gob.mx/dof/sidof/notas/nota/5797872",
+      "source_id": "sidof",
+      "tags": [
+        {
+          "confidence": "rule_match",
+          "evidence": "aviso",
+          "name": "document_type",
+          "rule_id": "document_type.aviso",
+          "rule_version": "1.5",
+          "value": "aviso"
+        },
+        {
+          "confidence": "low",
+          "evidence": "Aviso REF:579615",
+          "name": "topic",
+          "rule_id": "topic.other",
+          "rule_version": "1.5",
+          "value": "other"
+        }
+      ],
+      "title": "Aviso REF:579615",
+      "title_available": true
+    },
+    {
+      "canonical_url": "https://sidof.segob.gob.mx/notas/5797873",
+      "code": "5797873",
+      "has_document": true,
+      "has_html": true,
+      "has_image": true,
+      "issuer_primary": "AVISOS JUDICIALES Y GENERALES",
+      "issuer_secondary": null,
+      "journal_code": "329445",
+      "page_end": 0,
+      "page_start": 434,
+      "record_sha256": "cfead4f905fc627ec712114cbb041a5148e3368d4e4ec1257d98fbc0ab97ff5c",
+      "section": "UNICA",
+      "source_api_url": "https://sidof.segob.gob.mx/dof/sidof/notas/nota/5797873",
+      "source_id": "sidof",
+      "tags": [
+        {
+          "confidence": "rule_match",
+          "evidence": "aviso",
+          "name": "document_type",
+          "rule_id": "document_type.aviso",
+          "rule_version": "1.5",
+          "value": "aviso"
+        },
+        {
+          "confidence": "low",
+          "evidence": "Aviso REF:579273",
+          "name": "topic",
+          "rule_id": "topic.other",
+          "rule_version": "1.5",
+          "value": "other"
+        }
+      ],
+      "title": "Aviso REF:579273",
+      "title_available": true
+    },
+    {
+      "canonical_url": "https://sidof.segob.gob.mx/notas/5797874",
+      "code": "5797874",
+      "has_document": true,
+      "has_html": true,
+      "has_image": true,
+      "issuer_primary": "AVISOS JUDICIALES Y GENERALES",
+      "issuer_secondary": null,
+      "journal_code": "329445",
+      "page_end": 0,
+      "page_start": 434,
+      "record_sha256": "cc872c7e38b65f97f056e665fc54b28ab125cc1bde4d658bca8dbbcddb16dc39",
+      "section": "UNICA",
+      "source_api_url": "https://sidof.segob.gob.mx/dof/sidof/notas/nota/5797874",
+      "source_id": "sidof",
+      "tags": [
+        {
+          "confidence": "rule_match",
+          "evidence": "aviso",
+          "name": "document_type",
+          "rule_id": "document_type.aviso",
+          "rule_version": "1.5",
+          "value": "aviso"
+        },
+        {
+          "confidence": "low",
+          "evidence": "Aviso REF:579557",
+          "name": "topic",
+          "rule_id": "topic.other",
+          "rule_version": "1.5",
+          "value": "other"
+        }
+      ],
+      "title": "Aviso REF:579557",
+      "title_available": true
+    },
+    {
+      "canonical_url": "https://sidof.segob.gob.mx/notas/5797875",
+      "code": "5797875",
+      "has_document": true,
+      "has_html": true,
+      "has_image": true,
+      "issuer_primary": "AVISOS JUDICIALES Y GENERALES",
+      "issuer_secondary": null,
+      "journal_code": "329445",
+      "page_end": 0,
+      "page_start": 434,
+      "record_sha256": "d76192f5569fbff558fe7821b5a5304d7da32c8b7bb276aab7d23e4c3eb6c697",
+      "section": "UNICA",
+      "source_api_url": "https://sidof.segob.gob.mx/dof/sidof/notas/nota/5797875",
+      "source_id": "sidof",
+      "tags": [
+        {
+          "confidence": "rule_match",
+          "evidence": "aviso",
+          "name": "document_type",
+          "rule_id": "document_type.aviso",
+          "rule_version": "1.5",
+          "value": "aviso"
+        },
+        {
+          "confidence": "low",
+          "evidence": "Aviso REF:579636",
+          "name": "topic",
+          "rule_id": "topic.other",
+          "rule_version": "1.5",
+          "value": "other"
+        }
+      ],
+      "title": "Aviso REF:579636",
+      "title_available": true
+    },
+    {
+      "canonical_url": "https://sidof.segob.gob.mx/notas/5797876",
+      "code": "5797876",
+      "has_document": true,
+      "has_html": true,
+      "has_image": true,
+      "issuer_primary": "AVISOS JUDICIALES Y GENERALES",
+      "issuer_secondary": null,
+      "journal_code": "329445",
+      "page_end": 0,
+      "page_start": 434,
+      "record_sha256": "279143b8964b501bf2108590a58e58eaf2f8254a5b4b0b1c1478eaeeb8698c44",
+      "section": "UNICA",
+      "source_api_url": "https://sidof.segob.gob.mx/dof/sidof/notas/nota/5797876",
+      "source_id": "sidof",
+      "tags": [
+        {
+          "confidence": "rule_match",
+          "evidence": "aviso",
+          "name": "document_type",
+          "rule_id": "document_type.aviso",
+          "rule_version": "1.5",
+          "value": "aviso"
+        },
+        {
+          "confidence": "low",
+          "evidence": "Aviso REF:579276",
+          "name": "topic",
+          "rule_id": "topic.other",
+          "rule_version": "1.5",
+          "value": "other"
+        }
+      ],
+      "title": "Aviso REF:579276",
+      "title_available": true
+    },
+    {
+      "canonical_url": "https://sidof.segob.gob.mx/notas/5797877",
+      "code": "5797877",
+      "has_document": true,
+      "has_html": true,
+      "has_image": true,
+      "issuer_primary": "CONVOCATORIAS PARA CONCURSOS DE ADQUISICIONES, ARRENDAMIENTOS, OBRAS Y SERVICIOS DEL SECTOR PUBLICO",
+      "issuer_secondary": null,
+      "journal_code": "329445",
+      "page_end": 0,
+      "page_start": 398,
+      "record_sha256": "2edb1eac00d131221381fd8c9453ca4b4181a68dce8ae914664e8c27f8b21b5a",
+      "section": "UNICA",
+      "source_api_url": "https://sidof.segob.gob.mx/dof/sidof/notas/nota/5797877",
+      "source_id": "sidof",
+      "tags": [
+        {
+          "confidence": "low",
+          "evidence": "COMISION FEDERAL DE ELECTRICIDAD - REF:579962",
+          "name": "document_type",
+          "rule_id": "document_type.other",
+          "rule_version": "1.5",
+          "value": "otro"
+        },
+        {
+          "confidence": "rule_match",
+          "evidence": "electricidad",
+          "name": "topic",
+          "rule_id": "topic.energy",
+          "rule_version": "1.5",
+          "value": "energy"
+        }
+      ],
+      "title": "COMISION FEDERAL DE ELECTRICIDAD - REF:579962",
+      "title_available": true
+    },
+    {
+      "canonical_url": "https://sidof.segob.gob.mx/notas/5797878",
+      "code": "5797878",
+      "has_document": true,
+      "has_html": true,
+      "has_image": true,
+      "issuer_primary": "CONVOCATORIAS PARA CONCURSOS DE ADQUISICIONES, ARRENDAMIENTOS, OBRAS Y SERVICIOS DEL SECTOR PUBLICO",
+      "issuer_secondary": null,
+      "journal_code": "329445",
+      "page_end": 0,
+      "page_start": 398,
+      "record_sha256": "ee4896987e3af5cd223f2e1a5214771ad0cd79bc765cb131e1f9c9dcaa4ff96c",
+      "section": "UNICA",
+      "source_api_url": "https://sidof.segob.gob.mx/dof/sidof/notas/nota/5797878",
+      "source_id": "sidof",
+      "tags": [
+        {
+          "confidence": "low",
+          "evidence": "COMISION FEDERAL DE ELECTRICIDAD - REF:580010",
+          "name": "document_type",
+          "rule_id": "document_type.other",
+          "rule_version": "1.5",
+          "value": "otro"
+        },
+        {
+          "confidence": "rule_match",
+          "evidence": "electricidad",
+          "name": "topic",
+          "rule_id": "topic.energy",
+          "rule_version": "1.5",
+          "value": "energy"
+        }
+      ],
+      "title": "COMISION FEDERAL DE ELECTRICIDAD - REF:580010",
+      "title_available": true
+    },
+    {
+      "canonical_url": "https://sidof.segob.gob.mx/notas/5797879",
+      "code": "5797879",
+      "has_document": true,
+      "has_html": true,
+      "has_image": true,
+      "issuer_primary": "CONVOCATORIAS PARA CONCURSOS DE ADQUISICIONES, ARRENDAMIENTOS, OBRAS Y SERVICIOS DEL SECTOR PUBLICO",
+      "issuer_secondary": null,
+      "journal_code": "329445",
+      "page_end": 0,
+      "page_start": 398,
+      "record_sha256": "3d3b4b4db53e9223fbb35e49d9da496d32989f0157b3de8a37c58b4b71d30ab8",
+      "section": "UNICA",
+      "source_api_url": "https://sidof.segob.gob.mx/dof/sidof/notas/nota/5797879",
+      "source_id": "sidof",
+      "tags": [
+        {
+          "confidence": "low",
+          "evidence": "FONDO DE GARANTIA Y FOMENTO PARA LA AGRICULTURA, GANADERIA Y AVICULTURA - REF:579960",
+          "name": "document_type",
+          "rule_id": "document_type.other",
+          "rule_version": "1.5",
+          "value": "otro"
+        },
+        {
+          "confidence": "low",
+          "evidence": "FONDO DE GARANTIA Y FOMENTO PARA LA AGRICULTURA, GANADERIA Y AVICULTURA - REF:579960",
+          "name": "topic",
+          "rule_id": "topic.other",
+          "rule_version": "1.5",
+          "value": "other"
+        }
+      ],
+      "title": "FONDO DE GARANTIA Y FOMENTO PARA LA AGRICULTURA, GANADERIA Y AVICULTURA - REF:579960",
+      "title_available": true
+    },
+    {
+      "canonical_url": "https://sidof.segob.gob.mx/notas/5797880",
+      "code": "5797880",
+      "has_document": true,
+      "has_html": true,
+      "has_image": true,
+      "issuer_primary": "CONVOCATORIAS PARA CONCURSOS DE ADQUISICIONES, ARRENDAMIENTOS, OBRAS Y SERVICIOS DEL SECTOR PUBLICO",
+      "issuer_secondary": null,
+      "journal_code": "329445",
+      "page_end": 0,
+      "page_start": 398,
+      "record_sha256": "6fb935bdbcb8f054aa1d59aa7e3bdf9abbe3e696768fb6a8935bc2264213dd3b",
+      "section": "UNICA",
+      "source_api_url": "https://sidof.segob.gob.mx/dof/sidof/notas/nota/5797880",
+      "source_id": "sidof",
+      "tags": [
+        {
+          "confidence": "low",
+          "evidence": "SECRETARIA DE HACIENDA Y CREDITO PUBLICO - REF:579956",
+          "name": "document_type",
+          "rule_id": "document_type.other",
+          "rule_version": "1.5",
+          "value": "otro"
+        },
+        {
+          "confidence": "rule_match",
+          "evidence": "hacienda",
+          "name": "topic",
+          "rule_id": "topic.fiscal",
+          "rule_version": "1.5",
+          "value": "fiscal"
+        }
+      ],
+      "title": "SECRETARIA DE HACIENDA Y CREDITO PUBLICO - REF:579956",
+      "title_available": true
+    },
+    {
+      "canonical_url": "https://sidof.segob.gob.mx/notas/5797881",
+      "code": "5797881",
+      "has_document": true,
+      "has_html": true,
+      "has_image": true,
+      "issuer_primary": "CONVOCATORIAS PARA CONCURSOS DE ADQUISICIONES, ARRENDAMIENTOS, OBRAS Y SERVICIOS DEL SECTOR PUBLICO",
+      "issuer_secondary": null,
+      "journal_code": "329445",
+      "page_end": 0,
+      "page_start": 398,
+      "record_sha256": "1f7379e39c492fe4a8e831dca0614e00f90f3acb06ae1db9bb32fa9691c205cb",
+      "section": "UNICA",
+      "source_api_url": "https://sidof.segob.gob.mx/dof/sidof/notas/nota/5797881",
+      "source_id": "sidof",
+      "tags": [
+        {
+          "confidence": "low",
+          "evidence": "COMISION FEDERAL DE ELECTRICIDAD - REF:580004",
+          "name": "document_type",
+          "rule_id": "document_type.other",
+          "rule_version": "1.5",
+          "value": "otro"
+        },
+        {
+          "confidence": "rule_match",
+          "evidence": "electricidad",
+          "name": "topic",
+          "rule_id": "topic.energy",
+          "rule_version": "1.5",
+          "value": "energy"
+        }
+      ],
+      "title": "COMISION FEDERAL DE ELECTRICIDAD - REF:580004",
+      "title_available": true
+    },
+    {
+      "canonical_url": "https://sidof.segob.gob.mx/notas/5797882",
+      "code": "5797882",
+      "has_document": true,
+      "has_html": true,
+      "has_image": true,
+      "issuer_primary": "CONVOCATORIAS PARA CONCURSOS DE ADQUISICIONES, ARRENDAMIENTOS, OBRAS Y SERVICIOS DEL SECTOR PUBLICO",
+      "issuer_secondary": null,
+      "journal_code": "329445",
+      "page_end": 0,
+      "page_start": 398,
+      "record_sha256": "694f95cbfea1827384d7221225fa23ee8a984266cacd2d831bf300147562a27a",
+      "section": "UNICA",
+      "source_api_url": "https://sidof.segob.gob.mx/dof/sidof/notas/nota/5797882",
+      "source_id": "sidof",
+      "tags": [
+        {
+          "confidence": "low",
+          "evidence": "COMISION FEDERAL DE ELECTRICIDAD - REF:579961",
+          "name": "document_type",
+          "rule_id": "document_type.other",
+          "rule_version": "1.5",
+          "value": "otro"
+        },
+        {
+          "confidence": "rule_match",
+          "evidence": "electricidad",
+          "name": "topic",
+          "rule_id": "topic.energy",
+          "rule_version": "1.5",
+          "value": "energy"
+        }
+      ],
+      "title": "COMISION FEDERAL DE ELECTRICIDAD - REF:579961",
+      "title_available": true
+    },
+    {
+      "canonical_url": "https://sidof.segob.gob.mx/notas/5797883",
+      "code": "5797883",
+      "has_document": true,
+      "has_html": true,
+      "has_image": true,
+      "issuer_primary": "CONVOCATORIAS PARA CONCURSOS DE ADQUISICIONES, ARRENDAMIENTOS, OBRAS Y SERVICIOS DEL SECTOR PUBLICO",
+      "issuer_secondary": null,
+      "journal_code": "329445",
+      "page_end": 0,
+      "page_start": 398,
+      "record_sha256": "a2a136c0197a954c62f661796a6219f89d17aee3d8d9bfc807889f95955a2fe3",
+      "section": "UNICA",
+      "source_api_url": "https://sidof.segob.gob.mx/dof/sidof/notas/nota/5797883",
+      "source_id": "sidof",
+      "tags": [
+        {
+          "confidence": "low",
+          "evidence": "INSTITUTO MEXICANO DEL SEGURO SOCIAL - REF:579993",
+          "name": "document_type",
+          "rule_id": "document_type.other",
+          "rule_version": "1.5",
+          "value": "otro"
+        },
+        {
+          "confidence": "low",
+          "evidence": "INSTITUTO MEXICANO DEL SEGURO SOCIAL - REF:579993",
+          "name": "topic",
+          "rule_id": "topic.other",
+          "rule_version": "1.5",
+          "value": "other"
+        }
+      ],
+      "title": "INSTITUTO MEXICANO DEL SEGURO SOCIAL - REF:579993",
+      "title_available": true
+    },
+    {
+      "canonical_url": "https://sidof.segob.gob.mx/notas/5797884",
+      "code": "5797884",
+      "has_document": true,
+      "has_html": true,
+      "has_image": true,
+      "issuer_primary": "CONVOCATORIAS PARA CONCURSOS DE ADQUISICIONES, ARRENDAMIENTOS, OBRAS Y SERVICIOS DEL SECTOR PUBLICO",
+      "issuer_secondary": null,
+      "journal_code": "329445",
+      "page_end": 0,
+      "page_start": 398,
+      "record_sha256": "24b6e95b7a19d715c5e2604ab28cb090a9106bdcc00d8a04545c373a397647aa",
+      "section": "UNICA",
+      "source_api_url": "https://sidof.segob.gob.mx/dof/sidof/notas/nota/5797884",
+      "source_id": "sidof",
+      "tags": [
+        {
+          "confidence": "low",
+          "evidence": "INSTITUTO MEXICANO DEL SEGURO SOCIAL - REF:579990",
+          "name": "document_type",
+          "rule_id": "document_type.other",
+          "rule_version": "1.5",
+          "value": "otro"
+        },
+        {
+          "confidence": "low",
+          "evidence": "INSTITUTO MEXICANO DEL SEGURO SOCIAL - REF:579990",
+          "name": "topic",
+          "rule_id": "topic.other",
+          "rule_version": "1.5",
+          "value": "other"
+        }
+      ],
+      "title": "INSTITUTO MEXICANO DEL SEGURO SOCIAL - REF:579990",
+      "title_available": true
+    },
+    {
+      "canonical_url": "https://sidof.segob.gob.mx/notas/5797885",
+      "code": "5797885",
+      "has_document": true,
+      "has_html": true,
+      "has_image": true,
+      "issuer_primary": "CONVOCATORIAS PARA CONCURSOS DE ADQUISICIONES, ARRENDAMIENTOS, OBRAS Y SERVICIOS DEL SECTOR PUBLICO",
+      "issuer_secondary": null,
+      "journal_code": "329445",
+      "page_end": 0,
+      "page_start": 398,
+      "record_sha256": "ca75f6e56ff16fce9b341a93c5063472466cd16c46e298fde9f99475b5471510",
+      "section": "UNICA",
+      "source_api_url": "https://sidof.segob.gob.mx/dof/sidof/notas/nota/5797885",
+      "source_id": "sidof",
+      "tags": [
+        {
+          "confidence": "low",
+          "evidence": "INSTITUTO MEXICANO DEL SEGURO SOCIAL - REF:579991",
+          "name": "document_type",
+          "rule_id": "document_type.other",
+          "rule_version": "1.5",
+          "value": "otro"
+        },
+        {
+          "confidence": "low",
+          "evidence": "INSTITUTO MEXICANO DEL SEGURO SOCIAL - REF:579991",
+          "name": "topic",
+          "rule_id": "topic.other",
+          "rule_version": "1.5",
+          "value": "other"
+        }
+      ],
+      "title": "INSTITUTO MEXICANO DEL SEGURO SOCIAL - REF:579991",
+      "title_available": true
+    },
+    {
+      "canonical_url": "https://sidof.segob.gob.mx/notas/5797886",
+      "code": "5797886",
+      "has_document": true,
+      "has_html": true,
+      "has_image": true,
+      "issuer_primary": "CONVOCATORIAS PARA CONCURSOS DE ADQUISICIONES, ARRENDAMIENTOS, OBRAS Y SERVICIOS DEL SECTOR PUBLICO",
+      "issuer_secondary": null,
+      "journal_code": "329445",
+      "page_end": 0,
+      "page_start": 398,
+      "record_sha256": "3f84559e3ff76c119f6b30b9b92f4bac05a6a310e09033782d138af0b8c80dcb",
+      "section": "UNICA",
+      "source_api_url": "https://sidof.segob.gob.mx/dof/sidof/notas/nota/5797886",
+      "source_id": "sidof",
+      "tags": [
+        {
+          "confidence": "low",
+          "evidence": "018T0O - INSTITUTO MEXICANO DEL PETROLEO - REF:579916",
+          "name": "document_type",
+          "rule_id": "document_type.other",
+          "rule_version": "1.5",
+          "value": "otro"
+        },
+        {
+          "confidence": "rule_match",
+          "evidence": "petroleo",
+          "name": "topic",
+          "rule_id": "topic.energy",
+          "rule_version": "1.5",
+          "value": "energy"
+        }
+      ],
+      "title": "018T0O - INSTITUTO MEXICANO DEL PETROLEO - REF:579916",
+      "title_available": true
+    },
+    {
+      "canonical_url": "https://sidof.segob.gob.mx/notas/5797887",
+      "code": "5797887",
+      "has_document": true,
+      "has_html": true,
+      "has_image": true,
+      "issuer_primary": "CONVOCATORIAS PARA CONCURSOS DE ADQUISICIONES, ARRENDAMIENTOS, OBRAS Y SERVICIOS DEL SECTOR PUBLICO",
+      "issuer_secondary": null,
+      "journal_code": "329445",
+      "page_end": 0,
+      "page_start": 398,
+      "record_sha256": "2b42776fbc48a2bf8b25ca424f4cc734228c59af2f17e7d58f2b43254a912f22",
+      "section": "UNICA",
+      "source_api_url": "https://sidof.segob.gob.mx/dof/sidof/notas/nota/5797887",
+      "source_id": "sidof",
+      "tags": [
+        {
+          "confidence": "low",
+          "evidence": "JUNTA DE AGUA POTABLE Y ALCANTARILLADO DEL MUNICIPIO DE AHOME - REF:579929",
+          "name": "document_type",
+          "rule_id": "document_type.other",
+          "rule_version": "1.5",
+          "value": "otro"
+        },
+        {
+          "confidence": "rule_match",
+          "evidence": "agua",
+          "name": "topic",
+          "rule_id": "topic.environment",
+          "rule_version": "1.5",
+          "value": "environment"
+        }
+      ],
+      "title": "JUNTA DE AGUA POTABLE Y ALCANTARILLADO DEL MUNICIPIO DE AHOME - REF:579929",
+      "title_available": true
+    },
+    {
+      "canonical_url": "https://sidof.segob.gob.mx/notas/5797888",
+      "code": "5797888",
+      "has_document": true,
+      "has_html": true,
+      "has_image": true,
+      "issuer_primary": "CONVOCATORIAS PARA CONCURSOS DE ADQUISICIONES, ARRENDAMIENTOS, OBRAS Y SERVICIOS DEL SECTOR PUBLICO",
+      "issuer_secondary": null,
+      "journal_code": "329445",
+      "page_end": 0,
+      "page_start": 398,
+      "record_sha256": "8bfd496c4c1082a3aed9850902b8b39a2ff26386dc04c36f96a6cce1e32768f0",
+      "section": "UNICA",
+      "source_api_url": "https://sidof.segob.gob.mx/dof/sidof/notas/nota/5797888",
+      "source_id": "sidof",
+      "tags": [
+        {
+          "confidence": "low",
+          "evidence": "INSTITUTO MEXICANO DEL SEGURO SOCIAL - REF:579996",
+          "name": "document_type",
+          "rule_id": "document_type.other",
+          "rule_version": "1.5",
+          "value": "otro"
+        },
+        {
+          "confidence": "low",
+          "evidence": "INSTITUTO MEXICANO DEL SEGURO SOCIAL - REF:579996",
+          "name": "topic",
+          "rule_id": "topic.other",
+          "rule_version": "1.5",
+          "value": "other"
+        }
+      ],
+      "title": "INSTITUTO MEXICANO DEL SEGURO SOCIAL - REF:579996",
+      "title_available": true
+    },
+    {
+      "canonical_url": "https://sidof.segob.gob.mx/notas/5797889",
+      "code": "5797889",
+      "has_document": true,
+      "has_html": true,
+      "has_image": true,
+      "issuer_primary": "CONVOCATORIAS PARA CONCURSOS DE ADQUISICIONES, ARRENDAMIENTOS, OBRAS Y SERVICIOS DEL SECTOR PUBLICO",
+      "issuer_secondary": null,
+      "journal_code": "329445",
+      "page_end": 0,
+      "page_start": 398,
+      "record_sha256": "384580af83008ecb0cce19cf170cb88672130d7bc62f4f92136ee903067a69ea",
+      "section": "UNICA",
+      "source_api_url": "https://sidof.segob.gob.mx/dof/sidof/notas/nota/5797889",
+      "source_id": "sidof",
+      "tags": [
+        {
+          "confidence": "low",
+          "evidence": "GOBIERNO DEL ESTADO DE OAXACA - REF:579920",
+          "name": "document_type",
+          "rule_id": "document_type.other",
+          "rule_version": "1.5",
+          "value": "otro"
+        },
+        {
+          "confidence": "low",
+          "evidence": "GOBIERNO DEL ESTADO DE OAXACA - REF:579920",
+          "name": "topic",
+          "rule_id": "topic.other",
+          "rule_version": "1.5",
+          "value": "other"
+        }
+      ],
+      "title": "GOBIERNO DEL ESTADO DE OAXACA - REF:579920",
+      "title_available": true
+    },
+    {
+      "canonical_url": "https://sidof.segob.gob.mx/notas/5797890",
+      "code": "5797890",
+      "has_document": true,
+      "has_html": true,
+      "has_image": true,
+      "issuer_primary": "CONVOCATORIAS PARA CONCURSOS DE ADQUISICIONES, ARRENDAMIENTOS, OBRAS Y SERVICIOS DEL SECTOR PUBLICO",
+      "issuer_secondary": null,
+      "journal_code": "329445",
+      "page_end": 0,
+      "page_start": 398,
+      "record_sha256": "86465a6f0403e69ebfa4b3e0a3716f0be38259938edc4b11f89f216ab489be87",
+      "section": "UNICA",
+      "source_api_url": "https://sidof.segob.gob.mx/dof/sidof/notas/nota/5797890",
+      "source_id": "sidof",
+      "tags": [
+        {
+          "confidence": "low",
+          "evidence": "INSTITUTO MEXICANO DEL SEGURO SOCIAL - REF:579994",
+          "name": "document_type",
+          "rule_id": "document_type.other",
+          "rule_version": "1.5",
+          "value": "otro"
+        },
+        {
+          "confidence": "low",
+          "evidence": "INSTITUTO MEXICANO DEL SEGURO SOCIAL - REF:579994",
+          "name": "topic",
+          "rule_id": "topic.other",
+          "rule_version": "1.5",
+          "value": "other"
+        }
+      ],
+      "title": "INSTITUTO MEXICANO DEL SEGURO SOCIAL - REF:579994",
+      "title_available": true
+    },
+    {
+      "canonical_url": "https://sidof.segob.gob.mx/notas/5797891",
+      "code": "5797891",
+      "has_document": true,
+      "has_html": true,
+      "has_image": true,
+      "issuer_primary": "CONVOCATORIAS PARA CONCURSOS DE ADQUISICIONES, ARRENDAMIENTOS, OBRAS Y SERVICIOS DEL SECTOR PUBLICO",
+      "issuer_secondary": null,
+      "journal_code": "329445",
+      "page_end": 0,
+      "page_start": 398,
+      "record_sha256": "63b1a5e525e3390a49cb33856314796c231cfca7fb11a0f27dfd7c4390f81082",
+      "section": "UNICA",
+      "source_api_url": "https://sidof.segob.gob.mx/dof/sidof/notas/nota/5797891",
+      "source_id": "sidof",
+      "tags": [
+        {
+          "confidence": "low",
+          "evidence": "COMISION FEDERAL DE ELECTRICIDAD - REF:579998",
+          "name": "document_type",
+          "rule_id": "document_type.other",
+          "rule_version": "1.5",
+          "value": "otro"
+        },
+        {
+          "confidence": "rule_match",
+          "evidence": "electricidad",
+          "name": "topic",
+          "rule_id": "topic.energy",
+          "rule_version": "1.5",
+          "value": "energy"
+        }
+      ],
+      "title": "COMISION FEDERAL DE ELECTRICIDAD - REF:579998",
+      "title_available": true
+    },
+    {
+      "canonical_url": "https://sidof.segob.gob.mx/notas/5797892",
+      "code": "5797892",
+      "has_document": true,
+      "has_html": true,
+      "has_image": true,
+      "issuer_primary": "CONVOCATORIAS PARA CONCURSOS DE ADQUISICIONES, ARRENDAMIENTOS, OBRAS Y SERVICIOS DEL SECTOR PUBLICO",
+      "issuer_secondary": null,
+      "journal_code": "329445",
+      "page_end": 0,
+      "page_start": 398,
+      "record_sha256": "fb0011044d74082750adb07726b58312dd93a3d99d55514cfeb76914c92bf402",
+      "section": "UNICA",
+      "source_api_url": "https://sidof.segob.gob.mx/dof/sidof/notas/nota/5797892",
+      "source_id": "sidof",
+      "tags": [
+        {
+          "confidence": "low",
+          "evidence": "SECRETARIA EJECUTIVA DE ADMINISTRACION - REF:579969",
+          "name": "document_type",
+          "rule_id": "document_type.other",
+          "rule_version": "1.5",
+          "value": "otro"
+        },
+        {
+          "confidence": "low",
+          "evidence": "SECRETARIA EJECUTIVA DE ADMINISTRACION - REF:579969",
+          "name": "topic",
+          "rule_id": "topic.other",
+          "rule_version": "1.5",
+          "value": "other"
+        }
+      ],
+      "title": "SECRETARIA EJECUTIVA DE ADMINISTRACION - REF:579969",
+      "title_available": true
+    },
+    {
+      "canonical_url": "https://sidof.segob.gob.mx/notas/5797893",
+      "code": "5797893",
+      "has_document": true,
+      "has_html": true,
+      "has_image": true,
+      "issuer_primary": "CONVOCATORIAS PARA CONCURSOS DE ADQUISICIONES, ARRENDAMIENTOS, OBRAS Y SERVICIOS DEL SECTOR PUBLICO",
+      "issuer_secondary": null,
+      "journal_code": "329445",
+      "page_end": 0,
+      "page_start": 398,
+      "record_sha256": "69e26649ade895e46b6badbc4d68676afc9f2dfd72effe726e5d9e340a2b1606",
+      "section": "UNICA",
+      "source_api_url": "https://sidof.segob.gob.mx/dof/sidof/notas/nota/5797893",
+      "source_id": "sidof",
+      "tags": [
+        {
+          "confidence": "low",
+          "evidence": "SECRETARIA DE EDUCACION - REF:580009",
+          "name": "document_type",
+          "rule_id": "document_type.other",
+          "rule_version": "1.5",
+          "value": "otro"
+        },
+        {
+          "confidence": "low",
+          "evidence": "SECRETARIA DE EDUCACION - REF:580009",
+          "name": "topic",
+          "rule_id": "topic.other",
+          "rule_version": "1.5",
+          "value": "other"
+        }
+      ],
+      "title": "SECRETARIA DE EDUCACION - REF:580009",
+      "title_available": true
+    },
+    {
+      "canonical_url": "https://sidof.segob.gob.mx/notas/5797894",
+      "code": "5797894",
+      "has_document": true,
+      "has_html": true,
+      "has_image": true,
+      "issuer_primary": "CONVOCATORIAS PARA CONCURSOS DE ADQUISICIONES, ARRENDAMIENTOS, OBRAS Y SERVICIOS DEL SECTOR PUBLICO",
+      "issuer_secondary": null,
+      "journal_code": "329445",
+      "page_end": 0,
+      "page_start": 398,
+      "record_sha256": "e849c78d2a6fdadf4ba4f53e4c3029a35634d3683ae9d355f9c08b4c527100ae",
+      "section": "UNICA",
+      "source_api_url": "https://sidof.segob.gob.mx/dof/sidof/notas/nota/5797894",
+      "source_id": "sidof",
+      "tags": [
+        {
+          "confidence": "low",
+          "evidence": "H. AYUNTAMIENTO CONSTITUCIONAL DE HUIMANGUILLO, TABASCO - REF:579923",
+          "name": "document_type",
+          "rule_id": "document_type.other",
+          "rule_version": "1.5",
+          "value": "otro"
+        },
+        {
+          "confidence": "low",
+          "evidence": "H. AYUNTAMIENTO CONSTITUCIONAL DE HUIMANGUILLO, TABASCO - REF:579923",
+          "name": "topic",
+          "rule_id": "topic.other",
+          "rule_version": "1.5",
+          "value": "other"
+        }
+      ],
+      "title": "H. AYUNTAMIENTO CONSTITUCIONAL DE HUIMANGUILLO, TABASCO - REF:579923",
+      "title_available": true
+    },
+    {
+      "canonical_url": "https://sidof.segob.gob.mx/notas/5797895",
+      "code": "5797895",
+      "has_document": true,
+      "has_html": true,
+      "has_image": true,
+      "issuer_primary": "CONVOCATORIAS PARA CONCURSOS DE ADQUISICIONES, ARRENDAMIENTOS, OBRAS Y SERVICIOS DEL SECTOR PUBLICO",
+      "issuer_secondary": null,
+      "journal_code": "329445",
+      "page_end": 0,
+      "page_start": 398,
+      "record_sha256": "4beeb0ed5e4c559d3586b2810b92df1f8fc2510ae98c55937f7cd8d648777690",
+      "section": "UNICA",
+      "source_api_url": "https://sidof.segob.gob.mx/dof/sidof/notas/nota/5797895",
+      "source_id": "sidof",
+      "tags": [
+        {
+          "confidence": "low",
+          "evidence": "BANCO NACIONAL DEL EJERCITO FUERZA AEREA Y ARMADA, S.N.C. - REF:579984",
+          "name": "document_type",
+          "rule_id": "document_type.other",
+          "rule_version": "1.5",
+          "value": "otro"
+        },
+        {
+          "confidence": "rule_match",
+          "evidence": "banco",
+          "name": "topic",
+          "rule_id": "topic.financial",
+          "rule_version": "1.5",
+          "value": "financial"
+        }
+      ],
+      "title": "BANCO NACIONAL DEL EJERCITO FUERZA AEREA Y ARMADA, S.N.C. - REF:579984",
+      "title_available": true
+    },
+    {
+      "canonical_url": "https://sidof.segob.gob.mx/notas/5797896",
+      "code": "5797896",
+      "has_document": true,
+      "has_html": true,
+      "has_image": true,
+      "issuer_primary": "CONVOCATORIAS PARA CONCURSOS DE ADQUISICIONES, ARRENDAMIENTOS, OBRAS Y SERVICIOS DEL SECTOR PUBLICO",
+      "issuer_secondary": null,
+      "journal_code": "329445",
+      "page_end": 0,
+      "page_start": 398,
+      "record_sha256": "0569d0e8b1110455c9ddd89bbc3bc6305493814f970bb2ca5ea94373be519be0",
+      "section": "UNICA",
+      "source_api_url": "https://sidof.segob.gob.mx/dof/sidof/notas/nota/5797896",
+      "source_id": "sidof",
+      "tags": [
+        {
+          "confidence": "low",
+          "evidence": "076T43 - SERVICIOS DE SALUD DE MORELOS - REF:580001",
+          "name": "document_type",
+          "rule_id": "document_type.other",
+          "rule_version": "1.5",
+          "value": "otro"
+        },
+        {
+          "confidence": "rule_match",
+          "evidence": "salud",
+          "name": "topic",
+          "rule_id": "topic.health",
+          "rule_version": "1.5",
+          "value": "health"
+        }
+      ],
+      "title": "076T43 - SERVICIOS DE SALUD DE MORELOS - REF:580001",
+      "title_available": true
+    },
+    {
+      "canonical_url": "https://sidof.segob.gob.mx/notas/5797897",
+      "code": "5797897",
+      "has_document": true,
+      "has_html": true,
+      "has_image": true,
+      "issuer_primary": "CONVOCATORIAS PARA CONCURSOS DE ADQUISICIONES, ARRENDAMIENTOS, OBRAS Y SERVICIOS DEL SECTOR PUBLICO",
+      "issuer_secondary": null,
+      "journal_code": "329445",
+      "page_end": 0,
+      "page_start": 398,
+      "record_sha256": "8ac0acd0a051e9705fac1167bb9061222452e957e169fce70f02cb129520cf18",
+      "section": "UNICA",
+      "source_api_url": "https://sidof.segob.gob.mx/dof/sidof/notas/nota/5797897",
+      "source_id": "sidof",
+      "tags": [
+        {
+          "confidence": "low",
+          "evidence": "PODER JUDICIAL DEL ESTADO DE MICHOACAN - REF:580007",
+          "name": "document_type",
+          "rule_id": "document_type.other",
+          "rule_version": "1.5",
+          "value": "otro"
+        },
+        {
+          "confidence": "low",
+          "evidence": "PODER JUDICIAL DEL ESTADO DE MICHOACAN - REF:580007",
+          "name": "topic",
+          "rule_id": "topic.other",
+          "rule_version": "1.5",
+          "value": "other"
+        }
+      ],
+      "title": "PODER JUDICIAL DEL ESTADO DE MICHOACAN - REF:580007",
+      "title_available": true
+    },
+    {
+      "canonical_url": "https://sidof.segob.gob.mx/notas/5797898",
+      "code": "5797898",
+      "has_document": true,
+      "has_html": true,
+      "has_image": true,
+      "issuer_primary": "CONVOCATORIAS PARA CONCURSOS DE ADQUISICIONES, ARRENDAMIENTOS, OBRAS Y SERVICIOS DEL SECTOR PUBLICO",
+      "issuer_secondary": null,
+      "journal_code": "329445",
+      "page_end": 0,
+      "page_start": 398,
+      "record_sha256": "e066863d8bf288861e2940728a75ae2df92703bf98715a7e26970258b5db10d3",
+      "section": "UNICA",
+      "source_api_url": "https://sidof.segob.gob.mx/dof/sidof/notas/nota/5797898",
+      "source_id": "sidof",
+      "tags": [
+        {
+          "confidence": "low",
+          "evidence": "GOBIERNO DEL ESTADO DE COAHUILA - REF:579930",
+          "name": "document_type",
+          "rule_id": "document_type.other",
+          "rule_version": "1.5",
+          "value": "otro"
+        },
+        {
+          "confidence": "low",
+          "evidence": "GOBIERNO DEL ESTADO DE COAHUILA - REF:579930",
+          "name": "topic",
+          "rule_id": "topic.other",
+          "rule_version": "1.5",
+          "value": "other"
+        }
+      ],
+      "title": "GOBIERNO DEL ESTADO DE COAHUILA - REF:579930",
+      "title_available": true
+    },
+    {
+      "canonical_url": "https://sidof.segob.gob.mx/notas/5797899",
+      "code": "5797899",
+      "has_document": true,
+      "has_html": true,
+      "has_image": true,
+      "issuer_primary": "CONVOCATORIAS PARA CONCURSOS DE ADQUISICIONES, ARRENDAMIENTOS, OBRAS Y SERVICIOS DEL SECTOR PUBLICO",
+      "issuer_secondary": null,
+      "journal_code": "329445",
+      "page_end": 0,
+      "page_start": 398,
+      "record_sha256": "81cdec3728338f81869e65520475c933cbd1604f3d31915278eec81fb1dc215b",
+      "section": "UNICA",
+      "source_api_url": "https://sidof.segob.gob.mx/dof/sidof/notas/nota/5797899",
+      "source_id": "sidof",
+      "tags": [
+        {
+          "confidence": "low",
+          "evidence": "INSTITUTO MEXICANO DEL SEGURO SOCIAL - REF:579992",
+          "name": "document_type",
+          "rule_id": "document_type.other",
+          "rule_version": "1.5",
+          "value": "otro"
+        },
+        {
+          "confidence": "low",
+          "evidence": "INSTITUTO MEXICANO DEL SEGURO SOCIAL - REF:579992",
+          "name": "topic",
+          "rule_id": "topic.other",
+          "rule_version": "1.5",
+          "value": "other"
+        }
+      ],
+      "title": "INSTITUTO MEXICANO DEL SEGURO SOCIAL - REF:579992",
+      "title_available": true
+    },
+    {
+      "canonical_url": "https://sidof.segob.gob.mx/notas/5797900",
+      "code": "5797900",
+      "has_document": true,
+      "has_html": true,
+      "has_image": true,
+      "issuer_primary": "CONVOCATORIAS PARA CONCURSOS DE ADQUISICIONES, ARRENDAMIENTOS, OBRAS Y SERVICIOS DEL SECTOR PUBLICO",
+      "issuer_secondary": null,
+      "journal_code": "329445",
+      "page_end": 0,
+      "page_start": 398,
+      "record_sha256": "af14d2dd001a84b70526c12f8f437a9091b5f12b0dfda3f70cd7e43d3a2aa35e",
+      "section": "UNICA",
+      "source_api_url": "https://sidof.segob.gob.mx/dof/sidof/notas/nota/5797900",
+      "source_id": "sidof",
+      "tags": [
+        {
+          "confidence": "low",
+          "evidence": "COMISION FEDERAL DE ELECTRICIDAD - REF:580005",
+          "name": "document_type",
+          "rule_id": "document_type.other",
+          "rule_version": "1.5",
+          "value": "otro"
+        },
+        {
+          "confidence": "rule_match",
+          "evidence": "electricidad",
+          "name": "topic",
+          "rule_id": "topic.energy",
+          "rule_version": "1.5",
+          "value": "energy"
+        }
+      ],
+      "title": "COMISION FEDERAL DE ELECTRICIDAD - REF:580005",
+      "title_available": true
+    },
+    {
+      "canonical_url": "https://sidof.segob.gob.mx/notas/5797901",
+      "code": "5797901",
+      "has_document": true,
+      "has_html": true,
+      "has_image": true,
+      "issuer_primary": "CONVOCATORIAS PARA CONCURSOS DE ADQUISICIONES, ARRENDAMIENTOS, OBRAS Y SERVICIOS DEL SECTOR PUBLICO",
+      "issuer_secondary": null,
+      "journal_code": "329445",
+      "page_end": 0,
+      "page_start": 398,
+      "record_sha256": "de8be37f8fd5bff6c958eb530038b694c03c9e02e00808f4f5b2f8914ce73167",
+      "section": "UNICA",
+      "source_api_url": "https://sidof.segob.gob.mx/dof/sidof/notas/nota/5797901",
+      "source_id": "sidof",
+      "tags": [
+        {
+          "confidence": "low",
+          "evidence": "051GYN - INSTITUTO DE SEGURIDAD Y SERVICIOS SOCIALES DE LOS TRABAJADORES DEL ESTADO - REF:579928",
+          "name": "document_type",
+          "rule_id": "document_type.other",
+          "rule_version": "1.5",
+          "value": "otro"
+        },
+        {
+          "confidence": "rule_match",
+          "evidence": "trabajadores",
+          "name": "topic",
+          "rule_id": "topic.labor",
+          "rule_version": "1.5",
+          "value": "labor"
+        }
+      ],
+      "title": "051GYN - INSTITUTO DE SEGURIDAD Y SERVICIOS SOCIALES DE LOS TRABAJADORES DEL ESTADO - REF:579928",
+      "title_available": true
+    },
+    {
+      "canonical_url": "https://sidof.segob.gob.mx/notas/5797902",
+      "code": "5797902",
+      "has_document": true,
+      "has_html": true,
+      "has_image": true,
+      "issuer_primary": "CONVOCATORIAS PARA CONCURSOS DE ADQUISICIONES, ARRENDAMIENTOS, OBRAS Y SERVICIOS DEL SECTOR PUBLICO",
+      "issuer_secondary": null,
+      "journal_code": "329445",
+      "page_end": 0,
+      "page_start": 398,
+      "record_sha256": "0baadbc885acae8d43dd25d44d0643cd3366c714840b9ce295a31817a5815955",
+      "section": "UNICA",
+      "source_api_url": "https://sidof.segob.gob.mx/dof/sidof/notas/nota/5797902",
+      "source_id": "sidof",
+      "tags": [
+        {
+          "confidence": "low",
+          "evidence": "INSTITUTO MEXICANO DEL SEGURO SOCIAL - REF:579999",
+          "name": "document_type",
+          "rule_id": "document_type.other",
+          "rule_version": "1.5",
+          "value": "otro"
+        },
+        {
+          "confidence": "low",
+          "evidence": "INSTITUTO MEXICANO DEL SEGURO SOCIAL - REF:579999",
+          "name": "topic",
+          "rule_id": "topic.other",
+          "rule_version": "1.5",
+          "value": "other"
+        }
+      ],
+      "title": "INSTITUTO MEXICANO DEL SEGURO SOCIAL - REF:579999",
+      "title_available": true
+    },
+    {
+      "canonical_url": "https://sidof.segob.gob.mx/notas/5797903",
+      "code": "5797903",
+      "has_document": true,
+      "has_html": true,
+      "has_image": true,
+      "issuer_primary": "CONVOCATORIAS PARA CONCURSOS DE ADQUISICIONES, ARRENDAMIENTOS, OBRAS Y SERVICIOS DEL SECTOR PUBLICO",
+      "issuer_secondary": null,
+      "journal_code": "329445",
+      "page_end": 0,
+      "page_start": 398,
+      "record_sha256": "716a13dd6e97cc273ef0a43f35a9c6c606cb6fc029cc5ffadcc3ce99bf801f96",
+      "section": "UNICA",
+      "source_api_url": "https://sidof.segob.gob.mx/dof/sidof/notas/nota/5797903",
+      "source_id": "sidof",
+      "tags": [
+        {
+          "confidence": "low",
+          "evidence": "NACIONAL FINANCIERA, S.N.C. - REF:580008",
+          "name": "document_type",
+          "rule_id": "document_type.other",
+          "rule_version": "1.5",
+          "value": "otro"
+        },
+        {
+          "confidence": "rule_match",
+          "evidence": "financiera",
+          "name": "topic",
+          "rule_id": "topic.financial",
+          "rule_version": "1.5",
+          "value": "financial"
+        }
+      ],
+      "title": "NACIONAL FINANCIERA, S.N.C. - REF:580008",
+      "title_available": true
+    },
+    {
+      "canonical_url": "https://sidof.segob.gob.mx/notas/5797904",
+      "code": "5797904",
+      "has_document": true,
+      "has_html": true,
+      "has_image": true,
+      "issuer_primary": "CONVOCATORIAS PARA CONCURSOS DE ADQUISICIONES, ARRENDAMIENTOS, OBRAS Y SERVICIOS DEL SECTOR PUBLICO",
+      "issuer_secondary": null,
+      "journal_code": "329445",
+      "page_end": 0,
+      "page_start": 398,
+      "record_sha256": "ffcb1fa872b1fde22b6c5bb438afb9357f9dcae7f975a5a7c284c297996938c1",
+      "section": "UNICA",
+      "source_api_url": "https://sidof.segob.gob.mx/dof/sidof/notas/nota/5797904",
+      "source_id": "sidof",
+      "tags": [
+        {
+          "confidence": "low",
+          "evidence": "PETROLEOS MEXICANOS - REF:579988",
+          "name": "document_type",
+          "rule_id": "document_type.other",
+          "rule_version": "1.5",
+          "value": "otro"
+        },
+        {
+          "confidence": "rule_match",
+          "evidence": "petroleos",
+          "name": "topic",
+          "rule_id": "topic.energy",
+          "rule_version": "1.5",
+          "value": "energy"
+        }
+      ],
+      "title": "PETROLEOS MEXICANOS - REF:579988",
+      "title_available": true
+    },
+    {
+      "canonical_url": "https://sidof.segob.gob.mx/notas/5797905",
+      "code": "5797905",
+      "has_document": true,
+      "has_html": true,
+      "has_image": true,
+      "issuer_primary": "CONVOCATORIAS PARA CONCURSOS DE ADQUISICIONES, ARRENDAMIENTOS, OBRAS Y SERVICIOS DEL SECTOR PUBLICO",
+      "issuer_secondary": null,
+      "journal_code": "329445",
+      "page_end": 0,
+      "page_start": 398,
+      "record_sha256": "d00048aef51272170756451fe4b097147f546d47b40a9aff7345f521b2beb6f1",
+      "section": "UNICA",
+      "source_api_url": "https://sidof.segob.gob.mx/dof/sidof/notas/nota/5797905",
+      "source_id": "sidof",
+      "tags": [
+        {
+          "confidence": "low",
+          "evidence": "FISCALIA GENERAL DE LA REPUBLICA - REF:579970",
+          "name": "document_type",
+          "rule_id": "document_type.other",
+          "rule_version": "1.5",
+          "value": "otro"
+        },
+        {
+          "confidence": "low",
+          "evidence": "FISCALIA GENERAL DE LA REPUBLICA - REF:579970",
+          "name": "topic",
+          "rule_id": "topic.other",
+          "rule_version": "1.5",
+          "value": "other"
+        }
+      ],
+      "title": "FISCALIA GENERAL DE LA REPUBLICA - REF:579970",
+      "title_available": true
+    },
+    {
+      "canonical_url": "https://sidof.segob.gob.mx/notas/5797906",
+      "code": "5797906",
+      "has_document": true,
+      "has_html": true,
+      "has_image": true,
+      "issuer_primary": "CONVOCATORIAS PARA CONCURSOS DE ADQUISICIONES, ARRENDAMIENTOS, OBRAS Y SERVICIOS DEL SECTOR PUBLICO",
+      "issuer_secondary": null,
+      "journal_code": "329445",
+      "page_end": 0,
+      "page_start": 398,
+      "record_sha256": "e323f330dd135e3a12feb026b5a03917d05f6ad7bbcbfbf2a6e79fcb086b9ec9",
+      "section": "UNICA",
+      "source_api_url": "https://sidof.segob.gob.mx/dof/sidof/notas/nota/5797906",
+      "source_id": "sidof",
+      "tags": [
+        {
+          "confidence": "low",
+          "evidence": "013J2V - ADMINISTRACION DEL SISTEMA PORTUARIO NACIONAL PUERTO VALLARTA, S.A. DE C.V. - REF:580003",
+          "name": "document_type",
+          "rule_id": "document_type.other",
+          "rule_version": "1.5",
+          "value": "otro"
+        },
+        {
+          "confidence": "rule_match",
+          "evidence": "portuario",
+          "name": "topic",
+          "rule_id": "topic.transport",
+          "rule_version": "1.5",
+          "value": "transport"
+        }
+      ],
+      "title": "013J2V - ADMINISTRACION DEL SISTEMA PORTUARIO NACIONAL PUERTO VALLARTA, S.A. DE C.V. - REF:580003",
+      "title_available": true
+    },
+    {
+      "canonical_url": "https://sidof.segob.gob.mx/notas/5797907",
+      "code": "5797907",
+      "has_document": true,
+      "has_html": true,
+      "has_image": true,
+      "issuer_primary": "CONVOCATORIAS PARA CONCURSOS DE ADQUISICIONES, ARRENDAMIENTOS, OBRAS Y SERVICIOS DEL SECTOR PUBLICO",
+      "issuer_secondary": null,
+      "journal_code": "329445",
+      "page_end": 0,
+      "page_start": 398,
+      "record_sha256": "8e3f139defa5a9bc14b4a6b3ecc3253232e9383dc79632fe9306334555a71ca0",
+      "section": "UNICA",
+      "source_api_url": "https://sidof.segob.gob.mx/dof/sidof/notas/nota/5797907",
+      "source_id": "sidof",
+      "tags": [
+        {
+          "confidence": "low",
+          "evidence": "INSTITUTO MEXICANO DEL SEGURO SOCIAL - REF:580000",
+          "name": "document_type",
+          "rule_id": "document_type.other",
+          "rule_version": "1.5",
+          "value": "otro"
+        },
+        {
+          "confidence": "low",
+          "evidence": "INSTITUTO MEXICANO DEL SEGURO SOCIAL - REF:580000",
+          "name": "topic",
+          "rule_id": "topic.other",
+          "rule_version": "1.5",
+          "value": "other"
+        }
+      ],
+      "title": "INSTITUTO MEXICANO DEL SEGURO SOCIAL - REF:580000",
+      "title_available": true
+    },
+    {
+      "canonical_url": "https://sidof.segob.gob.mx/notas/5797908",
+      "code": "5797908",
+      "has_document": true,
+      "has_html": true,
+      "has_image": true,
+      "issuer_primary": "CONVOCATORIAS PARA CONCURSOS DE ADQUISICIONES, ARRENDAMIENTOS, OBRAS Y SERVICIOS DEL SECTOR PUBLICO",
+      "issuer_secondary": null,
+      "journal_code": "329445",
+      "page_end": 0,
+      "page_start": 398,
+      "record_sha256": "66089295372db0d63fbdfeef101b792bdc2d1de346faf950bc435c969acbd179",
+      "section": "UNICA",
+      "source_api_url": "https://sidof.segob.gob.mx/dof/sidof/notas/nota/5797908",
+      "source_id": "sidof",
+      "tags": [
+        {
+          "confidence": "low",
+          "evidence": "BANCO NACIONAL DEL EJERCITO, FUERZA AEREA Y ARMADA, S.N.C. - REF:579985",
+          "name": "document_type",
+          "rule_id": "document_type.other",
+          "rule_version": "1.5",
+          "value": "otro"
+        },
+        {
+          "confidence": "rule_match",
+          "evidence": "banco",
+          "name": "topic",
+          "rule_id": "topic.financial",
+          "rule_version": "1.5",
+          "value": "financial"
+        }
+      ],
+      "title": "BANCO NACIONAL DEL EJERCITO, FUERZA AEREA Y ARMADA, S.N.C. - REF:579985",
+      "title_available": true
+    },
+    {
+      "canonical_url": "https://sidof.segob.gob.mx/notas/5797909",
+      "code": "5797909",
+      "has_document": true,
+      "has_html": true,
+      "has_image": true,
+      "issuer_primary": "CONVOCATORIAS PARA CONCURSOS DE ADQUISICIONES, ARRENDAMIENTOS, OBRAS Y SERVICIOS DEL SECTOR PUBLICO",
+      "issuer_secondary": null,
+      "journal_code": "329445",
+      "page_end": 0,
+      "page_start": 398,
+      "record_sha256": "8c161694d80bdafe49bc9babacdc88af707336342f93e20d4bf8c807072a798f",
+      "section": "UNICA",
+      "source_api_url": "https://sidof.segob.gob.mx/dof/sidof/notas/nota/5797909",
+      "source_id": "sidof",
+      "tags": [
+        {
+          "confidence": "low",
+          "evidence": "JUNTA DE AGUA POTABLE Y ALCANTARILLADO DEL MUNICIPIO DE AHOME - REF:579925",
+          "name": "document_type",
+          "rule_id": "document_type.other",
+          "rule_version": "1.5",
+          "value": "otro"
+        },
+        {
+          "confidence": "rule_match",
+          "evidence": "agua",
+          "name": "topic",
+          "rule_id": "topic.environment",
+          "rule_version": "1.5",
+          "value": "environment"
+        }
+      ],
+      "title": "JUNTA DE AGUA POTABLE Y ALCANTARILLADO DEL MUNICIPIO DE AHOME - REF:579925",
+      "title_available": true
+    },
+    {
+      "canonical_url": "https://sidof.segob.gob.mx/notas/5797910",
+      "code": "5797910",
+      "has_document": true,
+      "has_html": true,
+      "has_image": true,
+      "issuer_primary": "CONVOCATORIAS PARA CONCURSOS DE ADQUISICIONES, ARRENDAMIENTOS, OBRAS Y SERVICIOS DEL SECTOR PUBLICO",
+      "issuer_secondary": null,
+      "journal_code": "329445",
+      "page_end": 0,
+      "page_start": 398,
+      "record_sha256": "249cb2885ea3c48a2018259a835dbb27c8d01006f3d71e0408dd57a10245fc0d",
+      "section": "UNICA",
+      "source_api_url": "https://sidof.segob.gob.mx/dof/sidof/notas/nota/5797910",
+      "source_id": "sidof",
+      "tags": [
+        {
+          "confidence": "low",
+          "evidence": "SECRETARIA DE ADMINISTRACION DEL ESTADO DE AGUASCALIENTES - REF:579964",
+          "name": "document_type",
+          "rule_id": "document_type.other",
+          "rule_version": "1.5",
+          "value": "otro"
+        },
+        {
+          "confidence": "rule_match",
+          "evidence": "aguascalientes",
+          "name": "topic",
+          "rule_id": "topic.environment",
+          "rule_version": "1.5",
+          "value": "environment"
+        }
+      ],
+      "title": "SECRETARIA DE ADMINISTRACION DEL ESTADO DE AGUASCALIENTES - REF:579964",
+      "title_available": true
+    },
+    {
+      "canonical_url": "https://sidof.segob.gob.mx/notas/5797911",
+      "code": "5797911",
+      "has_document": true,
+      "has_html": true,
+      "has_image": true,
+      "issuer_primary": "CONVOCATORIAS PARA CONCURSOS DE ADQUISICIONES, ARRENDAMIENTOS, OBRAS Y SERVICIOS DEL SECTOR PUBLICO",
+      "issuer_secondary": null,
+      "journal_code": "329445",
+      "page_end": 0,
+      "page_start": 398,
+      "record_sha256": "95ea385084f5a47ba66d927aa26b02bccea215d50682cbaf375d3c15f1a85b81",
+      "section": "UNICA",
+      "source_api_url": "https://sidof.segob.gob.mx/dof/sidof/notas/nota/5797911",
+      "source_id": "sidof",
+      "tags": [
+        {
+          "confidence": "low",
+          "evidence": "008VSS- ALIMENTACION PARA EL BIENESTAR, S.A. DE C.V. - REF:579922",
+          "name": "document_type",
+          "rule_id": "document_type.other",
+          "rule_version": "1.5",
+          "value": "otro"
+        },
+        {
+          "confidence": "low",
+          "evidence": "008VSS- ALIMENTACION PARA EL BIENESTAR, S.A. DE C.V. - REF:579922",
+          "name": "topic",
+          "rule_id": "topic.other",
+          "rule_version": "1.5",
+          "value": "other"
+        }
+      ],
+      "title": "008VSS- ALIMENTACION PARA EL BIENESTAR, S.A. DE C.V. - REF:579922",
+      "title_available": true
+    },
+    {
+      "canonical_url": "https://sidof.segob.gob.mx/notas/5797912",
+      "code": "5797912",
+      "has_document": true,
+      "has_html": true,
+      "has_image": true,
+      "issuer_primary": "CONVOCATORIAS PARA CONCURSOS DE ADQUISICIONES, ARRENDAMIENTOS, OBRAS Y SERVICIOS DEL SECTOR PUBLICO",
+      "issuer_secondary": null,
+      "journal_code": "329445",
+      "page_end": 0,
+      "page_start": 398,
+      "record_sha256": "1b6a32c5207aba21800e3a5573036a77ee95845527b302e08eb9272d4622132b",
+      "section": "UNICA",
+      "source_api_url": "https://sidof.segob.gob.mx/dof/sidof/notas/nota/5797912",
+      "source_id": "sidof",
+      "tags": [
+        {
+          "confidence": "low",
+          "evidence": "SECRETARIA EJECUTIVA DE ADMINISTRACION - REF:579968",
+          "name": "document_type",
+          "rule_id": "document_type.other",
+          "rule_version": "1.5",
+          "value": "otro"
+        },
+        {
+          "confidence": "low",
+          "evidence": "SECRETARIA EJECUTIVA DE ADMINISTRACION - REF:579968",
+          "name": "topic",
+          "rule_id": "topic.other",
+          "rule_version": "1.5",
+          "value": "other"
+        }
+      ],
+      "title": "SECRETARIA EJECUTIVA DE ADMINISTRACION - REF:579968",
+      "title_available": true
+    },
+    {
+      "canonical_url": "https://sidof.segob.gob.mx/notas/5797913",
+      "code": "5797913",
+      "has_document": true,
+      "has_html": true,
+      "has_image": true,
+      "issuer_primary": "CONVOCATORIAS PARA CONCURSOS DE ADQUISICIONES, ARRENDAMIENTOS, OBRAS Y SERVICIOS DEL SECTOR PUBLICO",
+      "issuer_secondary": null,
+      "journal_code": "329445",
+      "page_end": 0,
+      "page_start": 398,
+      "record_sha256": "2ea0efd03a588bf1018ec715a2f1fa98b9417f35ddb168e63c056770ba7736a2",
+      "section": "UNICA",
+      "source_api_url": "https://sidof.segob.gob.mx/dof/sidof/notas/nota/5797913",
+      "source_id": "sidof",
+      "tags": [
+        {
+          "confidence": "low",
+          "evidence": "007H0M - TREN MAYA, S.A. DE C.V. - REF:579902",
+          "name": "document_type",
+          "rule_id": "document_type.other",
+          "rule_version": "1.5",
+          "value": "otro"
+        },
+        {
+          "confidence": "low",
+          "evidence": "007H0M - TREN MAYA, S.A. DE C.V. - REF:579902",
+          "name": "topic",
+          "rule_id": "topic.other",
+          "rule_version": "1.5",
+          "value": "other"
+        }
+      ],
+      "title": "007H0M - TREN MAYA, S.A. DE C.V. - REF:579902",
+      "title_available": true
+    },
+    {
+      "canonical_url": "https://sidof.segob.gob.mx/notas/5797914",
+      "code": "5797914",
+      "has_document": true,
+      "has_html": true,
+      "has_image": true,
+      "issuer_primary": "CONVOCATORIAS PARA CONCURSOS DE ADQUISICIONES, ARRENDAMIENTOS, OBRAS Y SERVICIOS DEL SECTOR PUBLICO",
+      "issuer_secondary": null,
+      "journal_code": "329445",
+      "page_end": 0,
+      "page_start": 398,
+      "record_sha256": "1c6face7f3a875600d93433b46d578bc579d672822f1f72462f22691c1794320",
+      "section": "UNICA",
+      "source_api_url": "https://sidof.segob.gob.mx/dof/sidof/notas/nota/5797914",
+      "source_id": "sidof",
+      "tags": [
+        {
+          "confidence": "low",
+          "evidence": "MUNICIPIO DE SAN LUIS RIO COLORADO, SONORA - REF:579963",
+          "name": "document_type",
+          "rule_id": "document_type.other",
+          "rule_version": "1.5",
+          "value": "otro"
+        },
+        {
+          "confidence": "low",
+          "evidence": "MUNICIPIO DE SAN LUIS RIO COLORADO, SONORA - REF:579963",
+          "name": "topic",
+          "rule_id": "topic.other",
+          "rule_version": "1.5",
+          "value": "other"
+        }
+      ],
+      "title": "MUNICIPIO DE SAN LUIS RIO COLORADO, SONORA - REF:579963",
+      "title_available": true
+    },
+    {
+      "canonical_url": "https://sidof.segob.gob.mx/notas/5797915",
+      "code": "5797915",
+      "has_document": true,
+      "has_html": true,
+      "has_image": true,
+      "issuer_primary": "CONVOCATORIAS PARA CONCURSOS DE ADQUISICIONES, ARRENDAMIENTOS, OBRAS Y SERVICIOS DEL SECTOR PUBLICO",
+      "issuer_secondary": null,
+      "journal_code": "329445",
+      "page_end": 0,
+      "page_start": 398,
+      "record_sha256": "d9cb179135af45aa0ab5fab6b4256472b8b97f26d9a82b9c87ce877042177b82",
+      "section": "UNICA",
+      "source_api_url": "https://sidof.segob.gob.mx/dof/sidof/notas/nota/5797915",
+      "source_id": "sidof",
+      "tags": [
+        {
+          "confidence": "low",
+          "evidence": "INSTITUTO MEXICANO DEL SEGURO SOCIAL - REF:579995",
+          "name": "document_type",
+          "rule_id": "document_type.other",
+          "rule_version": "1.5",
+          "value": "otro"
+        },
+        {
+          "confidence": "low",
+          "evidence": "INSTITUTO MEXICANO DEL SEGURO SOCIAL - REF:579995",
+          "name": "topic",
+          "rule_id": "topic.other",
+          "rule_version": "1.5",
+          "value": "other"
+        }
+      ],
+      "title": "INSTITUTO MEXICANO DEL SEGURO SOCIAL - REF:579995",
+      "title_available": true
+    },
+    {
+      "canonical_url": "https://sidof.segob.gob.mx/notas/5797916",
+      "code": "5797916",
+      "has_document": true,
+      "has_html": true,
+      "has_image": true,
+      "issuer_primary": "CONVOCATORIAS PARA CONCURSOS DE ADQUISICIONES, ARRENDAMIENTOS, OBRAS Y SERVICIOS DEL SECTOR PUBLICO",
+      "issuer_secondary": null,
+      "journal_code": "329445",
+      "page_end": 0,
+      "page_start": 398,
+      "record_sha256": "850068050e86ac858c90ed871fc0beb5454a3cfe8311bc0882bc17b4fceac3a8",
+      "section": "UNICA",
+      "source_api_url": "https://sidof.segob.gob.mx/dof/sidof/notas/nota/5797916",
+      "source_id": "sidof",
+      "tags": [
+        {
+          "confidence": "low",
+          "evidence": "062O27 - SECRETARIA DE SALUD - REF:580006",
+          "name": "document_type",
+          "rule_id": "document_type.other",
+          "rule_version": "1.5",
+          "value": "otro"
+        },
+        {
+          "confidence": "rule_match",
+          "evidence": "salud",
+          "name": "topic",
+          "rule_id": "topic.health",
+          "rule_version": "1.5",
+          "value": "health"
+        }
+      ],
+      "title": "062O27 - SECRETARIA DE SALUD - REF:580006",
+      "title_available": true
+    },
+    {
+      "canonical_url": "https://sidof.segob.gob.mx/notas/5797917",
+      "code": "5797917",
+      "has_document": true,
+      "has_html": true,
+      "has_image": true,
+      "issuer_primary": "CONVOCATORIAS PARA CONCURSOS DE ADQUISICIONES, ARRENDAMIENTOS, OBRAS Y SERVICIOS DEL SECTOR PUBLICO",
+      "issuer_secondary": null,
+      "journal_code": "329445",
+      "page_end": 0,
+      "page_start": 398,
+      "record_sha256": "754a265c3183f9ba55fde3d04365732005bb4f52e863d8e6888741e2eed96b9f",
+      "section": "UNICA",
+      "source_api_url": "https://sidof.segob.gob.mx/dof/sidof/notas/nota/5797917",
+      "source_id": "sidof",
+      "tags": [
+        {
+          "confidence": "low",
+          "evidence": "SERVICIOS DE SALUD DEL ESTADO DE QUERETARO - REF:579971",
+          "name": "document_type",
+          "rule_id": "document_type.other",
+          "rule_version": "1.5",
+          "value": "otro"
+        },
+        {
+          "confidence": "rule_match",
+          "evidence": "salud",
+          "name": "topic",
+          "rule_id": "topic.health",
+          "rule_version": "1.5",
+          "value": "health"
+        }
+      ],
+      "title": "SERVICIOS DE SALUD DEL ESTADO DE QUERETARO - REF:579971",
+      "title_available": true
+    },
+    {
+      "canonical_url": "https://sidof.segob.gob.mx/notas/5797918",
+      "code": "5797918",
+      "has_document": true,
+      "has_html": true,
+      "has_image": true,
+      "issuer_primary": "CONVOCATORIAS PARA CONCURSOS DE ADQUISICIONES, ARRENDAMIENTOS, OBRAS Y SERVICIOS DEL SECTOR PUBLICO",
+      "issuer_secondary": null,
+      "journal_code": "329445",
+      "page_end": 0,
+      "page_start": 398,
+      "record_sha256": "69116634aec88ba4c12e06681fe2dd9e6800e0c2bf004fb2ab28a01cef74b52e",
+      "section": "UNICA",
+      "source_api_url": "https://sidof.segob.gob.mx/dof/sidof/notas/nota/5797918",
+      "source_id": "sidof",
+      "tags": [
+        {
+          "confidence": "low",
+          "evidence": "INSTITUTO MEXICANO DEL SEGURO SOCIAL - REF:579989",
+          "name": "document_type",
+          "rule_id": "document_type.other",
+          "rule_version": "1.5",
+          "value": "otro"
+        },
+        {
+          "confidence": "low",
+          "evidence": "INSTITUTO MEXICANO DEL SEGURO SOCIAL - REF:579989",
+          "name": "topic",
+          "rule_id": "topic.other",
+          "rule_version": "1.5",
+          "value": "other"
+        }
+      ],
+      "title": "INSTITUTO MEXICANO DEL SEGURO SOCIAL - REF:579989",
+      "title_available": true
+    },
+    {
+      "canonical_url": "https://sidof.segob.gob.mx/notas/5797919",
+      "code": "5797919",
+      "has_document": true,
+      "has_html": true,
+      "has_image": true,
+      "issuer_primary": "CONVOCATORIAS PARA CONCURSOS DE ADQUISICIONES, ARRENDAMIENTOS, OBRAS Y SERVICIOS DEL SECTOR PUBLICO",
+      "issuer_secondary": null,
+      "journal_code": "329445",
+      "page_end": 0,
+      "page_start": 398,
+      "record_sha256": "e02516718acb6c1a3335d3dae7d20293866ddd7e8a454447c6b32fda5dfa58f1",
+      "section": "UNICA",
+      "source_api_url": "https://sidof.segob.gob.mx/dof/sidof/notas/nota/5797919",
+      "source_id": "sidof",
+      "tags": [
+        {
+          "confidence": "low",
+          "evidence": "UNIVERSIDAD NACIONAL AUTONOMA DE MEXICO - REF:579967",
+          "name": "document_type",
+          "rule_id": "document_type.other",
+          "rule_version": "1.5",
+          "value": "otro"
+        },
+        {
+          "confidence": "low",
+          "evidence": "UNIVERSIDAD NACIONAL AUTONOMA DE MEXICO - REF:579967",
+          "name": "topic",
+          "rule_id": "topic.other",
+          "rule_version": "1.5",
+          "value": "other"
+        }
+      ],
+      "title": "UNIVERSIDAD NACIONAL AUTONOMA DE MEXICO - REF:579967",
+      "title_available": true
+    },
+    {
+      "canonical_url": "https://sidof.segob.gob.mx/notas/5797920",
+      "code": "5797920",
+      "has_document": true,
+      "has_html": true,
+      "has_image": true,
+      "issuer_primary": "CONVOCATORIAS PARA CONCURSOS DE ADQUISICIONES, ARRENDAMIENTOS, OBRAS Y SERVICIOS DEL SECTOR PUBLICO",
+      "issuer_secondary": null,
+      "journal_code": "329445",
+      "page_end": 0,
+      "page_start": 398,
+      "record_sha256": "56da8cb7336e8687372706f95f6ba85d6a59ed0c7b8192d0319a7796473c59f7",
+      "section": "UNICA",
+      "source_api_url": "https://sidof.segob.gob.mx/dof/sidof/notas/nota/5797920",
+      "source_id": "sidof",
+      "tags": [
+        {
+          "confidence": "low",
+          "evidence": "COMISION FEDERAL DE ELECTRICIDAD - REF:580002",
+          "name": "document_type",
+          "rule_id": "document_type.other",
+          "rule_version": "1.5",
+          "value": "otro"
+        },
+        {
+          "confidence": "rule_match",
+          "evidence": "electricidad",
+          "name": "topic",
+          "rule_id": "topic.energy",
+          "rule_version": "1.5",
+          "value": "energy"
+        }
+      ],
+      "title": "COMISION FEDERAL DE ELECTRICIDAD - REF:580002",
+      "title_available": true
     }
   ],
   "schema_version": "1.1",
   "source": {
     "edition": "matutina",
-    "index_url": "https://dof.gob.mx/index_113.php?year=2026&month=09&day=03",
-    "name": "DOF official index",
-    "publication_date": "2026-09-03"
+    "index_url": "https://sidof.segob.gob.mx/dof/sidof/notas/03-09-2026",
+    "name": "SIDOF open data",
+    "publication_date": "2026-09-03",
+    "source_id": "sidof"
   }
 }

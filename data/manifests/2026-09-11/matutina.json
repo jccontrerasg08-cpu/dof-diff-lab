@@ -1,31 +1,53 @@
 {
   "edition": "matutina",
-  "generated_at": "2026-09-12T00:20:28+00:00",
+  "generated_at": "2026-12-25T17:26:24+00:00",
   "insights": {
     "by_document_type": {
-      "acuerdo": 3
+      "acuerdo": 4,
+      "aviso": 43,
+      "circular": 1,
+      "convenio": 5,
+      "decreto": 1,
+      "otro": 5,
+      "sentencia": 1
     },
     "by_issuer": {
-      "SECRETARIA DE HACIENDA Y CREDITO PUBLICO": 3
+      "AVISOS JUDICIALES Y GENERALES": 42,
+      "BANCO DE MEXICO": 4,
+      "PRESIDENCIA DE LA REPUBLICA": 2,
+      "SECRETARIA DE ENERGIA": 2,
+      "SECRETARIA DE GOBERNACION": 2,
+      "SECRETARIA DE HACIENDA Y CREDITO PUBLICO": 3,
+      "SECRETARIA DE LAS MUJERES": 4,
+      "SECRETARIA DE MEDIO AMBIENTE Y RECURSOS NATURALES": 3,
+      "SECRETARIA DE SALUD": 3,
+      "SUPREMA CORTE DE JUSTICIA DE LA NACION": 2,
+      "TRIBUNAL FEDERAL DE JUSTICIA ADMINISTRATIVA": 3
     },
     "by_topic": {
-      "fiscal": 1,
-      "other": 2
+      "electoral": 1,
+      "energy": 1,
+      "environment": 2,
+      "financial": 3,
+      "fiscal": 3,
+      "gender": 3,
+      "health": 2,
+      "intergovernmental": 5,
+      "judicial": 3,
+      "other": 43,
+      "public_integrity": 1
     }
   },
   "normalized_path": "data/normalized/2026-09-11/matutina.json",
-  "normalized_sha256": "2f546170f2e24257c9241af70cb04923da3955f6ce123a8def20c0b868d70570",
-  "note_count": 3,
-  "parser_version": "1.1",
+  "normalized_sha256": "afbb2a29a4884e7dc79f45a49b721175f3941b1e1fc4ebb20da42bfa935f59a9",
+  "note_count": 70,
+  "parser_version": "sidof-1.1",
   "publication_date": "2026-09-11",
   "schema_version": "1.1",
   "source": {
-    "content_type": "text/html",
-    "http_status": 200,
-    "index_url": "https://dof.gob.mx/index_113.php?year=2026&month=09&day=11",
-    "raw_retained": false,
-    "raw_sha256": "72b316409d26608a6d8dae83f5d12dc79220dd26b9e5cb76bbda8428335db23e",
-    "raw_size": 52515
+    "authority": "primary",
+    "source_id": "sidof",
+    "url": "https://sidof.segob.gob.mx/dof/sidof/notas/11-09-2026"
   },
   "status": "changed"
 }

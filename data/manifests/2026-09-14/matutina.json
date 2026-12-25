@@ -1,30 +1,57 @@
 {
   "edition": "matutina",
-  "generated_at": "2026-09-15T00:40:35+00:00",
+  "generated_at": "2026-12-25T17:26:01+00:00",
   "insights": {
     "by_document_type": {
-      "acuerdo": 1
+      "acuerdo": 1,
+      "aviso": 12,
+      "convenio": 4,
+      "norma": 2,
+      "otro": 4,
+      "resolucion": 2,
+      "sentencia": 1
     },
     "by_issuer": {
-      "SECRETARIA DEL TRABAJO Y PREVISION SOCIAL": 1
+      "AVISOS JUDICIALES Y GENERALES": 9,
+      "BANCO DE MEXICO": 5,
+      "COMISION NACIONAL ANTIMONOPOLIO": 2,
+      "INSTITUTO NACIONAL ELECTORAL": 2,
+      "SECRETARIA DE DESARROLLO AGRARIO, TERRITORIAL Y URBANO": 3,
+      "SECRETARIA DE ENERGIA": 3,
+      "SECRETARIA DE HACIENDA Y CREDITO PUBLICO": 2,
+      "SECRETARIA DE INFRAESTRUCTURA, COMUNICACIONES Y TRANSPORTES": 2,
+      "SECRETARIA DE LAS MUJERES": 2,
+      "SECRETARIA DE MARINA": 2,
+      "SECRETARIA DE SALUD": 2,
+      "TRIBUNAL SUPERIOR AGRARIO": 3
     },
     "by_topic": {
-      "labor": 1
+      "administrative_organization": 1,
+      "data_protection": 1,
+      "electoral": 1,
+      "environment": 1,
+      "financial": 4,
+      "fiscal": 2,
+      "gender": 1,
+      "health": 1,
+      "intergovernmental": 4,
+      "judicial": 1,
+      "land": 1,
+      "other": 10,
+      "standards": 2,
+      "transport": 2
     }
   },
   "normalized_path": "data/normalized/2026-09-14/matutina.json",
-  "normalized_sha256": "fcaea553a07d055a980df45365501f8c174e8e1fca4866890517bdb7fa0d1865",
-  "note_count": 1,
-  "parser_version": "1.1",
+  "normalized_sha256": "d32692d350888aab6936ccf62c824d3310a260eeed5a84a6631698f39407258d",
+  "note_count": 37,
+  "parser_version": "sidof-1.1",
   "publication_date": "2026-09-14",
   "schema_version": "1.1",
   "source": {
-    "content_type": "text/html",
-    "http_status": 200,
-    "index_url": "https://dof.gob.mx/index_113.php?year=2026&month=09&day=14",
-    "raw_retained": false,
-    "raw_sha256": "659afff845ebf85cd910a9a54f13d9d7d2cf846c7b90d75c6a7fa9325551fb90",
-    "raw_size": 49989
+    "authority": "primary",
+    "source_id": "sidof",
+    "url": "https://sidof.segob.gob.mx/dof/sidof/notas/14-09-2026"
   },
   "status": "changed"
 }

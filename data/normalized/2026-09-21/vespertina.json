@@ -1,0 +1,67 @@
+{
+  "notes": [
+    {
+      "canonical_url": "https://sidof.segob.gob.mx/notas/5799236",
+      "code": "5799236",
+      "has_document": false,
+      "has_html": true,
+      "has_image": true,
+      "issuer_primary": "PODER EJECUTIVO",
+      "issuer_secondary": "SECRETARIA DE AGRICULTURA Y DESARROLLO RURAL",
+      "journal_code": "329765",
+      "page_end": 0,
+      "page_start": 2,
+      "record_sha256": "bdc5d4648267c72a7950fcbf06836a589c9872849bbd2a0f9e6fefee46cfc7fd",
+      "section": "UNICA",
+      "source_api_url": "https://sidof.segob.gob.mx/dof/sidof/notas/nota/5799236",
+      "source_id": "sidof",
+      "tags": [],
+      "title": "Nota DOF 5799236",
+      "title_available": false
+    },
+    {
+      "canonical_url": "https://sidof.segob.gob.mx/notas/5799237",
+      "code": "5799237",
+      "has_document": true,
+      "has_html": true,
+      "has_image": true,
+      "issuer_primary": "PODER EJECUTIVO",
+      "issuer_secondary": "SECRETARIA DE AGRICULTURA Y DESARROLLO RURAL",
+      "journal_code": "329765",
+      "page_end": 0,
+      "page_start": 2,
+      "record_sha256": "6bf308cdf6d06ad336f1361a0a53668367f071f9c659c14ebb216533d4a9c38d",
+      "section": "UNICA",
+      "source_api_url": "https://sidof.segob.gob.mx/dof/sidof/notas/nota/5799237",
+      "source_id": "sidof",
+      "tags": [
+        {
+          "confidence": "rule_match",
+          "evidence": "acuerdo",
+          "name": "document_type",
+          "rule_id": "document_type.acuerdo",
+          "rule_version": "1.5",
+          "value": "acuerdo"
+        },
+        {
+          "confidence": "rule_match",
+          "evidence": "aguas",
+          "name": "topic",
+          "rule_id": "topic.environment",
+          "rule_version": "1.5",
+          "value": "environment"
+        }
+      ],
+      "title": "Acuerdo por el que se da a conocer el levantamiento en 2026 de la veda temporal de camarón en los sistemas lagunares, estuarinos, marismas y bahías de Baja California Sur, Nayarit, Jalisco, Colima, Sonora, Sinaloa, así como las aguas marinas de jurisdicción federal del Océano Pacífico incluyendo el Alto Golfo de California.",
+      "title_available": true
+    }
+  ],
+  "schema_version": "1.1",
+  "source": {
+    "edition": "vespertina",
+    "index_url": "https://sidof.segob.gob.mx/dof/sidof/notas/21-09-2026",
+    "name": "SIDOF open data",
+    "publication_date": "2026-09-21",
+    "source_id": "sidof"
+  }
+}

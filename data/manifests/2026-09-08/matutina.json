@@ -1,46 +1,52 @@
 {
   "edition": "matutina",
-  "generated_at": "2026-09-09T00:17:21+00:00",
+  "generated_at": "2026-12-25T17:28:50+00:00",
   "insights": {
     "by_document_type": {
       "acuerdo": 4,
+      "aviso": 33,
       "convenio": 5,
-      "otro": 4,
+      "otro": 68,
       "resolucion": 1,
       "sentencia": 1
     },
     "by_issuer": {
-      "BANCO DE MEXICO": 3,
-      "COMISION REGULADORA DE TELECOMUNICACIONES": 1,
-      "INSTITUTO MEXICANO DEL SEGURO SOCIAL": 1,
-      "ORGANO DE ADMINISTRACION JUDICIAL": 1,
-      "SECRETARIA DE DESARROLLO AGRARIO, TERRITORIAL Y URBANO": 2,
-      "SECRETARIA DE ECONOMIA": 1,
-      "SECRETARIA DE ENERGIA": 1,
-      "SECRETARIA DE LAS MUJERES": 3,
-      "SECRETARIA DE SALUD": 1,
-      "SUPREMA CORTE DE JUSTICIA DE LA NACION": 1
+      "AVISOS JUDICIALES Y GENERALES": 33,
+      "BANCO DE MEXICO": 4,
+      "COMISION REGULADORA DE TELECOMUNICACIONES": 2,
+      "CONVOCATORIAS PARA CONCURSOS DE ADQUISICIONES, ARRENDAMIENTOS, OBRAS Y SERVICIOS DEL SECTOR PUBLICO": 64,
+      "INSTITUTO MEXICANO DEL SEGURO SOCIAL": 2,
+      "ORGANO DE ADMINISTRACION JUDICIAL": 2,
+      "SECRETARIA DE DESARROLLO AGRARIO, TERRITORIAL Y URBANO": 3,
+      "SECRETARIA DE ECONOMIA": 2,
+      "SECRETARIA DE ENERGIA": 2,
+      "SECRETARIA DE LAS MUJERES": 4,
+      "SECRETARIA DE SALUD": 2,
+      "SUPREMA CORTE DE JUSTICIA DE LA NACION": 2
     },
     "by_topic": {
-      "energy": 1,
-      "financial": 1,
-      "health": 1,
-      "other": 12
+      "energy": 18,
+      "environment": 2,
+      "financial": 7,
+      "gender": 4,
+      "health": 3,
+      "intergovernmental": 5,
+      "judicial": 2,
+      "other": 69,
+      "trade": 1,
+      "transport": 4
     }
   },
   "normalized_path": "data/normalized/2026-09-08/matutina.json",
-  "normalized_sha256": "b69fa2d40290bec0bb8158603acdf35ce8099b95c3b922e56e4ff5f54f9df54c",
-  "note_count": 15,
-  "parser_version": "1.1",
+  "normalized_sha256": "fa2073485d64b6112249e3e85a8681499cf4b486d208f3f4a27010eb3c170768",
+  "note_count": 122,
+  "parser_version": "sidof-1.1",
   "publication_date": "2026-09-08",
   "schema_version": "1.1",
   "source": {
-    "content_type": "text/html",
-    "http_status": 200,
-    "index_url": "https://dof.gob.mx/index_113.php?year=2026&month=09&day=08",
-    "raw_retained": false,
-    "raw_sha256": "a1fd0193778890ead4ac87b0aa6a37cad970a6bf16a7cbfc2fbfde8c2e638421",
-    "raw_size": 76122
+    "authority": "primary",
+    "source_id": "sidof",
+    "url": "https://sidof.segob.gob.mx/dof/sidof/notas/08-09-2026"
   },
-  "status": "no_change"
+  "status": "changed"
 }

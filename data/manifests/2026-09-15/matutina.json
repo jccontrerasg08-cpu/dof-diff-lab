@@ -1,49 +1,55 @@
 {
   "edition": "matutina",
-  "generated_at": "2026-09-16T00:24:12+00:00",
+  "generated_at": "2026-12-25T17:25:11+00:00",
   "insights": {
     "by_document_type": {
       "acuerdo": 3,
-      "aviso": 4,
+      "aviso": 10,
       "convenio": 3,
-      "otro": 4,
+      "otro": 68,
       "resolucion": 1,
       "sentencia": 1
     },
     "by_issuer": {
-      "BANCO DE MEXICO": 3,
-      "INSTITUTO NACIONAL ELECTORAL": 1,
-      "INSTITUTO PARA DEVOLVER AL PUEBLO LO ROBADO": 1,
-      "SECRETARIA ANTICORRUPCION Y BUEN GOBIERNO": 1,
-      "SECRETARIA DE DESARROLLO AGRARIO, TERRITORIAL Y URBANO": 2,
-      "SECRETARIA DE MARINA": 3,
-      "SECRETARIA DE MEDIO AMBIENTE Y RECURSOS NATURALES": 1,
-      "SECRETARIA DE SALUD": 1,
-      "SECRETARIA DEL TRABAJO Y PREVISION SOCIAL": 2,
-      "TRIBUNAL SUPERIOR AGRARIO": 1
+      "AVISOS JUDICIALES Y GENERALES": 6,
+      "BANCO DE MEXICO": 4,
+      "CONVOCATORIAS PARA CONCURSOS DE ADQUISICIONES, ARRENDAMIENTOS, OBRAS Y SERVICIOS DEL SECTOR PUBLICO": 64,
+      "INSTITUTO NACIONAL ELECTORAL": 2,
+      "INSTITUTO PARA DEVOLVER AL PUEBLO LO ROBADO": 2,
+      "SECRETARIA ANTICORRUPCION Y BUEN GOBIERNO": 2,
+      "SECRETARIA DE DESARROLLO AGRARIO, TERRITORIAL Y URBANO": 3,
+      "SECRETARIA DE MARINA": 4,
+      "SECRETARIA DE MEDIO AMBIENTE Y RECURSOS NATURALES": 2,
+      "SECRETARIA DE SALUD": 2,
+      "SECRETARIA DEL TRABAJO Y PREVISION SOCIAL": 3,
+      "TRIBUNAL SUPERIOR AGRARIO": 2
     },
     "by_topic": {
-      "environment": 1,
-      "financial": 1,
+      "electoral": 1,
+      "energy": 13,
+      "environment": 4,
+      "financial": 5,
       "fiscal": 1,
-      "health": 1,
+      "gender": 1,
+      "health": 3,
+      "intergovernmental": 3,
+      "judicial": 1,
       "labor": 2,
-      "other": 12
+      "land": 1,
+      "other": 46,
+      "transport": 11
     }
   },
   "normalized_path": "data/normalized/2026-09-15/matutina.json",
-  "normalized_sha256": "6b941438fbf3e2051b6be68511784700909ed0213dfe88acac51f5c93ed01ca1",
-  "note_count": 16,
-  "parser_version": "1.1",
+  "normalized_sha256": "91e64b2983255883b1d3fb4c10d2aa73411640bf0be28cf0c21251ba9658837d",
+  "note_count": 96,
+  "parser_version": "sidof-1.1",
   "publication_date": "2026-09-15",
   "schema_version": "1.1",
   "source": {
-    "content_type": "text/html",
-    "http_status": 200,
-    "index_url": "https://dof.gob.mx/index_113.php?year=2026&month=09&day=15",
-    "raw_retained": false,
-    "raw_sha256": "d589bb061d18cec5acaec8d35d9f8f9f1219dea1a682c1fa920dcb9a80eff66a",
-    "raw_size": 77880
+    "authority": "primary",
+    "source_id": "sidof",
+    "url": "https://sidof.segob.gob.mx/dof/sidof/notas/15-09-2026"
   },
-  "status": "no_change"
+  "status": "changed"
 }

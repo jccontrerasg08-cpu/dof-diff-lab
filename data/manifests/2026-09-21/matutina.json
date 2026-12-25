@@ -1,30 +1,52 @@
 {
   "edition": "matutina",
-  "generated_at": "2026-09-22T00:52:12+00:00",
+  "generated_at": "2026-12-25T17:22:37+00:00",
   "insights": {
     "by_document_type": {
-      "acuerdo": 1
+      "acuerdo": 2,
+      "aviso": 62,
+      "convenio": 3,
+      "otro": 8,
+      "sentencia": 1
     },
     "by_issuer": {
-      "SECRETARIA DE AGRICULTURA Y DESARROLLO RURAL": 1
+      "AVISOS JUDICIALES Y GENERALES": 61,
+      "BANCO DE MEXICO": 4,
+      "FISCALIA GENERAL DE LA REPUBLICA": 2,
+      "INSTITUTO NACIONAL DE ESTADISTICA Y GEOGRAFIA": 2,
+      "INSTITUTO NACIONAL ELECTORAL": 2,
+      "PROCURADURIA FEDERAL DEL CONSUMIDOR": 2,
+      "SECRETARIA DE DESARROLLO AGRARIO, TERRITORIAL Y URBANO": 2,
+      "SECRETARIA DE GOBERNACION": 2,
+      "SECRETARIA DE HACIENDA Y CREDITO PUBLICO": 2,
+      "SECRETARIA DE INFRAESTRUCTURA, COMUNICACIONES Y TRANSPORTES": 2,
+      "SECRETARIA DE LAS MUJERES": 2,
+      "SECRETARIA DE SALUD": 3,
+      "SUPREMA CORTE DE JUSTICIA DE LA NACION": 2
     },
     "by_topic": {
-      "environment": 1
+      "electoral": 1,
+      "financial": 4,
+      "fiscal": 1,
+      "gender": 1,
+      "health": 2,
+      "intergovernmental": 3,
+      "judicial": 2,
+      "land": 1,
+      "other": 62,
+      "transport": 1
     }
   },
   "normalized_path": "data/normalized/2026-09-21/matutina.json",
-  "normalized_sha256": "44413177401400ec06169a4dce083b59ca44d685c9b9ce59016157671e6d4334",
-  "note_count": 1,
-  "parser_version": "1.1",
+  "normalized_sha256": "c1911206c32837206d1fa158ac99b8bcda89cb8bd4b4024fe2bee86a8ae44a04",
+  "note_count": 88,
+  "parser_version": "sidof-1.1",
   "publication_date": "2026-09-21",
   "schema_version": "1.1",
   "source": {
-    "content_type": "text/html",
-    "http_status": 200,
-    "index_url": "https://dof.gob.mx/index_113.php?year=2026&month=09&day=21",
-    "raw_retained": false,
-    "raw_sha256": "19c2eaea5272fce82a684a8731bcc006882ff22cd947b19439663b1f8eef4a0d",
-    "raw_size": 51122
+    "authority": "primary",
+    "source_id": "sidof",
+    "url": "https://sidof.segob.gob.mx/dof/sidof/notas/21-09-2026"
   },
   "status": "changed"
 }

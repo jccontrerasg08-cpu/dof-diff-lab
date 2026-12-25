@@ -1,45 +1,50 @@
 {
   "edition": "matutina",
-  "generated_at": "2026-09-18T00:22:24+00:00",
+  "generated_at": "2026-12-25T17:24:15+00:00",
   "insights": {
     "by_document_type": {
-      "aviso": 1,
+      "aviso": 47,
       "convenio": 4,
-      "otro": 8,
+      "otro": 59,
       "resolucion": 1
     },
     "by_issuer": {
-      "BANCO DE MEXICO": 3,
-      "INSTITUTO NACIONAL ELECTORAL": 3,
-      "INSTITUTO PARA LA PROTECCION AL AHORRO BANCARIO": 1,
-      "SECRETARIA DE ECONOMIA": 1,
-      "SECRETARIA DE HACIENDA Y CREDITO PUBLICO": 2,
-      "SECRETARIA DE LAS MUJERES": 2,
-      "SECRETARIA DE SALUD": 1,
-      "SECRETARIA DEL TRABAJO Y PREVISION SOCIAL": 1
+      "AVISOS JUDICIALES Y GENERALES": 46,
+      "BANCO DE MEXICO": 4,
+      "CONVOCATORIAS PARA CONCURSOS DE ADQUISICIONES, ARRENDAMIENTOS, OBRAS Y SERVICIOS DEL SECTOR PUBLICO": 51,
+      "INSTITUTO NACIONAL ELECTORAL": 4,
+      "INSTITUTO PARA LA PROTECCION AL AHORRO BANCARIO": 2,
+      "SECRETARIA DE ECONOMIA": 2,
+      "SECRETARIA DE HACIENDA Y CREDITO PUBLICO": 3,
+      "SECRETARIA DE LAS MUJERES": 3,
+      "SECRETARIA DE SALUD": 2,
+      "SECRETARIA DEL TRABAJO Y PREVISION SOCIAL": 2
     },
     "by_topic": {
       "data_protection": 1,
-      "financial": 4,
+      "electoral": 3,
+      "energy": 5,
+      "financial": 12,
       "fiscal": 1,
-      "health": 1,
+      "gender": 2,
+      "health": 3,
+      "intergovernmental": 4,
       "labor": 2,
-      "other": 7
+      "other": 83,
+      "public_integrity": 1,
+      "transport": 3
     }
   },
   "normalized_path": "data/normalized/2026-09-17/matutina.json",
-  "normalized_sha256": "78afaf03d91f1a0d38a3d19b1e8ad6b1c90b5c8e546d6558545b7215f2441f5a",
-  "note_count": 14,
-  "parser_version": "1.1",
+  "normalized_sha256": "c6b3fc2d0326583128da0b3f22a52d548cea6a0a4b005e16f7a2f8e55484969e",
+  "note_count": 119,
+  "parser_version": "sidof-1.1",
   "publication_date": "2026-09-17",
   "schema_version": "1.1",
   "source": {
-    "content_type": "text/html",
-    "http_status": 200,
-    "index_url": "https://dof.gob.mx/index_113.php?year=2026&month=09&day=17",
-    "raw_retained": false,
-    "raw_sha256": "a2884f2bc3a0425ae16d2d9596609d704cd3ca7c85a2a27173ab8aa54bce62bc",
-    "raw_size": 75159
+    "authority": "primary",
+    "source_id": "sidof",
+    "url": "https://sidof.segob.gob.mx/dof/sidof/notas/17-09-2026"
   },
-  "status": "no_change"
+  "status": "changed"
 }

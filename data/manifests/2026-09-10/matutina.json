@@ -1,49 +1,54 @@
 {
   "edition": "matutina",
-  "generated_at": "2026-09-11T00:12:43+00:00",
+  "generated_at": "2026-12-25T17:27:01+00:00",
   "insights": {
     "by_document_type": {
       "acuerdo": 2,
-      "aviso": 1,
+      "aviso": 38,
       "convenio": 6,
-      "otro": 7,
+      "otro": 83,
       "sentencia": 1
     },
     "by_issuer": {
-      "BANCO DE MEXICO": 4,
-      "INSTITUTO NACIONAL DE CIENCIAS PENALES": 1,
-      "ORGANISMOS AUTONOMOS": 1,
-      "SECRETARIA DE AGRICULTURA Y DESARROLLO RURAL": 1,
-      "SECRETARIA DE DESARROLLO AGRARIO, TERRITORIAL Y URBANO": 2,
-      "SECRETARIA DE EDUCACION PUBLICA": 1,
-      "SECRETARIA DE ENERGIA": 1,
-      "SECRETARIA DE HACIENDA Y CREDITO PUBLICO": 1,
-      "SECRETARIA DE LAS MUJERES": 2,
-      "SECRETARIA DE MARINA": 1,
-      "SECRETARIA DE SALUD": 1,
-      "SUPREMA CORTE DE JUSTICIA DE LA NACION": 1
+      "AVISOS JUDICIALES Y GENERALES": 37,
+      "BANCO DE MEXICO": 5,
+      "CONVOCATORIAS PARA CONCURSOS DE ADQUISICIONES, ARRENDAMIENTOS, OBRAS Y SERVICIOS DEL SECTOR PUBLICO": 76,
+      "INSTITUTO NACIONAL DE ESTADISTICA Y GEOGRAFIA": 2,
+      "PROCURADURIA GENERAL DE LA REPUBLICA": 2,
+      "SECRETARIA DE AGRICULTURA Y DESARROLLO RURAL": 2,
+      "SECRETARIA DE DESARROLLO AGRARIO, TERRITORIAL Y URBANO": 3,
+      "SECRETARIA DE EDUCACION PUBLICA": 2,
+      "SECRETARIA DE ENERGIA": 2,
+      "SECRETARIA DE HACIENDA Y CREDITO PUBLICO": 2,
+      "SECRETARIA DE LAS MUJERES": 3,
+      "SECRETARIA DE MARINA": 2,
+      "SECRETARIA DE SALUD": 2,
+      "SUPREMA CORTE DE JUSTICIA DE LA NACION": 2
     },
     "by_topic": {
-      "energy": 1,
-      "financial": 1,
-      "fiscal": 1,
-      "health": 1,
-      "other": 14
+      "energy": 13,
+      "environment": 1,
+      "financial": 11,
+      "fiscal": 2,
+      "gender": 2,
+      "health": 3,
+      "intergovernmental": 6,
+      "judicial": 1,
+      "labor": 2,
+      "other": 89,
+      "transport": 4
     }
   },
   "normalized_path": "data/normalized/2026-09-10/matutina.json",
-  "normalized_sha256": "b92dedf5ed48de000464a8346b8fda588cbb25a806a45c4cd0ae405c554b02d9",
-  "note_count": 17,
-  "parser_version": "1.1",
+  "normalized_sha256": "85939913047d54441b4aecc1afa381acc7564efdeee078730c4d8ccbc17bbdac",
+  "note_count": 142,
+  "parser_version": "sidof-1.1",
   "publication_date": "2026-09-10",
   "schema_version": "1.1",
   "source": {
-    "content_type": "text/html",
-    "http_status": 200,
-    "index_url": "https://dof.gob.mx/index_113.php?year=2026&month=09&day=10",
-    "raw_retained": false,
-    "raw_sha256": "d0581af5ce4c8dd8e41f168e9b3363d8056b43d1c20f2805c4a62d10b31a6703",
-    "raw_size": 80088
+    "authority": "primary",
+    "source_id": "sidof",
+    "url": "https://sidof.segob.gob.mx/dof/sidof/notas/10-09-2026"
   },
-  "status": "no_change"
+  "status": "changed"
 }

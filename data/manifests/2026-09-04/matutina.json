@@ -1,35 +1,54 @@
 {
   "edition": "matutina",
-  "generated_at": "2026-09-05T00:08:11+00:00",
+  "generated_at": "2026-12-25T17:30:27+00:00",
   "insights": {
     "by_document_type": {
       "acuerdo": 4,
+      "aviso": 65,
+      "convenio": 4,
+      "decreto": 1,
+      "norma": 2,
+      "otro": 10,
       "resolucion": 1
     },
     "by_issuer": {
-      "ORGANO DE ADMINISTRACION JUDICIAL": 1,
-      "SECRETARIA DE ECONOMIA": 1,
-      "SECRETARIA DE HACIENDA Y CREDITO PUBLICO": 3
+      "AVISOS JUDICIALES Y GENERALES": 63,
+      "BANCO DE MEXICO": 5,
+      "INSTITUTO MEXICANO DE LA PROPIEDAD INDUSTRIAL": 4,
+      "PRESIDENCIA DE LA REPUBLICA": 2,
+      "SECRETARIA DE DESARROLLO AGRARIO, TERRITORIAL Y URBANO": 2,
+      "SECRETARIA DE ECONOMIA": 3,
+      "SECRETARIA DE GOBERNACION": 2,
+      "SECRETARIA DE HACIENDA Y CREDITO PUBLICO": 2,
+      "SECRETARIA DE INFRAESTRUCTURA, COMUNICACIONES Y TRANSPORTES": 5,
+      "SECRETARIA DE LAS MUJERES": 3,
+      "SECRETARIA DE SALUD": 3,
+      "SECRETARIA DEL TRABAJO Y PREVISION SOCIAL": 3,
+      "TRIBUNAL SUPERIOR AGRARIO": 2
     },
     "by_topic": {
-      "fiscal": 1,
-      "other": 3,
-      "public_procurement": 1
+      "financial": 4,
+      "gender": 2,
+      "health": 2,
+      "intellectual_property": 2,
+      "intergovernmental": 4,
+      "judicial": 1,
+      "other": 68,
+      "standards": 2,
+      "trade": 3,
+      "transport": 2
     }
   },
   "normalized_path": "data/normalized/2026-09-04/matutina.json",
-  "normalized_sha256": "22412518f65c5c0efcd9340fd05bacf40a3bb34baaef9ec270988b99dd83f565",
-  "note_count": 5,
-  "parser_version": "1.1",
+  "normalized_sha256": "1834ef6d5fb2bfb177597b5b9fcf87738e3be1f23658cef536d9accc53da20f9",
+  "note_count": 99,
+  "parser_version": "sidof-1.1",
   "publication_date": "2026-09-04",
   "schema_version": "1.1",
   "source": {
-    "content_type": "text/html",
-    "http_status": 200,
-    "index_url": "https://dof.gob.mx/index_113.php?year=2026&month=09&day=04",
-    "raw_retained": false,
-    "raw_sha256": "d0b47e4612a3f998a30cc904cb194f8bce49a883edaf108db0c9c40657a7db7b",
-    "raw_size": 55082
+    "authority": "primary",
+    "source_id": "sidof",
+    "url": "https://sidof.segob.gob.mx/dof/sidof/notas/04-09-2026"
   },
   "status": "changed"
 }
