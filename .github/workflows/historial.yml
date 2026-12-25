@@ -1,6 +1,6 @@
 name: Recuperar historial del DOF
 
-# Cada día completa hasta 20 fechas pasadas, de la más reciente a la más vieja,
+# Cada día completa hasta 60 fechas pasadas, de la más reciente a la más vieja,
 # hasta la fecha de inicio: recupera la fecha si no tiene manifiesto y sube su
 # texto al release mensual si falta. Guarda solo los metadatos (data/normalized y
 # data/manifests) en git. No toca el estado del día ni el sitio publicado.
@@ -26,7 +26,8 @@ jobs:
   backfill:
     runs-on: ubuntu-latest
     # Con SIDOF un día puede traer más de 150 notas (incluye avisos); 10 días
-    # con su texto son ~1,500 descargas de una en una; 20 días, el doble.
+    # con su texto son ~1,500 descargas de una en una. Las corridas de 20 fechas
+    # tardaron de 10 a 25 minutos, así que 60 caben con holgura en 180.
     timeout-minutes: 180
     permissions:
       contents: write
@@ -47,7 +48,7 @@ jobs:
           mkdir -p tmp
           gh api "repos/${GITHUB_REPOSITORY}/releases?per_page=100" --paginate \
             --jq '.[] | select(.tag_name | startswith("texto-")) | .assets[].name' > tmp/have-text.txt
-          days="$(python3 -m dof_diff_lab.backfill --start "$START" --today "$today" --limit 20 --have-text tmp/have-text.txt --git-start "$GIT_START")"
+          days="$(python3 -m dof_diff_lab.backfill --start "$START" --today "$today" --limit 60 --have-text tmp/have-text.txt --git-start "$GIT_START")"
           if [[ -z "$days" ]]; then
             echo "No faltan fechas desde ${START}."
             exit 0
