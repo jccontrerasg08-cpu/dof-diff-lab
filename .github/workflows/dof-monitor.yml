@@ -131,6 +131,10 @@ jobs:
           name: dof-monitor-${{ needs.capture.outputs.publication_date }}-${{ github.run_id }}
           path: .
 
+      - name: Instalar LibreOffice para leer los Word
+        # Solo el procesador de textos, sin interfaz gráfica; gratis en el runner.
+        run: command -v soffice || { sudo apt-get update -q && sudo apt-get install -y -q --no-install-recommends libreoffice-writer-nogui; }
+
       - name: Bajar y subir el texto de los últimos 7 días que falten
         # El día de la corrida siempre se vuelve a bajar (puede tener ediciones
         # nuevas); los 6 anteriores solo si su archivo no está en el release.
@@ -160,6 +164,9 @@ jobs:
             # Versión en Word de esas notas, cuando dof.gob.mx la entrega.
             word="tmp/texto/${day}.word.zip"
             [[ -s "$word" ]] && gh release upload "$tag" "$word" --clobber
+            # Texto de esos Word (LibreOffice), aparte del archivo del día.
+            word_text="tmp/texto/${day}.word.jsonl.gz"
+            [[ -s "$word_text" ]] && gh release upload "$tag" "$word_text" --clobber
           done
           if [[ "$failed" != 0 ]]; then
             echo "Una o más notas quedaron sin texto; las demás sí se subieron." >&2

@@ -39,6 +39,10 @@ jobs:
       - name: Recuperar repositorio
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
 
+      - name: Instalar LibreOffice para leer los Word
+        # Solo el procesador de textos, sin interfaz gráfica; gratis en el runner.
+        run: command -v soffice || { sudo apt-get update -q && sudo apt-get install -y -q --no-install-recommends libreoffice-writer-nogui; }
+
       - name: Recuperar fechas faltantes y su texto
         id: recover
         shell: bash
@@ -96,6 +100,9 @@ jobs:
             # Versión en Word de esas notas, cuando dof.gob.mx la entrega.
             word="tmp/texto/${day}.word.zip"
             [[ -s "$word" ]] && gh release upload "$tag" "$word" --clobber
+            # Texto de esos Word (LibreOffice), aparte del archivo del día.
+            word_text="tmp/texto/${day}.word.jsonl.gz"
+            [[ -s "$word_text" ]] && gh release upload "$tag" "$word_text" --clobber
           done
           # El paso siguiente guarda lo que sí se recuperó; esta marca deja la
           # corrida en rojo para que se vea qué fechas faltaron.

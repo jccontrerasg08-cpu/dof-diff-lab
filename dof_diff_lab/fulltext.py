@@ -15,7 +15,10 @@ from html.parser import HTMLParser
 import json
 from pathlib import Path
 import re
+import shutil
+import subprocess
 import sys
+import tempfile
 from typing import Callable
 import zipfile
 
@@ -271,6 +274,60 @@ def fetch_word(
     return saved
 
 
+def word_text(missing: list[dict[str, object]], zip_path: Path, publication_date: date,
+              convert: Callable[[list[Path], Path], None] | None = None) -> list[dict[str, object]]:
+    """Texto de cada Word del zip, con los mismos campos de referencia que el
+    archivo del día. Usa LibreOffice (``soffice``); si no está instalado, no
+    hace nada. Una falla aquí no detiene el día: el Word ya está guardado."""
+    if convert is None:
+        if not shutil.which("soffice"):
+            print("Sin LibreOffice: no se extrae el texto de los Word.", file=sys.stderr)
+            return []
+        convert = _soffice_to_text
+    entries = {e["word_file"]: e for e in missing if e.get("word_file")}
+    if not entries or not zip_path.exists():
+        return []
+    records: list[dict[str, object]] = []
+    with tempfile.TemporaryDirectory() as tmp:
+        folder = Path(tmp)
+        with zipfile.ZipFile(zip_path) as archive:
+            docs = []
+            for name in sorted(entries):
+                archive.extract(name, folder)
+                docs.append(folder / name)
+        try:
+            convert(docs, folder)
+        except (OSError, subprocess.SubprocessError) as exc:
+            print(f"No se pudo convertir los Word: {exc}", file=sys.stderr)
+            return []
+        for name, entry in sorted(entries.items()):
+            out = folder / (Path(name).stem + ".txt")
+            if not out.exists():
+                continue
+            raw = out.read_text(encoding="utf-8-sig", errors="replace")
+            text = "\n".join(line for line in (" ".join(l.split()) for l in raw.splitlines()) if line)
+            if not text:
+                continue
+            records.append({
+                "code": str(entry["code"]),
+                "publication_date": publication_date.isoformat(),
+                "edition": entry.get("edition"),
+                "title": entry.get("title"),
+                "url": entry.get("url"),
+                "document_url": entry.get("document_url"),
+                "text": text,
+                **references(text),
+                "text_sha256": sha256(text.encode("utf-8")).hexdigest(),
+            })
+    return records
+
+
+def _soffice_to_text(docs: list[Path], folder: Path) -> None:
+    # Una sola llamada para todos los Word del día; la LIGIE (32 MB) tarda menos de un minuto.
+    subprocess.run(["soffice", "--headless", "--convert-to", "txt:Text (encoded):UTF8", "--outdir", str(folder), *map(str, docs)],
+                   check=True, timeout=1800, capture_output=True)
+
+
 def write_jsonl_gz(records: list[dict[str, object]], path: Path) -> None:
     path.parent.mkdir(parents=True, exist_ok=True)
     lines = "".join(json.dumps(r, ensure_ascii=False, sort_keys=True) + "\n" for r in records)
@@ -299,7 +356,12 @@ def main(argv: list[str] | None = None) -> int:
         # día. El índice se escribe siempre (vacío si no hubo), porque marca el día
         # como procesado con Word para el historial.
         if missing:
-            fetch_word(missing, args.output / f"{args.date.isoformat()}.word.zip")
+            word_zip = args.output / f"{args.date.isoformat()}.word.zip"
+            if fetch_word(missing, word_zip):
+                # Texto de esos Word, aparte del archivo del día (otra fuente: el .doc).
+                word_records = word_text(missing, word_zip, args.date)
+                if word_records:
+                    write_jsonl_gz(word_records, args.output / f"{args.date.isoformat()}.word.jsonl.gz")
         index = args.output / f"{args.date.isoformat()}.sin-texto.json"
         index.write_text(json.dumps(sorted(missing, key=lambda m: m["code"]), ensure_ascii=False, indent=1, sort_keys=True) + "\n", encoding="utf-8")
     print(f"{len(records)} notas con texto en {out}; {len(without_html)} sin texto HTML; {len(failures)} fallas")
