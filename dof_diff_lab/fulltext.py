@@ -260,11 +260,13 @@ def main(argv: list[str] | None = None) -> int:
     # reintentarlo para siempre.
     if not failures and (records or without_html or args.mark_empty):
         write_jsonl_gz(records, out)
+        # Versión en Word de las notas sin texto, y su índice, junto al archivo del
+        # día. El índice se escribe siempre (vacío si no hubo), porque marca el día
+        # como procesado con Word para el historial.
         if missing:
-            # Versión en Word de esas notas, y su índice, junto al archivo del día.
             fetch_word(missing, args.output / f"{args.date.isoformat()}.word.zip")
-            index = args.output / f"{args.date.isoformat()}.sin-texto.json"
-            index.write_text(json.dumps(sorted(missing, key=lambda m: m["code"]), ensure_ascii=False, indent=1, sort_keys=True) + "\n", encoding="utf-8")
+        index = args.output / f"{args.date.isoformat()}.sin-texto.json"
+        index.write_text(json.dumps(sorted(missing, key=lambda m: m["code"]), ensure_ascii=False, indent=1, sort_keys=True) + "\n", encoding="utf-8")
     print(f"{len(records)} notas con texto en {out}; {len(without_html)} sin texto HTML; {len(failures)} fallas")
     if without_html:
         print("Sin texto HTML (p. ej. solo imagen o nota de más de 20 MB): " + ", ".join(without_html))

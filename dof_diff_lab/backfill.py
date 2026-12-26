@@ -3,7 +3,10 @@
 Una fecha está completa cuando tiene manifiesto de SIDOF (no solo del índice
 HTML del DOF) y, si tuvo notas, su archivo de texto en el release. Las fechas
 anteriores a --git-start no se guardan en git: para ellas solo cuenta el
-archivo de texto, que el historial sube aunque el día no tenga notas. El workflow de historial completa unas pocas por corrida,
+archivo de texto, que el historial sube aunque el día no tenga notas. Cuando no
+queda ninguna fecha sin texto, el cupo se usa en días con texto pero sin índice
+`AAAA-MM-DD.sin-texto.json` (capturados antes de guardar la versión en Word), para
+volver a procesarlos con Word. El workflow de historial completa unas pocas por corrida,
 así el corpus crece hacia atrás sin intervención y sin saturar las fuentes.
 """
 from __future__ import annotations
@@ -39,6 +42,7 @@ def missing_dates(
     limit: int,
     have_text: frozenset[str] = frozenset(),
     git_start: date | None = None,
+    have_index: frozenset[str] | None = None,
 ) -> list[date]:
     """Antes de git_start los días no se guardan en git: solo cuenta su archivo
     de texto en el release (vacío si el día no tuvo notas)."""
@@ -54,6 +58,14 @@ def missing_dates(
         if pending:
             found.append(day)
         day -= timedelta(days=1)
+    # Con el cupo que sobra, días con texto pero sin índice: les falta el Word.
+    # Solo si se dio la lista de índices (sin ella no se sabe cuáles faltan).
+    day = today - timedelta(days=1)
+    while have_index is not None and day >= start and len(found) < limit:
+        name = day.isoformat()
+        if name in have_text and name not in have_index and day not in found:
+            found.append(day)
+        day -= timedelta(days=1)
     return found
 
 
@@ -67,8 +79,9 @@ def main(argv: list[str] | None = None) -> int:
     parser.add_argument("--git-start", type=date.fromisoformat, default=None, help="Fecha desde la que los metadatos se guardan en git.")
     args = parser.parse_args(argv)
     names = args.have_text.read_text(encoding="utf-8").split() if args.have_text else []
-    have = frozenset(name.removesuffix(".jsonl.gz") for name in names)
-    for day in missing_dates(args.root, args.start, args.today, args.limit, have, args.git_start):
+    have = frozenset(name.removesuffix(".jsonl.gz") for name in names if name.endswith(".jsonl.gz"))
+    have_index = frozenset(name.removesuffix(".sin-texto.json") for name in names if name.endswith(".sin-texto.json"))
+    for day in missing_dates(args.root, args.start, args.today, args.limit, have, args.git_start, have_index):
         print(day.isoformat())
     return 0
 
