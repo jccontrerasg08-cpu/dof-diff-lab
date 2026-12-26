@@ -13,7 +13,7 @@ on:
         required: false
         type: string
       dates:
-        description: Fechas puntuales a recuperar, separadas por espacio (AAAA-MM-DD). Si se dan, se usan en vez de buscar faltantes.
+        description: Fechas puntuales a recuperar, separadas por espacio (AAAA-MM-DD). Si se dan, se usan en vez de buscar faltantes y se vuelven a bajar de SIDOF aunque ya estén capturadas.
         required: false
         type: string
   schedule:
@@ -78,7 +78,10 @@ jobs:
                 continue
               fi
               python3 -m dof_diff_lab.fulltext --date "$day" --root "$root" --output tmp/texto --mark-empty || failed=1
-            elif { [[ ! -d "data/manifests/${day}" ]] || ! grep -qs '"source_id": "sidof' data/manifests/"${day}"/*.json; } &&
+            # Una fecha pedida a mano se vuelve a bajar de SIDOF aunque ya esté en
+            # git: el DOF a veces republica una edición con otros números de nota
+            # (p. ej. la matutina del 22-12-2026).
+            elif { [[ -n "$DATES" ]] || [[ ! -d "data/manifests/${day}" ]] || ! grep -qs '"source_id": "sidof' data/manifests/"${day}"/*.json; } &&
                ! python3 -m dof_diff_lab.intelligence sync --date "$day" --root .; then
               echo "No se pudo recuperar ${day}; se intentará en la próxima corrida." >&2
               failed=1
