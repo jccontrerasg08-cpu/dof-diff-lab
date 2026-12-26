@@ -12,6 +12,10 @@ on:
         description: Fecha más vieja a recuperar (AAAA-MM-DD).
         required: false
         type: string
+      dates:
+        description: Fechas puntuales a recuperar, separadas por espacio (AAAA-MM-DD). Si se dan, se usan en vez de buscar faltantes.
+        required: false
+        type: string
   schedule:
     - cron: "41 10 * * *"
 
@@ -41,6 +45,7 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
           START: ${{ inputs.start || '2020-01-01' }}
+          DATES: ${{ inputs.dates }}
           # Desde esta fecha los metadatos van a git; antes, solo el texto a releases.
           GIT_START: '2025-01-01'
         run: |
@@ -48,7 +53,12 @@ jobs:
           mkdir -p tmp
           gh api "repos/${GITHUB_REPOSITORY}/releases?per_page=100" --paginate \
             --jq '.[] | select(.tag_name | startswith("texto-")) | .assets[].name' > tmp/have-text.txt
-          days="$(python3 -m dof_diff_lab.backfill --start "$START" --today "$today" --limit 60 --have-text tmp/have-text.txt --git-start "$GIT_START")"
+          if [[ -n "$DATES" ]]; then
+            # Fechas pedidas a mano (p. ej. un decreto viejo que hace falta ya).
+            days="$(python3 -c 'import sys,datetime; print(" ".join(datetime.date.fromisoformat(d).isoformat() for d in sys.argv[1:]))' $DATES)"
+          else
+            days="$(python3 -m dof_diff_lab.backfill --start "$START" --today "$today" --limit 60 --have-text tmp/have-text.txt --git-start "$GIT_START")"
+          fi
           if [[ -z "$days" ]]; then
             echo "No faltan fechas desde ${START}."
             exit 0
