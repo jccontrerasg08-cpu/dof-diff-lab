@@ -10,7 +10,7 @@ import tempfile
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 
 from dof_diff_lab.web_watch import ResponseTooLarge
-from dof_diff_lab.fulltext import references, extract_note_text, fetch_day, fetch_word, note_url, write_jsonl_gz
+from dof_diff_lab.fulltext import references, extract_note_text, fetch_day, fetch_word, word_text, note_url, write_jsonl_gz
 from dof_diff_lab.web_watch import SourceError, SourceResponse
 
 # Misma forma que una nota real de dof.gob.mx (21/12/2026, código 5808277), recortada.
@@ -186,6 +186,34 @@ def main() -> None:
         assert fulltext.main(["--date", "2020-01-01", "--root", str(root), "--output", str(out), "--mark-empty"]) == 0
         assert gzip.decompress((out / "2020-01-01.jsonl.gz").read_bytes()) == b""
         fulltext.fetch_day = real
+
+    # Texto de los Word: mismos campos de referencia que el archivo del día; un
+    # .txt vacío o que no salió se omite, y sin LibreOffice no se hace nada.
+    with tempfile.TemporaryDirectory() as tmp:
+        zip_path = Path(tmp) / "2022-06-07.word.zip"
+        import zipfile
+        with zipfile.ZipFile(zip_path, "w") as archive:
+            for code in ("1", "2", "3"):
+                archive.writestr(f"{code}.doc", b"doc")
+        missing = [{"code": c, "edition": "vespertina", "title": "T", "url": f"https://dof.gob.mx/nota_detalle.php?codigo={c}&fecha=07/06/2022",
+                    "document_url": f"https://dof.gob.mx/nota_to_doc.php?codnota={c}", "word_file": f"{c}.doc"} for c in ("1", "2", "3")]
+        missing.append({"code": "4", "word_file": None})
+
+        def convert(docs, folder):
+            assert sorted(d.name for d in docs) == ["1.doc", "2.doc", "3.doc"]
+            (folder / "1.txt").write_text("\ufeffDECRETO   por el que se expide la Ley\n\n8703.23.02\tUsados\n", encoding="utf-8")
+            (folder / "2.txt").write_text("  \n", encoding="utf-8")
+
+        records = word_text(missing, zip_path, date(2022, 6, 7), convert=convert)
+        assert [r["code"] for r in records] == ["1"], records
+        assert records[0]["text"] == "DECRETO por el que se expide la Ley\n8703.23.02 Usados", records[0]["text"]
+        assert records[0]["tariff_items"] == ["8703.23.02"] and len(records[0]["text_sha256"]) == 64
+        assert records[0]["document_url"].endswith("codnota=1")
+        import dof_diff_lab.fulltext as fulltext
+        real_which = fulltext.shutil.which
+        fulltext.shutil.which = lambda name: None
+        assert word_text(missing, zip_path, date(2022, 6, 7)) == []
+        fulltext.shutil.which = real_which
 
 
 if __name__ == "__main__":
