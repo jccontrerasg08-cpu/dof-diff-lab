@@ -42,6 +42,18 @@ def main() -> None:
                             have_text=frozenset({"2019-12-31"}), git_start=date(2025, 1, 1))
         assert old == [date(2020, 1, 1), date(2019, 12, 30)], old
 
+        # Sin fechas sin texto, el cupo va a días con texto pero sin índice
+        # sin-texto (capturados antes del Word), del más reciente al más viejo.
+        text = frozenset({"2019-12-30", "2019-12-31", "2020-01-01"})
+        word = missing_dates(root, date(2019, 12, 30), date(2020, 1, 2), limit=5, have_text=text,
+                             git_start=date(2025, 1, 1), have_index=frozenset({"2019-12-31"}))
+        assert word == [date(2020, 1, 1), date(2019, 12, 30)], word
+        # Primero lo que no tiene texto; el Word solo con el cupo que sobra.
+        mixed = missing_dates(root, date(2019, 12, 30), date(2020, 1, 2), limit=2,
+                              have_text=frozenset({"2019-12-31", "2019-12-30"}), git_start=date(2025, 1, 1),
+                              have_index=frozenset())
+        assert mixed == [date(2020, 1, 1), date(2019, 12, 31)], mixed
+
     workflow = (ROOT / ".github" / "workflows" / "historial.yml").read_text(encoding="utf-8")
     assert "git add -- data/normalized data/manifests" in workflow
     assert "data/state" not in workflow.split("git add", 1)[1].split("\n", 1)[0]

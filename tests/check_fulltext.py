@@ -160,9 +160,14 @@ def main() -> None:
             out = root / "salida"
             assert fulltext.main(["--date", "2026-12-21", "--root", str(root), "--output", str(out)]) == exit_code
             assert (out / "2026-12-21.jsonl.gz").exists() is written, result
+            # El índice acompaña siempre al archivo del día (vacío si no faltó texto):
+            # marca el día como procesado con Word.
+            assert (out / "2026-12-21.sin-texto.json").exists() is written, result
             if written:
+                assert json.loads((out / "2026-12-21.sin-texto.json").read_text(encoding="utf-8")) == []
                 (out / "2026-12-21.jsonl.gz").unlink()
-        # El índice sin-texto se escribe junto al archivo del día solo si hay notas sin texto.
+                (out / "2026-12-21.sin-texto.json").unlink()
+        # Con notas sin texto, el índice las lista y el zip trae su Word.
         def with_missing(*args, missing=None, **kwargs):
             missing.append({"code": "1", "reason": "sin_html", "document_url": "https://dof.gob.mx/nota_to_doc.php?codnota=1"})
             return ([], ["1"], [])
