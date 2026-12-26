@@ -10,7 +10,7 @@ import tempfile
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 
 from dof_diff_lab.web_watch import ResponseTooLarge
-from dof_diff_lab.fulltext import references, extract_note_text, fetch_day, note_url, write_jsonl_gz
+from dof_diff_lab.fulltext import references, extract_note_text, fetch_day, fetch_word, note_url, write_jsonl_gz
 from dof_diff_lab.web_watch import SourceError, SourceResponse
 
 # Misma forma que una nota real de dof.gob.mx (21/12/2026, código 5808277), recortada.
@@ -116,6 +116,24 @@ def main() -> None:
         assert all(m["document_url"] == f"https://dof.gob.mx/nota_to_doc.php?codnota={m['code']}" for m in missing)
         (folder / "vespertina.json").unlink()
 
+        # Versión en Word: solo se guarda un .doc real (firma OLE); una falla o una
+        # página de error deja word_file en None, y sin ningún .doc no hay zip.
+        import zipfile
+        doc = b"\xd0\xcf\x11\xe0\xa1\xb1\x1a\xe1" + b"x" * 10
+        def fake_doc(url: str) -> SourceResponse:
+            if url.endswith("=3"):
+                raise ResponseTooLarge("response exceeds 20971520 bytes")
+            return SourceResponse(200, "application/msword", None, url, doc if url.endswith("=1") else b"<html>error</html>")
+        word = root / "w.zip"
+        assert fetch_word(missing, word, fetcher=fake_doc) == 1
+        assert {m["code"]: m["word_file"] for m in missing} == {"1": "1.doc", "3": None, "4": None}
+        with zipfile.ZipFile(word) as archive:
+            assert archive.namelist() == ["1.doc"] and archive.read("1.doc") == doc
+        first_zip = word.read_bytes()
+        fetch_word(missing, word, fetcher=fake_doc)
+        assert word.read_bytes() == first_zip  # mismos bytes en cada corrida
+        assert fetch_word([dict(missing[1])], word, fetcher=fake_doc) == 0 and not word.exists()
+
         # Tres notas y ninguna con cuerpo: posible cambio de página, es falla.
         changed = lambda url: SourceResponse(200, "text/html", "utf-8", url, b"<html><div id='Nuevo'></div></html>")
         (folder / "vespertina.json").write_text(json.dumps({"notes": [{"code": c} for c in "789"]}), encoding="utf-8")
@@ -146,12 +164,17 @@ def main() -> None:
                 (out / "2026-12-21.jsonl.gz").unlink()
         # El índice sin-texto se escribe junto al archivo del día solo si hay notas sin texto.
         def with_missing(*args, missing=None, **kwargs):
-            missing.append({"code": "1", "reason": "sin_html"})
+            missing.append({"code": "1", "reason": "sin_html", "document_url": "https://dof.gob.mx/nota_to_doc.php?codnota=1"})
             return ([], ["1"], [])
         fulltext.fetch_day = with_missing
+        real_fetch = fulltext._fetch_url
+        fulltext._fetch_url = lambda url, **kwargs: fake_doc(url)
         out = root / "indice"
         assert fulltext.main(["--date", "2026-12-21", "--root", str(root), "--output", str(out)]) == 0
-        assert json.loads((out / "2026-12-21.sin-texto.json").read_text(encoding="utf-8")) == [{"code": "1", "reason": "sin_html"}]
+        assert json.loads((out / "2026-12-21.sin-texto.json").read_text(encoding="utf-8")) == [
+            {"code": "1", "reason": "sin_html", "document_url": "https://dof.gob.mx/nota_to_doc.php?codnota=1", "word_file": "1.doc"}]
+        assert (out / "2026-12-21.word.zip").exists()
+        fulltext._fetch_url = real_fetch
         # --mark-empty: el historial marca como hecho un día viejo sin notas.
         fulltext.fetch_day = lambda *args, **kwargs: ([], [], [])
         out = root / "vacio"

@@ -17,6 +17,7 @@ from pathlib import Path
 import re
 import sys
 from typing import Callable
+import zipfile
 
 from .monitor import derive_tags
 from .web_watch import ResponseTooLarge, SourceError, SourceResponse, _fetch_url
@@ -200,6 +201,38 @@ def _note_missing(missing: list[dict[str, object]] | None, note: dict, code: str
                         "url": url, "document_url": document_url(code)})
 
 
+# Los .doc de Word 97-2003 empiezan con la firma OLE.
+_OLE_MAGIC = b"\xd0\xcf\x11\xe0\xa1\xb1\x1a\xe1"
+
+
+def fetch_word(
+    missing: list[dict[str, object]],
+    path: Path,
+    fetcher: Callable[[str], SourceResponse] = lambda url: _fetch_url(url, timeout=60, attempts=2),
+) -> int:
+    """Baja la versión en Word de cada nota sin texto completo y las guarda en
+    un zip. Marca en cada entrada ``word_file`` (nombre dentro del zip, o None
+    si no se pudo). Una falla aquí no detiene el día: el texto ya está listo."""
+    saved = 0
+    with zipfile.ZipFile(path, "w", zipfile.ZIP_DEFLATED) as archive:
+        for entry in missing:
+            entry["word_file"] = None
+            try:
+                body = fetcher(str(entry["document_url"])).body
+            except SourceError:
+                continue
+            if not body.startswith(_OLE_MAGIC):
+                continue
+            name = f"{entry['code']}.doc"
+            # Fecha fija: mismo contenido, mismos bytes.
+            archive.writestr(zipfile.ZipInfo(name, date_time=(1980, 1, 1, 0, 0, 0)), body, zipfile.ZIP_DEFLATED)
+            entry["word_file"] = name
+            saved += 1
+    if not saved:
+        path.unlink()
+    return saved
+
+
 def write_jsonl_gz(records: list[dict[str, object]], path: Path) -> None:
     path.parent.mkdir(parents=True, exist_ok=True)
     lines = "".join(json.dumps(r, ensure_ascii=False, sort_keys=True) + "\n" for r in records)
@@ -225,7 +258,8 @@ def main(argv: list[str] | None = None) -> int:
     if not failures and (records or without_html or args.mark_empty):
         write_jsonl_gz(records, out)
         if missing:
-            # Índice de notas sin texto completo, junto al archivo del día.
+            # Versión en Word de esas notas, y su índice, junto al archivo del día.
+            fetch_word(missing, args.output / f"{args.date.isoformat()}.word.zip")
             index = args.output / f"{args.date.isoformat()}.sin-texto.json"
             index.write_text(json.dumps(sorted(missing, key=lambda m: m["code"]), ensure_ascii=False, indent=1, sort_keys=True) + "\n", encoding="utf-8")
     print(f"{len(records)} notas con texto en {out}; {len(without_html)} sin texto HTML; {len(failures)} fallas")
