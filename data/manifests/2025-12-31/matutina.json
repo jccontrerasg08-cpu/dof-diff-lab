@@ -1,0 +1,53 @@
+{
+  "edition": "matutina",
+  "generated_at": "2026-12-26T10:34:08+00:00",
+  "insights": {
+    "by_document_type": {
+      "acuerdo": 9,
+      "aviso": 12,
+      "convenio": 1,
+      "decreto": 5,
+      "otro": 7,
+      "resolucion": 1
+    },
+    "by_issuer": {
+      "AVISOS JUDICIALES Y GENERALES": 10,
+      "BANCO DE MEXICO": 4,
+      "PRESIDENCIA DE LA REPUBLICA": 6,
+      "SECRETARIA DE AGRICULTURA Y DESARROLLO RURAL": 2,
+      "SECRETARIA DE CIENCIA, HUMANIDADES, TECNOLOGIA E INNOVACION": 3,
+      "SECRETARIA DE DESARROLLO AGRARIO, TERRITORIAL Y URBANO": 2,
+      "SECRETARIA DE ECONOMIA": 2,
+      "SECRETARIA DE GOBERNACION": 2,
+      "SECRETARIA DE HACIENDA Y CREDITO PUBLICO": 7,
+      "SECRETARIA DE LA DEFENSA NACIONAL": 2,
+      "SECRETARIA DE SALUD": 2,
+      "SECRETARIA DEL TRABAJO Y PREVISION SOCIAL": 3,
+      "SISTEMA NACIONAL PARA EL DESARROLLO INTEGRAL DE LA FAMILIA": 2
+    },
+    "by_topic": {
+      "administrative_calendar": 2,
+      "administrative_organization": 1,
+      "energy": 3,
+      "financial": 4,
+      "fiscal": 8,
+      "intergovernmental": 1,
+      "labor": 2,
+      "other": 15,
+      "public_integrity": 1,
+      "trade": 2
+    }
+  },
+  "normalized_path": "data/normalized/2025-12-31/matutina.json",
+  "normalized_sha256": "129654e6a209925bd6f1fa778b3584a1ea98346ba12756e9e05118bf4d8530fc",
+  "note_count": 47,
+  "parser_version": "sidof-1.1",
+  "publication_date": "2025-12-31",
+  "schema_version": "1.1",
+  "source": {
+    "authority": "primary",
+    "source_id": "sidof",
+    "url": "https://sidof.segob.gob.mx/dof/sidof/notas/31-12-2025"
+  },
+  "status": "changed"
+}

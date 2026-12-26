@@ -1,0 +1,83 @@
+{
+  "notes": [
+    {
+      "canonical_url": "https://sidof.segob.gob.mx/notas/5772496",
+      "code": "5772496",
+      "has_document": false,
+      "has_html": true,
+      "has_image": true,
+      "issuer_primary": "PODER EJECUTIVO",
+      "issuer_secondary": "PRESIDENCIA DE LA REPUBLICA",
+      "journal_code": "324063",
+      "page_end": 0,
+      "page_start": 2,
+      "record_sha256": "b5ca5998eed30e3c44320e85b112b8b61e1e54d8e5cae75fb4985dd7e4c4e733",
+      "section": "UNICA",
+      "source_api_url": "https://sidof.segob.gob.mx/dof/sidof/notas/nota/5772496",
+      "source_id": "sidof",
+      "tags": [],
+      "title": "Nota DOF 5772496",
+      "title_available": false
+    },
+    {
+      "canonical_url": "https://sidof.segob.gob.mx/notas/5772497",
+      "code": "5772497",
+      "has_document": true,
+      "has_html": true,
+      "has_image": true,
+      "issuer_primary": "PODER EJECUTIVO",
+      "issuer_secondary": "PRESIDENCIA DE LA REPUBLICA",
+      "journal_code": "324063",
+      "page_end": 0,
+      "page_start": 2,
+      "record_sha256": "ef2bdcfbd402962d8b7a49a49aa6bbad86dcb4fb654c2dde0666263f5fcfe135",
+      "section": "UNICA",
+      "source_api_url": "https://sidof.segob.gob.mx/dof/sidof/notas/nota/5772497",
+      "source_id": "sidof",
+      "tags": [
+        {
+          "confidence": "rule_match",
+          "evidence": "decreto",
+          "name": "document_type",
+          "rule_id": "document_type.decreto",
+          "rule_version": "1.5",
+          "value": "decreto"
+        },
+        {
+          "confidence": "rule_match",
+          "evidence": "modifica",
+          "name": "signal",
+          "rule_id": "signal.possible_modification",
+          "rule_version": "1.5",
+          "value": "possible_modification"
+        },
+        {
+          "confidence": "rule_match",
+          "evidence": "impuestos",
+          "name": "topic",
+          "rule_id": "topic.fiscal",
+          "rule_version": "1.5",
+          "value": "fiscal"
+        },
+        {
+          "confidence": "rule_match",
+          "evidence": "importacion",
+          "name": "topic",
+          "rule_id": "topic.trade",
+          "rule_version": "1.5",
+          "value": "trade"
+        }
+      ],
+      "title": "Decreto por el que se modifica la Tarifa de la Ley de los Impuestos Generales de Importación y de Exportación.",
+      "title_available": true
+    }
+  ],
+  "schema_version": "1.1",
+  "source": {
+    "edition": "vespertina",
+    "index_url": "https://sidof.segob.gob.mx/dof/sidof/notas/10-11-2025",
+    "name": "SIDOF open data",
+    "publication_date": "2025-11-10",
+    "source_id": "sidof"
+  }
+}
