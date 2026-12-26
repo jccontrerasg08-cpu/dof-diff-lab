@@ -93,6 +93,9 @@ jobs:
             # Notas sin texto completo (solo imagen, muy grandes o solo título).
             index="tmp/texto/${day}.sin-texto.json"
             [[ -s "$index" ]] && gh release upload "$tag" "$index" --clobber
+            # Versión en Word de esas notas, cuando dof.gob.mx la entrega.
+            word="tmp/texto/${day}.word.zip"
+            [[ -s "$word" ]] && gh release upload "$tag" "$word" --clobber
           done
           # El paso siguiente guarda lo que sí se recuperó; esta marca deja la
           # corrida en rojo para que se vea qué fechas faltaron.

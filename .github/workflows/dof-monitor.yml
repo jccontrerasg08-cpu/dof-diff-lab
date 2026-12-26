@@ -157,6 +157,9 @@ jobs:
             # Notas sin texto completo (solo imagen, muy grandes o solo título).
             index="tmp/texto/${day}.sin-texto.json"
             [[ -s "$index" ]] && gh release upload "$tag" "$index" --clobber
+            # Versión en Word de esas notas, cuando dof.gob.mx la entrega.
+            word="tmp/texto/${day}.word.zip"
+            [[ -s "$word" ]] && gh release upload "$tag" "$word" --clobber
           done
           if [[ "$failed" != 0 ]]; then
             echo "Una o más notas quedaron sin texto; las demás sí se subieron." >&2
