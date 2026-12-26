@@ -58,6 +58,12 @@ def references(text: str) -> dict[str, list[str]]:
     }
 
 
+def document_url(code: str) -> str:
+    """Versión en Word de la nota que ofrece dof.gob.mx (trae tablas y anexos
+    que la página HTML a veces no incluye)."""
+    return f"https://dof.gob.mx/nota_to_doc.php?codnota={code}"
+
+
 def note_url(code: str, publication_date: date) -> str:
     return f"https://dof.gob.mx/nota_detalle.php?codigo={code}&fecha={publication_date:%d/%m/%Y}"
 
@@ -119,8 +125,13 @@ def fetch_day(
     publication_date: date,
     root: Path,
     fetcher: Callable[[str], SourceResponse] = lambda url: _fetch_url(url, timeout=30, attempts=3),
+    missing: list[dict[str, object]] | None = None,
 ) -> tuple[list[dict[str, object]], list[str], list[str]]:
-    """Devuelve (registros, códigos sin texto HTML, fallas de red o HTTP)."""
+    """Devuelve (registros, códigos sin texto HTML, fallas de red o HTTP).
+
+    Si se pasa ``missing``, agrega ahí una entrada por cada nota cuyo texto no
+    quedó completo (solo imagen, más de 20 MB o solo el título), con la liga
+    a su versión en Word, para que quien use el dataset sepa que existe."""
     day = root / "data" / "normalized" / publication_date.isoformat()
     records: list[dict[str, object]] = []
     without_html: list[str] = []
@@ -135,13 +146,19 @@ def fetch_day(
                 # Notas de más de 20 MB (casi siempre anexos escaneados): no
                 # cambian al reintentar, así que no deben dejar el día sin subir.
                 without_html.append(code)
+                _note_missing(missing, note, code, path.stem, url, "mas_de_20_mb")
                 continue
             except SourceError as exc:
                 failures.append(f"{code}: {exc}")
                 continue
             if text is None:
                 without_html.append(code)
+                _note_missing(missing, note, code, path.stem, url, "sin_html")
                 continue
+            if _only_title(text, note.get("title")):
+                # La página trae solo el encabezado (p. ej. la LIGIE de 2022, cuyo
+                # texto está en un anexo): se guarda igual y se avisa aparte.
+                _note_missing(missing, note, code, path.stem, url, "solo_titulo")
             records.append({
                 "code": code,
                 "publication_date": publication_date.isoformat(),
@@ -165,6 +182,17 @@ def fetch_day(
     return records, without_html, failures
 
 
+def _only_title(text: str, title: object) -> bool:
+    simplify = lambda value: " ".join(str(value or "").casefold().split()).rstrip(".")
+    return bool(title) and simplify(text) == simplify(title)
+
+
+def _note_missing(missing: list[dict[str, object]] | None, note: dict, code: str, edition: str, url: str, reason: str) -> None:
+    if missing is not None:
+        missing.append({"code": code, "edition": edition, "title": note.get("title"), "reason": reason,
+                        "url": url, "document_url": document_url(code)})
+
+
 def write_jsonl_gz(records: list[dict[str, object]], path: Path) -> None:
     path.parent.mkdir(parents=True, exist_ok=True)
     lines = "".join(json.dumps(r, ensure_ascii=False, sort_keys=True) + "\n" for r in records)
@@ -180,7 +208,8 @@ def main(argv: list[str] | None = None) -> int:
     parser.add_argument("--output", type=Path, default=Path("tmp/texto"))
     parser.add_argument("--mark-empty", action="store_true", help="Escribir el archivo aunque el día no tenga notas (marca el día como hecho en el historial).")
     args = parser.parse_args(argv)
-    records, without_html, failures = fetch_day(args.date, args.root)
+    missing: list[dict[str, object]] = []
+    records, without_html, failures = fetch_day(args.date, args.root, missing=missing)
     out = args.output / f"{args.date.isoformat()}.jsonl.gz"
     # Solo días completos: si una nota falló no se escribe el archivo, así su
     # ausencia en el release hace que la próxima corrida lo vuelva a intentar.
@@ -188,6 +217,10 @@ def main(argv: list[str] | None = None) -> int:
     # reintentarlo para siempre.
     if not failures and (records or without_html or args.mark_empty):
         write_jsonl_gz(records, out)
+        if missing:
+            # Índice de notas sin texto completo, junto al archivo del día.
+            index = args.output / f"{args.date.isoformat()}.sin-texto.json"
+            index.write_text(json.dumps(sorted(missing, key=lambda m: m["code"]), ensure_ascii=False, indent=1, sort_keys=True) + "\n", encoding="utf-8")
     print(f"{len(records)} notas con texto en {out}; {len(without_html)} sin texto HTML; {len(failures)} fallas")
     if without_html:
         print("Sin texto HTML (p. ej. solo imagen o nota de más de 20 MB): " + ", ".join(without_html))

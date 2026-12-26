@@ -90,6 +90,9 @@ jobs:
               --title "Texto completo DOF ${day:0:7}" \
               --notes "Un archivo JSONL comprimido por día con el texto de cada nota, tomado de dof.gob.mx. Derivado técnico: la fuente oficial es la publicación en el DOF."
             gh release upload "$tag" "$file" --clobber
+            # Notas sin texto completo (solo imagen, muy grandes o solo título).
+            index="tmp/texto/${day}.sin-texto.json"
+            [[ -s "$index" ]] && gh release upload "$tag" "$index" --clobber
           done
           # El paso siguiente guarda lo que sí se recuperó; esta marca deja la
           # corrida en rojo para que se vea qué fechas faltaron.
