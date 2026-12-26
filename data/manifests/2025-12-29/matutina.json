@@ -1,0 +1,61 @@
+{
+  "edition": "matutina",
+  "generated_at": "2026-12-26T09:34:47+00:00",
+  "insights": {
+    "by_document_type": {
+      "acuerdo": 21,
+      "aviso": 19,
+      "circular": 4,
+      "convenio": 1,
+      "convocatoria": 3,
+      "decreto": 17,
+      "otro": 9,
+      "resolucion": 1,
+      "sentencia": 1
+    },
+    "by_issuer": {
+      "AVISOS JUDICIALES Y GENERALES": 19,
+      "BANCO DE MEXICO": 4,
+      "INSTITUTO DE SEGURIDAD Y SERVICIOS SOCIALES DE LOS TRABAJADORES DEL ESTADO": 2,
+      "INSTITUTO NACIONAL ELECTORAL": 2,
+      "ORGANO DE ADMINISTRACION JUDICIAL": 2,
+      "PRESIDENCIA DE LA REPUBLICA": 19,
+      "PROCURADURIA FEDERAL DEL CONSUMIDOR": 5,
+      "SECRETARIA ANTICORRUPCION Y BUEN GOBIERNO": 5,
+      "SECRETARIA DE AGRICULTURA Y DESARROLLO RURAL": 3,
+      "SECRETARIA DE CIENCIA, HUMANIDADES, TECNOLOGIA E INNOVACION": 2,
+      "SECRETARIA DE ECONOMIA": 11,
+      "SECRETARIA DE GOBERNACION": 3,
+      "SECRETARIA DE HACIENDA Y CREDITO PUBLICO": 9,
+      "SECRETARIA DE RELACIONES EXTERIORES": 2,
+      "SUPREMA CORTE DE JUSTICIA DE LA NACION": 2
+    },
+    "by_topic": {
+      "electoral": 1,
+      "energy": 1,
+      "financial": 3,
+      "fiscal": 10,
+      "foreign_affairs": 1,
+      "intergovernmental": 1,
+      "judicial": 3,
+      "labor": 2,
+      "land": 15,
+      "other": 35,
+      "public_integrity": 5,
+      "trade": 2,
+      "transport": 1
+    }
+  },
+  "normalized_path": "data/normalized/2025-12-29/matutina.json",
+  "normalized_sha256": "b06192ee5cd828f3d641be4303db2718055873bfe2a54048e5a4b5f8ba5ac94a",
+  "note_count": 90,
+  "parser_version": "sidof-1.1",
+  "publication_date": "2025-12-29",
+  "schema_version": "1.1",
+  "source": {
+    "authority": "primary",
+    "source_id": "sidof",
+    "url": "https://sidof.segob.gob.mx/dof/sidof/notas/29-12-2025"
+  },
+  "status": "changed"
+}

@@ -1,0 +1,55 @@
+{
+  "edition": "matutina",
+  "generated_at": "2026-12-26T09:33:56+00:00",
+  "insights": {
+    "by_document_type": {
+      "acuerdo": 2,
+      "aviso": 34,
+      "convenio": 6,
+      "decreto": 3,
+      "otro": 9,
+      "sentencia": 1
+    },
+    "by_issuer": {
+      "AVISOS JUDICIALES Y GENERALES": 34,
+      "BANCO DE MEXICO": 4,
+      "INSTITUTO MEXICANO DE LA PROPIEDAD INDUSTRIAL": 2,
+      "INSTITUTO NACIONAL DE ESTADISTICA Y GEOGRAFIA": 2,
+      "PRESIDENCIA DE LA REPUBLICA": 4,
+      "SECRETARIA DE AGRICULTURA Y DESARROLLO RURAL": 3,
+      "SECRETARIA DE DESARROLLO AGRARIO, TERRITORIAL Y URBANO": 2,
+      "SECRETARIA DE ECONOMIA": 2,
+      "SECRETARIA DE HACIENDA Y CREDITO PUBLICO": 2,
+      "SECRETARIA DE LAS MUJERES": 3,
+      "SECRETARIA DE MARINA": 2,
+      "SECRETARIA DE SALUD": 5,
+      "SUPREMA CORTE DE JUSTICIA DE LA NACION": 2
+    },
+    "by_topic": {
+      "financial": 5,
+      "fiscal": 6,
+      "gender": 3,
+      "health": 1,
+      "intellectual_property": 1,
+      "intergovernmental": 6,
+      "judicial": 1,
+      "labor": 1,
+      "land": 2,
+      "other": 37,
+      "trade": 1,
+      "transport": 1
+    }
+  },
+  "normalized_path": "data/normalized/2025-07-21/matutina.json",
+  "normalized_sha256": "83e01903d320dcb5f3567d29b2ea20eae580fdde4c8b69ad05af456e47567af7",
+  "note_count": 67,
+  "parser_version": "sidof-1.1",
+  "publication_date": "2025-07-21",
+  "schema_version": "1.1",
+  "source": {
+    "authority": "primary",
+    "source_id": "sidof",
+    "url": "https://sidof.segob.gob.mx/dof/sidof/notas/21-07-2025"
+  },
+  "status": "changed"
+}

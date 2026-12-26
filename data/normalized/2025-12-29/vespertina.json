@@ -1,0 +1,67 @@
+{
+  "notes": [
+    {
+      "canonical_url": "https://sidof.segob.gob.mx/notas/5777476",
+      "code": "5777476",
+      "has_document": false,
+      "has_html": true,
+      "has_image": true,
+      "issuer_primary": "PODER EJECUTIVO",
+      "issuer_secondary": "SECRETARIA DE HACIENDA Y CREDITO PUBLICO",
+      "journal_code": "324925",
+      "page_end": 0,
+      "page_start": 2,
+      "record_sha256": "3d00cbaf8f570bfc02dcf4ae9b845aea7f31b00d7670f998494f2ab44ebb372b",
+      "section": "UNICA",
+      "source_api_url": "https://sidof.segob.gob.mx/dof/sidof/notas/nota/5777476",
+      "source_id": "sidof",
+      "tags": [],
+      "title": "Nota DOF 5777476",
+      "title_available": false
+    },
+    {
+      "canonical_url": "https://sidof.segob.gob.mx/notas/5777477",
+      "code": "5777477",
+      "has_document": true,
+      "has_html": true,
+      "has_image": true,
+      "issuer_primary": "PODER EJECUTIVO",
+      "issuer_secondary": "SECRETARIA DE HACIENDA Y CREDITO PUBLICO",
+      "journal_code": "324925",
+      "page_end": 0,
+      "page_start": 2,
+      "record_sha256": "39dbe412f76fae9207422ff47cd36bf9e45ed97515ba4f0602ecdc4739af1d12",
+      "section": "UNICA",
+      "source_api_url": "https://sidof.segob.gob.mx/dof/sidof/notas/nota/5777477",
+      "source_id": "sidof",
+      "tags": [
+        {
+          "confidence": "low",
+          "evidence": "Anexo 2 de la Resolución Miscelánea Fiscal para 2026, publicada el 28 de diciembre de 2025.",
+          "name": "document_type",
+          "rule_id": "document_type.other",
+          "rule_version": "1.5",
+          "value": "otro"
+        },
+        {
+          "confidence": "rule_match",
+          "evidence": "fiscal",
+          "name": "topic",
+          "rule_id": "topic.fiscal",
+          "rule_version": "1.5",
+          "value": "fiscal"
+        }
+      ],
+      "title": "Anexo 2 de la Resolución Miscelánea Fiscal para 2026, publicada el 28 de diciembre de 2025.",
+      "title_available": true
+    }
+  ],
+  "schema_version": "1.1",
+  "source": {
+    "edition": "vespertina",
+    "index_url": "https://sidof.segob.gob.mx/dof/sidof/notas/29-12-2025",
+    "name": "SIDOF open data",
+    "publication_date": "2025-12-29",
+    "source_id": "sidof"
+  }
+}
