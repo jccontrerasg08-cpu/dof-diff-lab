@@ -1,0 +1,67 @@
+{
+  "notes": [
+    {
+      "canonical_url": "https://sidof.segob.gob.mx/notas/5795816",
+      "code": "5795816",
+      "has_document": false,
+      "has_html": true,
+      "has_image": true,
+      "issuer_primary": "PODER EJECUTIVO",
+      "issuer_secondary": "PRESIDENCIA DE LA REPUBLICA",
+      "journal_code": "328985",
+      "page_end": 0,
+      "page_start": 2,
+      "record_sha256": "f52872f2613e6d244c1525a64ac5bc825ab577c138b50241e394079312f86f2f",
+      "section": "UNICA",
+      "source_api_url": "https://sidof.segob.gob.mx/dof/sidof/notas/nota/5795816",
+      "source_id": "sidof",
+      "tags": [],
+      "title": "Nota DOF 5795816",
+      "title_available": false
+    },
+    {
+      "canonical_url": "https://sidof.segob.gob.mx/notas/5795817",
+      "code": "5795817",
+      "has_document": true,
+      "has_html": true,
+      "has_image": true,
+      "issuer_primary": "PODER EJECUTIVO",
+      "issuer_secondary": "PRESIDENCIA DE LA REPUBLICA",
+      "journal_code": "328985",
+      "page_end": 0,
+      "page_start": 2,
+      "record_sha256": "ca8caadb2ee0a8af08c570f6a66a8427ab75560314e72019148a8ddf731149b4",
+      "section": "UNICA",
+      "source_api_url": "https://sidof.segob.gob.mx/dof/sidof/notas/nota/5795817",
+      "source_id": "sidof",
+      "tags": [
+        {
+          "confidence": "rule_match",
+          "evidence": "decreto",
+          "name": "document_type",
+          "rule_id": "document_type.decreto",
+          "rule_version": "1.5",
+          "value": "decreto"
+        },
+        {
+          "confidence": "low",
+          "evidence": "Decreto por el que se declara el segundo domingo de agosto de cada año como: \"Día Nacional de la Reforestación\".",
+          "name": "topic",
+          "rule_id": "topic.other",
+          "rule_version": "1.5",
+          "value": "other"
+        }
+      ],
+      "title": "Decreto por el que se declara el segundo domingo de agosto de cada año como: \"Día Nacional de la Reforestación\".",
+      "title_available": true
+    }
+  ],
+  "schema_version": "1.1",
+  "source": {
+    "edition": "matutina",
+    "index_url": "https://sidof.segob.gob.mx/dof/sidof/notas/09-08-2026",
+    "name": "SIDOF open data",
+    "publication_date": "2026-08-09",
+    "source_id": "sidof"
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "edition": "matutina",
+  "generated_at": "2026-12-26T16:45:56+00:00",
+  "insights": {
+    "by_document_type": {
+      "acuerdo": 2,
+      "aviso": 49,
+      "convenio": 5,
+      "convocatoria": 1,
+      "otro": 6,
+      "resolucion": 1
+    },
+    "by_issuer": {
+      "AVISOS JUDICIALES Y GENERALES": 48,
+      "BANCO DE MEXICO": 4,
+      "CENTRO NACIONAL DE CONTROL DEL GAS NATURAL": 2,
+      "ORGANO DE ADMINISTRACION JUDICIAL": 2,
+      "SECRETARIA DE ECONOMIA": 2,
+      "SECRETARIA DE HACIENDA Y CREDITO PUBLICO": 4,
+      "SECRETARIA DE LAS MUJERES": 2,
+      "SECRETARIA DE MARINA": 2,
+      "SECRETARIA DE MEDIO AMBIENTE Y RECURSOS NATURALES": 2,
+      "SECRETARIA DE RELACIONES EXTERIORES": 2,
+      "SECRETARIA DE SALUD": 4
+    },
+    "by_topic": {
+      "financial": 3,
+      "fiscal": 3,
+      "gender": 1,
+      "health": 3,
+      "intergovernmental": 5,
+      "other": 50,
+      "trade": 1,
+      "transport": 2
+    }
+  },
+  "normalized_path": "data/normalized/2026-08-14/matutina.json",
+  "normalized_sha256": "7b774e009e0beb61f8a6a57a80deef1c66e78c7489879ed6e892fff3c88e6a0c",
+  "note_count": 74,
+  "parser_version": "sidof-1.1",
+  "publication_date": "2026-08-14",
+  "schema_version": "1.1",
+  "source": {
+    "authority": "primary",
+    "source_id": "sidof",
+    "url": "https://sidof.segob.gob.mx/dof/sidof/notas/14-08-2026"
+  },
+  "status": "changed"
+}

@@ -1,0 +1,54 @@
+{
+  "edition": "matutina",
+  "generated_at": "2026-12-26T16:49:45+00:00",
+  "insights": {
+    "by_document_type": {
+      "acuerdo": 4,
+      "aviso": 31,
+      "convenio": 8,
+      "otro": 9,
+      "resolucion": 1,
+      "sentencia": 1
+    },
+    "by_issuer": {
+      "AVISOS JUDICIALES Y GENERALES": 26,
+      "BANCO DE MEXICO": 4,
+      "CONSEJO NACIONAL DE NORMALIZACION Y CERTIFICACION DE COMPETENCIAS LABORALES": 2,
+      "SECRETARIA DE CIENCIA, HUMANIDADES, TECNOLOGIA E INNOVACION": 2,
+      "SECRETARIA DE ECONOMIA": 2,
+      "SECRETARIA DE EDUCACION PUBLICA": 2,
+      "SECRETARIA DE ENERGIA": 2,
+      "SECRETARIA DE GOBERNACION": 5,
+      "SECRETARIA DE HACIENDA Y CREDITO PUBLICO": 7,
+      "SECRETARIA DE LAS MUJERES": 2,
+      "SECRETARIA DE SALUD": 2,
+      "SECRETARIA DEL TRABAJO Y PREVISION SOCIAL": 4,
+      "SISTEMA NACIONAL PARA EL DESARROLLO INTEGRAL DE LA FAMILIA": 5,
+      "SUPREMA CORTE DE JUSTICIA DE LA NACION": 2
+    },
+    "by_topic": {
+      "administrative_calendar": 1,
+      "energy": 1,
+      "financial": 4,
+      "fiscal": 8,
+      "gender": 1,
+      "health": 1,
+      "intergovernmental": 8,
+      "judicial": 1,
+      "other": 28,
+      "religious_affairs": 4
+    }
+  },
+  "normalized_path": "data/normalized/2026-08-07/matutina.json",
+  "normalized_sha256": "04697ac36917bd696601cbd063f2a3d549c8f63b19dd0fe8a41900bc16d320ef",
+  "note_count": 67,
+  "parser_version": "sidof-1.1",
+  "publication_date": "2026-08-07",
+  "schema_version": "1.1",
+  "source": {
+    "authority": "primary",
+    "source_id": "sidof",
+    "url": "https://sidof.segob.gob.mx/dof/sidof/notas/07-08-2026"
+  },
+  "status": "changed"
+}

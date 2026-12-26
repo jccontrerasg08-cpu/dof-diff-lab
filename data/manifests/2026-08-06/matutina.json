@@ -1,0 +1,50 @@
+{
+  "edition": "matutina",
+  "generated_at": "2026-12-26T16:50:18+00:00",
+  "insights": {
+    "by_document_type": {
+      "acuerdo": 1,
+      "aviso": 37,
+      "convenio": 5,
+      "otro": 57
+    },
+    "by_issuer": {
+      "AVISOS JUDICIALES Y GENERALES": 36,
+      "BANCO DE MEXICO": 5,
+      "CONVOCATORIAS PARA CONCURSOS DE ADQUISICIONES, ARRENDAMIENTOS, OBRAS Y SERVICIOS DEL SECTOR PUBLICO": 49,
+      "INSTITUTO NACIONAL DE ESTADISTICA Y GEOGRAFIA": 2,
+      "INSTITUTO NACIONAL ELECTORAL": 2,
+      "SECRETARIA DE HACIENDA Y CREDITO PUBLICO": 2,
+      "SECRETARIA DE LAS MUJERES": 2,
+      "SECRETARIA DE SALUD": 2,
+      "SECRETARIA DEL TRABAJO Y PREVISION SOCIAL": 5,
+      "SISTEMA NACIONAL PARA EL DESARROLLO INTEGRAL DE LA FAMILIA": 3
+    },
+    "by_topic": {
+      "administrative_calendar": 1,
+      "electoral": 1,
+      "energy": 8,
+      "environment": 3,
+      "financial": 7,
+      "fiscal": 1,
+      "gender": 1,
+      "health": 2,
+      "intergovernmental": 5,
+      "labor": 6,
+      "other": 63,
+      "transport": 4
+    }
+  },
+  "normalized_path": "data/normalized/2026-08-06/matutina.json",
+  "normalized_sha256": "71e22120b8ab1778cffeec1b568753e6f735e3356de304a2f9b703edc235e3c1",
+  "note_count": 108,
+  "parser_version": "sidof-1.1",
+  "publication_date": "2026-08-06",
+  "schema_version": "1.1",
+  "source": {
+    "authority": "primary",
+    "source_id": "sidof",
+    "url": "https://sidof.segob.gob.mx/dof/sidof/notas/06-08-2026"
+  },
+  "status": "changed"
+}

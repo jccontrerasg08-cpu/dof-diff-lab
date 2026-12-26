@@ -1,0 +1,50 @@
+{
+  "edition": "matutina",
+  "generated_at": "2026-12-26T16:55:40+00:00",
+  "insights": {
+    "by_document_type": {
+      "acuerdo": 2,
+      "aviso": 33,
+      "convenio": 9,
+      "otro": 10,
+      "sentencia": 1
+    },
+    "by_issuer": {
+      "AVISOS JUDICIALES Y GENERALES": 33,
+      "BANCO DE MEXICO": 7,
+      "INSTITUTO NACIONAL DE ESTADISTICA Y GEOGRAFIA": 2,
+      "INSTITUTO NACIONAL ELECTORAL": 4,
+      "SECRETARIA DE HACIENDA Y CREDITO PUBLICO": 2,
+      "SECRETARIA DE LAS MUJERES": 2,
+      "SECRETARIA DE MEDIO AMBIENTE Y RECURSOS NATURALES": 2,
+      "SECRETARIA DE SALUD": 3,
+      "SECRETARIA DEL TRABAJO Y PREVISION SOCIAL": 3,
+      "SISTEMA NACIONAL PARA EL DESARROLLO INTEGRAL DE LA FAMILIA": 5,
+      "SUPREMA CORTE DE JUSTICIA DE LA NACION": 2
+    },
+    "by_topic": {
+      "electoral": 3,
+      "environment": 1,
+      "financial": 7,
+      "fiscal": 6,
+      "gender": 1,
+      "health": 2,
+      "intergovernmental": 9,
+      "judicial": 1,
+      "labor": 2,
+      "other": 33
+    }
+  },
+  "normalized_path": "data/normalized/2026-07-27/matutina.json",
+  "normalized_sha256": "81500d07fdc59c667243dc3b4594c97879bf5a41ba4748257ac64c69b3961621",
+  "note_count": 65,
+  "parser_version": "sidof-1.1",
+  "publication_date": "2026-07-27",
+  "schema_version": "1.1",
+  "source": {
+    "authority": "primary",
+    "source_id": "sidof",
+    "url": "https://sidof.segob.gob.mx/dof/sidof/notas/27-07-2026"
+  },
+  "status": "changed"
+}

@@ -1,0 +1,75 @@
+{
+  "notes": [
+    {
+      "canonical_url": "https://sidof.segob.gob.mx/notas/5795516",
+      "code": "5795516",
+      "has_document": false,
+      "has_html": true,
+      "has_image": true,
+      "issuer_primary": "PODER EJECUTIVO",
+      "issuer_secondary": "PRESIDENCIA DE LA REPUBLICA",
+      "journal_code": "328885",
+      "page_end": 0,
+      "page_start": 2,
+      "record_sha256": "d3c7caa7709703b0abdbac4fcd4f524bb1b97a3af3974af186592ba36aaf7a06",
+      "section": "UNICA",
+      "source_api_url": "https://sidof.segob.gob.mx/dof/sidof/notas/nota/5795516",
+      "source_id": "sidof",
+      "tags": [],
+      "title": "Nota DOF 5795516",
+      "title_available": false
+    },
+    {
+      "canonical_url": "https://sidof.segob.gob.mx/notas/5795517",
+      "code": "5795517",
+      "has_document": true,
+      "has_html": true,
+      "has_image": true,
+      "issuer_primary": "PODER EJECUTIVO",
+      "issuer_secondary": "PRESIDENCIA DE LA REPUBLICA",
+      "journal_code": "328885",
+      "page_end": 0,
+      "page_start": 2,
+      "record_sha256": "685e204ef90c66c93994dea3c0711071a0e189442deab9534db7e66da11e456d",
+      "section": "UNICA",
+      "source_api_url": "https://sidof.segob.gob.mx/dof/sidof/notas/nota/5795517",
+      "source_id": "sidof",
+      "tags": [
+        {
+          "confidence": "rule_match",
+          "evidence": "decreto",
+          "name": "document_type",
+          "rule_id": "document_type.decreto",
+          "rule_version": "1.5",
+          "value": "decreto"
+        },
+        {
+          "confidence": "rule_match",
+          "evidence": "adicional",
+          "name": "signal",
+          "rule_id": "signal.possible_addition",
+          "rule_version": "1.5",
+          "value": "possible_addition"
+        },
+        {
+          "confidence": "low",
+          "evidence": "Decreto por el que se determina la información adicional que de manera proactiva publicarán los sujetos obligados del Poder Ejecutivo Federal en el ámbito de sus respectivas competencias, por ser de interés público.",
+          "name": "topic",
+          "rule_id": "topic.other",
+          "rule_version": "1.5",
+          "value": "other"
+        }
+      ],
+      "title": "Decreto por el que se determina la información adicional que de manera proactiva publicarán los sujetos obligados del Poder Ejecutivo Federal en el ámbito de sus respectivas competencias, por ser de interés público.",
+      "title_available": true
+    }
+  ],
+  "schema_version": "1.1",
+  "source": {
+    "edition": "vespertina",
+    "index_url": "https://sidof.segob.gob.mx/dof/sidof/notas/04-08-2026",
+    "name": "SIDOF open data",
+    "publication_date": "2026-08-04",
+    "source_id": "sidof"
+  }
+}

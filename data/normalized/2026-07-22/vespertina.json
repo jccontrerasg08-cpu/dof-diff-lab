@@ -1,0 +1,67 @@
+{
+  "notes": [
+    {
+      "canonical_url": "https://sidof.segob.gob.mx/notas/5794516",
+      "code": "5794516",
+      "has_document": false,
+      "has_html": true,
+      "has_image": true,
+      "issuer_primary": "ORGANISMOS DESCONCENTRADOS O DESCENTRALIZADOS",
+      "issuer_secondary": "INSTITUTO NACIONAL DE LOS PUEBLOS INDIGENAS",
+      "journal_code": "328645",
+      "page_end": 0,
+      "page_start": 2,
+      "record_sha256": "6091e2152c4f738acc435bbdf007bde1c16b05d76ff4864501e3e78b215c23eb",
+      "section": "UNICA",
+      "source_api_url": "https://sidof.segob.gob.mx/dof/sidof/notas/nota/5794516",
+      "source_id": "sidof",
+      "tags": [],
+      "title": "Nota DOF 5794516",
+      "title_available": false
+    },
+    {
+      "canonical_url": "https://sidof.segob.gob.mx/notas/5794517",
+      "code": "5794517",
+      "has_document": true,
+      "has_html": true,
+      "has_image": true,
+      "issuer_primary": "ORGANISMOS DESCONCENTRADOS O DESCENTRALIZADOS",
+      "issuer_secondary": "INSTITUTO NACIONAL DE LOS PUEBLOS INDIGENAS",
+      "journal_code": "328645",
+      "page_end": 0,
+      "page_start": 2,
+      "record_sha256": "33b04c3a63d9c0645866a88af650cee3d5223467131577786e5dc7241b91e185",
+      "section": "UNICA",
+      "source_api_url": "https://sidof.segob.gob.mx/dof/sidof/notas/nota/5794517",
+      "source_id": "sidof",
+      "tags": [
+        {
+          "confidence": "rule_match",
+          "evidence": "acuerdo",
+          "name": "document_type",
+          "rule_id": "document_type.acuerdo",
+          "rule_version": "1.5",
+          "value": "acuerdo"
+        },
+        {
+          "confidence": "low",
+          "evidence": "Acuerdo por el que se dan a conocer las direcciones específicas en las que se realizarán las Asambleas Regionales y Mesas de Trabajo del Proceso de Consulta Previa, Libre e Informada sobre la Propuesta de Iniciativa de Ley General de Derechos de los Pueblos Indígenas y Afromexicanos.",
+          "name": "topic",
+          "rule_id": "topic.other",
+          "rule_version": "1.5",
+          "value": "other"
+        }
+      ],
+      "title": "Acuerdo por el que se dan a conocer las direcciones específicas en las que se realizarán las Asambleas Regionales y Mesas de Trabajo del Proceso de Consulta Previa, Libre e Informada sobre la Propuesta de Iniciativa de Ley General de Derechos de los Pueblos Indígenas y Afromexicanos.",
+      "title_available": true
+    }
+  ],
+  "schema_version": "1.1",
+  "source": {
+    "edition": "vespertina",
+    "index_url": "https://sidof.segob.gob.mx/dof/sidof/notas/22-07-2026",
+    "name": "SIDOF open data",
+    "publication_date": "2026-07-22",
+    "source_id": "sidof"
+  }
+}

@@ -1,0 +1,59 @@
+{
+  "edition": "matutina",
+  "generated_at": "2026-12-26T17:01:35+00:00",
+  "insights": {
+    "by_document_type": {
+      "acuerdo": 4,
+      "aviso": 35,
+      "convenio": 5,
+      "decreto": 4,
+      "otro": 100,
+      "sentencia": 1
+    },
+    "by_issuer": {
+      "AVISOS JUDICIALES Y GENERALES": 32,
+      "BANCO DE MEXICO": 4,
+      "CONVOCATORIAS PARA CONCURSOS DE ADQUISICIONES, ARRENDAMIENTOS, OBRAS Y SERVICIOS DEL SECTOR PUBLICO": 92,
+      "INSTITUTO NACIONAL ELECTORAL": 2,
+      "ORGANO DE ADMINISTRACION JUDICIAL": 2,
+      "PRESIDENCIA DE LA REPUBLICA": 5,
+      "SECRETARIA DE DESARROLLO AGRARIO, TERRITORIAL Y URBANO": 5,
+      "SECRETARIA DE EDUCACION PUBLICA": 2,
+      "SECRETARIA DE HACIENDA Y CREDITO PUBLICO": 2,
+      "SECRETARIA DE MEDIO AMBIENTE Y RECURSOS NATURALES": 2,
+      "SECRETARIA DE SALUD": 3,
+      "SECRETARIA DE TURISMO": 3,
+      "SISTEMA NACIONAL PARA EL DESARROLLO INTEGRAL DE LA FAMILIA": 3,
+      "SUPREMA CORTE DE JUSTICIA DE LA NACION": 3,
+      "TRIBUNAL SUPERIOR AGRARIO": 2
+    },
+    "by_topic": {
+      "administrative_calendar": 2,
+      "electoral": 1,
+      "energy": 22,
+      "environment": 3,
+      "financial": 10,
+      "fiscal": 5,
+      "health": 5,
+      "intergovernmental": 5,
+      "judicial": 4,
+      "labor": 3,
+      "land": 4,
+      "other": 89,
+      "public_integrity": 1,
+      "transport": 2
+    }
+  },
+  "normalized_path": "data/normalized/2026-07-14/matutina.json",
+  "normalized_sha256": "eb0b1d046cf10736e0e4f522d65df0ae255f892976771eed89dd7c744c4e4e4f",
+  "note_count": 162,
+  "parser_version": "sidof-1.1",
+  "publication_date": "2026-07-14",
+  "schema_version": "1.1",
+  "source": {
+    "authority": "primary",
+    "source_id": "sidof",
+    "url": "https://sidof.segob.gob.mx/dof/sidof/notas/14-07-2026"
+  },
+  "status": "changed"
+}

@@ -1,46 +1,51 @@
 {
   "edition": "matutina",
-  "generated_at": "2026-08-21T16:53:42+00:00",
+  "generated_at": "2026-12-26T16:42:36+00:00",
   "insights": {
     "by_document_type": {
       "acuerdo": 3,
-      "aviso": 6,
+      "aviso": 62,
       "circular": 1,
       "convenio": 3,
       "decreto": 1,
       "otro": 4
     },
     "by_issuer": {
-      "BANCO DE MEXICO": 3,
-      "CONSEJO DE SALUBRIDAD GENERAL": 2,
-      "CONSEJO NACIONAL PARA PREVENIR LA DISCRIMINACION": 1,
-      "INSTITUTO MEXICANO DEL SEGURO SOCIAL": 1,
-      "PRESIDENCIA DE LA REPUBLICA": 1,
-      "SECRETARIA ANTICORRUPCION Y BUEN GOBIERNO": 1,
-      "SECRETARIA DE GOBERNACION": 3,
-      "SECRETARIA DE LAS MUJERES": 3,
-      "SECRETARIA DE SALUD": 2,
-      "SECRETARIA DEL TRABAJO Y PREVISION SOCIAL": 1
+      "AVISOS JUDICIALES Y GENERALES": 56,
+      "BANCO DE MEXICO": 4,
+      "CONSEJO DE SALUBRIDAD GENERAL": 3,
+      "CONSEJO NACIONAL PARA PREVENIR LA DISCRIMINACION": 2,
+      "INSTITUTO MEXICANO DEL SEGURO SOCIAL": 2,
+      "PRESIDENCIA DE LA REPUBLICA": 2,
+      "SECRETARIA ANTICORRUPCION Y BUEN GOBIERNO": 2,
+      "SECRETARIA DE GOBERNACION": 4,
+      "SECRETARIA DE LAS MUJERES": 4,
+      "SECRETARIA DE SALUD": 3,
+      "SECRETARIA DEL TRABAJO Y PREVISION SOCIAL": 2
     },
     "by_topic": {
-      "financial": 1,
+      "administrative_calendar": 1,
+      "administrative_organization": 1,
+      "financial": 3,
+      "gender": 3,
       "health": 3,
-      "other": 14
+      "intergovernmental": 3,
+      "judicial": 1,
+      "land": 1,
+      "other": 58,
+      "religious_affairs": 3
     }
   },
   "normalized_path": "data/normalized/2026-08-21/matutina.json",
-  "normalized_sha256": "e924cd3eb78fc1ca55c32a5e3a6018d953dad689e5253d7a218096586e65324e",
-  "note_count": 18,
-  "parser_version": "1.0",
+  "normalized_sha256": "580ae8239ab72641e5b7d20d80748953b61c9dd8491440c261ccfbbe8ac651aa",
+  "note_count": 84,
+  "parser_version": "sidof-1.1",
   "publication_date": "2026-08-21",
-  "schema_version": "1.0",
+  "schema_version": "1.1",
   "source": {
-    "content_type": "text/html",
-    "http_status": 200,
-    "index_url": "https://dof.gob.mx/index_113.php?year=2026&month=08&day=21",
-    "raw_retained": false,
-    "raw_sha256": "e35c669565762c6ec79e70bbd810d6b6ed735a775c6f31f8e89613fb3fef78a6",
-    "raw_size": 81380
+    "authority": "primary",
+    "source_id": "sidof",
+    "url": "https://sidof.segob.gob.mx/dof/sidof/notas/21-08-2026"
   },
   "status": "changed"
 }

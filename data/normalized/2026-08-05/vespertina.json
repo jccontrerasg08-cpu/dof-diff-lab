@@ -1,0 +1,67 @@
+{
+  "notes": [
+    {
+      "canonical_url": "https://sidof.segob.gob.mx/notas/5795596",
+      "code": "5795596",
+      "has_document": false,
+      "has_html": true,
+      "has_image": true,
+      "issuer_primary": "PODER JUDICIAL",
+      "issuer_secondary": "SUPREMA CORTE DE JUSTICIA DE LA NACION",
+      "journal_code": "328905",
+      "page_end": 0,
+      "page_start": 2,
+      "record_sha256": "7a76be4fa32ea8d25f284b48cb382063bd665e3fc7a9b8504ece933196d0ccc7",
+      "section": "UNICA",
+      "source_api_url": "https://sidof.segob.gob.mx/dof/sidof/notas/nota/5795596",
+      "source_id": "sidof",
+      "tags": [],
+      "title": "Nota DOF 5795596",
+      "title_available": false
+    },
+    {
+      "canonical_url": "https://sidof.segob.gob.mx/notas/5795597",
+      "code": "5795597",
+      "has_document": true,
+      "has_html": true,
+      "has_image": true,
+      "issuer_primary": "PODER JUDICIAL",
+      "issuer_secondary": "SUPREMA CORTE DE JUSTICIA DE LA NACION",
+      "journal_code": "328905",
+      "page_end": 0,
+      "page_start": 2,
+      "record_sha256": "ddda532c86bfc2a914f6ae4075bc34d55f86a580cb91069cd87a441fca8ba9a4",
+      "section": "UNICA",
+      "source_api_url": "https://sidof.segob.gob.mx/dof/sidof/notas/nota/5795597",
+      "source_id": "sidof",
+      "tags": [
+        {
+          "confidence": "low",
+          "evidence": "Reforma al Reglamento Orgánico de la Suprema Corte de Justicia de la Nación, de fecha catorce de julio de dos mil veintiséis, del Ministro Presidente de la Suprema Corte de Justicia de la Nación.",
+          "name": "document_type",
+          "rule_id": "document_type.other",
+          "rule_version": "1.5",
+          "value": "otro"
+        },
+        {
+          "confidence": "rule_match",
+          "evidence": "suprema corte",
+          "name": "topic",
+          "rule_id": "topic.judicial",
+          "rule_version": "1.5",
+          "value": "judicial"
+        }
+      ],
+      "title": "Reforma al Reglamento Orgánico de la Suprema Corte de Justicia de la Nación, de fecha catorce de julio de dos mil veintiséis, del Ministro Presidente de la Suprema Corte de Justicia de la Nación.",
+      "title_available": true
+    }
+  ],
+  "schema_version": "1.1",
+  "source": {
+    "edition": "vespertina",
+    "index_url": "https://sidof.segob.gob.mx/dof/sidof/notas/05-08-2026",
+    "name": "SIDOF open data",
+    "publication_date": "2026-08-05",
+    "source_id": "sidof"
+  }
+}

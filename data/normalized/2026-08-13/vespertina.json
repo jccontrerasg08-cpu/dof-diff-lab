@@ -1,0 +1,83 @@
+{
+  "notes": [
+    {
+      "canonical_url": "https://sidof.segob.gob.mx/notas/5796296",
+      "code": "5796296",
+      "has_document": false,
+      "has_html": true,
+      "has_image": true,
+      "issuer_primary": "PODER EJECUTIVO",
+      "issuer_secondary": "PRESIDENCIA DE LA REPUBLICA",
+      "journal_code": "329085",
+      "page_end": 0,
+      "page_start": 2,
+      "record_sha256": "29eaeba9ff8c1871ecc2e8687abbc9928b765f2f388c91573a67f517a5bd8de6",
+      "section": "UNICA",
+      "source_api_url": "https://sidof.segob.gob.mx/dof/sidof/notas/nota/5796296",
+      "source_id": "sidof",
+      "tags": [],
+      "title": "Nota DOF 5796296",
+      "title_available": false
+    },
+    {
+      "canonical_url": "https://sidof.segob.gob.mx/notas/5796297",
+      "code": "5796297",
+      "has_document": true,
+      "has_html": true,
+      "has_image": true,
+      "issuer_primary": "PODER EJECUTIVO",
+      "issuer_secondary": "PRESIDENCIA DE LA REPUBLICA",
+      "journal_code": "329085",
+      "page_end": 0,
+      "page_start": 2,
+      "record_sha256": "20de5314a05358c4b0e9e585e4c64ed742c39ce6ec2d92ba5d10842a50b69f50",
+      "section": "UNICA",
+      "source_api_url": "https://sidof.segob.gob.mx/dof/sidof/notas/nota/5796297",
+      "source_id": "sidof",
+      "tags": [
+        {
+          "confidence": "rule_match",
+          "evidence": "decreto",
+          "name": "document_type",
+          "rule_id": "document_type.decreto",
+          "rule_version": "1.5",
+          "value": "decreto"
+        },
+        {
+          "confidence": "rule_match",
+          "evidence": "adicionan",
+          "name": "signal",
+          "rule_id": "signal.possible_addition",
+          "rule_version": "1.5",
+          "value": "possible_addition"
+        },
+        {
+          "confidence": "rule_match",
+          "evidence": "derogan",
+          "name": "signal",
+          "rule_id": "signal.possible_repeal",
+          "rule_version": "1.5",
+          "value": "possible_repeal"
+        },
+        {
+          "confidence": "rule_match",
+          "evidence": "carreteras",
+          "name": "topic",
+          "rule_id": "topic.transport",
+          "rule_version": "1.5",
+          "value": "transport"
+        }
+      ],
+      "title": "Decreto por el que se reforman, adicionan y derogan diversas disposiciones del Reglamento de Tránsito en Carreteras y Puentes de Jurisdicción Federal.",
+      "title_available": true
+    }
+  ],
+  "schema_version": "1.1",
+  "source": {
+    "edition": "vespertina",
+    "index_url": "https://sidof.segob.gob.mx/dof/sidof/notas/13-08-2026",
+    "name": "SIDOF open data",
+    "publication_date": "2026-08-13",
+    "source_id": "sidof"
+  }
+}

@@ -1,0 +1,59 @@
+{
+  "edition": "matutina",
+  "generated_at": "2026-12-26T16:43:59+00:00",
+  "insights": {
+    "by_document_type": {
+      "acuerdo": 6,
+      "aviso": 24,
+      "circular": 6,
+      "convenio": 3,
+      "otro": 24,
+      "sentencia": 1
+    },
+    "by_issuer": {
+      "AVISOS JUDICIALES Y GENERALES": 21,
+      "BANCO DE MEXICO": 4,
+      "CENTRO FEDERAL DE CONCILIACION Y REGISTRO LABORAL": 2,
+      "COMISION FEDERAL DE ELECTRICIDAD": 2,
+      "CONSEJO DE SALUBRIDAD GENERAL": 2,
+      "CONVOCATORIAS PARA CONCURSOS DE PLAZAS VACANTES DEL SERVICIO PROFESIONAL DE CARRERA EN LA ADMINISTRACION PUBLICA FEDERAL": 17,
+      "INSTITUTO NACIONAL ELECTORAL": 2,
+      "SECRETARIA ANTICORRUPCION Y BUEN GOBIERNO": 7,
+      "SECRETARIA DE GOBERNACION": 4,
+      "SECRETARIA DE HACIENDA Y CREDITO PUBLICO": 3,
+      "SECRETARIA DE INFRAESTRUCTURA, COMUNICACIONES Y TRANSPORTES": 3,
+      "SECRETARIA DE RELACIONES EXTERIORES": 3,
+      "SECRETARIA DE SALUD": 4,
+      "SUPREMA CORTE DE JUSTICIA DE LA NACION": 2
+    },
+    "by_topic": {
+      "electoral": 1,
+      "energy": 2,
+      "environment": 4,
+      "financial": 3,
+      "fiscal": 4,
+      "foreign_affairs": 2,
+      "health": 7,
+      "intergovernmental": 3,
+      "judicial": 2,
+      "labor": 1,
+      "other": 29,
+      "public_integrity": 5,
+      "public_procurement": 1,
+      "religious_affairs": 3,
+      "transport": 2
+    }
+  },
+  "normalized_path": "data/normalized/2026-08-19/matutina.json",
+  "normalized_sha256": "8b98b2528f1e8265ed919f35bb66a7fad961500bfb9f5d71cfe94db7a3739868",
+  "note_count": 76,
+  "parser_version": "sidof-1.1",
+  "publication_date": "2026-08-19",
+  "schema_version": "1.1",
+  "source": {
+    "authority": "primary",
+    "source_id": "sidof",
+    "url": "https://sidof.segob.gob.mx/dof/sidof/notas/19-08-2026"
+  },
+  "status": "changed"
+}

@@ -1,0 +1,135 @@
+{
+  "notes": [
+    {
+      "canonical_url": "https://sidof.segob.gob.mx/notas/5797556",
+      "code": "5797556",
+      "has_document": false,
+      "has_html": true,
+      "has_image": true,
+      "issuer_primary": "PODER EJECUTIVO",
+      "issuer_secondary": "PRESIDENCIA DE LA REPUBLICA",
+      "journal_code": "329385",
+      "page_end": 0,
+      "page_start": 2,
+      "record_sha256": "731a598e245c3e309c650e0eaa2b969e143d552324b610a8c7e1983b1bac21ef",
+      "section": "UNICA",
+      "source_api_url": "https://sidof.segob.gob.mx/dof/sidof/notas/nota/5797556",
+      "source_id": "sidof",
+      "tags": [],
+      "title": "Nota DOF 5797556",
+      "title_available": false
+    },
+    {
+      "canonical_url": "https://sidof.segob.gob.mx/notas/5797557",
+      "code": "5797557",
+      "has_document": true,
+      "has_html": true,
+      "has_image": true,
+      "issuer_primary": "PODER EJECUTIVO",
+      "issuer_secondary": "PRESIDENCIA DE LA REPUBLICA",
+      "journal_code": "329385",
+      "page_end": 0,
+      "page_start": 2,
+      "record_sha256": "fcef8cd073cb1aa32bb7b74d602932b578546c2a556ffcb7ce0a37034e66266f",
+      "section": "UNICA",
+      "source_api_url": "https://sidof.segob.gob.mx/dof/sidof/notas/nota/5797557",
+      "source_id": "sidof",
+      "tags": [
+        {
+          "confidence": "rule_match",
+          "evidence": "decreto",
+          "name": "document_type",
+          "rule_id": "document_type.decreto",
+          "rule_version": "1.5",
+          "value": "decreto"
+        },
+        {
+          "confidence": "rule_match",
+          "evidence": "electricidad",
+          "name": "topic",
+          "rule_id": "topic.energy",
+          "rule_version": "1.5",
+          "value": "energy"
+        },
+        {
+          "confidence": "rule_match",
+          "evidence": "expropia",
+          "name": "topic",
+          "rule_id": "topic.land",
+          "rule_version": "1.5",
+          "value": "land"
+        },
+        {
+          "confidence": "rule_match",
+          "evidence": "puerto",
+          "name": "topic",
+          "rule_id": "topic.transport",
+          "rule_version": "1.5",
+          "value": "transport"
+        }
+      ],
+      "title": "Decreto por el que se expropia por causa de utilidad pública la superficie de 19- 74-73 hectáreas del ejido \"Polyuc\", municipio de Felipe Carrillo Puerto, estado de Quintana Roo, a favor de Tren Maya, S.A. de C.V., y de la Comisión Federal de Electricidad.",
+      "title_available": true
+    },
+    {
+      "canonical_url": "https://sidof.segob.gob.mx/notas/5797558",
+      "code": "5797558",
+      "has_document": true,
+      "has_html": true,
+      "has_image": true,
+      "issuer_primary": "PODER EJECUTIVO",
+      "issuer_secondary": "PRESIDENCIA DE LA REPUBLICA",
+      "journal_code": "329385",
+      "page_end": 0,
+      "page_start": 20,
+      "record_sha256": "c0caabb8fc2d411cdb3d28234c76047a416558a2d458680edb2c0316cfe1aa76",
+      "section": "UNICA",
+      "source_api_url": "https://sidof.segob.gob.mx/dof/sidof/notas/nota/5797558",
+      "source_id": "sidof",
+      "tags": [
+        {
+          "confidence": "low",
+          "evidence": "Fe de erratas relativa al numeral 5. Diagnóstico de la situación actual y visión de largo plazo del Programa Nacional de Seguridad Pública 2026-2030 (PNSP 2026-2030), publicado el 18 de mayo de 2026, en la edición matutina.",
+          "name": "document_type",
+          "rule_id": "document_type.other",
+          "rule_version": "1.5",
+          "value": "otro"
+        },
+        {
+          "confidence": "rule_match",
+          "evidence": "plazo",
+          "name": "signal",
+          "rule_id": "signal.contains_deadline",
+          "rule_version": "1.5",
+          "value": "contains_deadline"
+        },
+        {
+          "confidence": "rule_match",
+          "evidence": "fe de erratas",
+          "name": "signal",
+          "rule_id": "signal.correction",
+          "rule_version": "1.5",
+          "value": "correction"
+        },
+        {
+          "confidence": "low",
+          "evidence": "Fe de erratas relativa al numeral 5. Diagnóstico de la situación actual y visión de largo plazo del Programa Nacional de Seguridad Pública 2026-2030 (PNSP 2026-2030), publicado el 18 de mayo de 2026, en la edición matutina.",
+          "name": "topic",
+          "rule_id": "topic.other",
+          "rule_version": "1.5",
+          "value": "other"
+        }
+      ],
+      "title": "Fe de erratas relativa al numeral 5. Diagnóstico de la situación actual y visión de largo plazo del Programa Nacional de Seguridad Pública 2026-2030 (PNSP 2026-2030), publicado el 18 de mayo de 2026, en la edición matutina.",
+      "title_available": true
+    }
+  ],
+  "schema_version": "1.1",
+  "source": {
+    "edition": "vespertina",
+    "index_url": "https://sidof.segob.gob.mx/dof/sidof/notas/31-08-2026",
+    "name": "SIDOF open data",
+    "publication_date": "2026-08-31",
+    "source_id": "sidof"
+  }
+}

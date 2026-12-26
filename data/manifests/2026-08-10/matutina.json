@@ -1,0 +1,48 @@
+{
+  "edition": "matutina",
+  "generated_at": "2026-12-26T16:49:09+00:00",
+  "insights": {
+    "by_document_type": {
+      "acuerdo": 1,
+      "aviso": 51,
+      "convenio": 7,
+      "otro": 9
+    },
+    "by_issuer": {
+      "AVISOS JUDICIALES Y GENERALES": 46,
+      "BANCO DE MEXICO": 5,
+      "COMISION NACIONAL DE VIVIENDA": 2,
+      "INSTITUTO NACIONAL DE ESTADISTICA Y GEOGRAFIA": 2,
+      "SECRETARIA DE CULTURA": 2,
+      "SECRETARIA DE GOBERNACION": 5,
+      "SECRETARIA DE LAS MUJERES": 2,
+      "SECRETARIA DE SALUD": 3,
+      "SECRETARIA DE TURISMO": 2,
+      "SECRETARIA DEL TRABAJO Y PREVISION SOCIAL": 5,
+      "SISTEMA NACIONAL PARA EL DESARROLLO INTEGRAL DE LA FAMILIA": 4
+    },
+    "by_topic": {
+      "administrative_organization": 1,
+      "environment": 1,
+      "financial": 5,
+      "gender": 2,
+      "health": 2,
+      "intergovernmental": 7,
+      "labor": 2,
+      "other": 47,
+      "religious_affairs": 4
+    }
+  },
+  "normalized_path": "data/normalized/2026-08-10/matutina.json",
+  "normalized_sha256": "5ca68c6a7f1d252542ce7cc5bdc2cc69d6b987c8b7b812de80678f24ccf697da",
+  "note_count": 78,
+  "parser_version": "sidof-1.1",
+  "publication_date": "2026-08-10",
+  "schema_version": "1.1",
+  "source": {
+    "authority": "primary",
+    "source_id": "sidof",
+    "url": "https://sidof.segob.gob.mx/dof/sidof/notas/10-08-2026"
+  },
+  "status": "changed"
+}

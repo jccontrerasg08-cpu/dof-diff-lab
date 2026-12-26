@@ -1,32 +1,49 @@
 {
   "edition": "matutina",
-  "generated_at": "2026-09-01T01:18:48+00:00",
+  "generated_at": "2026-12-26T16:38:35+00:00",
   "insights": {
     "by_document_type": {
-      "decreto": 1,
-      "otro": 1
+      "acuerdo": 8,
+      "aviso": 48,
+      "circular": 1,
+      "otro": 9
     },
     "by_issuer": {
-      "PRESIDENCIA DE LA REPUBLICA": 2
+      "AVISOS JUDICIALES Y GENERALES": 48,
+      "BANCO DE MEXICO": 4,
+      "COMISION FEDERAL DE ELECTRICIDAD": 2,
+      "INSTITUTO NACIONAL ELECTORAL": 2,
+      "ORGANO DE ADMINISTRACION JUDICIAL": 5,
+      "SECRETARIA ANTICORRUPCION Y BUEN GOBIERNO": 3,
+      "SECRETARIA DE ENERGIA": 2,
+      "SECRETARIA DE SALUD": 3,
+      "SECRETARIA DEL TRABAJO Y PREVISION SOCIAL": 2,
+      "TRIBUNAL FEDERAL DE JUSTICIA ADMINISTRATIVA": 4
     },
     "by_topic": {
+      "data_protection": 1,
+      "electoral": 5,
       "energy": 1,
-      "other": 1
+      "environment": 1,
+      "financial": 3,
+      "health": 2,
+      "judicial": 7,
+      "other": 49,
+      "public_integrity": 2,
+      "public_procurement": 1,
+      "trade": 1
     }
   },
   "normalized_path": "data/normalized/2026-08-31/matutina.json",
-  "normalized_sha256": "3864cd8fbd0133798f38a3fdf14cf5b5bb83d409dd7a6879f0a87d8136372237",
-  "note_count": 2,
-  "parser_version": "1.1",
+  "normalized_sha256": "003acbbcda62cc72af327b051eefa4edeb5213cbf0104789282c8ca2f36db14c",
+  "note_count": 75,
+  "parser_version": "sidof-1.1",
   "publication_date": "2026-08-31",
   "schema_version": "1.1",
   "source": {
-    "content_type": "text/html",
-    "http_status": 200,
-    "index_url": "https://dof.gob.mx/index_113.php?year=2026&month=08&day=31",
-    "raw_retained": false,
-    "raw_sha256": "cc0e1505a8690b1296b8310b44db088d1865b236c8639270e7a88d488c9db131",
-    "raw_size": 52960
+    "authority": "primary",
+    "source_id": "sidof",
+    "url": "https://sidof.segob.gob.mx/dof/sidof/notas/31-08-2026"
   },
   "status": "changed"
 }

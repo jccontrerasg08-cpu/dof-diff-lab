@@ -1,0 +1,48 @@
+{
+  "edition": "matutina",
+  "generated_at": "2026-12-26T16:59:53+00:00",
+  "insights": {
+    "by_document_type": {
+      "acuerdo": 1,
+      "aviso": 23,
+      "circular": 1,
+      "convenio": 4,
+      "otro": 8,
+      "sentencia": 1
+    },
+    "by_issuer": {
+      "AVISOS JUDICIALES Y GENERALES": 22,
+      "BANCO DE MEXICO": 4,
+      "INSTITUTO MEXICANO DEL SEGURO SOCIAL": 2,
+      "INSTITUTO NACIONAL DE ESTADISTICA Y GEOGRAFIA": 3,
+      "SECRETARIA ANTICORRUPCION Y BUEN GOBIERNO": 2,
+      "SECRETARIA DE HACIENDA Y CREDITO PUBLICO": 4,
+      "SECRETARIA DE SALUD": 2,
+      "SECRETARIA DEL TRABAJO Y PREVISION SOCIAL": 2,
+      "SISTEMA NACIONAL PARA EL DESARROLLO INTEGRAL DE LA FAMILIA": 4,
+      "SUPREMA CORTE DE JUSTICIA DE LA NACION": 2
+    },
+    "by_topic": {
+      "financial": 5,
+      "fiscal": 5,
+      "health": 2,
+      "intergovernmental": 4,
+      "judicial": 1,
+      "labor": 1,
+      "other": 23,
+      "public_integrity": 1
+    }
+  },
+  "normalized_path": "data/normalized/2026-07-17/matutina.json",
+  "normalized_sha256": "e070fbbff1492cfb11bfb10eb695451032c55e283e094d52ef60e8faf06982d5",
+  "note_count": 47,
+  "parser_version": "sidof-1.1",
+  "publication_date": "2026-07-17",
+  "schema_version": "1.1",
+  "source": {
+    "authority": "primary",
+    "source_id": "sidof",
+    "url": "https://sidof.segob.gob.mx/dof/sidof/notas/17-07-2026"
+  },
+  "status": "changed"
+}

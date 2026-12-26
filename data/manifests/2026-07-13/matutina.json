@@ -1,0 +1,55 @@
+{
+  "edition": "matutina",
+  "generated_at": "2026-12-26T17:02:37+00:00",
+  "insights": {
+    "by_document_type": {
+      "acuerdo": 5,
+      "aviso": 47,
+      "convenio": 6,
+      "otro": 7,
+      "resolucion": 1,
+      "sentencia": 2
+    },
+    "by_issuer": {
+      "AVISOS JUDICIALES Y GENERALES": 44,
+      "BANCO DE MEXICO": 5,
+      "INSTITUTO NACIONAL ELECTORAL": 2,
+      "SECRETARIA DE DESARROLLO AGRARIO, TERRITORIAL Y URBANO": 4,
+      "SECRETARIA DE EDUCACION PUBLICA": 4,
+      "SECRETARIA DE HACIENDA Y CREDITO PUBLICO": 3,
+      "SECRETARIA DE INFRAESTRUCTURA, COMUNICACIONES Y TRANSPORTES": 2,
+      "SECRETARIA DE LAS MUJERES": 2,
+      "SECRETARIA DE MEDIO AMBIENTE Y RECURSOS NATURALES": 2,
+      "SECRETARIA DE SALUD": 3,
+      "SECRETARIA DE TURISMO": 2,
+      "SISTEMA NACIONAL PARA EL DESARROLLO INTEGRAL DE LA FAMILIA": 3,
+      "SUPREMA CORTE DE JUSTICIA DE LA NACION": 4
+    },
+    "by_topic": {
+      "data_protection": 1,
+      "electoral": 1,
+      "environment": 2,
+      "financial": 4,
+      "fiscal": 6,
+      "gender": 1,
+      "health": 2,
+      "intergovernmental": 6,
+      "judicial": 3,
+      "land": 3,
+      "other": 44,
+      "transport": 1
+    }
+  },
+  "normalized_path": "data/normalized/2026-07-13/matutina.json",
+  "normalized_sha256": "2113f1c7d0adeaf7e871f1226c53df90007bc79f19e5e4df25c3c1a44abac65c",
+  "note_count": 80,
+  "parser_version": "sidof-1.1",
+  "publication_date": "2026-07-13",
+  "schema_version": "1.1",
+  "source": {
+    "authority": "primary",
+    "source_id": "sidof",
+    "url": "https://sidof.segob.gob.mx/dof/sidof/notas/13-07-2026"
+  },
+  "status": "changed"
+}
