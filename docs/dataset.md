@@ -32,6 +32,10 @@ Esquema JSON (draft 2020-12): [`dataset.schema.json`](dataset.schema.json). Las 
 | `noms` | Claves de Normas Oficiales Mexicanas citadas en el texto (p. ej. `NOM-051-SCFI/SSA1-2010`). |
 | `cited_dof_dates` | Fechas (AAAA-MM-DD) de publicaciones anteriores del DOF que el texto cita, para enlazar una nota con lo que modifica. |
 
+## Notas sin texto completo
+
+Algunas notas no traen el cuerpo en la página HTML: las publicadas solo como imagen, las de más de 20 MB (por ejemplo, la LIGIE de 2020) y las que solo muestran el título (por ejemplo, la LIGIE de 2022, cuyo texto va en un anexo). Desde el 26-12-2026, junto al archivo del día se sube `AAAA-MM-DD.sin-texto.json` con una entrada por nota: `code`, `edition`, `title`, `reason` (`sin_html`, `mas_de_20_mb` o `solo_titulo`), `url` y `document_url` (la versión en Word que ofrece dof.gob.mx). Las notas `solo_titulo` siguen en el JSONL; las otras dos no. Los días capturados antes de esa fecha no tienen este índice.
+
 ## Cargarlo
 
 ```python

@@ -104,6 +104,18 @@ def main() -> None:
         assert without_html == ["1", "3"]
         assert len(failures) == 1 and failures[0].startswith("2:")
 
+        # Índice de notas sin texto completo: solo imagen, más de 20 MB y solo título
+        # (como la LIGIE de 2022, cuyo cuerpo es solo el encabezado).
+        (folder / "vespertina.json").write_text(json.dumps({"notes": [{"code": "4", "title": "Decreto por el que se expide la Ley."}]}), encoding="utf-8")
+        only_title = '<div id="DivDetalleNota"><div><h1>DECRETO por el que se expide la Ley</h1></div></div>'
+        fake_all = lambda url: SourceResponse(200, "text/html", "utf-8", url, only_title.encode()) if "codigo=4&" in url else fake(url)
+        missing: list[dict] = []
+        records_m, _, _ = fetch_day(day, root, fetcher=fake_all, missing=missing)
+        assert "4" in [r["code"] for r in records_m]  # se guarda igual en el dataset
+        assert {m["code"]: m["reason"] for m in missing} == {"1": "sin_html", "3": "mas_de_20_mb", "4": "solo_titulo"}
+        assert all(m["document_url"] == f"https://dof.gob.mx/nota_to_doc.php?codnota={m['code']}" for m in missing)
+        (folder / "vespertina.json").unlink()
+
         # Tres notas y ninguna con cuerpo: posible cambio de página, es falla.
         changed = lambda url: SourceResponse(200, "text/html", "utf-8", url, b"<html><div id='Nuevo'></div></html>")
         (folder / "vespertina.json").write_text(json.dumps({"notes": [{"code": c} for c in "789"]}), encoding="utf-8")
@@ -132,6 +144,14 @@ def main() -> None:
             assert (out / "2026-12-21.jsonl.gz").exists() is written, result
             if written:
                 (out / "2026-12-21.jsonl.gz").unlink()
+        # El índice sin-texto se escribe junto al archivo del día solo si hay notas sin texto.
+        def with_missing(*args, missing=None, **kwargs):
+            missing.append({"code": "1", "reason": "sin_html"})
+            return ([], ["1"], [])
+        fulltext.fetch_day = with_missing
+        out = root / "indice"
+        assert fulltext.main(["--date", "2026-12-21", "--root", str(root), "--output", str(out)]) == 0
+        assert json.loads((out / "2026-12-21.sin-texto.json").read_text(encoding="utf-8")) == [{"code": "1", "reason": "sin_html"}]
         # --mark-empty: el historial marca como hecho un día viejo sin notas.
         fulltext.fetch_day = lambda *args, **kwargs: ([], [], [])
         out = root / "vacio"
