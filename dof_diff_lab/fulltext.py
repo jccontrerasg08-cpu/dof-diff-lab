@@ -89,6 +89,11 @@ class _NoteParser(HTMLParser):
         self.depth = 0
         self.hidden = 0
         self.parts: list[str] = []
+        # Tablas del cuerpo como filas de celdas: en el texto cada celda queda en
+        # su propio renglón y no se distingue una observación de una descripción
+        # partida en dos párrafos.
+        self.open_tables: list[list[list[list[str]]]] = []
+        self.tables: list[list[list[str]]] = []
 
     def handle_starttag(self, tag: str, attrs: list[tuple[str, str | None]]) -> None:
         if tag in ("script", "style"):
@@ -103,26 +108,54 @@ class _NoteParser(HTMLParser):
             self.parts.append("\n")
         elif self.depth >= 2 and tag == "td":
             self.parts.append("\t")
+        if self.depth >= 2:
+            if tag == "table":
+                self.open_tables.append([])
+            elif tag == "tr" and self.open_tables:
+                self.open_tables[-1].append([])
+            elif tag in ("td", "th") and self.open_tables and self.open_tables[-1]:
+                self.open_tables[-1][-1].append([])
+            elif tag in _BLOCK_TAGS and (cell := self._cell()) is not None:
+                cell.append(" ")  # párrafos de una celda, separados
 
     def handle_endtag(self, tag: str) -> None:
         if tag in ("script", "style") and self.hidden:
             self.hidden -= 1
+        if tag == "table" and self.open_tables:
+            rows = [[" ".join("".join(cell).split()) for cell in row] for row in self.open_tables.pop()]
+            rows = [row for row in rows if any(row)]
+            # Solo tablas de verdad: dos filas y dos columnas como mínimo.
+            if len(rows) >= 2 and max(map(len, rows)) >= 2 and not any(DISCLAIMER in c for row in rows for c in row):
+                self.tables.append(rows)
         if tag == "div" and self.depth:
             self.depth -= 1
 
     def handle_data(self, data: str) -> None:
         if self.depth >= 2 and not self.hidden:
             self.parts.append(data)
+            if (cell := self._cell()) is not None:
+                cell.append(data)
+
+    def _cell(self) -> list[str] | None:
+        """Celda abierta de la tabla más interna, si la hay."""
+        if self.open_tables and self.open_tables[-1] and self.open_tables[-1][-1]:
+            return self.open_tables[-1][-1][-1]
+        return None
 
 
-def extract_note_text(html: str) -> str | None:
-    """Texto del cuerpo de la nota, o None si la página no trae cuerpo en HTML
-    (por ejemplo, notas publicadas solo como imagen)."""
+def extract_note(html: str) -> tuple[str | None, list[list[list[str]]]]:
+    """Texto del cuerpo de la nota (None si la página no trae cuerpo en HTML,
+    por ejemplo notas publicadas solo como imagen) y sus tablas, cada una como
+    lista de filas y cada fila como lista de celdas."""
     parser = _NoteParser()
     parser.feed(html)
     lines = (" ".join(line.split()) for line in "".join(parser.parts).splitlines())
     text = "\n".join(line for line in lines if line).split(DISCLAIMER, 1)[0].strip()
-    return text or None
+    return (text or None), (parser.tables if text else [])
+
+
+def extract_note_text(html: str) -> str | None:
+    return extract_note(html)[0]
 
 
 def _decode(response: SourceResponse) -> str:
@@ -152,7 +185,7 @@ def fetch_day(
             code = str(note["code"])
             url = note_url(code, publication_date)
             try:
-                text = extract_note_text(_decode(fetcher(url)))
+                text, tables = extract_note(_decode(fetcher(url)))
             except ResponseTooLarge:
                 # Notas de más de 20 MB (casi siempre anexos escaneados): no
                 # cambian al reintentar, así que no deben dejar el día sin subir.
@@ -182,6 +215,8 @@ def fetch_day(
                 "issuer_secondary": note.get("issuer_secondary"),
                 "url": url,
                 "text": text,
+                # Solo si la nota trae tablas: no agranda las demás líneas.
+                **({"tables": tables} if tables else {}),
                 **references(text),
                 "text_sha256": sha256(text.encode("utf-8")).hexdigest(),
             })

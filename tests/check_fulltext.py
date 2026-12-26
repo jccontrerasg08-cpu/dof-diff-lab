@@ -10,7 +10,7 @@ import tempfile
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 
 from dof_diff_lab.web_watch import ResponseTooLarge
-from dof_diff_lab.fulltext import references, extract_note_text, fetch_day, fetch_word, word_text, note_url, write_jsonl_gz
+from dof_diff_lab.fulltext import references, extract_note, extract_note_text, fetch_day, fetch_word, word_text, note_url, write_jsonl_gz
 from dof_diff_lab.web_watch import SourceError, SourceResponse
 
 # Misma forma que una nota real de dof.gob.mx (21/12/2026, código 5808277), recortada.
@@ -32,6 +32,14 @@ EMBEDDED = """<div id="DivDetalleNota"><!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4
 <div class="Texto"><span>la TIIE a 28 días fue de 6.5047%;</span><span> </span><span>a 91 días, 6.5391%.</span></div>
 </div></body></html><br/><table><tr><td>En el documento que usted está visualizando ...</td></tr></table></div>"""
 
+# Lista del art. 4 del decreto T-MEC (05/09/2022, código 5663487), recortada: la
+# descripción de 1901.90.04 viene en dos párrafos dentro de una sola celda.
+TABLE = """<div id="DivDetalleNota"><div><p>ARTÍCULO 4. La importación ...</p>
+<table><tr><td><p>Fracción</p></td><td><p>Descripción</p></td><td><p>Observaciones</p></td></tr>
+<tr><td><p>0105.11.03</p></td><td><p>Recién nacidos, de tres días o menos.</p></td><td><p>Únicamente cuando no necesiten alimento durante su transporte.</p></td></tr>
+<tr><td><p>1901.90.04</p></td><td><p>Preparaciones ... en la preparación de</p><p>alimentos o postres, por ejemplo.</p></td><td><p>&nbsp;</p></td></tr>
+<tr><td></td><td></td><td></td></tr></table></div></div>"""
+
 
 def main() -> None:
     text = extract_note_text(PAGE)
@@ -44,6 +52,16 @@ def main() -> None:
         "TASAS de interés interbancarias de equilibrio.\n"
         "la TIIE a 28 días fue de 6.5047%; a 91 días, 6.5391%."
     ), extract_note_text(EMBEDDED)
+    # Las tablas salen como filas de celdas; la del aviso legal y las de una fila no.
+    assert extract_note(PAGE)[1] == []
+    text, tables = extract_note(TABLE)
+    assert tables == [[
+        ["Fracción", "Descripción", "Observaciones"],
+        ["0105.11.03", "Recién nacidos, de tres días o menos.", "Únicamente cuando no necesiten alimento durante su transporte."],
+        ["1901.90.04", "Preparaciones ... en la preparación de alimentos o postres, por ejemplo.", ""],
+    ]], tables
+    # El texto no cambia (mismo text_sha256 que antes de guardar tablas).
+    assert text.splitlines()[-2:] == ["Preparaciones ... en la preparación de", "alimentos o postres, por ejemplo."], text
     for empty in ("<html><body>sin cuerpo</body></html>", '<div id="DivDetalleNota"> solo título </div>'):
         assert extract_note_text(empty) is None
 
@@ -97,7 +115,8 @@ def main() -> None:
         # El registro coincide con el esquema publicado en docs/dataset.schema.json.
         import re
         schema = json.loads((Path(__file__).resolve().parents[1] / "docs" / "dataset.schema.json").read_text(encoding="utf-8"))
-        assert set(records[0]) == set(schema["required"]) == set(schema["properties"])
+        # «tables» es opcional: solo va en las notas que traen tablas.
+        assert set(records[0]) == set(schema["required"]) == set(schema["properties"]) - {"tables"}
         for key, rule in schema["properties"].items():
             if "pattern" in rule:
                 assert re.match(rule["pattern"], records[0][key]), key

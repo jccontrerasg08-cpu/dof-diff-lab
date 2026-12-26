@@ -28,6 +28,7 @@ Esquema JSON (draft 2020-12): [`dataset.schema.json`](dataset.schema.json). Las 
 | `url` | Página oficial de la nota en `dof.gob.mx`. |
 | `text` | Texto del cuerpo, un párrafo por línea, sin el aviso legal del pie. |
 | `text_sha256` | SHA-256 del texto, para verificar integridad. |
+| `tables` | Solo en notas con tablas: cada tabla como lista de filas y cada fila como lista de celdas, con los párrafos de una celda unidos por un espacio. Sirve para leer listas de fracciones sin confundir una observación con una descripción partida en dos renglones. No cambia `text` ni `text_sha256`. Los días capturados antes del 26-12-2026 no lo traen hasta que se vuelvan a procesar. |
 | `tariff_items` | Fracciones arancelarias de la TIGIE citadas en el texto (8 dígitos, p. ej. `8471.30.01`). |
 | `noms` | Claves de Normas Oficiales Mexicanas citadas en el texto (p. ej. `NOM-051-SCFI/SSA1-2010`). |
 | `cited_dof_dates` | Fechas (AAAA-MM-DD) de publicaciones anteriores del DOF que el texto cita, para enlazar una nota con lo que modifica. |
