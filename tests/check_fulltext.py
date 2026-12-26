@@ -58,6 +58,21 @@ def main() -> None:
         "cited_dof_dates": ["2022-06-07"],
     }, refs
 
+    # Casos reales de notas del DOF (código entre paréntesis) y negativos.
+    real = references(
+        "excepto lo comprendido en la fracción arancelaria 8414.30.06.\n00\n"  # fin de oración (5608676)
+        "y 8701.94.05.00.\n"  # NICO con puntos (5608676)
+        "Pza 1.2345.67.89 y 12345.67.89\n"  # números más largos: no son fracciones
+        "conforme a la NOM-08-TUR-2002 y la NOM-012-SCT-2-2017\n"  # NOM de dos dígitos y con guion
+        "NOM-016- trunca\n"  # NOM incompleta: no cuenta
+        "publicado en el DOF el 24 de marzo de 2020 (5595832); "
+        "en el Diario Oficial de la Federación, el día 29 de diciembre del 2022 (5745680); "
+        "entrará en vigor el 1o. de julio de 2020, según el DOF el 1o. de julio de 2020; "
+        "el 31 de junio de 2020 en el DOF no existe."
+    )
+    assert real["tariff_items"] == ["8414.30.06", "8701.94.05"], real
+    assert real["noms"] == ["NOM-012-SCT-2-2017", "NOM-08-TUR-2002"], real
+    assert real["cited_dof_dates"] == ["2020-03-24", "2020-07-01", "2022-12-29"], real
     day = date(2026, 12, 21)
     assert note_url("5808277", day) == "https://dof.gob.mx/nota_detalle.php?codigo=5808277&fecha=21/12/2026"
     with tempfile.TemporaryDirectory() as tmp:

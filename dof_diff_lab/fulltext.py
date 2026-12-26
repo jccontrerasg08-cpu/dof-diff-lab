@@ -29,15 +29,22 @@ _BLOCK_TAGS = {"p", "br", "div", "tr", "table", "h1", "h2", "h3", "h4", "h5", "h
 # Fracción arancelaria de la TIGIE (8 dígitos, p. ej. 8471.30.01) y clave de
 # Norma Oficial Mexicana o su proyecto (p. ej. NOM-051-SCFI/SSA1-2010,
 # NOM-EM-001-SE-2026, PROY-NOM-019-SICT2/2026).
-_TARIFF_ITEM = re.compile(r"(?<![\d.])\d{4}\.\d{2}\.\d{2}(?![\d.])")
-_NOM = re.compile(r"\b(?:PROY-)?NOM-(?:EM-)?\d{3}-[A-Z0-9]+(?:/[A-Z0-9]+)*[-/]\d{4}\b")
+# La fracción puede cerrar una oración ("fracción arancelaria 8414.30.06.") o
+# venir como NICO con puntos ("8701.94.05.00"): en ambos casos cuenta la
+# fracción; lo que no cuenta es un número más largo (p. ej. 1.2345.67.89).
+_TARIFF_ITEM = re.compile(r"(?<![\d.])(\d{4}\.\d{2}\.\d{2})(?:\.\d{2})?(?!\d|\.\d)")
+# Las NOM anteriores a 2000 usan dos dígitos (NOM-08-TUR-2002) y algunas llevan
+# guion dentro del emisor (NOM-012-SCT-2-2017).
+_NOM = re.compile(r"\b(?:PROY-)?NOM-(?:EM-)?\d{2,3}-[A-Z0-9]+(?:[/-][A-Z0-9]+)*?[-/](?:19|20)\d{2}\b")
 
 # Fechas de publicaciones anteriores citadas como "Diario Oficial de la
 # Federación el 7 de junio de 2022", para enlazar una nota con las que modifica.
 _MONTHS = ("enero", "febrero", "marzo", "abril", "mayo", "junio", "julio", "agosto",
            "septiembre", "octubre", "noviembre", "diciembre")
+# También "en el DOF el 5 de septiembre de 2022", "1o. de julio" y "del 2022".
 _DOF_DATE = re.compile(
-    r"Diario Oficial de la Federaci[oó]n[^.;]{0,40}?\b(\d{1,2}) de (" + "|".join(_MONTHS) + r") de (\d{4})",
+    r"(?:Diario Oficial de la Federaci[oó]n|\bDOF\b)[^.;]{0,40}?\b(\d{1,2})(?:o|º|°)?\.? de ("
+    + "|".join(_MONTHS) + r") (?:de |del )?(\d{4})",
     re.IGNORECASE,
 )
 
