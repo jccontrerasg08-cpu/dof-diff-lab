@@ -14,6 +14,7 @@ ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT))
 
 from dof_diff_lab.web_watch import (
+    ResponseTooLarge,
     SOURCES,
     SourceError,
     SourceResponse,
@@ -149,6 +150,17 @@ def main() -> None:
         sleeper=sleeps.append,
     )
     assert fetched.status == 200 and attempts == [12, 12] and sleeps == [1.0]
+
+    # Tope por llamada: la versión en Word acepta más que una página (20 MB).
+    from dof_diff_lab.web_watch import _fetch_url
+    big = lambda _request, timeout: Response(body=b"x" * 11)
+    try:
+        _fetch_url(HTML_SOURCE.url, timeout=5, attempts=1, opener=big, max_bytes=10)
+    except ResponseTooLarge:
+        pass
+    else:
+        raise AssertionError("a body over max_bytes must be rejected")
+    assert len(_fetch_url(HTML_SOURCE.url, timeout=5, attempts=1, opener=big, max_bytes=11).body) == 11
 
     for invalid_timeout in (0, 121, True):
         try:

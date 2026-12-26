@@ -201,6 +201,9 @@ def _note_missing(missing: list[dict[str, object]] | None, note: dict, code: str
                         "url": url, "document_url": document_url(code)})
 
 
+# Las LIGIE y otros anexos grandes pasan de los 20 MB de una página; el Word
+# se acepta hasta 100 MB (cada release de GitHub admite archivos de 2 GB).
+MAX_WORD_BYTES = 100 * 1024 * 1024
 # Los .doc de Word 97-2003 empiezan con la firma OLE.
 _OLE_MAGIC = b"\xd0\xcf\x11\xe0\xa1\xb1\x1a\xe1"
 
@@ -208,7 +211,7 @@ _OLE_MAGIC = b"\xd0\xcf\x11\xe0\xa1\xb1\x1a\xe1"
 def fetch_word(
     missing: list[dict[str, object]],
     path: Path,
-    fetcher: Callable[[str], SourceResponse] = lambda url: _fetch_url(url, timeout=60, attempts=2),
+    fetcher: Callable[[str], SourceResponse] = lambda url: _fetch_url(url, timeout=120, attempts=2, max_bytes=MAX_WORD_BYTES),
 ) -> int:
     """Baja la versión en Word de cada nota sin texto completo y las guarda en
     un zip. Marca en cada entrada ``word_file`` (nombre dentro del zip, o None

@@ -277,6 +277,7 @@ def _fetch_url(
     opener: Callable[..., object] | None = None,
     sleeper: Callable[[float], None] = time.sleep,
     legacy_tls: bool = False,
+    max_bytes: int = MAX_RESPONSE_BYTES,
 ) -> SourceResponse:
     request_url = _official_https_url(url)
     if request_url is None:
@@ -303,7 +304,7 @@ def _fetch_url(
                 status = response.status
                 content_type = response.headers.get_content_type().lower()
                 charset = response.headers.get_content_charset()
-                body = response.read(MAX_RESPONSE_BYTES + 1)
+                body = response.read(max_bytes + 1)
             break
         except HTTPError as exc:
             if exc.code not in (408, 425, 429) and not 500 <= exc.code <= 599:
@@ -327,8 +328,8 @@ def _fetch_url(
         raise SourceError("invalid final response URL") from exc
     if _official_https_url(final_url) is None:
         raise SourceError(f"redirected to a non-official URL: {final_url}")
-    if len(body) > MAX_RESPONSE_BYTES:
-        raise ResponseTooLarge(f"response exceeds {MAX_RESPONSE_BYTES} bytes")
+    if len(body) > max_bytes:
+        raise ResponseTooLarge(f"response exceeds {max_bytes} bytes")
     return SourceResponse(status, content_type, charset, final_url, body)
 
 
