@@ -97,6 +97,11 @@ jobs:
               --title "Texto completo DOF ${day:0:7}" \
               --notes "Un archivo JSONL comprimido por día con el texto de cada nota, tomado de dof.gob.mx. Derivado técnico: la fuente oficial es la publicación en el DOF."
             gh release upload "$tag" "$file" --clobber
+            # Índice del mes sin texto ni tablas, para buscar en muchos días sin bajar cada uno.
+            month_index="tmp/texto/${day:0:7}.indice.jsonl.gz"
+            [[ -f "$month_index" ]] || gh release download "$tag" -p "${day:0:7}.indice.jsonl.gz" -D tmp/texto 2>/dev/null || true
+            python3 -m dof_diff_lab.month_index --index "$month_index" --day-file "$file" --date "$day"
+            gh release upload "$tag" "$month_index" --clobber
             # Notas sin texto completo (solo imagen, muy grandes o solo título).
             index="tmp/texto/${day}.sin-texto.json"
             [[ -s "$index" ]] && gh release upload "$tag" "$index" --clobber

@@ -33,6 +33,10 @@ Esquema JSON (draft 2020-12): [`dataset.schema.json`](dataset.schema.json). Las 
 | `noms` | Claves de Normas Oficiales Mexicanas citadas en el texto (p. ej. `NOM-051-SCFI/SSA1-2010`). |
 | `cited_dof_dates` | Fechas (AAAA-MM-DD) de publicaciones anteriores del DOF que el texto cita, para enlazar una nota con lo que modifica. |
 
+## Índice mensual
+
+Desde el 27-12-2026 cada release `texto-AAAA-MM` trae también `AAAA-MM.indice.jsonl.gz`: todas las notas del mes con los mismos campos del archivo del día, menos `text` y `tables`. Sirve para buscar por fecha, tema, emisor, fracción o título en un rango largo sin bajar el texto de cada día; para leer una nota, baja el archivo de su día y compara `text_sha256`. Se rehace cada vez que se sube un día: las notas de esa fecha se reemplazan, no se duplican. Los meses anteriores solo traen los días subidos desde esa fecha.
+
 ## Segunda lectura con IA (opcional)
 
 Si el repositorio tiene el secreto `GEMINI_API_KEY`, el monitor diario sube también `AAAA-MM-DD.revision-ia.json`: hasta 40 notas del día revisadas con Gemini (plan gratis), primero las que citan fracciones y luego las de tema `other`. Por nota trae `suggested_topic` (tema sugerido cuando las reglas dijeron `other`) y, si difieren, `tariff_items_only_in_capture` y `tariff_items_only_in_ai` (solo fracciones que aparecen literalmente en el texto), `ai_summary` (qué hace la nota, en una o dos oraciones) y `ai_changes` (cambios de arancel con `tariff_item`, `before`, `after` y, si la hay, `effective`; solo se guardan si la fracción y las tasas aparecen tal cual en el texto). Son sugerencias para revisión humana: no cambian `text`, `tags` ni `tariff_items` del archivo del día, y no deben usarse como dato oficial.
