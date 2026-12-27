@@ -142,6 +142,7 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
           PUBLICATION_DATE: ${{ needs.capture.outputs.publication_date }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
         run: |
           failed=0
           for dir in $(ls -d data/normalized/*/ | tail -n 7); do
@@ -167,6 +168,11 @@ jobs:
             # Texto de esos Word (LibreOffice), aparte del archivo del día.
             word_text="tmp/texto/${day}.word.jsonl.gz"
             [[ -s "$word_text" ]] && gh release upload "$tag" "$word_text" --clobber
+            # Segunda lectura con Gemini (sugerencias para revisión, no datos
+            # oficiales). Solo corre si existe el secreto GEMINI_API_KEY.
+            python3 -m dof_diff_lab.ai_review --date "$day" || true
+            review="tmp/texto/${day}.revision-ia.json"
+            [[ -s "$review" ]] && gh release upload "$tag" "$review" --clobber
           done
           if [[ "$failed" != 0 ]]; then
             echo "Una o más notas quedaron sin texto; las demás sí se subieron." >&2

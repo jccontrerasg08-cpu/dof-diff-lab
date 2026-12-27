@@ -1,0 +1,69 @@
+from __future__ import annotations
+
+from datetime import date
+import gzip
+import json
+import os
+from pathlib import Path
+import sys
+import tempfile
+
+sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+
+from dof_diff_lab import ai_review
+from dof_diff_lab.ai_review import pick, review
+
+
+def note(code, text, items=(), topic="trade"):
+    return {"code": code, "title": f"Nota {code}", "text": text, "tariff_items": list(items),
+            "tags": [{"name": "topic", "value": topic}]}
+
+
+def main() -> None:
+    notes = [note("1", "Se modifica la 0101.21.01 y la 0201.10.01.", ["0101.21.01", "0201.10.01"]),
+             note("2", "Aviso de licitación de obra.", topic="other"),
+             note("3", "Acuerdo de salud.", topic="health")]
+    # Primero las que citan fracciones, luego las de tema «other»; nunca las demás.
+    assert [n["code"] for n in pick(notes)] == ["1", "2"]
+    assert [n["code"] for n in pick(notes, limit=1)] == ["1"]
+
+    answers = {
+        "Nota 1": {"topic": "trade", "tariff_items": ["0101.21.01", "9999.99.99"]},  # 9999 no está en el texto
+        "Nota 2": {"topic": "public_procurement", "tariff_items": []},
+    }
+    ask = lambda prompt: next(a for t, a in answers.items() if t in prompt)
+    rows = review(notes, ask)
+    assert rows == [
+        {"code": "1", "title": "Nota 1", "tariff_items_only_in_capture": ["0201.10.01"], "tariff_items_only_in_ai": []},
+        {"code": "2", "title": "Nota 2", "suggested_topic": "public_procurement"},
+    ], rows
+    # Si Gemini coincide, no hay fila; un tema fuera de la lista se ignora; un error queda anotado.
+    assert review([notes[0]], lambda p: {"topic": "trade", "tariff_items": ["0101.21.01", "0201.10.01"]}) == []
+    assert review([notes[1]], lambda p: {"topic": "inventado", "tariff_items": []}) == []
+    def boom(prompt):
+        raise TimeoutError
+    assert review([notes[1]], boom) == [{"code": "2", "error": "TimeoutError"}]
+
+    # Sin clave no hace nada ni escribe archivo; con clave escribe el archivo de revisión.
+    with tempfile.TemporaryDirectory() as tmp:
+        folder = Path(tmp)
+        with gzip.open(folder / "2026-12-22.jsonl.gz", "wt", encoding="utf-8") as out:
+            for n in notes:
+                out.write(json.dumps(n) + "\n")
+        os.environ.pop("GEMINI_API_KEY", None)
+        assert ai_review.main(["--date", "2026-12-22", "--input", tmp]) == 0
+        assert not (folder / "2026-12-22.revision-ia.json").exists()
+        real = ai_review.gemini
+        ai_review.gemini = lambda key, model: ask
+        os.environ["GEMINI_API_KEY"] = "x"
+        try:
+            assert ai_review.main(["--date", "2026-12-22", "--input", tmp]) == 0
+        finally:
+            ai_review.gemini = real
+            os.environ.pop("GEMINI_API_KEY")
+        data = json.loads((folder / "2026-12-22.revision-ia.json").read_text(encoding="utf-8"))
+        assert data["notas"] == rows and "no son datos oficiales" in data["aviso"]
+
+
+if __name__ == "__main__":
+    main()
