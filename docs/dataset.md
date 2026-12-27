@@ -33,6 +33,10 @@ Esquema JSON (draft 2020-12): [`dataset.schema.json`](dataset.schema.json). Las 
 | `noms` | Claves de Normas Oficiales Mexicanas citadas en el texto (p. ej. `NOM-051-SCFI/SSA1-2010`). |
 | `cited_dof_dates` | Fechas (AAAA-MM-DD) de publicaciones anteriores del DOF que el texto cita, para enlazar una nota con lo que modifica. |
 
+## Segunda lectura con IA (opcional)
+
+Si el repositorio tiene el secreto `GEMINI_API_KEY`, el monitor diario sube también `AAAA-MM-DD.revision-ia.json`: hasta 40 notas del día revisadas con Gemini (plan gratis), primero las que citan fracciones y luego las de tema `other`. Por nota trae `suggested_topic` (tema sugerido cuando las reglas dijeron `other`) y, si difieren, `tariff_items_only_in_capture` y `tariff_items_only_in_ai` (solo fracciones que aparecen literalmente en el texto). Son sugerencias para revisión humana: no cambian `text`, `tags` ni `tariff_items` del archivo del día, y no deben usarse como dato oficial.
+
 ## Notas sin texto completo
 
 Algunas notas no traen el cuerpo en la página HTML: las publicadas solo como imagen, las de más de 20 MB y las que solo muestran el título (por ejemplo, la LIGIE de 2022, cuyo texto va en un anexo). Desde el 26-12-2026, junto al archivo del día se sube `AAAA-MM-DD.sin-texto.json` con una entrada por nota: `code`, `edition`, `title`, `reason` (`sin_html`, `mas_de_20_mb` o `solo_titulo`), `url` y `document_url` (la versión en Word que ofrece dof.gob.mx). Las notas `solo_titulo` siguen en el JSONL; las otras dos no. El índice se sube siempre junto al archivo del día, aunque esté vacío (`[]`). Los días capturados antes no lo tienen: el historial los vuelve a procesar, unos 60 por corrida diaria, cuando ya no quedan fechas sin texto.
