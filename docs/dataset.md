@@ -35,7 +35,7 @@ Esquema JSON (draft 2020-12): [`dataset.schema.json`](dataset.schema.json). Las 
 
 ## Segunda lectura con IA (opcional)
 
-Si el repositorio tiene el secreto `GEMINI_API_KEY`, el monitor diario sube también `AAAA-MM-DD.revision-ia.json`: hasta 40 notas del día revisadas con Gemini (plan gratis), primero las que citan fracciones y luego las de tema `other`. Por nota trae `suggested_topic` (tema sugerido cuando las reglas dijeron `other`) y, si difieren, `tariff_items_only_in_capture` y `tariff_items_only_in_ai` (solo fracciones que aparecen literalmente en el texto). Son sugerencias para revisión humana: no cambian `text`, `tags` ni `tariff_items` del archivo del día, y no deben usarse como dato oficial.
+Si el repositorio tiene el secreto `GEMINI_API_KEY`, el monitor diario sube también `AAAA-MM-DD.revision-ia.json`: hasta 40 notas del día revisadas con Gemini (plan gratis), primero las que citan fracciones y luego las de tema `other`. Por nota trae `suggested_topic` (tema sugerido cuando las reglas dijeron `other`) y, si difieren, `tariff_items_only_in_capture` y `tariff_items_only_in_ai` (solo fracciones que aparecen literalmente en el texto), `ai_summary` (qué hace la nota, en una o dos oraciones) y `ai_changes` (cambios de arancel con `tariff_item`, `before`, `after` y, si la hay, `effective`; solo se guardan si la fracción y las tasas aparecen tal cual en el texto). Son sugerencias para revisión humana: no cambian `text`, `tags` ni `tariff_items` del archivo del día, y no deben usarse como dato oficial.
 
 ## Notas sin texto completo
 

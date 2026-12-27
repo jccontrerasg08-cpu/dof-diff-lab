@@ -1,8 +1,10 @@
 """Segunda lectura con Gemini: sugerencias marcadas, nunca datos oficiales.
 
 Lee el archivo de texto de un día (AAAA-MM-DD.jsonl.gz) y, para pocas notas,
-le pide a Gemini dos cosas: el tema de la nota (solo si las reglas dijeron
-«other») y las fracciones arancelarias que cita (solo si la nota trae alguna).
+le pide a Gemini, en una sola consulta: el tema de la nota (se usa solo si las
+reglas dijeron «other»), las fracciones que cita, un resumen corto y los cambios
+de arancel que hace. Los cambios solo se guardan si su fracción y sus tasas
+aparecen tal cual en el texto.
 Escribe AAAA-MM-DD.revision-ia.json con lo que Gemini sugiere y en qué difiere
 de la captura. No cambia el archivo del día, ni el texto, ni las etiquetas: es
 una lista para que una persona revise.
@@ -31,11 +33,16 @@ TOPICS = ("administrative_calendar", "administrative_organization", "data_protec
           "intergovernmental", "judicial", "labor", "land", "public_integrity", "public_procurement",
           "religious_affairs", "standards", "trade", "transport", "other")
 PROMPT = (
-    "Eres un verificador de capturas del Diario Oficial de la Federación de México. Responde solo JSON con dos "
-    "claves: \"topic\" (una de: {topics}) y \"tariff_items\" (lista de fracciones arancelarias de 8 dígitos con "
-    "formato 0000.00.00 que el texto cita; lista vacía si no cita ninguna). No inventes fracciones.\n\n"
+    "Eres un verificador de capturas del Diario Oficial de la Federación de México. Responde solo JSON con estas "
+    "claves: \"topic\" (una de: {topics}); \"tariff_items\" (lista de fracciones arancelarias de 8 dígitos con "
+    "formato 0000.00.00 que el texto cita; lista vacía si no cita ninguna); \"summary\" (qué hace la nota, en "
+    "una o dos oraciones en español, sin opinar); y \"changes\" (lista de cambios de arancel que la nota hace, "
+    "cada uno con \"tariff_item\", \"before\" y \"after\" copiados tal cual del texto, y \"effective\" si el texto "
+    "da la fecha de entrada en vigor; lista vacía si no cambia aranceles). No inventes fracciones, tasas ni "
+    "fechas: copia solo lo que está en el texto.\n\n"
     "Título: {title}\n\nTexto:\n{text}"
 )
+MAX_SUMMARY = 400
 
 Ask = Callable[[str], dict]
 
@@ -87,9 +94,29 @@ def review(notes: list[dict], ask: Ask) -> list[dict]:
             if ours - theirs or theirs - ours:
                 row["tariff_items_only_in_capture"] = sorted(ours - theirs)
                 row["tariff_items_only_in_ai"] = sorted(theirs - ours)
+        summary = answer.get("summary")
+        if isinstance(summary, str) and summary.strip():
+            row["ai_summary"] = " ".join(summary.split())[:MAX_SUMMARY]
+        changes = _verified_changes(answer.get("changes"), note["text"])
+        if changes:
+            row["ai_changes"] = changes
         if len(row) > 2:
             rows.append(row)
     return rows
+
+
+def _verified_changes(changes: object, text: str) -> list[dict]:
+    """Solo los cambios cuya fracción y tasas aparecen literalmente en el texto: lo demás se descarta."""
+    kept = []
+    for change in changes if isinstance(changes, list) else []:
+        if not isinstance(change, dict):
+            continue
+        values = [change.get(k) for k in ("tariff_item", "before", "after")]
+        if all(isinstance(v, str) and v.strip() and v.strip() in text for v in values):
+            effective = change.get("effective")
+            kept.append({"tariff_item": values[0].strip(), "before": values[1].strip(), "after": values[2].strip(),
+                         **({"effective": effective.strip()} if isinstance(effective, str) and effective.strip() in text else {})})
+    return kept
 
 
 def main(argv: list[str] | None = None) -> int:

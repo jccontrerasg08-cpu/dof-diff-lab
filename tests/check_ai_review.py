@@ -44,6 +44,17 @@ def main() -> None:
         raise TimeoutError
     assert review([notes[1]], boom) == [{"code": "2", "error": "TimeoutError"}]
 
+    # Resumen y cambios de arancel: solo se guardan cambios cuya fracción y tasas están en el texto.
+    decree = note("4", "Se modifica la fracción 0101.21.01 de Exento a 10%, a partir del 1 de enero de 2027.", ["0101.21.01"])
+    answer = {"topic": "trade", "tariff_items": ["0101.21.01"], "summary": "  Sube el arancel   del caballo. ",
+              "changes": [{"tariff_item": "0101.21.01", "before": "Exento", "after": "10%", "effective": "1 de enero de 2027"},
+                          {"tariff_item": "0101.21.01", "before": "5%", "after": "10%"},  # 5% no está en el texto
+                          "basura"]}
+    assert review([decree], lambda p: answer) == [{
+        "code": "4", "title": "Nota 4", "ai_summary": "Sube el arancel del caballo.",
+        "ai_changes": [{"tariff_item": "0101.21.01", "before": "Exento", "after": "10%", "effective": "1 de enero de 2027"}],
+    }]
+
     # Sin clave no hace nada ni escribe archivo; con clave escribe el archivo de revisión.
     with tempfile.TemporaryDirectory() as tmp:
         folder = Path(tmp)
