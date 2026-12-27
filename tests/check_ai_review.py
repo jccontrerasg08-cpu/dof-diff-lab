@@ -42,7 +42,7 @@ def main() -> None:
     assert review([notes[1]], lambda p: {"topic": "inventado", "tariff_items": []}) == []
     def boom(prompt):
         raise TimeoutError
-    assert review([notes[1]], boom) == [{"code": "2", "error": "TimeoutError"}]
+    assert review([notes[1]], boom) == [{"code": "2", "error": "TimeoutError: "}]
 
     # Resumen y cambios de arancel: solo se guardan cambios cuya fracción y tasas están en el texto.
     decree = note("4", "Se modifica la fracción 0101.21.01 de Exento a 10%, a partir del 1 de enero de 2027.", ["0101.21.01"])
