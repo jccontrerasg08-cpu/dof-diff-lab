@@ -1,0 +1,130 @@
+{
+  "notes": [
+    {
+      "canonical_url": "https://sidof.segob.gob.mx/notas/5787116",
+      "code": "5787116",
+      "has_document": false,
+      "has_html": true,
+      "has_image": true,
+      "issuer_primary": "PODER EJECUTIVO",
+      "issuer_secondary": "SECRETARIA DE ENERGIA",
+      "journal_code": "327245",
+      "page_end": 0,
+      "page_start": 2,
+      "record_sha256": "dec5dc86d2d07efdbdf689dcdda88da0d93f84e5a3c971fae40d16f49ade1bdc",
+      "section": "UNICA",
+      "source_api_url": "https://sidof.segob.gob.mx/dof/sidof/notas/nota/5787116",
+      "source_id": "sidof",
+      "tags": [],
+      "title": "Nota DOF 5787116",
+      "title_available": false
+    },
+    {
+      "canonical_url": "https://sidof.segob.gob.mx/notas/5787117",
+      "code": "5787117",
+      "has_document": true,
+      "has_html": true,
+      "has_image": true,
+      "issuer_primary": "PODER EJECUTIVO",
+      "issuer_secondary": "SECRETARIA DE ENERGIA",
+      "journal_code": "327245",
+      "page_end": 0,
+      "page_start": 2,
+      "record_sha256": "1c16d55b63a19d9942ed61422e4bd1bb89946b165e75f013ad4d9d1018272b45",
+      "section": "UNICA",
+      "source_api_url": "https://sidof.segob.gob.mx/dof/sidof/notas/nota/5787117",
+      "source_id": "sidof",
+      "tags": [
+        {
+          "confidence": "low",
+          "evidence": "Segunda Convocatoria para la atención prioritaria de solicitudes de permisos de generación de energía eléctrica e interconexión al Sistema Eléctrico Nacional, alineados a la planeación vinculante.",
+          "name": "document_type",
+          "rule_id": "document_type.other",
+          "rule_version": "1.5",
+          "value": "otro"
+        },
+        {
+          "confidence": "rule_match",
+          "evidence": "convocatoria",
+          "name": "signal",
+          "rule_id": "signal.contains_call_for_bids",
+          "rule_version": "1.5",
+          "value": "contains_call_for_bids"
+        },
+        {
+          "confidence": "rule_match",
+          "evidence": "energia",
+          "name": "topic",
+          "rule_id": "topic.energy",
+          "rule_version": "1.5",
+          "value": "energy"
+        }
+      ],
+      "title": "Segunda Convocatoria para la atención prioritaria de solicitudes de permisos de generación de energía eléctrica e interconexión al Sistema Eléctrico Nacional, alineados a la planeación vinculante.",
+      "title_available": true
+    },
+    {
+      "canonical_url": "https://sidof.segob.gob.mx/notas/5787118",
+      "code": "5787118",
+      "has_document": false,
+      "has_html": true,
+      "has_image": true,
+      "issuer_primary": "ORGANISMOS DESCONCENTRADOS O DESCENTRALIZADOS",
+      "issuer_secondary": "COMISION REGULADORA DE TELECOMUNICACIONES",
+      "journal_code": "327245",
+      "page_end": 0,
+      "page_start": 20,
+      "record_sha256": "fbcec29e7878dfdb13746975bc0bf497c9f09e0967d13511031d8d9e28b37708",
+      "section": "UNICA",
+      "source_api_url": "https://sidof.segob.gob.mx/dof/sidof/notas/nota/5787118",
+      "source_id": "sidof",
+      "tags": [],
+      "title": "Nota DOF 5787118",
+      "title_available": false
+    },
+    {
+      "canonical_url": "https://sidof.segob.gob.mx/notas/5787119",
+      "code": "5787119",
+      "has_document": true,
+      "has_html": true,
+      "has_image": true,
+      "issuer_primary": "ORGANISMOS DESCONCENTRADOS O DESCENTRALIZADOS",
+      "issuer_secondary": "COMISION REGULADORA DE TELECOMUNICACIONES",
+      "journal_code": "327245",
+      "page_end": 0,
+      "page_start": 20,
+      "record_sha256": "fdc0cb5d52c592f727b595dd7b4eae42131ddba9258834a90cecd66d2ee2283b",
+      "section": "UNICA",
+      "source_api_url": "https://sidof.segob.gob.mx/dof/sidof/notas/nota/5787119",
+      "source_id": "sidof",
+      "tags": [
+        {
+          "confidence": "rule_match",
+          "evidence": "acuerdo",
+          "name": "document_type",
+          "rule_id": "document_type.acuerdo",
+          "rule_version": "1.5",
+          "value": "acuerdo"
+        },
+        {
+          "confidence": "low",
+          "evidence": "Acuerdo mediante el cual el Pleno de la Comisión Reguladora de Telecomunicaciones emite las \"Disposiciones de carácter general para la obtención de descuentos en el pago de los derechos por el uso, goce, aprovechamiento o explotación del espectro radioeléctrico, aplicables a las Autorizaciones para el uso temporal de bandas de frecuencias en el marco de la Copa Mundial FIFA 2026\".",
+          "name": "topic",
+          "rule_id": "topic.other",
+          "rule_version": "1.5",
+          "value": "other"
+        }
+      ],
+      "title": "Acuerdo mediante el cual el Pleno de la Comisión Reguladora de Telecomunicaciones emite las \"Disposiciones de carácter general para la obtención de descuentos en el pago de los derechos por el uso, goce, aprovechamiento o explotación del espectro radioeléctrico, aplicables a las Autorizaciones para el uso temporal de bandas de frecuencias en el marco de la Copa Mundial FIFA 2026\".",
+      "title_available": true
+    }
+  ],
+  "schema_version": "1.1",
+  "source": {
+    "edition": "vespertina",
+    "index_url": "https://sidof.segob.gob.mx/dof/sidof/notas/11-05-2026",
+    "name": "SIDOF open data",
+    "publication_date": "2026-05-11",
+    "source_id": "sidof"
+  }
+}

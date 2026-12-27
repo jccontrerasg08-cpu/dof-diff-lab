@@ -1,0 +1,130 @@
+{
+  "notes": [
+    {
+      "canonical_url": "https://sidof.segob.gob.mx/notas/5791356",
+      "code": "5791356",
+      "has_document": false,
+      "has_html": true,
+      "has_image": true,
+      "issuer_primary": "PODER EJECUTIVO",
+      "issuer_secondary": "PRESIDENCIA DE LA REPUBLICA",
+      "journal_code": "328065",
+      "page_end": 0,
+      "page_start": 2,
+      "record_sha256": "06cfbcda47bc254717d9b70cf195204746e0f9a54b89df04ab36b59d6102f854",
+      "section": "UNICA",
+      "source_api_url": "https://sidof.segob.gob.mx/dof/sidof/notas/nota/5791356",
+      "source_id": "sidof",
+      "tags": [],
+      "title": "Nota DOF 5791356",
+      "title_available": false
+    },
+    {
+      "canonical_url": "https://sidof.segob.gob.mx/notas/5791357",
+      "code": "5791357",
+      "has_document": true,
+      "has_html": true,
+      "has_image": true,
+      "issuer_primary": "PODER EJECUTIVO",
+      "issuer_secondary": "PRESIDENCIA DE LA REPUBLICA",
+      "journal_code": "328065",
+      "page_end": 0,
+      "page_start": 2,
+      "record_sha256": "ef850f3b1f794c6dd6cd1fc15024cd6664aecf4923d1bb7ebd346db67f9f06da",
+      "section": "UNICA",
+      "source_api_url": "https://sidof.segob.gob.mx/dof/sidof/notas/nota/5791357",
+      "source_id": "sidof",
+      "tags": [
+        {
+          "confidence": "rule_match",
+          "evidence": "decreto",
+          "name": "document_type",
+          "rule_id": "document_type.decreto",
+          "rule_version": "1.5",
+          "value": "decreto"
+        },
+        {
+          "confidence": "low",
+          "evidence": "Decreto Promulgatorio del Protocolo de Adhesión del Reino Unido de Gran Bretaña e Irlanda del Norte al Tratado Integral y Progresista de Asociación Transpacífico, hecho en Auckland y Bandar Seri Begawan, el dieciséis de julio de dos mil veintitrés.",
+          "name": "topic",
+          "rule_id": "topic.other",
+          "rule_version": "1.5",
+          "value": "other"
+        }
+      ],
+      "title": "Decreto Promulgatorio del Protocolo de Adhesión del Reino Unido de Gran Bretaña e Irlanda del Norte al Tratado Integral y Progresista de Asociación Transpacífico, hecho en Auckland y Bandar Seri Begawan, el dieciséis de julio de dos mil veintitrés.",
+      "title_available": true
+    },
+    {
+      "canonical_url": "https://sidof.segob.gob.mx/notas/5791358",
+      "code": "5791358",
+      "has_document": false,
+      "has_html": true,
+      "has_image": true,
+      "issuer_primary": "PODER EJECUTIVO",
+      "issuer_secondary": "SECRETARIA DE MEDIO AMBIENTE Y RECURSOS NATURALES",
+      "journal_code": "328065",
+      "page_end": 0,
+      "page_start": 3,
+      "record_sha256": "847e1fc374bfb7cf0d0fdc124d3b092aafc202d81c3d4f27710af6c646f4fac4",
+      "section": "UNICA",
+      "source_api_url": "https://sidof.segob.gob.mx/dof/sidof/notas/nota/5791358",
+      "source_id": "sidof",
+      "tags": [],
+      "title": "Nota DOF 5791358",
+      "title_available": false
+    },
+    {
+      "canonical_url": "https://sidof.segob.gob.mx/notas/5791359",
+      "code": "5791359",
+      "has_document": true,
+      "has_html": true,
+      "has_image": true,
+      "issuer_primary": "PODER EJECUTIVO",
+      "issuer_secondary": "SECRETARIA DE MEDIO AMBIENTE Y RECURSOS NATURALES",
+      "journal_code": "328065",
+      "page_end": 0,
+      "page_start": 3,
+      "record_sha256": "cdfc544f9eb802191f43a926fd0fa4755855217a4ae3379905ff666a15063d6c",
+      "section": "UNICA",
+      "source_api_url": "https://sidof.segob.gob.mx/dof/sidof/notas/nota/5791359",
+      "source_id": "sidof",
+      "tags": [
+        {
+          "confidence": "rule_match",
+          "evidence": "acuerdo",
+          "name": "document_type",
+          "rule_id": "document_type.acuerdo",
+          "rule_version": "1.5",
+          "value": "acuerdo"
+        },
+        {
+          "confidence": "rule_match",
+          "evidence": "abroga",
+          "name": "signal",
+          "rule_id": "signal.possible_abrogation",
+          "rule_version": "1.5",
+          "value": "possible_abrogation"
+        },
+        {
+          "confidence": "rule_match",
+          "evidence": "gasolinas",
+          "name": "topic",
+          "rule_id": "topic.energy",
+          "rule_version": "1.5",
+          "value": "energy"
+        }
+      ],
+      "title": "Acuerdo por el cual se abroga el diverso para el control y monitoreo de Emisiones de contaminantes a la atmósfera que deberán observar los Regulados en Estaciones de Servicio con fin Específico para Expendio al público de gasolinas y/o diésel.",
+      "title_available": true
+    }
+  ],
+  "schema_version": "1.1",
+  "source": {
+    "edition": "vespertina",
+    "index_url": "https://sidof.segob.gob.mx/dof/sidof/notas/22-06-2026",
+    "name": "SIDOF open data",
+    "publication_date": "2026-06-22",
+    "source_id": "sidof"
+  }
+}

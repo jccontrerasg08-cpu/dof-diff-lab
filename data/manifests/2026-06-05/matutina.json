@@ -1,0 +1,56 @@
+{
+  "edition": "matutina",
+  "generated_at": "2026-12-27T17:32:30+00:00",
+  "insights": {
+    "by_document_type": {
+      "acuerdo": 2,
+      "aviso": 46,
+      "circular": 2,
+      "convenio": 9,
+      "otro": 10,
+      "resolucion": 1,
+      "sentencia": 1
+    },
+    "by_issuer": {
+      "AUDITORIA SUPERIOR DE LA FEDERACION": 3,
+      "AVISOS JUDICIALES Y GENERALES": 44,
+      "BANCO DE MEXICO": 4,
+      "FISCALIA GENERAL DE LA REPUBLICA": 2,
+      "INSTITUTO DE SEGURIDAD Y SERVICIOS SOCIALES DE LOS TRABAJADORES DEL ESTADO": 2,
+      "INSTITUTO MEXICANO DE LA PROPIEDAD INDUSTRIAL": 4,
+      "SECRETARIA ANTICORRUPCION Y BUEN GOBIERNO": 3,
+      "SECRETARIA DE GOBERNACION": 3,
+      "SECRETARIA DE HACIENDA Y CREDITO PUBLICO": 6,
+      "SECRETARIA DE LAS MUJERES": 5,
+      "SECRETARIA DE SALUD": 2,
+      "SISTEMA NACIONAL PARA EL DESARROLLO INTEGRAL DE LA FAMILIA": 3,
+      "SUPREMA CORTE DE JUSTICIA DE LA NACION": 2
+    },
+    "by_topic": {
+      "administrative_organization": 1,
+      "environment": 2,
+      "financial": 4,
+      "fiscal": 4,
+      "gender": 4,
+      "health": 1,
+      "intellectual_property": 1,
+      "intergovernmental": 9,
+      "judicial": 3,
+      "labor": 1,
+      "other": 47,
+      "public_integrity": 1
+    }
+  },
+  "normalized_path": "data/normalized/2026-06-05/matutina.json",
+  "normalized_sha256": "d659dc59133b2602c97f18e8ae5de71b67598b3b45967fe1a4568c75ba771952",
+  "note_count": 83,
+  "parser_version": "sidof-1.1",
+  "publication_date": "2026-06-05",
+  "schema_version": "1.1",
+  "source": {
+    "authority": "primary",
+    "source_id": "sidof",
+    "url": "https://sidof.segob.gob.mx/dof/sidof/notas/05-06-2026"
+  },
+  "status": "changed"
+}

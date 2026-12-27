@@ -1,0 +1,67 @@
+{
+  "notes": [
+    {
+      "canonical_url": "https://sidof.segob.gob.mx/notas/5790836",
+      "code": "5790836",
+      "has_document": false,
+      "has_html": true,
+      "has_image": true,
+      "issuer_primary": "PODER EJECUTIVO",
+      "issuer_secondary": "PRESIDENCIA DE LA REPUBLICA",
+      "journal_code": "327945",
+      "page_end": 0,
+      "page_start": 2,
+      "record_sha256": "600c22c5fad675a6cffe6b4c612e2376dd623d7e38018b13d28ffcab7dc6ebc2",
+      "section": "UNICA",
+      "source_api_url": "https://sidof.segob.gob.mx/dof/sidof/notas/nota/5790836",
+      "source_id": "sidof",
+      "tags": [],
+      "title": "Nota DOF 5790836",
+      "title_available": false
+    },
+    {
+      "canonical_url": "https://sidof.segob.gob.mx/notas/5790837",
+      "code": "5790837",
+      "has_document": true,
+      "has_html": true,
+      "has_image": true,
+      "issuer_primary": "PODER EJECUTIVO",
+      "issuer_secondary": "PRESIDENCIA DE LA REPUBLICA",
+      "journal_code": "327945",
+      "page_end": 0,
+      "page_start": 2,
+      "record_sha256": "e27229ad90f697ad82fb45216443f1ba1587fcb9d965fd87b6f3d77a01ed4036",
+      "section": "UNICA",
+      "source_api_url": "https://sidof.segob.gob.mx/dof/sidof/notas/nota/5790837",
+      "source_id": "sidof",
+      "tags": [
+        {
+          "confidence": "rule_match",
+          "evidence": "decreto",
+          "name": "document_type",
+          "rule_id": "document_type.decreto",
+          "rule_version": "1.5",
+          "value": "decreto"
+        },
+        {
+          "confidence": "low",
+          "evidence": "Decreto por el que se establecen diversas medidas administrativas en el marco de los eventos relativos a la Copa Mundial de la FIFA 2026, a celebrarse en la Ciudad de México y en la zona metropolitana de Guadalajara, Jalisco.",
+          "name": "topic",
+          "rule_id": "topic.other",
+          "rule_version": "1.5",
+          "value": "other"
+        }
+      ],
+      "title": "Decreto por el que se establecen diversas medidas administrativas en el marco de los eventos relativos a la Copa Mundial de la FIFA 2026, a celebrarse en la Ciudad de México y en la zona metropolitana de Guadalajara, Jalisco.",
+      "title_available": true
+    }
+  ],
+  "schema_version": "1.1",
+  "source": {
+    "edition": "vespertina",
+    "index_url": "https://sidof.segob.gob.mx/dof/sidof/notas/16-06-2026",
+    "name": "SIDOF open data",
+    "publication_date": "2026-06-16",
+    "source_id": "sidof"
+  }
+}

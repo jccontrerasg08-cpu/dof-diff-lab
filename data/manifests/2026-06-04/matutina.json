@@ -1,0 +1,55 @@
+{
+  "edition": "matutina",
+  "generated_at": "2026-12-27T17:33:32+00:00",
+  "insights": {
+    "by_document_type": {
+      "aviso": 36,
+      "circular": 2,
+      "convenio": 14,
+      "norma": 2,
+      "otro": 100
+    },
+    "by_issuer": {
+      "AGENCIA DE TRANSFORMACION DIGITAL Y TELECOMUNICACIONES": 2,
+      "AVISOS JUDICIALES Y GENERALES": 36,
+      "BANCO DE MEXICO": 5,
+      "CONVOCATORIAS PARA CONCURSOS DE ADQUISICIONES, ARRENDAMIENTOS, OBRAS Y SERVICIOS DEL SECTOR PUBLICO": 93,
+      "SECRETARIA ANTICORRUPCION Y BUEN GOBIERNO": 3,
+      "SECRETARIA DE GOBERNACION": 3,
+      "SECRETARIA DE HACIENDA Y CREDITO PUBLICO": 2,
+      "SECRETARIA DE INFRAESTRUCTURA, COMUNICACIONES Y TRANSPORTES": 2,
+      "SECRETARIA DE LAS MUJERES": 5,
+      "SECRETARIA DE MEDIO AMBIENTE Y RECURSOS NATURALES": 5,
+      "SECRETARIA DE SALUD": 4,
+      "SISTEMA NACIONAL PARA EL DESARROLLO INTEGRAL DE LA FAMILIA": 4
+    },
+    "by_topic": {
+      "electoral": 1,
+      "energy": 17,
+      "environment": 6,
+      "financial": 7,
+      "fiscal": 2,
+      "gender": 5,
+      "health": 7,
+      "intergovernmental": 14,
+      "judicial": 1,
+      "labor": 4,
+      "other": 94,
+      "public_integrity": 1,
+      "standards": 2,
+      "transport": 4
+    }
+  },
+  "normalized_path": "data/normalized/2026-06-04/matutina.json",
+  "normalized_sha256": "ea3a992a7769d59fe5b6b61d3524b837044e6fb525c919d97c8692c85bd32d97",
+  "note_count": 164,
+  "parser_version": "sidof-1.1",
+  "publication_date": "2026-06-04",
+  "schema_version": "1.1",
+  "source": {
+    "authority": "primary",
+    "source_id": "sidof",
+    "url": "https://sidof.segob.gob.mx/dof/sidof/notas/04-06-2026"
+  },
+  "status": "changed"
+}

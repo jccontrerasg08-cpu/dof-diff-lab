@@ -1,0 +1,111 @@
+{
+  "notes": [
+    {
+      "canonical_url": "https://sidof.segob.gob.mx/notas/5792076",
+      "code": "5792076",
+      "has_document": false,
+      "has_html": true,
+      "has_image": true,
+      "issuer_primary": "OTROS",
+      "issuer_secondary": "INSTITUTO NACIONAL DE LOS PUEBLOS",
+      "journal_code": "328185",
+      "page_end": 0,
+      "page_start": 2,
+      "record_sha256": "8c94cc7ba88b64678138ca73081fdff9003807257160c6f6f9eed81d13499a38",
+      "section": "UNICA",
+      "source_api_url": "https://sidof.segob.gob.mx/dof/sidof/notas/nota/5792076",
+      "source_id": "sidof",
+      "tags": [],
+      "title": "Nota DOF 5792076",
+      "title_available": false
+    },
+    {
+      "canonical_url": "https://sidof.segob.gob.mx/notas/5792077",
+      "code": "5792077",
+      "has_document": true,
+      "has_html": true,
+      "has_image": true,
+      "issuer_primary": "OTROS",
+      "issuer_secondary": "INSTITUTO NACIONAL DE LOS PUEBLOS",
+      "journal_code": "328185",
+      "page_end": 0,
+      "page_start": 2,
+      "record_sha256": "779a77909fc228599132797c954eba7d0c7008b48c70a871f118f312ac95b411",
+      "section": "UNICA",
+      "source_api_url": "https://sidof.segob.gob.mx/dof/sidof/notas/nota/5792077",
+      "source_id": "sidof",
+      "tags": [
+        {
+          "confidence": "rule_match",
+          "evidence": "convocatoria",
+          "name": "document_type",
+          "rule_id": "document_type.convocatoria",
+          "rule_version": "1.5",
+          "value": "convocatoria"
+        },
+        {
+          "confidence": "rule_match",
+          "evidence": "convocatoria",
+          "name": "signal",
+          "rule_id": "signal.contains_call_for_bids",
+          "rule_version": "1.5",
+          "value": "contains_call_for_bids"
+        },
+        {
+          "confidence": "low",
+          "evidence": "Convocatoria al Proceso de Consulta Previa, Libre e Informada sobre la Propuesta de Iniciativa de Ley General de Derechos de los Pueblos Indígenas y Afromexicanos.",
+          "name": "topic",
+          "rule_id": "topic.other",
+          "rule_version": "1.5",
+          "value": "other"
+        }
+      ],
+      "title": "Convocatoria al Proceso de Consulta Previa, Libre e Informada sobre la Propuesta de Iniciativa de Ley General de Derechos de los Pueblos Indígenas y Afromexicanos.",
+      "title_available": true
+    },
+    {
+      "canonical_url": "https://sidof.segob.gob.mx/notas/5792078",
+      "code": "5792078",
+      "has_document": true,
+      "has_html": true,
+      "has_image": true,
+      "issuer_primary": "OTROS",
+      "issuer_secondary": "INSTITUTO NACIONAL DE LOS PUEBLOS",
+      "journal_code": "328185",
+      "page_end": 0,
+      "page_start": 13,
+      "record_sha256": "aa190655752cd040046a2ed2d04b9723340d83b1e8e4b3c7f9c16a19be65791c",
+      "section": "UNICA",
+      "source_api_url": "https://sidof.segob.gob.mx/dof/sidof/notas/nota/5792078",
+      "source_id": "sidof",
+      "tags": [
+        {
+          "confidence": "low",
+          "evidence": "Protocolo del Proceso de Consulta Previa, Libre e Informada sobre la Propuesta de Iniciativa de Ley General de Derechos de los Pueblos Indígenas y Afromexicanos.",
+          "name": "document_type",
+          "rule_id": "document_type.other",
+          "rule_version": "1.5",
+          "value": "otro"
+        },
+        {
+          "confidence": "low",
+          "evidence": "Protocolo del Proceso de Consulta Previa, Libre e Informada sobre la Propuesta de Iniciativa de Ley General de Derechos de los Pueblos Indígenas y Afromexicanos.",
+          "name": "topic",
+          "rule_id": "topic.other",
+          "rule_version": "1.5",
+          "value": "other"
+        }
+      ],
+      "title": "Protocolo del Proceso de Consulta Previa, Libre e Informada sobre la Propuesta de Iniciativa de Ley General de Derechos de los Pueblos Indígenas y Afromexicanos.",
+      "title_available": true
+    }
+  ],
+  "schema_version": "1.1",
+  "source": {
+    "edition": "vespertina",
+    "index_url": "https://sidof.segob.gob.mx/dof/sidof/notas/29-06-2026",
+    "name": "SIDOF open data",
+    "publication_date": "2026-06-29",
+    "source_id": "sidof"
+  }
+}

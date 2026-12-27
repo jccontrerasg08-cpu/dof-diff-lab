@@ -1,0 +1,49 @@
+{
+  "edition": "matutina",
+  "generated_at": "2026-12-27T17:53:47+00:00",
+  "insights": {
+    "by_document_type": {
+      "aviso": 49,
+      "convenio": 4,
+      "decreto": 4,
+      "otro": 11,
+      "resolucion": 3
+    },
+    "by_issuer": {
+      "AVISOS JUDICIALES Y GENERALES": 48,
+      "BANCO DE MEXICO": 4,
+      "INSTITUTO MEXICANO DEL SEGURO SOCIAL": 2,
+      "PRESIDENCIA DE LA REPUBLICA": 5,
+      "SECRETARIA DE AGRICULTURA Y DESARROLLO RURAL": 2,
+      "SECRETARIA DE DESARROLLO AGRARIO, TERRITORIAL Y URBANO": 4,
+      "SECRETARIA DE ECONOMIA": 4,
+      "SECRETARIA DE HACIENDA Y CREDITO PUBLICO": 6,
+      "SECRETARIA DE SALUD": 2,
+      "SECRETARIA DEL TRABAJO Y PREVISION SOCIAL": 4
+    },
+    "by_topic": {
+      "financial": 4,
+      "fiscal": 4,
+      "gender": 1,
+      "health": 2,
+      "intergovernmental": 4,
+      "labor": 3,
+      "land": 3,
+      "other": 50,
+      "trade": 3,
+      "transport": 1
+    }
+  },
+  "normalized_path": "data/normalized/2026-05-15/matutina.json",
+  "normalized_sha256": "c32a62230b60b83a2a0c6defbaa9b4140374599e26ea51aac97df1c19da59d76",
+  "note_count": 81,
+  "parser_version": "sidof-1.1",
+  "publication_date": "2026-05-15",
+  "schema_version": "1.1",
+  "source": {
+    "authority": "primary",
+    "source_id": "sidof",
+    "url": "https://sidof.segob.gob.mx/dof/sidof/notas/15-05-2026"
+  },
+  "status": "changed"
+}

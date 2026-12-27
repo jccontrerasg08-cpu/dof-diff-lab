@@ -1,0 +1,59 @@
+{
+  "edition": "matutina",
+  "generated_at": "2026-12-27T17:08:58+00:00",
+  "insights": {
+    "by_document_type": {
+      "acuerdo": 8,
+      "aviso": 57,
+      "convenio": 8,
+      "convocatoria": 1,
+      "norma": 1,
+      "otro": 112,
+      "sentencia": 1
+    },
+    "by_issuer": {
+      "AVISOS JUDICIALES Y GENERALES": 56,
+      "BANCO DE MEXICO": 4,
+      "COMISION REGULADORA DE TELECOMUNICACIONES": 3,
+      "CONVOCATORIAS PARA CONCURSOS DE ADQUISICIONES, ARRENDAMIENTOS, OBRAS Y SERVICIOS DEL SECTOR PUBLICO": 105,
+      "INSTITUTO MEXICANO DEL SEGURO SOCIAL": 2,
+      "SECRETARIA ANTICORRUPCION Y BUEN GOBIERNO": 2,
+      "SECRETARIA DE ECONOMIA": 2,
+      "SECRETARIA DE GOBERNACION": 5,
+      "SECRETARIA DE HACIENDA Y CREDITO PUBLICO": 4,
+      "SECRETARIA DE INFRAESTRUCTURA, COMUNICACIONES Y TRANSPORTES": 3,
+      "SECRETARIA DE LAS MUJERES": 5,
+      "SECRETARIA DE MARINA": 2,
+      "SISTEMA NACIONAL PARA EL DESARROLLO INTEGRAL DE LA FAMILIA": 5,
+      "SUPREMA CORTE DE JUSTICIA DE LA NACION": 2
+    },
+    "by_topic": {
+      "energy": 18,
+      "environment": 4,
+      "financial": 7,
+      "fiscal": 9,
+      "gender": 4,
+      "health": 6,
+      "intergovernmental": 8,
+      "judicial": 2,
+      "labor": 1,
+      "other": 121,
+      "public_integrity": 2,
+      "standards": 1,
+      "trade": 1,
+      "transport": 13
+    }
+  },
+  "normalized_path": "data/normalized/2026-06-30/matutina.json",
+  "normalized_sha256": "5f9a404b625477157c790d72c16127b1f76027d846749d14ac77a2d8df9ed000",
+  "note_count": 200,
+  "parser_version": "sidof-1.1",
+  "publication_date": "2026-06-30",
+  "schema_version": "1.1",
+  "source": {
+    "authority": "primary",
+    "source_id": "sidof",
+    "url": "https://sidof.segob.gob.mx/dof/sidof/notas/30-06-2026"
+  },
+  "status": "changed"
+}

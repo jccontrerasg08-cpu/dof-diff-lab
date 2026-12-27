@@ -1,0 +1,75 @@
+{
+  "notes": [
+    {
+      "canonical_url": "https://sidof.segob.gob.mx/notas/5788816",
+      "code": "5788816",
+      "has_document": false,
+      "has_html": true,
+      "has_image": true,
+      "issuer_primary": "PODER EJECUTIVO",
+      "issuer_secondary": "SECRETARIA DE HACIENDA Y CREDITO PUBLICO",
+      "journal_code": "327565",
+      "page_end": 0,
+      "page_start": 2,
+      "record_sha256": "3fd75593fb6f9fc9680de14447d014125ebfb2e0023fb49e0a7f12c768096e05",
+      "section": "UNICA",
+      "source_api_url": "https://sidof.segob.gob.mx/dof/sidof/notas/nota/5788816",
+      "source_id": "sidof",
+      "tags": [],
+      "title": "Nota DOF 5788816",
+      "title_available": false
+    },
+    {
+      "canonical_url": "https://sidof.segob.gob.mx/notas/5788817",
+      "code": "5788817",
+      "has_document": true,
+      "has_html": true,
+      "has_image": true,
+      "issuer_primary": "PODER EJECUTIVO",
+      "issuer_secondary": "SECRETARIA DE HACIENDA Y CREDITO PUBLICO",
+      "journal_code": "327565",
+      "page_end": 0,
+      "page_start": 2,
+      "record_sha256": "f507c824c7716ee984bc1dc7dab89c007fa5015be5473741c7406520fb4741ef",
+      "section": "UNICA",
+      "source_api_url": "https://sidof.segob.gob.mx/dof/sidof/notas/nota/5788817",
+      "source_id": "sidof",
+      "tags": [
+        {
+          "confidence": "rule_match",
+          "evidence": "acuerdo",
+          "name": "document_type",
+          "rule_id": "document_type.acuerdo",
+          "rule_version": "1.5",
+          "value": "acuerdo"
+        },
+        {
+          "confidence": "rule_match",
+          "evidence": "hacienda",
+          "name": "topic",
+          "rule_id": "topic.fiscal",
+          "rule_version": "1.5",
+          "value": "fiscal"
+        },
+        {
+          "confidence": "rule_match",
+          "evidence": "servidoras publicas",
+          "name": "topic",
+          "rule_id": "topic.public_integrity",
+          "rule_version": "1.5",
+          "value": "public_integrity"
+        }
+      ],
+      "title": "Acuerdo por el que se delegan diversas facultades en las personas servidoras públicas de la Secretaría de Hacienda y Crédito Público y de sus órganos desconcentrados.",
+      "title_available": true
+    }
+  ],
+  "schema_version": "1.1",
+  "source": {
+    "edition": "vespertina",
+    "index_url": "https://sidof.segob.gob.mx/dof/sidof/notas/27-05-2026",
+    "name": "SIDOF open data",
+    "publication_date": "2026-05-27",
+    "source_id": "sidof"
+  }
+}

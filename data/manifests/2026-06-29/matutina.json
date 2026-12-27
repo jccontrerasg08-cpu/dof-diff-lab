@@ -1,0 +1,49 @@
+{
+  "edition": "matutina",
+  "generated_at": "2026-12-27T17:11:07+00:00",
+  "insights": {
+    "by_document_type": {
+      "acuerdo": 1,
+      "aviso": 58,
+      "convenio": 9,
+      "otro": 8,
+      "resolucion": 1,
+      "sentencia": 1
+    },
+    "by_issuer": {
+      "AVISOS JUDICIALES Y GENERALES": 56,
+      "BANCO DE MEXICO": 4,
+      "SECRETARIA DE DESARROLLO AGRARIO, TERRITORIAL Y URBANO": 2,
+      "SECRETARIA DE GOBERNACION": 5,
+      "SECRETARIA DE HACIENDA Y CREDITO PUBLICO": 2,
+      "SECRETARIA DE LA DEFENSA NACIONAL": 2,
+      "SECRETARIA DE LAS MUJERES": 5,
+      "SECRETARIA DE MARINA": 3,
+      "SISTEMA NACIONAL PARA EL DESARROLLO INTEGRAL DE LA FAMILIA": 6,
+      "SUPREMA CORTE DE JUSTICIA DE LA NACION": 2
+    },
+    "by_topic": {
+      "financial": 3,
+      "fiscal": 10,
+      "gender": 4,
+      "intergovernmental": 9,
+      "judicial": 1,
+      "land": 1,
+      "other": 57,
+      "public_procurement": 2,
+      "transport": 2
+    }
+  },
+  "normalized_path": "data/normalized/2026-06-29/matutina.json",
+  "normalized_sha256": "295da48a82ec50b96db40f477c2ad3d982eb4cf3b6c704947b72108f2d9b6c0a",
+  "note_count": 87,
+  "parser_version": "sidof-1.1",
+  "publication_date": "2026-06-29",
+  "schema_version": "1.1",
+  "source": {
+    "authority": "primary",
+    "source_id": "sidof",
+    "url": "https://sidof.segob.gob.mx/dof/sidof/notas/29-06-2026"
+  },
+  "status": "changed"
+}

@@ -1,0 +1,67 @@
+{
+  "notes": [
+    {
+      "canonical_url": "https://sidof.segob.gob.mx/notas/5787776",
+      "code": "5787776",
+      "has_document": false,
+      "has_html": true,
+      "has_image": true,
+      "issuer_primary": "ORGANISMOS AUTONOMOS",
+      "issuer_secondary": "FISCALIA GENERAL DE LA REPUBLICA",
+      "journal_code": "327385",
+      "page_end": 0,
+      "page_start": 2,
+      "record_sha256": "1b6c25239c61d174d8ee736a739b7e722a63566c2cc1919efb2339ce15c7add0",
+      "section": "UNICA",
+      "source_api_url": "https://sidof.segob.gob.mx/dof/sidof/notas/nota/5787776",
+      "source_id": "sidof",
+      "tags": [],
+      "title": "Nota DOF 5787776",
+      "title_available": false
+    },
+    {
+      "canonical_url": "https://sidof.segob.gob.mx/notas/5787777",
+      "code": "5787777",
+      "has_document": true,
+      "has_html": true,
+      "has_image": true,
+      "issuer_primary": "ORGANISMOS AUTONOMOS",
+      "issuer_secondary": "FISCALIA GENERAL DE LA REPUBLICA",
+      "journal_code": "327385",
+      "page_end": 0,
+      "page_start": 2,
+      "record_sha256": "dd888fc019b7ef93a81fa930d82645009b22df3cce5f7229f7c95e1509150a53",
+      "section": "UNICA",
+      "source_api_url": "https://sidof.segob.gob.mx/dof/sidof/notas/nota/5787777",
+      "source_id": "sidof",
+      "tags": [
+        {
+          "confidence": "rule_match",
+          "evidence": "acuerdo",
+          "name": "document_type",
+          "rule_id": "document_type.acuerdo",
+          "rule_version": "1.5",
+          "value": "acuerdo"
+        },
+        {
+          "confidence": "rule_match",
+          "evidence": "estatuto organico",
+          "name": "topic",
+          "rule_id": "topic.administrative_organization",
+          "rule_version": "1.5",
+          "value": "administrative_organization"
+        }
+      ],
+      "title": "Acuerdo por el que se da a conocer el Estatuto Orgánico del Instituto Nacional de Ciencias Penales.",
+      "title_available": true
+    }
+  ],
+  "schema_version": "1.1",
+  "source": {
+    "edition": "vespertina",
+    "index_url": "https://sidof.segob.gob.mx/dof/sidof/notas/18-05-2026",
+    "name": "SIDOF open data",
+    "publication_date": "2026-05-18",
+    "source_id": "sidof"
+  }
+}

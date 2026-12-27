@@ -1,0 +1,54 @@
+{
+  "edition": "matutina",
+  "generated_at": "2026-12-27T17:27:05+00:00",
+  "insights": {
+    "by_document_type": {
+      "acuerdo": 5,
+      "aviso": 26,
+      "convenio": 10,
+      "otro": 89,
+      "sentencia": 1
+    },
+    "by_issuer": {
+      "AVISOS JUDICIALES Y GENERALES": 26,
+      "BANCO DE MEXICO": 4,
+      "CONSEJO DE SALUBRIDAD GENERAL": 2,
+      "CONVOCATORIAS PARA CONCURSOS DE ADQUISICIONES, ARRENDAMIENTOS, OBRAS Y SERVICIOS DEL SECTOR PUBLICO": 86,
+      "SECRETARIA ANTICORRUPCION Y BUEN GOBIERNO": 2,
+      "SECRETARIA DE DESARROLLO AGRARIO, TERRITORIAL Y URBANO": 2,
+      "SECRETARIA DE GOBERNACION": 3,
+      "SECRETARIA DE INFRAESTRUCTURA, COMUNICACIONES Y TRANSPORTES": 2,
+      "SECRETARIA DE LAS MUJERES": 5,
+      "SECRETARIA DE SALUD": 2,
+      "SECRETARIA DE SEGURIDAD Y PROTECCION CIUDADANA": 3,
+      "SISTEMA NACIONAL PARA EL DESARROLLO INTEGRAL DE LA FAMILIA": 3,
+      "SUPREMA CORTE DE JUSTICIA DE LA NACION": 2
+    },
+    "by_topic": {
+      "energy": 9,
+      "environment": 1,
+      "financial": 9,
+      "fiscal": 4,
+      "gender": 4,
+      "health": 12,
+      "intergovernmental": 10,
+      "judicial": 1,
+      "labor": 2,
+      "other": 79,
+      "public_integrity": 1,
+      "transport": 7
+    }
+  },
+  "normalized_path": "data/normalized/2026-06-11/matutina.json",
+  "normalized_sha256": "aa4ed610df33e2a8072833901901372fe6270f201853f53e17e9bb7c5662c887",
+  "note_count": 142,
+  "parser_version": "sidof-1.1",
+  "publication_date": "2026-06-11",
+  "schema_version": "1.1",
+  "source": {
+    "authority": "primary",
+    "source_id": "sidof",
+    "url": "https://sidof.segob.gob.mx/dof/sidof/notas/11-06-2026"
+  },
+  "status": "changed"
+}

@@ -1,0 +1,56 @@
+{
+  "edition": "matutina",
+  "generated_at": "2026-12-27T17:45:07+00:00",
+  "insights": {
+    "by_document_type": {
+      "acuerdo": 1,
+      "aviso": 61,
+      "convenio": 12,
+      "decreto": 1,
+      "norma": 1,
+      "otro": 12,
+      "sentencia": 1
+    },
+    "by_issuer": {
+      "AVISOS JUDICIALES Y GENERALES": 60,
+      "BANCO DE MEXICO": 8,
+      "INSTITUTO MEXICANO DE LA PROPIEDAD INDUSTRIAL": 3,
+      "INSTITUTO NACIONAL DE ESTADISTICA Y GEOGRAFIA": 2,
+      "PRESIDENCIA DE LA REPUBLICA": 2,
+      "SECRETARIA DE AGRICULTURA Y DESARROLLO RURAL": 2,
+      "SECRETARIA DE CULTURA": 2,
+      "SECRETARIA DE DESARROLLO AGRARIO, TERRITORIAL Y URBANO": 3,
+      "SECRETARIA DE INFRAESTRUCTURA, COMUNICACIONES Y TRANSPORTES": 2,
+      "SECRETARIA DE LAS MUJERES": 5,
+      "SECRETARIA DE RELACIONES EXTERIORES": 2,
+      "SECRETARIA DE SALUD": 3,
+      "SECRETARIA DE SEGURIDAD Y PROTECCION CIUDADANA": 4,
+      "SISTEMA NACIONAL PARA EL DESARROLLO INTEGRAL DE LA FAMILIA": 3,
+      "SUPREMA CORTE DE JUSTICIA DE LA NACION": 2
+    },
+    "by_topic": {
+      "administrative_organization": 1,
+      "financial": 8,
+      "fiscal": 1,
+      "gender": 4,
+      "health": 1,
+      "intergovernmental": 12,
+      "judicial": 1,
+      "other": 65,
+      "standards": 1,
+      "transport": 2
+    }
+  },
+  "normalized_path": "data/normalized/2026-05-25/matutina.json",
+  "normalized_sha256": "302de41d4b4f15c829b953a835a54564b47dd0eb0aa4f959a9f40aebcf8c4bd5",
+  "note_count": 103,
+  "parser_version": "sidof-1.1",
+  "publication_date": "2026-05-25",
+  "schema_version": "1.1",
+  "source": {
+    "authority": "primary",
+    "source_id": "sidof",
+    "url": "https://sidof.segob.gob.mx/dof/sidof/notas/25-05-2026"
+  },
+  "status": "changed"
+}

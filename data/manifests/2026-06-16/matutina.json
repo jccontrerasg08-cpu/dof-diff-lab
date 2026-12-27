@@ -1,0 +1,60 @@
+{
+  "edition": "matutina",
+  "generated_at": "2026-12-27T17:23:08+00:00",
+  "insights": {
+    "by_document_type": {
+      "acuerdo": 3,
+      "aviso": 16,
+      "circular": 1,
+      "convenio": 6,
+      "decreto": 1,
+      "otro": 111,
+      "sentencia": 1
+    },
+    "by_issuer": {
+      "AVISOS JUDICIALES Y GENERALES": 15,
+      "BANCO DE MEXICO": 4,
+      "CONVOCATORIAS PARA CONCURSOS DE ADQUISICIONES, ARRENDAMIENTOS, OBRAS Y SERVICIOS DEL SECTOR PUBLICO": 105,
+      "INSTITUTO MEXICANO DEL SEGURO SOCIAL": 2,
+      "INSTITUTO NACIONAL ELECTORAL": 2,
+      "PRESIDENCIA DE LA REPUBLICA": 2,
+      "SECRETARIA DE AGRICULTURA Y DESARROLLO RURAL": 2,
+      "SECRETARIA DE LAS MUJERES": 5,
+      "SECRETARIA DE MEDIO AMBIENTE Y RECURSOS NATURALES": 2,
+      "SECRETARIA DE RELACIONES EXTERIORES": 2,
+      "SECRETARIA DE SALUD": 2,
+      "SISTEMA NACIONAL PARA EL DESARROLLO INTEGRAL DE LA FAMILIA": 3,
+      "SUPREMA CORTE DE JUSTICIA DE LA NACION": 2,
+      "TRIBUNAL FEDERAL DE JUSTICIA ADMINISTRATIVA": 3
+    },
+    "by_topic": {
+      "electoral": 1,
+      "energy": 15,
+      "environment": 7,
+      "financial": 5,
+      "fiscal": 1,
+      "gender": 4,
+      "health": 7,
+      "intellectual_property": 2,
+      "intergovernmental": 6,
+      "judicial": 2,
+      "labor": 2,
+      "land": 2,
+      "other": 73,
+      "public_integrity": 1,
+      "transport": 15
+    }
+  },
+  "normalized_path": "data/normalized/2026-06-16/matutina.json",
+  "normalized_sha256": "1bcb20fe7bc02bdbc98d48423793db233e472dd8d68743d29fe72a3081eb4240",
+  "note_count": 151,
+  "parser_version": "sidof-1.1",
+  "publication_date": "2026-06-16",
+  "schema_version": "1.1",
+  "source": {
+    "authority": "primary",
+    "source_id": "sidof",
+    "url": "https://sidof.segob.gob.mx/dof/sidof/notas/16-06-2026"
+  },
+  "status": "changed"
+}

@@ -1,0 +1,51 @@
+{
+  "edition": "matutina",
+  "generated_at": "2026-12-27T17:07:48+00:00",
+  "insights": {
+    "by_document_type": {
+      "acuerdo": 2,
+      "aviso": 54,
+      "convenio": 10,
+      "decreto": 1,
+      "otro": 13,
+      "resolucion": 2
+    },
+    "by_issuer": {
+      "AVISOS JUDICIALES Y GENERALES": 54,
+      "BANCO DE MEXICO": 4,
+      "CONVOCATORIAS PARA CONCURSOS DE PLAZAS VACANTES DEL SERVICIO PROFESIONAL DE CARRERA EN LA ADMINISTRACION PUBLICA FEDERAL": 8,
+      "ORGANO DE ADMINISTRACION JUDICIAL": 3,
+      "PRESIDENCIA DE LA REPUBLICA": 2,
+      "SECRETARIA ANTICORRUPCION Y BUEN GOBIERNO": 2,
+      "SECRETARIA DE GOBERNACION": 2,
+      "SECRETARIA DE HACIENDA Y CREDITO PUBLICO": 4,
+      "SECRETARIA DE LAS MUJERES": 5,
+      "SECRETARIA DE SALUD": 2,
+      "SISTEMA NACIONAL PARA EL DESARROLLO INTEGRAL DE LA FAMILIA": 5
+    },
+    "by_topic": {
+      "environment": 2,
+      "financial": 6,
+      "fiscal": 5,
+      "gender": 4,
+      "health": 3,
+      "intergovernmental": 10,
+      "judicial": 2,
+      "other": 58,
+      "public_integrity": 1,
+      "transport": 2
+    }
+  },
+  "normalized_path": "data/normalized/2026-07-01/matutina.json",
+  "normalized_sha256": "a1608aa7763d85df21bb95ab6a4438a573b46cf0f3826a7c97eab639980e0a15",
+  "note_count": 91,
+  "parser_version": "sidof-1.1",
+  "publication_date": "2026-07-01",
+  "schema_version": "1.1",
+  "source": {
+    "authority": "primary",
+    "source_id": "sidof",
+    "url": "https://sidof.segob.gob.mx/dof/sidof/notas/01-07-2026"
+  },
+  "status": "changed"
+}

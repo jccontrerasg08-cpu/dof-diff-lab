@@ -1,0 +1,49 @@
+{
+  "edition": "matutina",
+  "generated_at": "2026-12-27T17:52:32+00:00",
+  "insights": {
+    "by_document_type": {
+      "acuerdo": 1,
+      "aviso": 56,
+      "circular": 1,
+      "convenio": 4,
+      "decreto": 1,
+      "otro": 25,
+      "resolucion": 1,
+      "sentencia": 1
+    },
+    "by_issuer": {
+      "AVISOS JUDICIALES Y GENERALES": 56,
+      "BANCO DE MEXICO": 4,
+      "PRESIDENCIA DE LA REPUBLICA": 21,
+      "SECRETARIA ANTICORRUPCION Y BUEN GOBIERNO": 2,
+      "SECRETARIA DE GOBERNACION": 2,
+      "SECRETARIA DE HACIENDA Y CREDITO PUBLICO": 4,
+      "SECRETARIA DEL TRABAJO Y PREVISION SOCIAL": 4,
+      "SISTEMA NACIONAL PARA EL DESARROLLO INTEGRAL DE LA FAMILIA": 3,
+      "SUPREMA CORTE DE JUSTICIA DE LA NACION": 2
+    },
+    "by_topic": {
+      "financial": 4,
+      "fiscal": 2,
+      "gender": 2,
+      "intergovernmental": 4,
+      "judicial": 1,
+      "labor": 4,
+      "other": 73,
+      "public_integrity": 1
+    }
+  },
+  "normalized_path": "data/normalized/2026-05-18/matutina.json",
+  "normalized_sha256": "b5b04c12f83a5ae9602e94215d7b2eb2ca595919b48586e0f7f4786fe5a9a603",
+  "note_count": 98,
+  "parser_version": "sidof-1.1",
+  "publication_date": "2026-05-18",
+  "schema_version": "1.1",
+  "source": {
+    "authority": "primary",
+    "source_id": "sidof",
+    "url": "https://sidof.segob.gob.mx/dof/sidof/notas/18-05-2026"
+  },
+  "status": "changed"
+}

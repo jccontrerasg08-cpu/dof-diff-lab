@@ -1,0 +1,49 @@
+{
+  "edition": "matutina",
+  "generated_at": "2026-12-27T17:59:53+00:00",
+  "insights": {
+    "by_document_type": {
+      "acuerdo": 1,
+      "aviso": 21,
+      "convenio": 3,
+      "otro": 9,
+      "resolucion": 1,
+      "sentencia": 1
+    },
+    "by_issuer": {
+      "AVISOS JUDICIALES Y GENERALES": 21,
+      "BANCO DE MEXICO": 5,
+      "INSTITUTO NACIONAL DE ESTADISTICA Y GEOGRAFIA": 2,
+      "INSTITUTO NACIONAL ELECTORAL": 2,
+      "SECRETARIA DE AGRICULTURA Y DESARROLLO RURAL": 2,
+      "SECRETARIA DE ENERGIA": 3,
+      "SECRETARIA DE GOBERNACION": 3,
+      "SECRETARIA DE HACIENDA Y CREDITO PUBLICO": 3,
+      "SECRETARIA DE SALUD": 2,
+      "SUPREMA CORTE DE JUSTICIA DE LA NACION": 2
+    },
+    "by_topic": {
+      "administrative_organization": 1,
+      "electoral": 1,
+      "energy": 1,
+      "financial": 6,
+      "fiscal": 1,
+      "health": 1,
+      "intergovernmental": 3,
+      "judicial": 2,
+      "other": 22
+    }
+  },
+  "normalized_path": "data/normalized/2026-05-08/matutina.json",
+  "normalized_sha256": "2b8e1dbae7ea59787c936d8f99d7ba55c60f8f80449e177e260900ce09a130a4",
+  "note_count": 45,
+  "parser_version": "sidof-1.1",
+  "publication_date": "2026-05-08",
+  "schema_version": "1.1",
+  "source": {
+    "authority": "primary",
+    "source_id": "sidof",
+    "url": "https://sidof.segob.gob.mx/dof/sidof/notas/08-05-2026"
+  },
+  "status": "changed"
+}

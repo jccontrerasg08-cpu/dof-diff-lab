@@ -1,0 +1,51 @@
+{
+  "edition": "matutina",
+  "generated_at": "2026-12-27T17:20:46+00:00",
+  "insights": {
+    "by_document_type": {
+      "acuerdo": 4,
+      "aviso": 56,
+      "convenio": 8,
+      "otro": 85,
+      "sentencia": 1
+    },
+    "by_issuer": {
+      "AVISOS JUDICIALES Y GENERALES": 54,
+      "BANCO DE MEXICO": 4,
+      "CONVOCATORIAS PARA CONCURSOS DE ADQUISICIONES, ARRENDAMIENTOS, OBRAS Y SERVICIOS DEL SECTOR PUBLICO": 81,
+      "INSTITUTO MEXICANO DEL SEGURO SOCIAL": 3,
+      "SECRETARIA DE ENERGIA": 4,
+      "SECRETARIA DE LAS MUJERES": 5,
+      "SECRETARIA DE SALUD": 3,
+      "SECRETARIA DEL TRABAJO Y PREVISION SOCIAL": 3,
+      "SISTEMA NACIONAL PARA EL DESARROLLO INTEGRAL DE LA FAMILIA": 3,
+      "SUPREMA CORTE DE JUSTICIA DE LA NACION": 2
+    },
+    "by_topic": {
+      "electoral": 2,
+      "energy": 11,
+      "environment": 2,
+      "financial": 7,
+      "fiscal": 5,
+      "gender": 4,
+      "health": 6,
+      "intergovernmental": 8,
+      "judicial": 1,
+      "labor": 6,
+      "other": 100,
+      "transport": 8
+    }
+  },
+  "normalized_path": "data/normalized/2026-06-18/matutina.json",
+  "normalized_sha256": "e730e4e04a77ad4cbc67eb3c93880fe4ba8eb6d0b8f70740db5129a9b56741c7",
+  "note_count": 162,
+  "parser_version": "sidof-1.1",
+  "publication_date": "2026-06-18",
+  "schema_version": "1.1",
+  "source": {
+    "authority": "primary",
+    "source_id": "sidof",
+    "url": "https://sidof.segob.gob.mx/dof/sidof/notas/18-06-2026"
+  },
+  "status": "changed"
+}

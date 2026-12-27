@@ -1,0 +1,53 @@
+{
+  "edition": "matutina",
+  "generated_at": "2026-12-27T17:38:15+00:00",
+  "insights": {
+    "by_document_type": {
+      "acuerdo": 7,
+      "aviso": 52,
+      "convenio": 12,
+      "otro": 4
+    },
+    "by_issuer": {
+      "AGENCIA DE TRANSFORMACION DIGITAL Y TELECOMUNICACIONES": 2,
+      "AVISOS JUDICIALES Y GENERALES": 52,
+      "BANCO DE MEXICO": 4,
+      "PRESIDENCIA DE LA REPUBLICA": 3,
+      "PROCURADURIA AGRARIA": 2,
+      "SECRETARIA DE ECONOMIA": 2,
+      "SECRETARIA DE ENERGIA": 2,
+      "SECRETARIA DE GOBERNACION": 3,
+      "SECRETARIA DE HACIENDA Y CREDITO PUBLICO": 2,
+      "SECRETARIA DE LAS MUJERES": 5,
+      "SECRETARIA DE MEDIO AMBIENTE Y RECURSOS NATURALES": 5,
+      "SECRETARIA DE SALUD": 2,
+      "SECRETARIA DEL TRABAJO Y PREVISION SOCIAL": 2,
+      "SISTEMA NACIONAL PARA EL DESARROLLO INTEGRAL DE LA FAMILIA": 2
+    },
+    "by_topic": {
+      "administrative_organization": 1,
+      "energy": 1,
+      "environment": 4,
+      "financial": 3,
+      "gender": 4,
+      "health": 2,
+      "intergovernmental": 12,
+      "labor": 2,
+      "other": 54,
+      "public_integrity": 2,
+      "trade": 1
+    }
+  },
+  "normalized_path": "data/normalized/2026-05-29/matutina.json",
+  "normalized_sha256": "cc17cdb2918b4a3bdd14271e692166bd86ead325dadaa0a08fd3629f81f388fc",
+  "note_count": 88,
+  "parser_version": "sidof-1.1",
+  "publication_date": "2026-05-29",
+  "schema_version": "1.1",
+  "source": {
+    "authority": "primary",
+    "source_id": "sidof",
+    "url": "https://sidof.segob.gob.mx/dof/sidof/notas/29-05-2026"
+  },
+  "status": "changed"
+}

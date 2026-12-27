@@ -1,0 +1,61 @@
+{
+  "edition": "matutina",
+  "generated_at": "2026-12-27T18:00:39+00:00",
+  "insights": {
+    "by_document_type": {
+      "acuerdo": 2,
+      "aviso": 27,
+      "convenio": 3,
+      "decreto": 3,
+      "otro": 126,
+      "resolucion": 1,
+      "sentencia": 1
+    },
+    "by_issuer": {
+      "AVISOS JUDICIALES Y GENERALES": 27,
+      "BANCO DE MEXICO": 5,
+      "CONVOCATORIAS PARA CONCURSOS DE ADQUISICIONES, ARRENDAMIENTOS, OBRAS Y SERVICIOS DEL SECTOR PUBLICO": 114,
+      "INSTITUTO MEXICANO DE LA PROPIEDAD INDUSTRIAL": 3,
+      "INSTITUTO NACIONAL ELECTORAL": 4,
+      "PRESIDENCIA DE LA REPUBLICA": 4,
+      "SECRETARIA DE CIENCIA, HUMANIDADES, TECNOLOGIA E INNOVACION": 2,
+      "SECRETARIA DE EDUCACION PUBLICA": 2,
+      "SECRETARIA DE GOBERNACION": 2,
+      "SECRETARIA DE HACIENDA Y CREDITO PUBLICO": 3,
+      "SECRETARIA DE INFRAESTRUCTURA, COMUNICACIONES Y TRANSPORTES": 2,
+      "SECRETARIA DE TURISMO": 2,
+      "SECRETARIA DEL TRABAJO Y PREVISION SOCIAL": 2,
+      "SUPREMA CORTE DE JUSTICIA DE LA NACION": 2,
+      "TRIBUNAL FEDERAL DE JUSTICIA ADMINISTRATIVA": 2
+    },
+    "by_topic": {
+      "administrative_calendar": 2,
+      "data_protection": 2,
+      "electoral": 3,
+      "energy": 13,
+      "environment": 3,
+      "financial": 8,
+      "fiscal": 3,
+      "health": 4,
+      "intellectual_property": 1,
+      "intergovernmental": 3,
+      "judicial": 2,
+      "labor": 5,
+      "land": 2,
+      "other": 111,
+      "transport": 6
+    }
+  },
+  "normalized_path": "data/normalized/2026-05-07/matutina.json",
+  "normalized_sha256": "c2dedcc096747d88f7cb5d3b3e6bc8902e3643805533fdd21d21a11e2a923703",
+  "note_count": 176,
+  "parser_version": "sidof-1.1",
+  "publication_date": "2026-05-07",
+  "schema_version": "1.1",
+  "source": {
+    "authority": "primary",
+    "source_id": "sidof",
+    "url": "https://sidof.segob.gob.mx/dof/sidof/notas/07-05-2026"
+  },
+  "status": "changed"
+}

@@ -1,0 +1,48 @@
+{
+  "edition": "matutina",
+  "generated_at": "2026-12-27T17:37:27+00:00",
+  "insights": {
+    "by_document_type": {
+      "aviso": 47,
+      "convenio": 11,
+      "otro": 5,
+      "resolucion": 1
+    },
+    "by_issuer": {
+      "AVISOS JUDICIALES Y GENERALES": 46,
+      "BANCO DE MEXICO": 4,
+      "SECRETARIA DE AGRICULTURA Y DESARROLLO RURAL": 2,
+      "SECRETARIA DE ECONOMIA": 2,
+      "SECRETARIA DE ENERGIA": 2,
+      "SECRETARIA DE GOBERNACION": 3,
+      "SECRETARIA DE LAS MUJERES": 5,
+      "SECRETARIA DE MARINA": 2,
+      "SECRETARIA DE MEDIO AMBIENTE Y RECURSOS NATURALES": 5,
+      "SECRETARIA DE SALUD": 2
+    },
+    "by_topic": {
+      "administrative_organization": 1,
+      "energy": 1,
+      "environment": 4,
+      "financial": 3,
+      "gender": 4,
+      "health": 1,
+      "intergovernmental": 11,
+      "other": 47,
+      "trade": 1,
+      "transport": 1
+    }
+  },
+  "normalized_path": "data/normalized/2026-06-01/matutina.json",
+  "normalized_sha256": "b1f364c7dc636f566d7ef0b5b91cc1f90ada41c02e8437db55eecaae502e89a7",
+  "note_count": 73,
+  "parser_version": "sidof-1.1",
+  "publication_date": "2026-06-01",
+  "schema_version": "1.1",
+  "source": {
+    "authority": "primary",
+    "source_id": "sidof",
+    "url": "https://sidof.segob.gob.mx/dof/sidof/notas/01-06-2026"
+  },
+  "status": "changed"
+}

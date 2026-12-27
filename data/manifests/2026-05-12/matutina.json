@@ -1,0 +1,54 @@
+{
+  "edition": "matutina",
+  "generated_at": "2026-12-27T17:57:11+00:00",
+  "insights": {
+    "by_document_type": {
+      "acuerdo": 7,
+      "aviso": 46,
+      "convenio": 9,
+      "otro": 99,
+      "sentencia": 1
+    },
+    "by_issuer": {
+      "AVISOS JUDICIALES Y GENERALES": 46,
+      "BANCO DE MEXICO": 5,
+      "CONSEJO DE SALUBRIDAD GENERAL": 2,
+      "CONVOCATORIAS PARA CONCURSOS DE ADQUISICIONES, ARRENDAMIENTOS, OBRAS Y SERVICIOS DEL SECTOR PUBLICO": 92,
+      "INSTITUTO MEXICANO DE LA PROPIEDAD INDUSTRIAL": 3,
+      "INSTITUTO NACIONAL ELECTORAL": 3,
+      "SECRETARIA DE AGRICULTURA Y DESARROLLO RURAL": 3,
+      "SECRETARIA DE GOBERNACION": 3,
+      "SECRETARIA DE HACIENDA Y CREDITO PUBLICO": 3,
+      "SECRETARIA DE SALUD": 2,
+      "SECRETARIA DE SEGURIDAD Y PROTECCION CIUDADANA": 5,
+      "SUPREMA CORTE DE JUSTICIA DE LA NACION": 5
+    },
+    "by_topic": {
+      "electoral": 2,
+      "energy": 11,
+      "environment": 3,
+      "financial": 14,
+      "fiscal": 1,
+      "gender": 1,
+      "health": 8,
+      "intergovernmental": 9,
+      "judicial": 3,
+      "labor": 3,
+      "other": 99,
+      "public_integrity": 1,
+      "transport": 10
+    }
+  },
+  "normalized_path": "data/normalized/2026-05-12/matutina.json",
+  "normalized_sha256": "9482267a5b84afaf34244ffc7bb126131dabd228dfdd51af2291399d7bc9fea9",
+  "note_count": 172,
+  "parser_version": "sidof-1.1",
+  "publication_date": "2026-05-12",
+  "schema_version": "1.1",
+  "source": {
+    "authority": "primary",
+    "source_id": "sidof",
+    "url": "https://sidof.segob.gob.mx/dof/sidof/notas/12-05-2026"
+  },
+  "status": "changed"
+}
