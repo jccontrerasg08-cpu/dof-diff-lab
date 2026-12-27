@@ -79,7 +79,7 @@ def review(notes: list[dict], ask: Ask) -> list[dict]:
         try:
             answer = ask(prompt)
         except Exception as exc:  # una respuesta rara o un límite de la API no detienen el día
-            rows.append({"code": note["code"], "error": type(exc).__name__})
+            rows.append({"code": note["code"], "error": f"{type(exc).__name__}: {str(exc)[:200]}"})
             continue
         row: dict = {"code": note["code"], "title": note.get("title")}
         topic = answer.get("topic")

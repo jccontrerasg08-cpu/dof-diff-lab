@@ -1,0 +1,45 @@
+name: Segunda lectura con IA (manual)
+
+# Corre la segunda lectura con Gemini sobre días ya capturados, sin volver a
+# bajar nada del DOF ni desplegar el sitio. Útil para probarla o rellenar días.
+on:
+  workflow_dispatch:
+    inputs:
+      dates:
+        description: Fechas a revisar, separadas por espacio (AAAA-MM-DD).
+        required: true
+        type: string
+
+permissions:
+  contents: read
+
+concurrency:
+  group: revision-ia
+  cancel-in-progress: false
+
+jobs:
+  review:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    permissions:
+      contents: write
+    steps:
+      - name: Recuperar repositorio
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+
+      - name: Revisar y subir
+        shell: bash
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          DATES: ${{ inputs.dates }}
+        run: |
+          mkdir -p tmp/texto
+          for day in $(python3 -c 'import sys,datetime; print(" ".join(datetime.date.fromisoformat(d).isoformat() for d in sys.argv[1:]))' $DATES); do
+            tag="texto-${day:0:7}"
+            gh release download "$tag" --pattern "${day}.jsonl.gz" --dir tmp/texto --clobber || { echo "Sin texto de ${day}"; continue; }
+            python3 -m dof_diff_lab.ai_review --date "$day"
+            review="tmp/texto/${day}.revision-ia.json"
+            [[ -s "$review" ]] && gh release upload "$tag" "$review" --clobber
+            [[ -s "$review" ]] && python3 -c 'import json,sys; d=json.load(open(sys.argv[1])); n=d["notas"]; print(sys.argv[2], len(n), "notas;", sum("ai_changes" in x for x in n), "con cambios;", sum("suggested_topic" in x for x in n), "con tema;", sum("error" in x for x in n), "errores", [x["error"] for x in n if "error" in x][:2])' "$review" "$day"
+          done
