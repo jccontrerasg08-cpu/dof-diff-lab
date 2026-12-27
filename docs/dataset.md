@@ -22,7 +22,7 @@ Esquema JSON (draft 2020-12): [`dataset.schema.json`](dataset.schema.json). Las 
 | `code` | Código de la nota en el DOF. |
 | `publication_date` | Fecha de publicación (AAAA-MM-DD). |
 | `edition` | `matutina`, `vespertina` o `extraordinaria`. |
-| `title` | Título oficial. |
+| `title` | Título oficial, o `null` si SIDOF no lo trae (antes del 27-12-2026 esas notas decían «Nota DOF N»). |
 | `issuer_primary`, `issuer_secondary` | Poder u organismo y dependencia emisora. |
 | `tags` | Etiquetas por reglas sobre el título (tipo de documento, señales, tema), con la versión de reglas. Un tema que sale del emisor y no del título lleva `confidence: low` y `rule_id` `topic.issuer.*`. |
 | `url` | Página oficial de la nota en `dof.gob.mx`. |

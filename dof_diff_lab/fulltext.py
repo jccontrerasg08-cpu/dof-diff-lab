@@ -199,7 +199,7 @@ def fetch_day(
                 without_html.append(code)
                 _note_missing(missing, note, code, path.stem, url, "sin_html")
                 continue
-            if _only_title(text, note.get("title")):
+            if _only_title(text, _title(note)):
                 # La página trae solo el encabezado (p. ej. la LIGIE de 2022, cuyo
                 # texto está en un anexo): se guarda igual y se avisa aparte.
                 _note_missing(missing, note, code, path.stem, url, "solo_titulo")
@@ -207,10 +207,10 @@ def fetch_day(
                 "code": code,
                 "publication_date": publication_date.isoformat(),
                 "edition": path.stem,
-                "title": note.get("title"),
+                "title": _title(note),
                 # Etiquetas con las reglas actuales, para que el dataset no dependa
                 # de la versión de reglas con que se capturó la nota.
-                "tags": derive_tags(str(note.get("title") or ""), note.get("issuer_secondary") or note.get("issuer_primary")),
+                "tags": derive_tags(str(_title(note) or ""), note.get("issuer_secondary") or note.get("issuer_primary")),
                 "issuer_primary": note.get("issuer_primary"),
                 "issuer_secondary": note.get("issuer_secondary"),
                 "url": url,
@@ -228,6 +228,11 @@ def fetch_day(
     return records, without_html, failures
 
 
+def _title(note: dict) -> str | None:
+    """Título oficial, o None si SIDOF no lo trae (el normalizado guarda «Nota DOF N» de relleno)."""
+    return note.get("title") if note.get("title_available", True) else None
+
+
 def _only_title(text: str, title: object) -> bool:
     simplify = lambda value: " ".join(str(value or "").casefold().split()).rstrip(".")
     return bool(title) and simplify(text) == simplify(title)
@@ -235,7 +240,7 @@ def _only_title(text: str, title: object) -> bool:
 
 def _note_missing(missing: list[dict[str, object]] | None, note: dict, code: str, edition: str, url: str, reason: str) -> None:
     if missing is not None:
-        missing.append({"code": code, "edition": edition, "title": note.get("title"), "reason": reason,
+        missing.append({"code": code, "edition": edition, "title": _title(note), "reason": reason,
                         "url": url, "document_url": document_url(code)})
 
 
