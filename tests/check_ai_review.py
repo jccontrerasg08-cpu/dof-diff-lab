@@ -55,6 +55,36 @@ def main() -> None:
         "ai_changes": [{"tariff_item": "0101.21.01", "before": "Exento", "after": "10%", "effective": "1 de enero de 2027"}],
     }]
 
+    # Pausa entre notas (no antes de la primera).
+    waits: list[float] = []
+    review(notes, lambda p: {"topic": "trade"}, pause=5, sleep=waits.append)
+    assert waits == [5], waits
+
+    # Un 429 o un 503 se reintenta con espera; otro error HTTP o el último intento se rinden.
+    import io
+    import urllib.error
+    from unittest import mock
+    ok = io.BytesIO(json.dumps({"candidates": [{"content": {"parts": [{"text": json.dumps({"topic": "trade"})}]}}]}).encode())
+    def err(code):
+        return urllib.error.HTTPError("u", code, "x", {}, None)
+    slept: list[float] = []
+    ask_g = ai_review.gemini("k", sleep=slept.append)
+    with mock.patch("urllib.request.urlopen", side_effect=[err(429), err(503), ok]):
+        assert ask_g("hola") == {"topic": "trade"}
+    assert slept == [15, 30], slept
+    with mock.patch("urllib.request.urlopen", side_effect=[err(400)]):
+        try:
+            ask_g("hola")
+            raise AssertionError("debió fallar")
+        except urllib.error.HTTPError as exc:
+            assert exc.code == 400
+    with mock.patch("urllib.request.urlopen", side_effect=[err(429)] * 4):
+        try:
+            ask_g("hola")
+            raise AssertionError("debió fallar")
+        except urllib.error.HTTPError as exc:
+            assert exc.code == 429
+
     # Sin clave no hace nada ni escribe archivo; con clave escribe el archivo de revisión.
     with tempfile.TemporaryDirectory() as tmp:
         folder = Path(tmp)
@@ -66,6 +96,7 @@ def main() -> None:
         assert not (folder / "2026-12-22.revision-ia.json").exists()
         real = ai_review.gemini
         ai_review.gemini = lambda key, model: ask
+        ai_review.PAUSE_SECONDS = 0
         os.environ["GEMINI_API_KEY"] = "x"
         try:
             assert ai_review.main(["--date", "2026-12-22", "--input", tmp]) == 0

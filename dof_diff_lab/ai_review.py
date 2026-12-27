@@ -21,7 +21,9 @@ import json
 import os
 from pathlib import Path
 import sys
+import time
 from typing import Callable
+import urllib.error
 import urllib.request
 
 
@@ -43,6 +45,10 @@ PROMPT = (
     "Título: {title}\n\nTexto:\n{text}"
 )
 MAX_SUMMARY = 400
+# El plan gratis limita las consultas por minuto: se espera entre notas y se
+# reintenta un 429 o un 503 con espera creciente.
+PAUSE_SECONDS = 5
+RETRY_WAITS = (15, 30, 60)
 
 Ask = Callable[[str], dict]
 
@@ -58,23 +64,32 @@ def pick(notes: list[dict], limit: int = MAX_NOTES) -> list[dict]:
     return (with_items + other)[:limit]
 
 
-def gemini(api_key: str, model: str = DEFAULT_MODEL) -> Ask:
+def gemini(api_key: str, model: str = DEFAULT_MODEL, sleep: Callable[[float], None] = time.sleep) -> Ask:
     url = f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent"
 
     def ask(prompt: str) -> dict:
         body = json.dumps({"contents": [{"parts": [{"text": prompt}]}],
                            "generationConfig": {"temperature": 0, "responseMimeType": "application/json"}}).encode()
         request = urllib.request.Request(url, body, {"Content-Type": "application/json", "x-goog-api-key": api_key})
-        with urllib.request.urlopen(request, timeout=120) as response:  # noqa: S310 - URL fija de la API de Gemini
-            reply = json.load(response)
+        for wait in (*RETRY_WAITS, None):
+            try:
+                with urllib.request.urlopen(request, timeout=120) as response:  # noqa: S310 - URL fija de la API de Gemini
+                    reply = json.load(response)
+                break
+            except urllib.error.HTTPError as exc:
+                if exc.code not in (429, 503) or wait is None:
+                    raise
+                sleep(wait)
         return json.loads(reply["candidates"][0]["content"]["parts"][0]["text"])
 
     return ask
 
 
-def review(notes: list[dict], ask: Ask) -> list[dict]:
+def review(notes: list[dict], ask: Ask, pause: float = 0, sleep: Callable[[float], None] = time.sleep) -> list[dict]:
     rows = []
-    for note in pick(notes):
+    for index, note in enumerate(pick(notes)):
+        if index and pause:
+            sleep(pause)
         prompt = PROMPT.format(topics=", ".join(TOPICS), title=note.get("title") or "", text=note["text"][:MAX_CHARS])
         try:
             answer = ask(prompt)
@@ -133,7 +148,7 @@ def main(argv: list[str] | None = None) -> int:
         print(f"No hay {day}.")
         return 0
     notes = [json.loads(line) for line in gzip.open(day, "rt", encoding="utf-8") if line.strip()]
-    rows = review(notes, gemini(key, os.environ.get("GEMINI_MODEL") or DEFAULT_MODEL))
+    rows = review(notes, gemini(key, os.environ.get("GEMINI_MODEL") or DEFAULT_MODEL), pause=PAUSE_SECONDS)
     out = args.input / f"{args.date.isoformat()}.revision-ia.json"
     out.write_text(json.dumps({"model": os.environ.get("GEMINI_MODEL") or DEFAULT_MODEL,
                                "aviso": "Sugerencias de IA para revisión humana; no son datos oficiales.",
