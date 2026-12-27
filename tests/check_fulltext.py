@@ -134,6 +134,22 @@ def main() -> None:
         assert {m["code"]: m["reason"] for m in missing} == {"1": "sin_html", "3": "mas_de_20_mb", "4": "solo_titulo"}
         assert all(m["document_url"] == f"https://dof.gob.mx/nota_to_doc.php?codnota={m['code']}" for m in missing)
         (folder / "vespertina.json").unlink()
+        # Sin título en SIDOF, el índice y el registro dicen null, no el «Nota DOF N» de relleno.
+        (folder / "vespertina.json").write_text(json.dumps({"notes": [
+            {"code": "5", "title": "Nota DOF 5", "title_available": False},
+            {"code": "6", "title": "Nota DOF 6", "title_available": False}]}), encoding="utf-8")
+        page6 = '<div id="DivDetalleNota"><div><p>ACUERDO por el que se da a conocer algo.</p></div></div>'
+        def no_title(url):
+            if "codigo=6&" in url:
+                return SourceResponse(200, "text/html", "utf-8", url, page6.encode())
+            if "codigo=5&" in url:
+                return SourceResponse(200, "text/html", "utf-8", url, b"<html></html>")
+            return fake(url)
+        missing_t: list[dict] = []
+        records_t, _, _ = fetch_day(day, root, fetcher=no_title, missing=missing_t)
+        assert [m["title"] for m in missing_t if m["code"] == "5"] == [None], missing_t
+        assert [r["title"] for r in records_t if r["code"] == "6"] == [None], records_t
+        (folder / "vespertina.json").unlink()
 
         # Versión en Word: solo se guarda un .doc real (firma OLE); una falla o una
         # página de error deja word_file en None, y sin ningún .doc no hay zip.
