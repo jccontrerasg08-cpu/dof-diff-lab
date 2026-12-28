@@ -108,9 +108,13 @@ def main() -> None:
 
         # Las notas que solo tienen texto en el Word (sin tema, sin título) también se revisan,
         # marcadas con su fuente, y antes que ellas van las que citan fracciones.
-        word = {"code": "9", "title": None, "text": "Edicto del juzgado primero.", "tariff_items": [], "publication_date": "2026-12-22"}
+        word = {"code": "9", "title": "Edicto del juzgado primero", "text": "Edicto del juzgado primero.", "tariff_items": [], "publication_date": "2026-12-22"}
+        # El Word de una sección (sin título) y el Word de una nota que ya está en el día no se revisan.
+        section = {"code": "8", "title": None, "kind": "seccion", "text": "Toda la sección.", "tariff_items": []}
+        repeated = {"code": "2", "title": "Nota 2", "text": "Aviso de licitación de obra, versión Word.", "tariff_items": []}
         with gzip.open(folder / "2026-12-22.word.jsonl.gz", "wt", encoding="utf-8") as out:
-            out.write(json.dumps(word) + "\n")
+            for record in (word, section, repeated):
+                out.write(json.dumps(record) + "\n")
         assert [n["code"] for n in pick(notes + [word])] == ["1", "2", "9"]
         seen = []
         def ask_word(prompt):
@@ -125,7 +129,8 @@ def main() -> None:
             os.environ.pop("GEMINI_API_KEY")
         data = json.loads((folder / "2026-12-22.revision-ia.json").read_text(encoding="utf-8"))
         by_code = {r["code"]: r for r in data["notas"]}
-        assert by_code["9"] == {"code": "9", "title": None, "source": "word", "suggested_topic": "judicial", "ai_summary": "Edicto."}
+        assert by_code["9"] == {"code": "9", "title": "Edicto del juzgado primero", "source": "word", "suggested_topic": "judicial", "ai_summary": "Edicto."}
+        assert "8" not in by_code and by_code["2"].get("source") is None
         assert "source" not in by_code["2"] and len(seen) == 3
 
 

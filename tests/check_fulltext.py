@@ -251,5 +251,19 @@ def main() -> None:
         fulltext.shutil.which = real_which
 
 
+
+def check_section_entries() -> None:
+    """La entrada sin título ni HTML de una sección del índice se marca como sección, no como nota."""
+    from dof_diff_lab.fulltext import _note_missing
+    missing: list = []
+    section = {"title": "Nota DOF 5809016", "title_available": False, "issuer_secondary": "PRESIDENCIA DE LA REPUBLICA"}
+    note = {"title": "Decreto por el que se expropia", "title_available": True, "issuer_secondary": "PRESIDENCIA DE LA REPUBLICA"}
+    _note_missing(missing, section, "5809016", "matutina", "https://dof.gob.mx/x", "sin_html")
+    _note_missing(missing, note, "5809017", "matutina", "https://dof.gob.mx/y", "sin_html")
+    _note_missing(missing, section, "5654292", "matutina", "https://dof.gob.mx/z", "solo_titulo")
+    assert missing[0]["kind"] == "seccion" and missing[0]["issuer_secondary"] == "PRESIDENCIA DE LA REPUBLICA"
+    assert "kind" not in missing[1] and "kind" not in missing[2]
+
 if __name__ == "__main__":
     main()
+    check_section_entries()

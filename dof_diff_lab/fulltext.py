@@ -240,8 +240,13 @@ def _only_title(text: str, title: object) -> bool:
 
 def _note_missing(missing: list[dict[str, object]] | None, note: dict, code: str, edition: str, url: str, reason: str) -> None:
     if missing is not None:
-        missing.append({"code": code, "edition": edition, "title": _title(note), "reason": reason,
-                        "url": url, "document_url": document_url(code)})
+        entry = {"code": code, "edition": edition, "title": _title(note), "reason": reason,
+                 "url": url, "document_url": document_url(code)}
+        # SIDOF lista, por cada sección del índice (p. ej. «SECRETARIA DE ECONOMIA»), una entrada sin título
+        # ni HTML: su Word es el de toda la sección, con el texto de todas sus notas. No es una nota más.
+        if reason == "sin_html" and entry["title"] is None:
+            entry |= {"kind": "seccion", "issuer_secondary": note.get("issuer_secondary")}
+        missing.append(entry)
 
 
 # Las LIGIE y otros anexos grandes pasan de los 20 MB de una página; el Word
@@ -320,6 +325,7 @@ def word_text(missing: list[dict[str, object]], zip_path: Path, publication_date
                 "title": entry.get("title"),
                 "url": entry.get("url"),
                 "document_url": entry.get("document_url"),
+                **({"kind": "seccion", "issuer_secondary": entry.get("issuer_secondary")} if entry.get("kind") == "seccion" else {}),
                 "text": text,
                 **references(text),
                 "text_sha256": sha256(text.encode("utf-8")).hexdigest(),
