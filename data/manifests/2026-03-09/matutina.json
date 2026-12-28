@@ -1,0 +1,49 @@
+{
+  "edition": "matutina",
+  "generated_at": "2026-12-28T22:19:00+00:00",
+  "insights": {
+    "by_document_type": {
+      "aviso": 47,
+      "convenio": 7,
+      "otro": 17
+    },
+    "by_issuer": {
+      "AVISOS JUDICIALES Y GENERALES": 47,
+      "BANCO DE MEXICO": 4,
+      "COMISION FEDERAL DE ELECTRICIDAD": 2,
+      "INSTITUTO NACIONAL ELECTORAL": 3,
+      "SECRETARIA DE AGRICULTURA Y DESARROLLO RURAL": 2,
+      "SECRETARIA DE DESARROLLO AGRARIO, TERRITORIAL Y URBANO": 3,
+      "SECRETARIA DE HACIENDA Y CREDITO PUBLICO": 4,
+      "SECRETARIA DE INFRAESTRUCTURA, COMUNICACIONES Y TRANSPORTES": 2,
+      "SECRETARIA DE LAS MUJERES": 5,
+      "SECRETARIA DE SALUD": 3,
+      "TRIBUNAL FEDERAL DE JUSTICIA ADMINISTRATIVA": 6
+    },
+    "by_topic": {
+      "electoral": 2,
+      "energy": 1,
+      "environment": 1,
+      "financial": 3,
+      "fiscal": 6,
+      "gender": 4,
+      "health": 2,
+      "intergovernmental": 7,
+      "judicial": 4,
+      "other": 47,
+      "transport": 1
+    }
+  },
+  "normalized_path": "data/normalized/2026-03-09/matutina.json",
+  "normalized_sha256": "a608a94bdc92ff9d7df85c9bb478a7f2cf2a97c03e307d30bc5235a438007a78",
+  "note_count": 81,
+  "parser_version": "sidof-1.1",
+  "publication_date": "2026-03-09",
+  "schema_version": "1.1",
+  "source": {
+    "authority": "primary",
+    "source_id": "sidof",
+    "url": "https://sidof.segob.gob.mx/dof/sidof/notas/09-03-2026"
+  },
+  "status": "changed"
+}

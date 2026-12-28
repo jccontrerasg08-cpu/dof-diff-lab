@@ -1,0 +1,48 @@
+{
+  "edition": "matutina",
+  "generated_at": "2026-12-28T22:03:41+00:00",
+  "insights": {
+    "by_document_type": {
+      "acuerdo": 7,
+      "aviso": 60,
+      "circular": 1,
+      "otro": 5,
+      "sentencia": 1
+    },
+    "by_issuer": {
+      "AVISOS JUDICIALES Y GENERALES": 55,
+      "BANCO DE MEXICO": 4,
+      "COMISION REGULADORA DE TELECOMUNICACIONES": 2,
+      "CONSEJO DE SALUBRIDAD GENERAL": 3,
+      "INSTITUTO NACIONAL ELECTORAL": 3,
+      "SECRETARIA ANTICORRUPCION Y BUEN GOBIERNO": 2,
+      "SECRETARIA DE ECONOMIA": 2,
+      "SECRETARIA DE GOBERNACION": 7,
+      "SECRETARIA DE HACIENDA Y CREDITO PUBLICO": 2,
+      "SECRETARIA DE SEGURIDAD Y PROTECCION CIUDADANA": 2,
+      "SUPREMA CORTE DE JUSTICIA DE LA NACION": 2
+    },
+    "by_topic": {
+      "electoral": 2,
+      "financial": 3,
+      "fiscal": 1,
+      "health": 1,
+      "judicial": 2,
+      "other": 59,
+      "public_procurement": 1,
+      "religious_affairs": 5
+    }
+  },
+  "normalized_path": "data/normalized/2026-03-30/matutina.json",
+  "normalized_sha256": "7ba0010e4ff961bce786723aa5394e20970210df5eaa1d368fd7d5e9231d5d4f",
+  "note_count": 84,
+  "parser_version": "sidof-1.1",
+  "publication_date": "2026-03-30",
+  "schema_version": "1.1",
+  "source": {
+    "authority": "primary",
+    "source_id": "sidof",
+    "url": "https://sidof.segob.gob.mx/dof/sidof/notas/30-03-2026"
+  },
+  "status": "changed"
+}

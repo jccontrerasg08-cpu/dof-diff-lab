@@ -1,0 +1,130 @@
+{
+  "notes": [
+    {
+      "canonical_url": "https://sidof.segob.gob.mx/notas/5786076",
+      "code": "5786076",
+      "has_document": false,
+      "has_html": true,
+      "has_image": true,
+      "issuer_primary": "PODER EJECUTIVO",
+      "issuer_secondary": "SECRETARIA DE HACIENDA Y CREDITO PUBLICO",
+      "journal_code": "326925",
+      "page_end": 0,
+      "page_start": 2,
+      "record_sha256": "8f8f7a3c081e748b42fe1fcb7fac8919a1c7c5b5e2ad600b6b6c448a64c3275d",
+      "section": "UNICA",
+      "source_api_url": "https://sidof.segob.gob.mx/dof/sidof/notas/nota/5786076",
+      "source_id": "sidof",
+      "tags": [],
+      "title": "Nota DOF 5786076",
+      "title_available": false
+    },
+    {
+      "canonical_url": "https://sidof.segob.gob.mx/notas/5786077",
+      "code": "5786077",
+      "has_document": true,
+      "has_html": true,
+      "has_image": true,
+      "issuer_primary": "PODER EJECUTIVO",
+      "issuer_secondary": "SECRETARIA DE HACIENDA Y CREDITO PUBLICO",
+      "journal_code": "326925",
+      "page_end": 0,
+      "page_start": 2,
+      "record_sha256": "9f6826b36f2d7b5085b0a3a8a73bfc2cedea61dc5512b4dddae7f475951ad89f",
+      "section": "UNICA",
+      "source_api_url": "https://sidof.segob.gob.mx/dof/sidof/notas/nota/5786077",
+      "source_id": "sidof",
+      "tags": [
+        {
+          "confidence": "rule_match",
+          "evidence": "resolucion",
+          "name": "document_type",
+          "rule_id": "document_type.resolucion",
+          "rule_version": "1.5",
+          "value": "resolucion"
+        },
+        {
+          "confidence": "rule_match",
+          "evidence": "adiciona",
+          "name": "signal",
+          "rule_id": "signal.possible_addition",
+          "rule_version": "1.5",
+          "value": "possible_addition"
+        },
+        {
+          "confidence": "low",
+          "evidence": "SECRETARIA DE HACIENDA Y CREDITO PUBLICO",
+          "name": "topic",
+          "rule_id": "topic.issuer.fiscal",
+          "rule_version": "1.5",
+          "value": "fiscal"
+        }
+      ],
+      "title": "Resolución que adiciona la 10ª Bis a las Disposiciones de carácter general aplicables a las redes de medios de disposición.",
+      "title_available": true
+    },
+    {
+      "canonical_url": "https://sidof.segob.gob.mx/notas/5786078",
+      "code": "5786078",
+      "has_document": false,
+      "has_html": true,
+      "has_image": true,
+      "issuer_primary": "PODER EJECUTIVO",
+      "issuer_secondary": "SECRETARIA DE BIENESTAR",
+      "journal_code": "326925",
+      "page_end": 0,
+      "page_start": 4,
+      "record_sha256": "73efb06e725684ac4c2b6c4740ed55b4a42b95a001e206c7fa5402b0be62d5c9",
+      "section": "UNICA",
+      "source_api_url": "https://sidof.segob.gob.mx/dof/sidof/notas/nota/5786078",
+      "source_id": "sidof",
+      "tags": [],
+      "title": "Nota DOF 5786078",
+      "title_available": false
+    },
+    {
+      "canonical_url": "https://sidof.segob.gob.mx/notas/5786079",
+      "code": "5786079",
+      "has_document": true,
+      "has_html": true,
+      "has_image": true,
+      "issuer_primary": "PODER EJECUTIVO",
+      "issuer_secondary": "SECRETARIA DE BIENESTAR",
+      "journal_code": "326925",
+      "page_end": 0,
+      "page_start": 4,
+      "record_sha256": "4567d4d1f3090770cf95b72b5cc990b191193ef3ecc015f3aece27e591527eb7",
+      "section": "UNICA",
+      "source_api_url": "https://sidof.segob.gob.mx/dof/sidof/notas/nota/5786079",
+      "source_id": "sidof",
+      "tags": [
+        {
+          "confidence": "rule_match",
+          "evidence": "acuerdo",
+          "name": "document_type",
+          "rule_id": "document_type.acuerdo",
+          "rule_version": "1.5",
+          "value": "acuerdo"
+        },
+        {
+          "confidence": "low",
+          "evidence": "Acuerdo por el que se emiten los Lineamientos del componente Indígena y Afromexicano del Fondo de Aportaciones para la Infraestructura Social (FAISPIAM).",
+          "name": "topic",
+          "rule_id": "topic.other",
+          "rule_version": "1.5",
+          "value": "other"
+        }
+      ],
+      "title": "Acuerdo por el que se emiten los Lineamientos del componente Indígena y Afromexicano del Fondo de Aportaciones para la Infraestructura Social (FAISPIAM).",
+      "title_available": true
+    }
+  ],
+  "schema_version": "1.1",
+  "source": {
+    "edition": "vespertina",
+    "index_url": "https://sidof.segob.gob.mx/dof/sidof/notas/27-04-2026",
+    "name": "SIDOF open data",
+    "publication_date": "2026-04-27",
+    "source_id": "sidof"
+  }
+}

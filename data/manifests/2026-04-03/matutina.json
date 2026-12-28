@@ -1,0 +1,48 @@
+{
+  "edition": "matutina",
+  "generated_at": "2026-12-28T21:58:46+00:00",
+  "insights": {
+    "by_document_type": {
+      "acuerdo": 8,
+      "aviso": 17,
+      "decreto": 1,
+      "otro": 4
+    },
+    "by_issuer": {
+      "AVISOS JUDICIALES Y GENERALES": 13,
+      "CAMARA DE DIPUTADOS": 2,
+      "COMISION FEDERAL DE ELECTRICIDAD": 2,
+      "COMISION NACIONAL DE LOS DERECHOS HUMANOS": 2,
+      "INSTITUTO MEXICANO DE LA PROPIEDAD INDUSTRIAL": 2,
+      "PRESIDENCIA DE LA REPUBLICA": 2,
+      "SECRETARIA DE ENERGIA": 3,
+      "SECRETARIA DE GOBERNACION": 3,
+      "SECRETARIA DE HACIENDA Y CREDITO PUBLICO": 4,
+      "SECRETARIA DE INFRAESTRUCTURA, COMUNICACIONES Y TRANSPORTES": 3,
+      "SECRETARIA DE TURISMO": 2,
+      "SISTEMA NACIONAL PARA EL DESARROLLO INTEGRAL DE LA FAMILIA": 3
+    },
+    "by_topic": {
+      "administrative_organization": 1,
+      "energy": 7,
+      "fiscal": 3,
+      "intellectual_property": 1,
+      "other": 18,
+      "public_procurement": 1,
+      "religious_affairs": 2,
+      "transport": 1
+    }
+  },
+  "normalized_path": "data/normalized/2026-04-03/matutina.json",
+  "normalized_sha256": "e8ba35cd768caecb018b91f1f5abc3c440095a30c06960229eb6989379efe69b",
+  "note_count": 41,
+  "parser_version": "sidof-1.1",
+  "publication_date": "2026-04-03",
+  "schema_version": "1.1",
+  "source": {
+    "authority": "primary",
+    "source_id": "sidof",
+    "url": "https://sidof.segob.gob.mx/dof/sidof/notas/03-04-2026"
+  },
+  "status": "changed"
+}

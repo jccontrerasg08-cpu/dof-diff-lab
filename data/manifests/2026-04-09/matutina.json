@@ -1,0 +1,51 @@
+{
+  "edition": "matutina",
+  "generated_at": "2026-12-28T21:55:01+00:00",
+  "insights": {
+    "by_document_type": {
+      "aviso": 34,
+      "circular": 1,
+      "otro": 45,
+      "resolucion": 1,
+      "sentencia": 1
+    },
+    "by_issuer": {
+      "AVISOS JUDICIALES Y GENERALES": 29,
+      "BANCO DE MEXICO": 4,
+      "CONVOCATORIAS PARA CONCURSOS DE ADQUISICIONES, ARRENDAMIENTOS, OBRAS Y SERVICIOS DEL SECTOR PUBLICO": 41,
+      "INSTITUTO MEXICANO DE LA PROPIEDAD INDUSTRIAL": 2,
+      "SECRETARIA ANTICORRUPCION Y BUEN GOBIERNO": 2,
+      "SECRETARIA DE ECONOMIA": 2,
+      "SECRETARIA DE GOBERNACION": 5,
+      "SECRETARIA DE SALUD": 2,
+      "SUPREMA CORTE DE JUSTICIA DE LA NACION": 2
+    },
+    "by_topic": {
+      "electoral": 1,
+      "energy": 3,
+      "environment": 4,
+      "financial": 3,
+      "health": 2,
+      "intellectual_property": 1,
+      "judicial": 1,
+      "labor": 2,
+      "other": 58,
+      "public_integrity": 1,
+      "religious_affairs": 4,
+      "trade": 2,
+      "transport": 1
+    }
+  },
+  "normalized_path": "data/normalized/2026-04-09/matutina.json",
+  "normalized_sha256": "b378084ad13690673ad82ef1044baa5ca61b96ef341b6468f6eb4559cf5eff38",
+  "note_count": 89,
+  "parser_version": "sidof-1.1",
+  "publication_date": "2026-04-09",
+  "schema_version": "1.1",
+  "source": {
+    "authority": "primary",
+    "source_id": "sidof",
+    "url": "https://sidof.segob.gob.mx/dof/sidof/notas/09-04-2026"
+  },
+  "status": "changed"
+}

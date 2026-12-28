@@ -1,0 +1,75 @@
+{
+  "notes": [
+    {
+      "canonical_url": "https://sidof.segob.gob.mx/notas/5785576",
+      "code": "5785576",
+      "has_document": false,
+      "has_html": true,
+      "has_image": true,
+      "issuer_primary": "PODER JUDICIAL",
+      "issuer_secondary": "ORGANO DE ADMINISTRACION JUDICIAL",
+      "journal_code": "326785",
+      "page_end": 0,
+      "page_start": 2,
+      "record_sha256": "2437c9a8d99b9115e7f9b5b3887a75abd8f631b03911cf7cc414a91105a12751",
+      "section": "UNICA",
+      "source_api_url": "https://sidof.segob.gob.mx/dof/sidof/notas/nota/5785576",
+      "source_id": "sidof",
+      "tags": [],
+      "title": "Nota DOF 5785576",
+      "title_available": false
+    },
+    {
+      "canonical_url": "https://sidof.segob.gob.mx/notas/5785577",
+      "code": "5785577",
+      "has_document": true,
+      "has_html": true,
+      "has_image": true,
+      "issuer_primary": "PODER JUDICIAL",
+      "issuer_secondary": "ORGANO DE ADMINISTRACION JUDICIAL",
+      "journal_code": "326785",
+      "page_end": 0,
+      "page_start": 2,
+      "record_sha256": "666d97b08a5210635a8ab55fa33d6e539bc1d06ca73b643ddc2bc4cce05b456f",
+      "section": "UNICA",
+      "source_api_url": "https://sidof.segob.gob.mx/dof/sidof/notas/nota/5785577",
+      "source_id": "sidof",
+      "tags": [
+        {
+          "confidence": "rule_match",
+          "evidence": "acuerdo",
+          "name": "document_type",
+          "rule_id": "document_type.acuerdo",
+          "rule_version": "1.5",
+          "value": "acuerdo"
+        },
+        {
+          "confidence": "rule_match",
+          "evidence": "adiciona",
+          "name": "signal",
+          "rule_id": "signal.possible_addition",
+          "rule_version": "1.5",
+          "value": "possible_addition"
+        },
+        {
+          "confidence": "rule_match",
+          "evidence": "juzgados",
+          "name": "topic",
+          "rule_id": "topic.judicial",
+          "rule_version": "1.5",
+          "value": "judicial"
+        }
+      ],
+      "title": "Acuerdo General del Pleno del Órgano de Administración Judicial mediante el cual se determina la habilitación de los Juzgados Primero, Decimoquinto y Decimosexto de Distrito en Materia Administrativa en la Ciudad de México y al Décimo Segundo Tribunal Colegiado en Materia Administrativa del Primer Circuito, para conocer de los asuntos relacionados con el Decreto por el que se reforma y adiciona el artículo 127 de la Constitución Política de los Estados Unidos Mexicanos, en materia de límite a las jubilaciones y pensiones de las Entidades Públicas.",
+      "title_available": true
+    }
+  ],
+  "schema_version": "1.1",
+  "source": {
+    "edition": "vespertina",
+    "index_url": "https://sidof.segob.gob.mx/dof/sidof/notas/21-04-2026",
+    "name": "SIDOF open data",
+    "publication_date": "2026-04-21",
+    "source_id": "sidof"
+  }
+}

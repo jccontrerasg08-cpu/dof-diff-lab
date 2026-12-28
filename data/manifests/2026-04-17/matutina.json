@@ -1,0 +1,49 @@
+{
+  "edition": "matutina",
+  "generated_at": "2026-12-28T21:34:35+00:00",
+  "insights": {
+    "by_document_type": {
+      "acuerdo": 1,
+      "aviso": 45,
+      "convenio": 1,
+      "decreto": 1,
+      "otro": 8,
+      "sentencia": 1
+    },
+    "by_issuer": {
+      "AGENCIA DE TRANSFORMACION DIGITAL Y TELECOMUNICACIONES": 3,
+      "AVISOS JUDICIALES Y GENERALES": 41,
+      "BANCO DE MEXICO": 4,
+      "INSTITUTO NACIONAL ELECTORAL": 2,
+      "PRESIDENCIA DE LA REPUBLICA": 2,
+      "SECRETARIA DE CIENCIA, HUMANIDADES, TECNOLOGIA E INNOVACION": 2,
+      "SECRETARIA DE GOBERNACION": 6,
+      "SECRETARIA DE SALUD": 2,
+      "SUPREMA CORTE DE JUSTICIA DE LA NACION": 2,
+      "TRIBUNAL FEDERAL DE JUSTICIA ADMINISTRATIVA": 2
+    },
+    "by_topic": {
+      "electoral": 1,
+      "financial": 3,
+      "health": 1,
+      "intergovernmental": 1,
+      "judicial": 2,
+      "land": 1,
+      "other": 44,
+      "religious_affairs": 4,
+      "transport": 1
+    }
+  },
+  "normalized_path": "data/normalized/2026-04-17/matutina.json",
+  "normalized_sha256": "93292b5956b71de06ab9558a0b9b5d6380c11212629f809917d54a2fd1c77d83",
+  "note_count": 66,
+  "parser_version": "sidof-1.1",
+  "publication_date": "2026-04-17",
+  "schema_version": "1.1",
+  "source": {
+    "authority": "primary",
+    "source_id": "sidof",
+    "url": "https://sidof.segob.gob.mx/dof/sidof/notas/17-04-2026"
+  },
+  "status": "changed"
+}

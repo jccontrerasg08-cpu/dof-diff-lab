@@ -1,0 +1,103 @@
+{
+  "notes": [
+    {
+      "canonical_url": "https://sidof.segob.gob.mx/notas/5785676",
+      "code": "5785676",
+      "has_document": false,
+      "has_html": true,
+      "has_image": true,
+      "issuer_primary": "PODER LEGISLATIVO",
+      "issuer_secondary": "CAMARA DE DIPUTADOS",
+      "journal_code": "326825",
+      "page_end": 0,
+      "page_start": 2,
+      "record_sha256": "86f6187034fbbe832d440ca912fc03856a421a34bca7012c4bb9615b0c2da2d6",
+      "section": "UNICA",
+      "source_api_url": "https://sidof.segob.gob.mx/dof/sidof/notas/nota/5785676",
+      "source_id": "sidof",
+      "tags": [],
+      "title": "Nota DOF 5785676",
+      "title_available": false
+    },
+    {
+      "canonical_url": "https://sidof.segob.gob.mx/notas/5785677",
+      "code": "5785677",
+      "has_document": true,
+      "has_html": true,
+      "has_image": true,
+      "issuer_primary": "PODER LEGISLATIVO",
+      "issuer_secondary": "CAMARA DE DIPUTADOS",
+      "journal_code": "326825",
+      "page_end": 0,
+      "page_start": 2,
+      "record_sha256": "5d026ebad8ad6cbd1fc0c089166d658f58b96c766a4975270c99f21a545bae25",
+      "section": "UNICA",
+      "source_api_url": "https://sidof.segob.gob.mx/dof/sidof/notas/nota/5785677",
+      "source_id": "sidof",
+      "tags": [
+        {
+          "confidence": "rule_match",
+          "evidence": "decreto",
+          "name": "document_type",
+          "rule_id": "document_type.decreto",
+          "rule_version": "1.5",
+          "value": "decreto"
+        },
+        {
+          "confidence": "rule_match",
+          "evidence": "electorales",
+          "name": "topic",
+          "rule_id": "topic.electoral",
+          "rule_version": "1.5",
+          "value": "electoral"
+        }
+      ],
+      "title": "Decreto relativo a la elección de tres Consejerías Electorales del Consejo General del Instituto Nacional Electoral.",
+      "title_available": true
+    },
+    {
+      "canonical_url": "https://sidof.segob.gob.mx/notas/5785678",
+      "code": "5785678",
+      "has_document": true,
+      "has_html": true,
+      "has_image": true,
+      "issuer_primary": "PODER LEGISLATIVO",
+      "issuer_secondary": "CAMARA DE DIPUTADOS",
+      "journal_code": "326825",
+      "page_end": 0,
+      "page_start": 2,
+      "record_sha256": "276f5d7882c88ddea0c12c06bfae424eccc8042731e8227ff4ccd03df225c7fd",
+      "section": "UNICA",
+      "source_api_url": "https://sidof.segob.gob.mx/dof/sidof/notas/nota/5785678",
+      "source_id": "sidof",
+      "tags": [
+        {
+          "confidence": "rule_match",
+          "evidence": "acuerdo",
+          "name": "document_type",
+          "rule_id": "document_type.acuerdo",
+          "rule_version": "1.5",
+          "value": "acuerdo"
+        },
+        {
+          "confidence": "rule_match",
+          "evidence": "electorales",
+          "name": "topic",
+          "rule_id": "topic.electoral",
+          "rule_version": "1.5",
+          "value": "electoral"
+        }
+      ],
+      "title": "Acuerdo de la Junta de Coordinación Política por el que se propone al Pleno la elección de tres personas que ocuparán las Consejerías Electorales del Consejo General del Instituto Nacional Electoral.",
+      "title_available": true
+    }
+  ],
+  "schema_version": "1.1",
+  "source": {
+    "edition": "vespertina",
+    "index_url": "https://sidof.segob.gob.mx/dof/sidof/notas/22-04-2026",
+    "name": "SIDOF open data",
+    "publication_date": "2026-04-22",
+    "source_id": "sidof"
+  }
+}

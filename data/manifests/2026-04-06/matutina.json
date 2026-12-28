@@ -1,0 +1,50 @@
+{
+  "edition": "matutina",
+  "generated_at": "2026-12-28T21:57:24+00:00",
+  "insights": {
+    "by_document_type": {
+      "acuerdo": 4,
+      "aviso": 134,
+      "otro": 4,
+      "resolucion": 1,
+      "sentencia": 1
+    },
+    "by_issuer": {
+      "AVISOS JUDICIALES Y GENERALES": 129,
+      "BANCO DE MEXICO": 4,
+      "INSTITUTO NACIONAL ELECTORAL": 2,
+      "ORGANO DE ADMINISTRACION JUDICIAL": 2,
+      "PRESIDENCIA DE LA REPUBLICA": 2,
+      "SECRETARIA DE ECONOMIA": 2,
+      "SECRETARIA DE EDUCACION PUBLICA": 2,
+      "SECRETARIA DE GOBERNACION": 4,
+      "SECRETARIA DE HACIENDA Y CREDITO PUBLICO": 2,
+      "SECRETARIA DE SEGURIDAD Y PROTECCION CIUDADANA": 2,
+      "SERVICIOS DE SALUD DEL INSTITUTO MEXICANO DEL SEGURO SOCIAL PARA EL BIENESTAR (IMSS-BIENESTAR)": 2,
+      "SUPREMA CORTE DE JUSTICIA DE LA NACION": 2
+    },
+    "by_topic": {
+      "electoral": 1,
+      "environment": 1,
+      "financial": 3,
+      "fiscal": 1,
+      "health": 1,
+      "judicial": 2,
+      "other": 131,
+      "religious_affairs": 3,
+      "trade": 1
+    }
+  },
+  "normalized_path": "data/normalized/2026-04-06/matutina.json",
+  "normalized_sha256": "85f04fcf69d95ced983f2e634a724260e50c740bfca1c15b28e853c44fd2aeb2",
+  "note_count": 155,
+  "parser_version": "sidof-1.1",
+  "publication_date": "2026-04-06",
+  "schema_version": "1.1",
+  "source": {
+    "authority": "primary",
+    "source_id": "sidof",
+    "url": "https://sidof.segob.gob.mx/dof/sidof/notas/06-04-2026"
+  },
+  "status": "changed"
+}

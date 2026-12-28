@@ -1,0 +1,58 @@
+{
+  "edition": "matutina",
+  "generated_at": "2026-12-28T22:19:48+00:00",
+  "insights": {
+    "by_document_type": {
+      "acuerdo": 7,
+      "aviso": 41,
+      "circular": 1,
+      "convenio": 4,
+      "otro": 13,
+      "resolucion": 1,
+      "sentencia": 1
+    },
+    "by_issuer": {
+      "AVISOS JUDICIALES Y GENERALES": 40,
+      "BANCO DE MEXICO": 4,
+      "INSTITUTO MEXICANO DEL SEGURO SOCIAL": 2,
+      "INSTITUTO NACIONAL ELECTORAL": 3,
+      "SECRETARIA ANTICORRUPCION Y BUEN GOBIERNO": 2,
+      "SECRETARIA DE CULTURA": 2,
+      "SECRETARIA DE ECONOMIA": 2,
+      "SECRETARIA DE HACIENDA Y CREDITO PUBLICO": 6,
+      "SECRETARIA DE LAS MUJERES": 5,
+      "SECRETARIA DEL TRABAJO Y PREVISION SOCIAL": 2,
+      "TRIBUNAL FEDERAL DE JUSTICIA ADMINISTRATIVA": 9,
+      "TRIBUNAL SUPERIOR AGRARIO": 2
+    },
+    "by_topic": {
+      "electoral": 2,
+      "energy": 3,
+      "environment": 1,
+      "financial": 3,
+      "fiscal": 6,
+      "gender": 4,
+      "health": 1,
+      "intellectual_property": 1,
+      "intergovernmental": 4,
+      "judicial": 7,
+      "labor": 1,
+      "land": 1,
+      "other": 40,
+      "public_integrity": 1,
+      "trade": 1
+    }
+  },
+  "normalized_path": "data/normalized/2026-03-06/matutina.json",
+  "normalized_sha256": "470904b6f5b23a3dc53d8fa2b833249fbf4b04db91b5861b64df464bd62849d5",
+  "note_count": 79,
+  "parser_version": "sidof-1.1",
+  "publication_date": "2026-03-06",
+  "schema_version": "1.1",
+  "source": {
+    "authority": "primary",
+    "source_id": "sidof",
+    "url": "https://sidof.segob.gob.mx/dof/sidof/notas/06-03-2026"
+  },
+  "status": "changed"
+}

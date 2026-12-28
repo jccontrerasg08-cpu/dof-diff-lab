@@ -1,0 +1,56 @@
+{
+  "edition": "matutina",
+  "generated_at": "2026-12-28T22:07:08+00:00",
+  "insights": {
+    "by_document_type": {
+      "acuerdo": 6,
+      "aviso": 55,
+      "circular": 1,
+      "otro": 93,
+      "resolucion": 1,
+      "sentencia": 1
+    },
+    "by_issuer": {
+      "AVISOS JUDICIALES Y GENERALES": 55,
+      "BANCO DE MEXICO": 4,
+      "CONSEJO NACIONAL PARA PREVENIR LA DISCRIMINACION": 2,
+      "CONVOCATORIAS PARA CONCURSOS DE ADQUISICIONES, ARRENDAMIENTOS, OBRAS Y SERVICIOS DEL SECTOR PUBLICO": 87,
+      "INSTITUTO NACIONAL ELECTORAL": 3,
+      "SECRETARIA ANTICORRUPCION Y BUEN GOBIERNO": 2,
+      "SECRETARIA DE ECONOMIA": 3,
+      "SECRETARIA DE EDUCACION PUBLICA": 2,
+      "SECRETARIA DE HACIENDA Y CREDITO PUBLICO": 3,
+      "SECRETARIA DE RELACIONES EXTERIORES": 2,
+      "SUPREMA CORTE DE JUSTICIA DE LA NACION": 2,
+      "TRIBUNAL SUPERIOR AGRARIO": 2
+    },
+    "by_topic": {
+      "administrative_calendar": 1,
+      "administrative_organization": 1,
+      "data_protection": 1,
+      "electoral": 2,
+      "energy": 10,
+      "environment": 5,
+      "financial": 4,
+      "fiscal": 1,
+      "health": 11,
+      "judicial": 5,
+      "labor": 4,
+      "other": 104,
+      "trade": 2,
+      "transport": 7
+    }
+  },
+  "normalized_path": "data/normalized/2026-03-24/matutina.json",
+  "normalized_sha256": "c02d922fdafb77e8f00c3067a6239d5eb4561c7da95b047c64ffda5085bfac79",
+  "note_count": 167,
+  "parser_version": "sidof-1.1",
+  "publication_date": "2026-03-24",
+  "schema_version": "1.1",
+  "source": {
+    "authority": "primary",
+    "source_id": "sidof",
+    "url": "https://sidof.segob.gob.mx/dof/sidof/notas/24-03-2026"
+  },
+  "status": "changed"
+}

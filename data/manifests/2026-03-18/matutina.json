@@ -1,0 +1,55 @@
+{
+  "edition": "matutina",
+  "generated_at": "2026-12-28T22:12:51+00:00",
+  "insights": {
+    "by_document_type": {
+      "acuerdo": 6,
+      "aviso": 45,
+      "circular": 1,
+      "convenio": 4,
+      "otro": 32,
+      "sentencia": 1
+    },
+    "by_issuer": {
+      "AVISOS JUDICIALES Y GENERALES": 45,
+      "BANCO DE MEXICO": 4,
+      "COMISION NACIONAL PARA LA PROTECCION Y DEFENSA DE LOS USUARIOS DE SERVICIOS FINANCIEROS": 3,
+      "CONVOCATORIAS PARA CONCURSOS DE PLAZAS VACANTES DEL SERVICIO PROFESIONAL DE CARRERA EN LA ADMINISTRACION PUBLICA FEDERAL": 24,
+      "SECRETARIA ANTICORRUPCION Y BUEN GOBIERNO": 3,
+      "SECRETARIA DE CULTURA": 2,
+      "SECRETARIA DE DESARROLLO AGRARIO, TERRITORIAL Y URBANO": 2,
+      "SECRETARIA DE HACIENDA Y CREDITO PUBLICO": 3,
+      "SECRETARIA DE LAS MUJERES": 5,
+      "SUPREMA CORTE DE JUSTICIA DE LA NACION": 2,
+      "TRIBUNAL DE DISCIPLINA JUDICIAL": 2,
+      "TRIBUNAL FEDERAL DE JUSTICIA ADMINISTRATIVA": 4
+    },
+    "by_topic": {
+      "administrative_organization": 1,
+      "energy": 1,
+      "environment": 3,
+      "financial": 6,
+      "fiscal": 2,
+      "gender": 4,
+      "health": 1,
+      "intergovernmental": 4,
+      "judicial": 4,
+      "land": 1,
+      "other": 61,
+      "public_integrity": 3,
+      "transport": 2
+    }
+  },
+  "normalized_path": "data/normalized/2026-03-18/matutina.json",
+  "normalized_sha256": "16b89ab8c64effe60323bea5204cc7d87f7e858c6bf4ddb0d5c3f35870a31b41",
+  "note_count": 99,
+  "parser_version": "sidof-1.1",
+  "publication_date": "2026-03-18",
+  "schema_version": "1.1",
+  "source": {
+    "authority": "primary",
+    "source_id": "sidof",
+    "url": "https://sidof.segob.gob.mx/dof/sidof/notas/18-03-2026"
+  },
+  "status": "changed"
+}

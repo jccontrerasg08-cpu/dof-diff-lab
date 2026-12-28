@@ -1,0 +1,51 @@
+{
+  "edition": "matutina",
+  "generated_at": "2026-12-28T21:31:20+00:00",
+  "insights": {
+    "by_document_type": {
+      "aviso": 39,
+      "otro": 113,
+      "resolucion": 1,
+      "sentencia": 1
+    },
+    "by_issuer": {
+      "AVISOS JUDICIALES Y GENERALES": 33,
+      "BANCO DE MEXICO": 4,
+      "CONVOCATORIAS PARA CONCURSOS DE ADQUISICIONES, ARRENDAMIENTOS, OBRAS Y SERVICIOS DEL SECTOR PUBLICO": 100,
+      "INSTITUTO NACIONAL ELECTORAL": 9,
+      "SECRETARIA DE AGRICULTURA Y DESARROLLO RURAL": 2,
+      "SECRETARIA DE ECONOMIA": 2,
+      "SECRETARIA DE GOBERNACION": 6,
+      "SECRETARIA DE MEDIO AMBIENTE Y RECURSOS NATURALES": 2,
+      "SECRETARIA DE SALUD": 2,
+      "SUPREMA CORTE DE JUSTICIA DE LA NACION": 2
+    },
+    "by_topic": {
+      "electoral": 9,
+      "energy": 11,
+      "environment": 3,
+      "financial": 5,
+      "fiscal": 3,
+      "health": 4,
+      "judicial": 1,
+      "labor": 5,
+      "other": 101,
+      "public_integrity": 1,
+      "religious_affairs": 5,
+      "trade": 1,
+      "transport": 6
+    }
+  },
+  "normalized_path": "data/normalized/2026-04-21/matutina.json",
+  "normalized_sha256": "92630966bdfd6700afdc182af6455f5809cbaf3e02be17b9fd26fe93945c970b",
+  "note_count": 162,
+  "parser_version": "sidof-1.1",
+  "publication_date": "2026-04-21",
+  "schema_version": "1.1",
+  "source": {
+    "authority": "primary",
+    "source_id": "sidof",
+    "url": "https://sidof.segob.gob.mx/dof/sidof/notas/21-04-2026"
+  },
+  "status": "changed"
+}

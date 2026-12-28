@@ -1,0 +1,48 @@
+{
+  "edition": "matutina",
+  "generated_at": "2026-12-28T22:20:31+00:00",
+  "insights": {
+    "by_document_type": {
+      "acuerdo": 7,
+      "aviso": 21,
+      "convenio": 4,
+      "otro": 72
+    },
+    "by_issuer": {
+      "AVISOS JUDICIALES Y GENERALES": 21,
+      "BANCO DE MEXICO": 5,
+      "CONVOCATORIAS PARA CONCURSOS DE ADQUISICIONES, ARRENDAMIENTOS, OBRAS Y SERVICIOS DEL SECTOR PUBLICO": 63,
+      "INSTITUTO MEXICANO DE LA PROPIEDAD INDUSTRIAL": 3,
+      "SECRETARIA DE ECONOMIA": 2,
+      "SECRETARIA DE LAS MUJERES": 5,
+      "SECRETARIA DE SALUD": 3,
+      "SECRETARIA DE TURISMO": 2,
+      "SISTEMA NACIONAL PARA EL DESARROLLO INTEGRAL DE LA FAMILIA": 3,
+      "TRIBUNAL FEDERAL DE JUSTICIA ADMINISTRATIVA": 5
+    },
+    "by_topic": {
+      "energy": 6,
+      "environment": 3,
+      "financial": 6,
+      "gender": 4,
+      "health": 6,
+      "intergovernmental": 4,
+      "judicial": 4,
+      "labor": 4,
+      "other": 70,
+      "transport": 1
+    }
+  },
+  "normalized_path": "data/normalized/2026-03-05/matutina.json",
+  "normalized_sha256": "a30a573dc44768cd755549cd0d0f513e56c922cb389671040bfe0b30dbb73f71",
+  "note_count": 112,
+  "parser_version": "sidof-1.1",
+  "publication_date": "2026-03-05",
+  "schema_version": "1.1",
+  "source": {
+    "authority": "primary",
+    "source_id": "sidof",
+    "url": "https://sidof.segob.gob.mx/dof/sidof/notas/05-03-2026"
+  },
+  "status": "changed"
+}

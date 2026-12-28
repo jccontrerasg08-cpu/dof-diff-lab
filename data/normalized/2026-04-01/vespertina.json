@@ -1,0 +1,122 @@
+{
+  "notes": [
+    {
+      "canonical_url": "https://sidof.segob.gob.mx/notas/5783916",
+      "code": "5783916",
+      "has_document": false,
+      "has_html": true,
+      "has_image": true,
+      "issuer_primary": "PODER EJECUTIVO",
+      "issuer_secondary": "SECRETARIA DE ECONOMIA",
+      "journal_code": "326425",
+      "page_end": 0,
+      "page_start": 2,
+      "record_sha256": "d42e11b36c8734536e02dbc84660e7a454d0b1f9826bdab84e4853518ebbe3e6",
+      "section": "UNICA",
+      "source_api_url": "https://sidof.segob.gob.mx/dof/sidof/notas/nota/5783916",
+      "source_id": "sidof",
+      "tags": [],
+      "title": "Nota DOF 5783916",
+      "title_available": false
+    },
+    {
+      "canonical_url": "https://sidof.segob.gob.mx/notas/5783917",
+      "code": "5783917",
+      "has_document": true,
+      "has_html": true,
+      "has_image": true,
+      "issuer_primary": "PODER EJECUTIVO",
+      "issuer_secondary": "SECRETARIA DE ECONOMIA",
+      "journal_code": "326425",
+      "page_end": 0,
+      "page_start": 2,
+      "record_sha256": "721afd16ed41e0f7398d91d36e3390226eb786a3da07e2866cd60fb0291a5603",
+      "section": "UNICA",
+      "source_api_url": "https://sidof.segob.gob.mx/dof/sidof/notas/nota/5783917",
+      "source_id": "sidof",
+      "tags": [
+        {
+          "confidence": "rule_match",
+          "evidence": "acuerdo",
+          "name": "document_type",
+          "rule_id": "document_type.acuerdo",
+          "rule_version": "1.5",
+          "value": "acuerdo"
+        },
+        {
+          "confidence": "rule_match",
+          "evidence": "arancel",
+          "name": "topic",
+          "rule_id": "topic.trade",
+          "rule_version": "1.5",
+          "value": "trade"
+        }
+      ],
+      "title": "Acuerdo por el que se da a conocer el cupo para importar rieles bajo el arancel-cupo que se indica.",
+      "title_available": true
+    },
+    {
+      "canonical_url": "https://sidof.segob.gob.mx/notas/5783918",
+      "code": "5783918",
+      "has_document": false,
+      "has_html": true,
+      "has_image": true,
+      "issuer_primary": "PODER EJECUTIVO",
+      "issuer_secondary": "SECRETARIA DE AGRICULTURA Y DESARROLLO RURAL",
+      "journal_code": "326425",
+      "page_end": 0,
+      "page_start": 4,
+      "record_sha256": "805a414e92c4169f66e90d05e97c8e3a8dff7494d75707ddb170f51cd04cc2f7",
+      "section": "UNICA",
+      "source_api_url": "https://sidof.segob.gob.mx/dof/sidof/notas/nota/5783918",
+      "source_id": "sidof",
+      "tags": [],
+      "title": "Nota DOF 5783918",
+      "title_available": false
+    },
+    {
+      "canonical_url": "https://sidof.segob.gob.mx/notas/5783919",
+      "code": "5783919",
+      "has_document": true,
+      "has_html": true,
+      "has_image": true,
+      "issuer_primary": "PODER EJECUTIVO",
+      "issuer_secondary": "SECRETARIA DE AGRICULTURA Y DESARROLLO RURAL",
+      "journal_code": "326425",
+      "page_end": 0,
+      "page_start": 4,
+      "record_sha256": "534118287a990d8c8dad7791b3bc8c4068056ca0a1b8dd87f64e368014e860c1",
+      "section": "UNICA",
+      "source_api_url": "https://sidof.segob.gob.mx/dof/sidof/notas/nota/5783919",
+      "source_id": "sidof",
+      "tags": [
+        {
+          "confidence": "rule_match",
+          "evidence": "acuerdo",
+          "name": "document_type",
+          "rule_id": "document_type.acuerdo",
+          "rule_version": "1.5",
+          "value": "acuerdo"
+        },
+        {
+          "confidence": "rule_match",
+          "evidence": "aguas",
+          "name": "topic",
+          "rule_id": "topic.environment",
+          "rule_version": "1.5",
+          "value": "environment"
+        }
+      ],
+      "title": "Acuerdo por el que se autoriza el buceo libre y gancho con varilla para la pesca comercial de langosta (Panulirus inflatus, Panulirus gracilis y Panulirus interruptus) en las aguas marinas de jurisdicción federal frente a las costas del Estado de Guerrero.",
+      "title_available": true
+    }
+  ],
+  "schema_version": "1.1",
+  "source": {
+    "edition": "vespertina",
+    "index_url": "https://sidof.segob.gob.mx/dof/sidof/notas/01-04-2026",
+    "name": "SIDOF open data",
+    "publication_date": "2026-04-01",
+    "source_id": "sidof"
+  }
+}

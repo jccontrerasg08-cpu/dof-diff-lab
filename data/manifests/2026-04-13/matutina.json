@@ -1,0 +1,41 @@
+{
+  "edition": "matutina",
+  "generated_at": "2026-12-28T21:39:30+00:00",
+  "insights": {
+    "by_document_type": {
+      "acuerdo": 2,
+      "aviso": 76,
+      "decreto": 2,
+      "otro": 6,
+      "resolucion": 1,
+      "sentencia": 1
+    },
+    "by_issuer": {
+      "AVISOS JUDICIALES Y GENERALES": 76,
+      "BANCO DE MEXICO": 5,
+      "COMISION REGULADORA DE TELECOMUNICACIONES": 2,
+      "CONSEJO NACIONAL DE NORMALIZACION Y CERTIFICACION DE COMPETENCIAS LABORALES": 2,
+      "PRESIDENCIA DE LA REPUBLICA": 5,
+      "SECRETARIA DE HACIENDA Y CREDITO PUBLICO": 2,
+      "SUPREMA CORTE DE JUSTICIA DE LA NACION": 2
+    },
+    "by_topic": {
+      "financial": 4,
+      "fiscal": 1,
+      "judicial": 1,
+      "other": 82
+    }
+  },
+  "normalized_path": "data/normalized/2026-04-13/matutina.json",
+  "normalized_sha256": "c89592fe0e2b76709e62376aa65e0d7241e5b7b85df33a1d886d1855e7358819",
+  "note_count": 94,
+  "parser_version": "sidof-1.1",
+  "publication_date": "2026-04-13",
+  "schema_version": "1.1",
+  "source": {
+    "authority": "primary",
+    "source_id": "sidof",
+    "url": "https://sidof.segob.gob.mx/dof/sidof/notas/13-04-2026"
+  },
+  "status": "changed"
+}

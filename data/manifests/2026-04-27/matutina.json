@@ -1,0 +1,57 @@
+{
+  "edition": "matutina",
+  "generated_at": "2026-12-28T21:27:52+00:00",
+  "insights": {
+    "by_document_type": {
+      "acuerdo": 11,
+      "aviso": 48,
+      "convenio": 4,
+      "norma": 2,
+      "otro": 11,
+      "sentencia": 1
+    },
+    "by_issuer": {
+      "AGENCIA DE TRANSFORMACION DIGITAL Y TELECOMUNICACIONES": 2,
+      "ARCHIVO GENERAL DE LA NACION": 2,
+      "AVISOS JUDICIALES Y GENERALES": 44,
+      "BANCO DE MEXICO": 7,
+      "INSTITUTO NACIONAL ELECTORAL": 3,
+      "SECRETARIA DE AGRICULTURA Y DESARROLLO RURAL": 2,
+      "SECRETARIA DE ENERGIA": 2,
+      "SECRETARIA DE GOBERNACION": 5,
+      "SECRETARIA DE HACIENDA Y CREDITO PUBLICO": 2,
+      "SECRETARIA DE MARINA": 6,
+      "SECRETARIA DE MEDIO AMBIENTE Y RECURSOS NATURALES": 4,
+      "SECRETARIA DE SALUD": 4,
+      "SECRETARIA DE SEGURIDAD Y PROTECCION CIUDADANA": 5,
+      "SUPREMA CORTE DE JUSTICIA DE LA NACION": 2
+    },
+    "by_topic": {
+      "administrative_calendar": 1,
+      "administrative_organization": 1,
+      "electoral": 2,
+      "energy": 1,
+      "environment": 1,
+      "financial": 6,
+      "fiscal": 1,
+      "health": 3,
+      "intergovernmental": 4,
+      "judicial": 1,
+      "other": 51,
+      "religious_affairs": 4,
+      "standards": 2
+    }
+  },
+  "normalized_path": "data/normalized/2026-04-27/matutina.json",
+  "normalized_sha256": "98cc08987b56d388176922261a88ff35b4727e6af2416e0222d459ba0454e03d",
+  "note_count": 90,
+  "parser_version": "sidof-1.1",
+  "publication_date": "2026-04-27",
+  "schema_version": "1.1",
+  "source": {
+    "authority": "primary",
+    "source_id": "sidof",
+    "url": "https://sidof.segob.gob.mx/dof/sidof/notas/27-04-2026"
+  },
+  "status": "changed"
+}

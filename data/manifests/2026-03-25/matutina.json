@@ -1,0 +1,52 @@
+{
+  "edition": "matutina",
+  "generated_at": "2026-12-28T22:06:06+00:00",
+  "insights": {
+    "by_document_type": {
+      "acuerdo": 8,
+      "aviso": 38,
+      "circular": 2,
+      "otro": 23,
+      "sentencia": 1
+    },
+    "by_issuer": {
+      "AVISOS JUDICIALES Y GENERALES": 37,
+      "BANCO DE MEXICO": 8,
+      "COMISION REGULADORA DE TELECOMUNICACIONES": 2,
+      "CONVOCATORIAS PARA CONCURSOS DE PLAZAS VACANTES DEL SERVICIO PROFESIONAL DE CARRERA EN LA ADMINISTRACION PUBLICA FEDERAL": 8,
+      "INSTITUTO NACIONAL DE ESTADISTICA Y GEOGRAFIA": 2,
+      "INSTITUTO NACIONAL ELECTORAL": 6,
+      "SECRETARIA ANTICORRUPCION Y BUEN GOBIERNO": 3,
+      "SECRETARIA DE AGRICULTURA Y DESARROLLO RURAL": 2,
+      "SECRETARIA DE GOBERNACION": 2,
+      "SECRETARIA DE HACIENDA Y CREDITO PUBLICO": 4,
+      "SECRETARIA DE INFRAESTRUCTURA, COMUNICACIONES Y TRANSPORTES": 2,
+      "SERVICIOS DE SALUD DEL INSTITUTO MEXICANO DEL SEGURO SOCIAL PARA EL BIENESTAR (IMSS-BIENESTAR)": 2,
+      "SUPREMA CORTE DE JUSTICIA DE LA NACION": 3,
+      "TRIBUNAL FEDERAL DE JUSTICIA ADMINISTRATIVA": 3
+    },
+    "by_topic": {
+      "electoral": 5,
+      "environment": 2,
+      "financial": 9,
+      "fiscal": 1,
+      "judicial": 4,
+      "other": 45,
+      "public_integrity": 3,
+      "public_procurement": 1,
+      "transport": 2
+    }
+  },
+  "normalized_path": "data/normalized/2026-03-25/matutina.json",
+  "normalized_sha256": "fc7c999a2cf70cc8416be34214a86918f20d34273d11417fc38baa7ad41c5113",
+  "note_count": 84,
+  "parser_version": "sidof-1.1",
+  "publication_date": "2026-03-25",
+  "schema_version": "1.1",
+  "source": {
+    "authority": "primary",
+    "source_id": "sidof",
+    "url": "https://sidof.segob.gob.mx/dof/sidof/notas/25-03-2026"
+  },
+  "status": "changed"
+}

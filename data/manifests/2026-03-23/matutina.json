@@ -1,0 +1,51 @@
+{
+  "edition": "matutina",
+  "generated_at": "2026-12-28T22:08:31+00:00",
+  "insights": {
+    "by_document_type": {
+      "acuerdo": 3,
+      "aviso": 52,
+      "decreto": 2,
+      "otro": 8,
+      "resolucion": 1,
+      "sentencia": 1
+    },
+    "by_issuer": {
+      "AVISOS JUDICIALES Y GENERALES": 51,
+      "BANCO DE MEXICO": 4,
+      "CONSEJO NACIONAL DE NORMALIZACION Y CERTIFICACION DE COMPETENCIAS LABORALES": 2,
+      "INSTITUTO NACIONAL DE ESTADISTICA Y GEOGRAFIA": 2,
+      "INSTITUTO NACIONAL ELECTORAL": 3,
+      "INSTITUTO PARA LA PROTECCION AL AHORRO BANCARIO": 2,
+      "PRESIDENCIA DE LA REPUBLICA": 3,
+      "SECRETARIA DE ECONOMIA": 2,
+      "SECRETARIA DE HACIENDA Y CREDITO PUBLICO": 3,
+      "SECRETARIA DE MARINA": 2,
+      "SECRETARIA DE RELACIONES EXTERIORES": 2,
+      "SUPREMA CORTE DE JUSTICIA DE LA NACION": 2
+    },
+    "by_topic": {
+      "administrative_organization": 1,
+      "electoral": 2,
+      "financial": 5,
+      "fiscal": 2,
+      "foreign_affairs": 2,
+      "judicial": 1,
+      "other": 53,
+      "trade": 1,
+      "transport": 1
+    }
+  },
+  "normalized_path": "data/normalized/2026-03-23/matutina.json",
+  "normalized_sha256": "ca67ab8def491efe6ab6ec4d42cbb99db7b6228e3c4e5ee6b23dc0c628c3f430",
+  "note_count": 78,
+  "parser_version": "sidof-1.1",
+  "publication_date": "2026-03-23",
+  "schema_version": "1.1",
+  "source": {
+    "authority": "primary",
+    "source_id": "sidof",
+    "url": "https://sidof.segob.gob.mx/dof/sidof/notas/23-03-2026"
+  },
+  "status": "changed"
+}

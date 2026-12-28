@@ -1,0 +1,62 @@
+{
+  "edition": "matutina",
+  "generated_at": "2026-12-28T21:07:28+00:00",
+  "insights": {
+    "by_document_type": {
+      "acuerdo": 7,
+      "aviso": 40,
+      "circular": 1,
+      "convenio": 5,
+      "decreto": 3,
+      "otro": 100
+    },
+    "by_issuer": {
+      "AVISOS JUDICIALES Y GENERALES": 35,
+      "BANCO DE MEXICO": 4,
+      "CENTRO NACIONAL DE CONTROL DE ENERGIA": 2,
+      "CONVOCATORIAS PARA CONCURSOS DE ADQUISICIONES, ARRENDAMIENTOS, OBRAS Y SERVICIOS DEL SECTOR PUBLICO": 85,
+      "INSTITUTO NACIONAL ELECTORAL": 3,
+      "ORGANO DE ADMINISTRACION JUDICIAL": 4,
+      "PRESIDENCIA DE LA REPUBLICA": 4,
+      "SECRETARIA ANTICORRUPCION Y BUEN GOBIERNO": 2,
+      "SECRETARIA DE AGRICULTURA Y DESARROLLO RURAL": 2,
+      "SECRETARIA DE HACIENDA Y CREDITO PUBLICO": 9,
+      "SECRETARIA DE MEDIO AMBIENTE Y RECURSOS NATURALES": 4,
+      "SECRETARIA DE SALUD": 2,
+      "SECRETARIA DE SEGURIDAD Y PROTECCION CIUDADANA": 4,
+      "SECRETARIA DE TURISMO": 2,
+      "SISTEMA NACIONAL PARA EL DESARROLLO INTEGRAL DE LA FAMILIA": 3,
+      "TALLERES GRAFICOS DE MEXICO": 2,
+      "TRIBUNAL FEDERAL DE JUSTICIA ADMINISTRATIVA": 3,
+      "TRIBUNAL SUPERIOR AGRARIO": 2
+    },
+    "by_topic": {
+      "administrative_organization": 1,
+      "electoral": 2,
+      "energy": 12,
+      "environment": 4,
+      "financial": 8,
+      "fiscal": 12,
+      "health": 6,
+      "intergovernmental": 5,
+      "judicial": 4,
+      "labor": 4,
+      "other": 94,
+      "public_integrity": 1,
+      "public_procurement": 1,
+      "transport": 5
+    }
+  },
+  "normalized_path": "data/normalized/2026-04-30/matutina.json",
+  "normalized_sha256": "ffa6040d6e02e3748f0a9124f190f4ed885f64d8bf871797286463d0f8247e63",
+  "note_count": 172,
+  "parser_version": "sidof-1.1",
+  "publication_date": "2026-04-30",
+  "schema_version": "1.1",
+  "source": {
+    "authority": "primary",
+    "source_id": "sidof",
+    "url": "https://sidof.segob.gob.mx/dof/sidof/notas/30-04-2026"
+  },
+  "status": "changed"
+}
