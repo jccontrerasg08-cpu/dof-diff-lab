@@ -1,0 +1,62 @@
+{
+  "edition": "matutina",
+  "generated_at": "2026-12-28T11:22:06+00:00",
+  "insights": {
+    "by_document_type": {
+      "acuerdo": 14,
+      "aviso": 32,
+      "circular": 1,
+      "convenio": 1,
+      "decreto": 2,
+      "otro": 15
+    },
+    "by_issuer": {
+      "AVISOS JUDICIALES Y GENERALES": 26,
+      "BANCO DE MEXICO": 8,
+      "COMISION FEDERAL DE ELECTRICIDAD": 2,
+      "INSTITUTO DE SEGURIDAD Y SERVICIOS SOCIALES DE LOS TRABAJADORES DEL ESTADO": 2,
+      "INSTITUTO NACIONAL DE ESTADISTICA Y GEOGRAFIA": 3,
+      "INSTITUTO NACIONAL ELECTORAL": 2,
+      "ORGANO DE ADMINISTRACION JUDICIAL": 2,
+      "PRESIDENCIA DE LA REPUBLICA": 3,
+      "PROCURADURIA DE LA DEFENSA DEL CONTRIBUYENTE": 2,
+      "SECRETARIA ANTICORRUPCION Y BUEN GOBIERNO": 2,
+      "SECRETARIA DE AGRICULTURA Y DESARROLLO RURAL": 2,
+      "SECRETARIA DE CIENCIA, HUMANIDADES, TECNOLOGIA E INNOVACION": 4,
+      "SECRETARIA DE ECONOMIA": 6,
+      "SECRETARIA DE EDUCACION PUBLICA": 2,
+      "SECRETARIA DE GOBERNACION": 5,
+      "SECRETARIA DE HACIENDA Y CREDITO PUBLICO": 5,
+      "SECRETARIA DE INFRAESTRUCTURA, COMUNICACIONES Y TRANSPORTES": 2,
+      "SECRETARIA DE SEGURIDAD Y PROTECCION CIUDADANA": 2,
+      "SECRETARIA DE TURISMO": 2,
+      "SECRETARIA DEL TRABAJO Y PREVISION SOCIAL": 2
+    },
+    "by_topic": {
+      "administrative_calendar": 2,
+      "electoral": 1,
+      "energy": 1,
+      "financial": 7,
+      "fiscal": 10,
+      "intergovernmental": 1,
+      "labor": 2,
+      "land": 2,
+      "other": 36,
+      "public_integrity": 1,
+      "religious_affairs": 4,
+      "transport": 1
+    }
+  },
+  "normalized_path": "data/normalized/2026-12-28/matutina.json",
+  "normalized_sha256": "727eaed68292e6fe68d2e5b2ca7b77ba2df20e3e5a12027baab290856475051e",
+  "note_count": 84,
+  "parser_version": "sidof-1.1",
+  "publication_date": "2026-12-28",
+  "schema_version": "1.1",
+  "source": {
+    "authority": "primary",
+    "source_id": "sidof",
+    "url": "https://sidof.segob.gob.mx/dof/sidof/notas/28-12-2026"
+  },
+  "status": "changed"
+}
