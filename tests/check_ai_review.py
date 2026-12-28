@@ -106,6 +106,28 @@ def main() -> None:
         data = json.loads((folder / "2026-12-22.revision-ia.json").read_text(encoding="utf-8"))
         assert data["notas"] == rows and "no son datos oficiales" in data["aviso"]
 
+        # Las notas que solo tienen texto en el Word (sin tema, sin título) también se revisan,
+        # marcadas con su fuente, y antes que ellas van las que citan fracciones.
+        word = {"code": "9", "title": None, "text": "Edicto del juzgado primero.", "tariff_items": [], "publication_date": "2026-12-22"}
+        with gzip.open(folder / "2026-12-22.word.jsonl.gz", "wt", encoding="utf-8") as out:
+            out.write(json.dumps(word) + "\n")
+        assert [n["code"] for n in pick(notes + [word])] == ["1", "2", "9"]
+        seen = []
+        def ask_word(prompt):
+            seen.append(prompt)
+            return {"topic": "judicial", "tariff_items": [], "summary": "Edicto.", "changes": []}
+        ai_review.gemini = lambda key, model: ask_word
+        os.environ["GEMINI_API_KEY"] = "x"
+        try:
+            assert ai_review.main(["--date", "2026-12-22", "--input", tmp]) == 0
+        finally:
+            ai_review.gemini = real
+            os.environ.pop("GEMINI_API_KEY")
+        data = json.loads((folder / "2026-12-22.revision-ia.json").read_text(encoding="utf-8"))
+        by_code = {r["code"]: r for r in data["notas"]}
+        assert by_code["9"] == {"code": "9", "title": None, "source": "word", "suggested_topic": "judicial", "ai_summary": "Edicto."}
+        assert "source" not in by_code["2"] and len(seen) == 3
+
 
 if __name__ == "__main__":
     main()

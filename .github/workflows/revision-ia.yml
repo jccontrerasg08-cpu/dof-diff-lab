@@ -38,6 +38,7 @@ jobs:
           for day in $(python3 -c 'import sys,datetime; print(" ".join(datetime.date.fromisoformat(d).isoformat() for d in sys.argv[1:]))' $DATES); do
             tag="texto-${day:0:7}"
             gh release download "$tag" --pattern "${day}.jsonl.gz" --dir tmp/texto --clobber || { echo "Sin texto de ${day}"; continue; }
+            gh release download "$tag" --pattern "${day}.word.jsonl.gz" --dir tmp/texto --clobber 2>/dev/null || true
             python3 -m dof_diff_lab.ai_review --date "$day"
             review="tmp/texto/${day}.revision-ia.json"
             [[ -s "$review" ]] && gh release upload "$tag" "$review" --clobber
