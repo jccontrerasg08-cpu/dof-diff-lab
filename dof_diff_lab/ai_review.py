@@ -1,7 +1,8 @@
 """Segunda lectura con Gemini: sugerencias marcadas, nunca datos oficiales.
 
 Lee el archivo de texto de un día (AAAA-MM-DD.jsonl.gz) y el texto sacado de
-los Word de las notas sin HTML (AAAA-MM-DD.word.jsonl.gz, si existe) y, para pocas notas,
+los Word de las notas sin HTML (AAAA-MM-DD.word.jsonl.gz, si existe; sin los Word de sección,
+que repiten notas) y, para pocas notas,
 le pide a Gemini, en una sola consulta: el tema de la nota (se usa solo si las
 reglas dijeron «other»), las fracciones que cita, un resumen corto y los cambios
 de arancel que hace. Los cambios solo se guardan si su fracción y sus tasas
@@ -56,6 +57,11 @@ Ask = Callable[[str], dict]
 
 def _topic(note: dict) -> str | None:
     return next((t["value"] for t in note.get("tags", []) if t.get("name") == "topic"), None)
+
+
+def _section(record: dict) -> bool:
+    """El Word de toda una sección del índice (sin título): repite notas que ya tienen texto, no se revisa."""
+    return record.get("kind") == "seccion" or not record.get("title")
 
 
 def pick(notes: list[dict], limit: int = MAX_NOTES) -> list[dict]:
@@ -152,7 +158,10 @@ def main(argv: list[str] | None = None) -> int:
     notes = [json.loads(line) for line in gzip.open(day, "rt", encoding="utf-8") if line.strip()]
     word = args.input / f"{args.date.isoformat()}.word.jsonl.gz"
     if word.exists():
-        notes += [{**json.loads(line), "source": "word"} for line in gzip.open(word, "rt", encoding="utf-8") if line.strip()]
+        seen = {str(n.get("code")) for n in notes}
+        notes += [{**record, "source": "word"} for record in
+                  (json.loads(line) for line in gzip.open(word, "rt", encoding="utf-8") if line.strip())
+                  if not _section(record) and str(record.get("code")) not in seen]
     rows = review(notes, gemini(key, os.environ.get("GEMINI_MODEL") or DEFAULT_MODEL), pause=PAUSE_SECONDS)
     out = args.input / f"{args.date.isoformat()}.revision-ia.json"
     out.write_text(json.dumps({"model": os.environ.get("GEMINI_MODEL") or DEFAULT_MODEL,
