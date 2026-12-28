@@ -1,6 +1,7 @@
 """Segunda lectura con Gemini: sugerencias marcadas, nunca datos oficiales.
 
-Lee el archivo de texto de un día (AAAA-MM-DD.jsonl.gz) y, para pocas notas,
+Lee el archivo de texto de un día (AAAA-MM-DD.jsonl.gz) y el texto sacado de
+los Word de las notas sin HTML (AAAA-MM-DD.word.jsonl.gz, si existe) y, para pocas notas,
 le pide a Gemini, en una sola consulta: el tema de la nota (se usa solo si las
 reglas dijeron «other»), las fracciones que cita, un resumen corto y los cambios
 de arancel que hace. Los cambios solo se guardan si su fracción y sus tasas
@@ -27,7 +28,7 @@ import urllib.error
 import urllib.request
 
 
-MAX_NOTES = 40
+MAX_NOTES = 60
 MAX_CHARS = 30_000  # texto enviado por nota; las fracciones de una lista larga van al principio
 DEFAULT_MODEL = "gemini-3.5-flash-lite"
 TOPICS = ("administrative_calendar", "administrative_organization", "data_protection", "electoral", "energy",
@@ -58,9 +59,9 @@ def _topic(note: dict) -> str | None:
 
 
 def pick(notes: list[dict], limit: int = MAX_NOTES) -> list[dict]:
-    """Primero las notas que citan fracciones, luego las de tema «other»."""
+    """Primero las notas que citan fracciones, luego las de tema «other» o sin tema (las del Word)."""
     with_items = [n for n in notes if n.get("tariff_items")]
-    other = [n for n in notes if _topic(n) == "other" and not n.get("tariff_items")]
+    other = [n for n in notes if _topic(n) in ("other", None) and not n.get("tariff_items")]
     return (with_items + other)[:limit]
 
 
@@ -96,9 +97,10 @@ def review(notes: list[dict], ask: Ask, pause: float = 0, sleep: Callable[[float
         except Exception as exc:  # una respuesta rara o un límite de la API no detienen el día
             rows.append({"code": note["code"], "error": f"{type(exc).__name__}: {str(exc)[:200]}"})
             continue
-        row: dict = {"code": note["code"], "title": note.get("title")}
+        row: dict = {"code": note["code"], "title": note.get("title"),
+                     **({"source": note["source"]} if note.get("source") else {})}
         topic = answer.get("topic")
-        if _topic(note) == "other" and topic in TOPICS and topic != "other":
+        if _topic(note) in ("other", None) and topic in TOPICS and topic != "other":
             row["suggested_topic"] = topic
         if note.get("tariff_items"):
             ours = set(note["tariff_items"])
@@ -115,7 +117,7 @@ def review(notes: list[dict], ask: Ask, pause: float = 0, sleep: Callable[[float
         changes = _verified_changes(answer.get("changes"), note["text"])
         if changes:
             row["ai_changes"] = changes
-        if len(row) > 2:
+        if len(row) > 2 + bool(note.get("source")):
             rows.append(row)
     return rows
 
@@ -148,6 +150,9 @@ def main(argv: list[str] | None = None) -> int:
         print(f"No hay {day}.")
         return 0
     notes = [json.loads(line) for line in gzip.open(day, "rt", encoding="utf-8") if line.strip()]
+    word = args.input / f"{args.date.isoformat()}.word.jsonl.gz"
+    if word.exists():
+        notes += [{**json.loads(line), "source": "word"} for line in gzip.open(word, "rt", encoding="utf-8") if line.strip()]
     rows = review(notes, gemini(key, os.environ.get("GEMINI_MODEL") or DEFAULT_MODEL), pause=PAUSE_SECONDS)
     out = args.input / f"{args.date.isoformat()}.revision-ia.json"
     out.write_text(json.dumps({"model": os.environ.get("GEMINI_MODEL") or DEFAULT_MODEL,
