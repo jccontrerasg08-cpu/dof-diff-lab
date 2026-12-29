@@ -3,10 +3,10 @@
 Una fecha está completa cuando tiene manifiesto de SIDOF (no solo del índice
 HTML del DOF) y, si tuvo notas, su archivo de texto en el release. Las fechas
 anteriores a --git-start no se guardan en git: para ellas solo cuenta el
-archivo de texto, que el historial sube aunque el día no tenga notas. Cuando no
-queda ninguna fecha sin texto, el cupo se usa en días con texto pero sin índice
-`AAAA-MM-DD.sin-texto.json` (capturados antes de guardar la versión en Word), para
-volver a procesarlos con Word. El workflow de historial completa unas pocas por corrida,
+archivo de texto, que el historial sube aunque el día no tenga notas. Un día con texto
+pero sin índice `AAAA-MM-DD.sin-texto.json` (capturado antes de guardar la versión
+en Word) se vuelve a procesar con Word: desde --git-start en su turno, y antes de
+esa fecha solo con el cupo que sobra. El workflow de historial completa unas pocas por corrida,
 así el corpus crece hacia atrás sin intervención y sin saturar las fuentes.
 """
 from __future__ import annotations
@@ -55,6 +55,10 @@ def missing_dates(
             pending = day.isoformat() not in have_text
         else:
             pending = not folder.is_dir() or _index_only(folder) or (day.isoformat() not in have_text and _note_count(folder) > 0)
+            # Desde git_start, un día con texto pero sin índice (capturado antes de
+            # guardar el Word) va en orden con los demás, no al final del historial.
+            if have_index is not None and day.isoformat() in have_text and day.isoformat() not in have_index:
+                pending = True
         if pending:
             found.append(day)
         day -= timedelta(days=1)
