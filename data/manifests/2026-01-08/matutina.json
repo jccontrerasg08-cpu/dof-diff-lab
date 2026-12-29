@@ -1,0 +1,48 @@
+{
+  "edition": "matutina",
+  "generated_at": "2026-12-29T19:12:59+00:00",
+  "insights": {
+    "by_document_type": {
+      "acuerdo": 1,
+      "aviso": 9,
+      "convenio": 1,
+      "otro": 31,
+      "sentencia": 1
+    },
+    "by_issuer": {
+      "AVISOS JUDICIALES Y GENERALES": 9,
+      "BANCO DE MEXICO": 4,
+      "CONVOCATORIAS PARA CONCURSOS DE ADQUISICIONES, ARRENDAMIENTOS, OBRAS Y SERVICIOS DEL SECTOR PUBLICO": 26,
+      "INSTITUTO NACIONAL ELECTORAL": 2,
+      "SECRETARIA DE DESARROLLO AGRARIO, TERRITORIAL Y URBANO": 2,
+      "SECRETARIA DE EDUCACION PUBLICA": 2,
+      "SECRETARIA DE HACIENDA Y CREDITO PUBLICO": 2,
+      "SUPREMA CORTE DE JUSTICIA DE LA NACION": 2
+    },
+    "by_topic": {
+      "electoral": 1,
+      "environment": 1,
+      "financial": 3,
+      "fiscal": 3,
+      "health": 3,
+      "intergovernmental": 1,
+      "judicial": 1,
+      "labor": 1,
+      "other": 29,
+      "trade": 1,
+      "transport": 1
+    }
+  },
+  "normalized_path": "data/normalized/2026-01-08/matutina.json",
+  "normalized_sha256": "be52b7530a315bce371565bea0613a47d7a165838c2a39a5dedfaf5325cbe78b",
+  "note_count": 49,
+  "parser_version": "sidof-1.1",
+  "publication_date": "2026-01-08",
+  "schema_version": "1.1",
+  "source": {
+    "authority": "primary",
+    "source_id": "sidof",
+    "url": "https://sidof.segob.gob.mx/dof/sidof/notas/08-01-2026"
+  },
+  "status": "changed"
+}

@@ -1,0 +1,130 @@
+{
+  "notes": [
+    {
+      "canonical_url": "https://sidof.segob.gob.mx/notas/5781416",
+      "code": "5781416",
+      "has_document": false,
+      "has_html": true,
+      "has_image": true,
+      "issuer_primary": "PODER EJECUTIVO",
+      "issuer_secondary": "PRESIDENCIA DE LA REPUBLICA",
+      "journal_code": "325965",
+      "page_end": 0,
+      "page_start": 2,
+      "record_sha256": "928e31f95568dbfc436173e44bcac295243c31701236ae71d81a43d8052a2c04",
+      "section": "UNICA",
+      "source_api_url": "https://sidof.segob.gob.mx/dof/sidof/notas/nota/5781416",
+      "source_id": "sidof",
+      "tags": [],
+      "title": "Nota DOF 5781416",
+      "title_available": false
+    },
+    {
+      "canonical_url": "https://sidof.segob.gob.mx/notas/5781417",
+      "code": "5781417",
+      "has_document": true,
+      "has_html": true,
+      "has_image": true,
+      "issuer_primary": "PODER EJECUTIVO",
+      "issuer_secondary": "PRESIDENCIA DE LA REPUBLICA",
+      "journal_code": "325965",
+      "page_end": 0,
+      "page_start": 2,
+      "record_sha256": "500d75fa361b37968d76463e7254825f3257cfc21548302e7ef0a1cef0a0f8a2",
+      "section": "UNICA",
+      "source_api_url": "https://sidof.segob.gob.mx/dof/sidof/notas/nota/5781417",
+      "source_id": "sidof",
+      "tags": [
+        {
+          "confidence": "rule_match",
+          "evidence": "decreto",
+          "name": "document_type",
+          "rule_id": "document_type.decreto",
+          "rule_version": "1.5",
+          "value": "decreto"
+        },
+        {
+          "confidence": "rule_match",
+          "evidence": "laboral",
+          "name": "topic",
+          "rule_id": "topic.labor",
+          "rule_version": "1.5",
+          "value": "labor"
+        }
+      ],
+      "title": "Decreto por el que se reforman las fracciones IV y XI del Apartado A del Artículo 123 de la Constitución Política de los Estados Unidos Mexicanos, en materia de reducción de la jornada laboral.",
+      "title_available": true
+    },
+    {
+      "canonical_url": "https://sidof.segob.gob.mx/notas/5781418",
+      "code": "5781418",
+      "has_document": false,
+      "has_html": true,
+      "has_image": true,
+      "issuer_primary": "PODER EJECUTIVO",
+      "issuer_secondary": "SECRETARIA DE AGRICULTURA Y DESARROLLO RURAL",
+      "journal_code": "325965",
+      "page_end": 0,
+      "page_start": 4,
+      "record_sha256": "25406c3f116c5bd0d00aeeec99d4271f224a14acfc3be9b184422956c5d657bc",
+      "section": "UNICA",
+      "source_api_url": "https://sidof.segob.gob.mx/dof/sidof/notas/nota/5781418",
+      "source_id": "sidof",
+      "tags": [],
+      "title": "Nota DOF 5781418",
+      "title_available": false
+    },
+    {
+      "canonical_url": "https://sidof.segob.gob.mx/notas/5781419",
+      "code": "5781419",
+      "has_document": true,
+      "has_html": true,
+      "has_image": true,
+      "issuer_primary": "PODER EJECUTIVO",
+      "issuer_secondary": "SECRETARIA DE AGRICULTURA Y DESARROLLO RURAL",
+      "journal_code": "325965",
+      "page_end": 0,
+      "page_start": 4,
+      "record_sha256": "8db04decef4211b0320c9ecfb183a2194897bd2617f0e4f399b045f34b6a54fa",
+      "section": "UNICA",
+      "source_api_url": "https://sidof.segob.gob.mx/dof/sidof/notas/nota/5781419",
+      "source_id": "sidof",
+      "tags": [
+        {
+          "confidence": "rule_match",
+          "evidence": "acuerdo",
+          "name": "document_type",
+          "rule_id": "document_type.acuerdo",
+          "rule_version": "1.5",
+          "value": "acuerdo"
+        },
+        {
+          "confidence": "rule_match",
+          "evidence": "modifica",
+          "name": "signal",
+          "rule_id": "signal.possible_modification",
+          "rule_version": "1.5",
+          "value": "possible_modification"
+        },
+        {
+          "confidence": "rule_match",
+          "evidence": "aguas",
+          "name": "topic",
+          "rule_id": "topic.environment",
+          "rule_version": "1.5",
+          "value": "environment"
+        }
+      ],
+      "title": "Acuerdo por el que se modifica el similar por el que da a conocer el levantamiento en 2025 de la veda temporal de camarón prevista en el similar por el que se establece veda temporal para la pesca de todas las especies de camarón en las aguas marinas de jurisdicción federal del Océano Pacífico, incluyendo el Golfo de California y en los sistemas lagunarios estuarinos, marismas y bahías de Baja California Sur, Nayarit, Sinaloa y Sonora, para el 2025, publicado el 31 de marzo de 2025 y se establece para 2026 veda temporal de camarón en los sistemas lagunarios estuarinos, marismas y bahías de Sonora, del centro y norte de Sinaloa, así como en las aguas marinas de jurisdicción federal del Océano Pacífico incluyendo el Golfo de California, publicado el 18 de septiembre de 2025.",
+      "title_available": true
+    }
+  ],
+  "schema_version": "1.1",
+  "source": {
+    "edition": "vespertina",
+    "index_url": "https://sidof.segob.gob.mx/dof/sidof/notas/03-03-2026",
+    "name": "SIDOF open data",
+    "publication_date": "2026-03-03",
+    "source_id": "sidof"
+  }
+}

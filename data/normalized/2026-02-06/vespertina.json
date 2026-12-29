@@ -1,0 +1,122 @@
+{
+  "notes": [
+    {
+      "canonical_url": "https://sidof.segob.gob.mx/notas/5779616",
+      "code": "5779616",
+      "has_document": false,
+      "has_html": true,
+      "has_image": true,
+      "issuer_primary": "PODER EJECUTIVO",
+      "issuer_secondary": "SECRETARIA DE CIENCIA, HUMANIDADES, TECNOLOGIA E INNOVACION",
+      "journal_code": "325565",
+      "page_end": 0,
+      "page_start": 2,
+      "record_sha256": "b264402a5f861588e6a63fbf4fb08aa12e37c6b50b45331524c0ad25e7e52c82",
+      "section": "UNICA",
+      "source_api_url": "https://sidof.segob.gob.mx/dof/sidof/notas/nota/5779616",
+      "source_id": "sidof",
+      "tags": [],
+      "title": "Nota DOF 5779616",
+      "title_available": false
+    },
+    {
+      "canonical_url": "https://sidof.segob.gob.mx/notas/5779617",
+      "code": "5779617",
+      "has_document": true,
+      "has_html": true,
+      "has_image": true,
+      "issuer_primary": "PODER EJECUTIVO",
+      "issuer_secondary": "SECRETARIA DE CIENCIA, HUMANIDADES, TECNOLOGIA E INNOVACION",
+      "journal_code": "325565",
+      "page_end": 0,
+      "page_start": 2,
+      "record_sha256": "89e3cf670c6d3ddc76d279fecd79d9c0d758817c6bc0a85c842f19bfca2d9e70",
+      "section": "UNICA",
+      "source_api_url": "https://sidof.segob.gob.mx/dof/sidof/notas/nota/5779617",
+      "source_id": "sidof",
+      "tags": [
+        {
+          "confidence": "rule_match",
+          "evidence": "acuerdo",
+          "name": "document_type",
+          "rule_id": "document_type.acuerdo",
+          "rule_version": "1.5",
+          "value": "acuerdo"
+        },
+        {
+          "confidence": "rule_match",
+          "evidence": "inhabiles",
+          "name": "topic",
+          "rule_id": "topic.administrative_calendar",
+          "rule_version": "1.5",
+          "value": "administrative_calendar"
+        }
+      ],
+      "title": "Acuerdo por el que se dan a conocer los días inhábiles y la suspensión de labores del año 2026 y principios del 2027 en la Secretaría de Ciencia, Humanidades, Tecnología e Innovación.",
+      "title_available": true
+    },
+    {
+      "canonical_url": "https://sidof.segob.gob.mx/notas/5779618",
+      "code": "5779618",
+      "has_document": false,
+      "has_html": true,
+      "has_image": true,
+      "issuer_primary": "ORGANISMOS AUTONOMOS",
+      "issuer_secondary": "INSTITUTO NACIONAL ELECTORAL",
+      "journal_code": "325565",
+      "page_end": 0,
+      "page_start": 3,
+      "record_sha256": "2de74478d4b8c13d50e2519e5ac007749567698ac0b9df8943a8738bcab057df",
+      "section": "UNICA",
+      "source_api_url": "https://sidof.segob.gob.mx/dof/sidof/notas/nota/5779618",
+      "source_id": "sidof",
+      "tags": [],
+      "title": "Nota DOF 5779618",
+      "title_available": false
+    },
+    {
+      "canonical_url": "https://sidof.segob.gob.mx/notas/5779619",
+      "code": "5779619",
+      "has_document": true,
+      "has_html": true,
+      "has_image": true,
+      "issuer_primary": "ORGANISMOS AUTONOMOS",
+      "issuer_secondary": "INSTITUTO NACIONAL ELECTORAL",
+      "journal_code": "325565",
+      "page_end": 0,
+      "page_start": 3,
+      "record_sha256": "3a7b8e72a506d37bb099f02637c4c3b5ebff16a8fc33bc8e952dec1c2e428423",
+      "section": "UNICA",
+      "source_api_url": "https://sidof.segob.gob.mx/dof/sidof/notas/nota/5779619",
+      "source_id": "sidof",
+      "tags": [
+        {
+          "confidence": "rule_match",
+          "evidence": "aviso",
+          "name": "document_type",
+          "rule_id": "document_type.aviso",
+          "rule_version": "1.5",
+          "value": "aviso"
+        },
+        {
+          "confidence": "rule_match",
+          "evidence": "electoral",
+          "name": "topic",
+          "rule_id": "topic.electoral",
+          "rule_version": "1.5",
+          "value": "electoral"
+        }
+      ],
+      "title": "Aviso relativo al primer y segundo periodo vacacional, así como los días de descanso obligatorios a que tiene derecho el personal del Instituto Nacional Electoral durante el año 2026.",
+      "title_available": true
+    }
+  ],
+  "schema_version": "1.1",
+  "source": {
+    "edition": "vespertina",
+    "index_url": "https://sidof.segob.gob.mx/dof/sidof/notas/06-02-2026",
+    "name": "SIDOF open data",
+    "publication_date": "2026-02-06",
+    "source_id": "sidof"
+  }
+}

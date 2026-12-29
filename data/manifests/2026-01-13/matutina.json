@@ -1,0 +1,49 @@
+{
+  "edition": "matutina",
+  "generated_at": "2026-12-29T19:09:47+00:00",
+  "insights": {
+    "by_document_type": {
+      "aviso": 26,
+      "convenio": 1,
+      "otro": 38,
+      "sentencia": 1
+    },
+    "by_issuer": {
+      "AVISOS JUDICIALES Y GENERALES": 22,
+      "BANCO DE MEXICO": 4,
+      "CENTRO FEDERAL DE CONCILIACION Y REGISTRO LABORAL": 2,
+      "CONVOCATORIAS PARA CONCURSOS DE ADQUISICIONES, ARRENDAMIENTOS, OBRAS Y SERVICIOS DEL SECTOR PUBLICO": 32,
+      "INSTITUTO DEL FONDO NACIONAL DE LA VIVIENDA PARA LOS TRABAJADORES": 2,
+      "INSTITUTO NACIONAL ELECTORAL": 3,
+      "SECRETARIA DE HACIENDA Y CREDITO PUBLICO": 2,
+      "SECRETARIA DE MARINA": 3,
+      "SECRETARIA DE SALUD": 2,
+      "SUPREMA CORTE DE JUSTICIA DE LA NACION": 2
+    },
+    "by_topic": {
+      "administrative_calendar": 1,
+      "electoral": 2,
+      "energy": 2,
+      "financial": 5,
+      "fiscal": 2,
+      "health": 1,
+      "intergovernmental": 1,
+      "judicial": 1,
+      "labor": 3,
+      "other": 50,
+      "transport": 4
+    }
+  },
+  "normalized_path": "data/normalized/2026-01-13/matutina.json",
+  "normalized_sha256": "1459a335262beb400db7611b665f724d1811e00fc167a29ba0656d42408cf11c",
+  "note_count": 74,
+  "parser_version": "sidof-1.1",
+  "publication_date": "2026-01-13",
+  "schema_version": "1.1",
+  "source": {
+    "authority": "primary",
+    "source_id": "sidof",
+    "url": "https://sidof.segob.gob.mx/dof/sidof/notas/13-01-2026"
+  },
+  "status": "changed"
+}

@@ -1,0 +1,55 @@
+{
+  "edition": "matutina",
+  "generated_at": "2026-12-29T18:33:34+00:00",
+  "insights": {
+    "by_document_type": {
+      "acuerdo": 3,
+      "aviso": 34,
+      "circular": 1,
+      "convenio": 1,
+      "decreto": 4,
+      "otro": 21,
+      "sentencia": 1
+    },
+    "by_issuer": {
+      "AVISOS JUDICIALES Y GENERALES": 31,
+      "BANCO DE MEXICO": 4,
+      "COMISION FEDERAL DE ELECTRICIDAD": 2,
+      "CONVOCATORIAS PARA CONCURSOS DE PLAZAS VACANTES DEL SERVICIO PROFESIONAL DE CARRERA EN LA ADMINISTRACION PUBLICA FEDERAL": 14,
+      "INSTITUTO NACIONAL ELECTORAL": 2,
+      "PRESIDENCIA DE LA REPUBLICA": 5,
+      "SECRETARIA DE ECONOMIA": 2,
+      "SECRETARIA DE GOBERNACION": 5,
+      "SECRETARIA DE SALUD": 4,
+      "SECRETARIA DE SEGURIDAD Y PROTECCION CIUDADANA": 2,
+      "SUPREMA CORTE DE JUSTICIA DE LA NACION": 2,
+      "TRIBUNAL FEDERAL DE JUSTICIA ADMINISTRATIVA": 2
+    },
+    "by_topic": {
+      "electoral": 1,
+      "environment": 2,
+      "financial": 3,
+      "fiscal": 5,
+      "health": 3,
+      "intergovernmental": 1,
+      "judicial": 1,
+      "land": 4,
+      "other": 41,
+      "public_integrity": 2,
+      "religious_affairs": 3,
+      "transport": 1
+    }
+  },
+  "normalized_path": "data/normalized/2026-02-18/matutina.json",
+  "normalized_sha256": "69a751bd085ce3beafe3651d9f211861fdc4a60f20749c4df8a102ddf14c676a",
+  "note_count": 75,
+  "parser_version": "sidof-1.1",
+  "publication_date": "2026-02-18",
+  "schema_version": "1.1",
+  "source": {
+    "authority": "primary",
+    "source_id": "sidof",
+    "url": "https://sidof.segob.gob.mx/dof/sidof/notas/18-02-2026"
+  },
+  "status": "changed"
+}

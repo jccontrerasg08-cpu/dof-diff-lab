@@ -1,0 +1,61 @@
+{
+  "edition": "matutina",
+  "generated_at": "2026-12-29T18:44:37+00:00",
+  "insights": {
+    "by_document_type": {
+      "acuerdo": 8,
+      "aviso": 46,
+      "circular": 1,
+      "convenio": 1,
+      "decreto": 2,
+      "otro": 7,
+      "resolucion": 1,
+      "sentencia": 1
+    },
+    "by_issuer": {
+      "AUDITORIA SUPERIOR DE LA FEDERACION": 3,
+      "AVISOS JUDICIALES Y GENERALES": 44,
+      "BANCO DE MEXICO": 5,
+      "CENTRO NACIONAL DE CONTROL DE ENERGIA": 2,
+      "INSTITUTO MEXICANO DEL SEGURO SOCIAL": 2,
+      "PRESIDENCIA DE LA REPUBLICA": 3,
+      "SECRETARIA ANTICORRUPCION Y BUEN GOBIERNO": 2,
+      "SECRETARIA DE AGRICULTURA Y DESARROLLO RURAL": 2,
+      "SECRETARIA DE CIENCIA, HUMANIDADES, TECNOLOGIA E INNOVACION": 2,
+      "SECRETARIA DE ECONOMIA": 2,
+      "SECRETARIA DE GOBERNACION": 2,
+      "SECRETARIA DE HACIENDA Y CREDITO PUBLICO": 5,
+      "SECRETARIA DE MARINA": 2,
+      "SECRETARIA DE MEDIO AMBIENTE Y RECURSOS NATURALES": 2,
+      "SECRETARIA DE SALUD": 2,
+      "SUPREMA CORTE DE JUSTICIA DE LA NACION": 2
+    },
+    "by_topic": {
+      "administrative_organization": 1,
+      "energy": 4,
+      "environment": 1,
+      "financial": 4,
+      "fiscal": 4,
+      "health": 3,
+      "intergovernmental": 1,
+      "judicial": 1,
+      "land": 2,
+      "other": 47,
+      "public_integrity": 1,
+      "trade": 2,
+      "transport": 2
+    }
+  },
+  "normalized_path": "data/normalized/2026-02-06/matutina.json",
+  "normalized_sha256": "ee3c9239e3912c6ccd9f1a4729b4e8084f32fa961f11ff3cbf3d288b34efdd07",
+  "note_count": 82,
+  "parser_version": "sidof-1.1",
+  "publication_date": "2026-02-06",
+  "schema_version": "1.1",
+  "source": {
+    "authority": "primary",
+    "source_id": "sidof",
+    "url": "https://sidof.segob.gob.mx/dof/sidof/notas/06-02-2026"
+  },
+  "status": "changed"
+}

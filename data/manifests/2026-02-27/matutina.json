@@ -1,0 +1,57 @@
+{
+  "edition": "matutina",
+  "generated_at": "2026-12-29T18:20:44+00:00",
+  "insights": {
+    "by_document_type": {
+      "acuerdo": 12,
+      "aviso": 47,
+      "convenio": 4,
+      "decreto": 1,
+      "otro": 16,
+      "sentencia": 1
+    },
+    "by_issuer": {
+      "AVISOS JUDICIALES Y GENERALES": 47,
+      "BANCO DE MEXICO": 4,
+      "CAMARA DE DIPUTADOS": 3,
+      "CAMARA DE SENADORES": 3,
+      "COMISION NACIONAL DE LOS DERECHOS HUMANOS": 4,
+      "INSTITUTO MEXICANO DE LA PROPIEDAD INDUSTRIAL": 3,
+      "INSTITUTO NACIONAL ELECTORAL": 2,
+      "ORGANO DE ADMINISTRACION JUDICIAL": 7,
+      "PRESIDENCIA DE LA REPUBLICA": 2,
+      "SECRETARIA DE HACIENDA Y CREDITO PUBLICO": 6,
+      "SECRETARIA DE LAS MUJERES": 5,
+      "SECRETARIA DE MEDIO AMBIENTE Y RECURSOS NATURALES": 2,
+      "SECRETARIA DE SALUD": 3,
+      "SUPREMA CORTE DE JUSTICIA DE LA NACION": 2,
+      "TRIBUNAL FEDERAL DE JUSTICIA ADMINISTRATIVA": 2
+    },
+    "by_topic": {
+      "electoral": 2,
+      "energy": 3,
+      "environment": 1,
+      "financial": 3,
+      "fiscal": 16,
+      "gender": 4,
+      "health": 2,
+      "intellectual_property": 2,
+      "intergovernmental": 4,
+      "judicial": 4,
+      "other": 51,
+      "public_integrity": 4
+    }
+  },
+  "normalized_path": "data/normalized/2026-02-27/matutina.json",
+  "normalized_sha256": "34be7c633e76e08a227c6e9c308afe83bdac8a76559b657b9cc3c4802176d6af",
+  "note_count": 95,
+  "parser_version": "sidof-1.1",
+  "publication_date": "2026-02-27",
+  "schema_version": "1.1",
+  "source": {
+    "authority": "primary",
+    "source_id": "sidof",
+    "url": "https://sidof.segob.gob.mx/dof/sidof/notas/27-02-2026"
+  },
+  "status": "changed"
+}

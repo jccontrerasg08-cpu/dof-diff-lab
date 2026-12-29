@@ -1,0 +1,53 @@
+{
+  "edition": "matutina",
+  "generated_at": "2026-12-29T18:31:27+00:00",
+  "insights": {
+    "by_document_type": {
+      "acuerdo": 6,
+      "aviso": 23,
+      "decreto": 1,
+      "otro": 69,
+      "sentencia": 1
+    },
+    "by_issuer": {
+      "AVISOS JUDICIALES Y GENERALES": 23,
+      "BANCO DE MEXICO": 4,
+      "CONVOCATORIAS PARA CONCURSOS DE ADQUISICIONES, ARRENDAMIENTOS, OBRAS Y SERVICIOS DEL SECTOR PUBLICO": 62,
+      "INSTITUTO DE SEGURIDAD Y SERVICIOS SOCIALES DE LOS TRABAJADORES DEL ESTADO": 2,
+      "INSTITUTO NACIONAL ELECTORAL": 3,
+      "PRESIDENCIA DE LA REPUBLICA": 2,
+      "PROCURADURIA FEDERAL DEL CONSUMIDOR": 2,
+      "SECRETARIA DE DESARROLLO AGRARIO, TERRITORIAL Y URBANO": 2,
+      "SECRETARIA DE GOBERNACION": 2,
+      "SECRETARIA DE HACIENDA Y CREDITO PUBLICO": 2,
+      "SECRETARIA DE SALUD": 3,
+      "SUPREMA CORTE DE JUSTICIA DE LA NACION": 2,
+      "TRIBUNAL FEDERAL DE JUSTICIA ADMINISTRATIVA": 2
+    },
+    "by_topic": {
+      "electoral": 2,
+      "energy": 9,
+      "environment": 3,
+      "financial": 4,
+      "fiscal": 1,
+      "health": 4,
+      "judicial": 2,
+      "labor": 3,
+      "land": 2,
+      "other": 68,
+      "transport": 2
+    }
+  },
+  "normalized_path": "data/normalized/2026-02-19/matutina.json",
+  "normalized_sha256": "afc825ad839a487666d7911c6c1477aa65c4c02c764b2ab75a681f335aab0cf4",
+  "note_count": 111,
+  "parser_version": "sidof-1.1",
+  "publication_date": "2026-02-19",
+  "schema_version": "1.1",
+  "source": {
+    "authority": "primary",
+    "source_id": "sidof",
+    "url": "https://sidof.segob.gob.mx/dof/sidof/notas/19-02-2026"
+  },
+  "status": "changed"
+}

@@ -1,0 +1,56 @@
+{
+  "edition": "matutina",
+  "generated_at": "2026-12-29T18:29:39+00:00",
+  "insights": {
+    "by_document_type": {
+      "acuerdo": 10,
+      "aviso": 41,
+      "circular": 5,
+      "decreto": 1,
+      "otro": 9,
+      "sentencia": 1
+    },
+    "by_issuer": {
+      "AVISOS JUDICIALES Y GENERALES": 41,
+      "BANCO DE MEXICO": 4,
+      "INSTITUTO NACIONAL ELECTORAL": 3,
+      "PRESIDENCIA DE LA REPUBLICA": 2,
+      "SECRETARIA ANTICORRUPCION Y BUEN GOBIERNO": 5,
+      "SECRETARIA DE BIENESTAR": 2,
+      "SECRETARIA DE CIENCIA, HUMANIDADES, TECNOLOGIA E INNOVACION": 2,
+      "SECRETARIA DE GOBERNACION": 2,
+      "SECRETARIA DE HACIENDA Y CREDITO PUBLICO": 8,
+      "SECRETARIA DE INFRAESTRUCTURA, COMUNICACIONES Y TRANSPORTES": 2,
+      "SECRETARIA DE RELACIONES EXTERIORES": 2,
+      "SECRETARIA DE SALUD": 3,
+      "SECRETARIA DE SEGURIDAD Y PROTECCION CIUDADANA": 2,
+      "SUPREMA CORTE DE JUSTICIA DE LA NACION": 2
+    },
+    "by_topic": {
+      "administrative_calendar": 1,
+      "administrative_organization": 1,
+      "electoral": 2,
+      "energy": 3,
+      "financial": 4,
+      "fiscal": 8,
+      "health": 2,
+      "judicial": 1,
+      "land": 1,
+      "other": 43,
+      "public_integrity": 4,
+      "transport": 1
+    }
+  },
+  "normalized_path": "data/normalized/2026-02-20/matutina.json",
+  "normalized_sha256": "a4b216ecddcc34d77e3df1e6a2362e732ed0c9f1a2c7b1208d670b360919cddc",
+  "note_count": 80,
+  "parser_version": "sidof-1.1",
+  "publication_date": "2026-02-20",
+  "schema_version": "1.1",
+  "source": {
+    "authority": "primary",
+    "source_id": "sidof",
+    "url": "https://sidof.segob.gob.mx/dof/sidof/notas/20-02-2026"
+  },
+  "status": "changed"
+}

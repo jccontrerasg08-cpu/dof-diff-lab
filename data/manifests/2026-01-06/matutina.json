@@ -1,0 +1,55 @@
+{
+  "edition": "matutina",
+  "generated_at": "2026-12-29T19:14:57+00:00",
+  "insights": {
+    "by_document_type": {
+      "acuerdo": 3,
+      "aviso": 12,
+      "convenio": 3,
+      "otro": 19,
+      "resolucion": 1
+    },
+    "by_issuer": {
+      "AVISOS JUDICIALES Y GENERALES": 10,
+      "BANCO DE MEXICO": 5,
+      "CENTRO FEDERAL DE CONCILIACION Y REGISTRO LABORAL": 2,
+      "COMISION REGULADORA DE TELECOMUNICACIONES": 2,
+      "CONVOCATORIAS PARA CONCURSOS DE ADQUISICIONES, ARRENDAMIENTOS, OBRAS Y SERVICIOS DEL SECTOR PUBLICO": 10,
+      "INSTITUTO DE SEGURIDAD Y SERVICIOS SOCIALES DE LOS TRABAJADORES DEL ESTADO": 2,
+      "SECRETARIA DE CIENCIA, HUMANIDADES, TECNOLOGIA E INNOVACION": 2,
+      "SECRETARIA DE DESARROLLO AGRARIO, TERRITORIAL Y URBANO": 5,
+      "SECRETARIA DE ECONOMIA": 2,
+      "SECRETARIA DE EDUCACION PUBLICA": 2,
+      "SECRETARIA DE HACIENDA Y CREDITO PUBLICO": 2,
+      "SECRETARIA DE MARINA": 2,
+      "SECRETARIA DE SALUD": 2,
+      "TRIBUNAL DE DISCIPLINA JUDICIAL": 2
+    },
+    "by_topic": {
+      "administrative_calendar": 1,
+      "data_protection": 1,
+      "energy": 1,
+      "financial": 5,
+      "fiscal": 4,
+      "health": 1,
+      "intergovernmental": 3,
+      "judicial": 1,
+      "labor": 1,
+      "other": 20,
+      "trade": 1,
+      "transport": 4
+    }
+  },
+  "normalized_path": "data/normalized/2026-01-06/matutina.json",
+  "normalized_sha256": "44c7b084c9a6dfdc686be33a947957ab87c5cbca4b6c4e8c60ba00c19a3368ae",
+  "note_count": 50,
+  "parser_version": "sidof-1.1",
+  "publication_date": "2026-01-06",
+  "schema_version": "1.1",
+  "source": {
+    "authority": "primary",
+    "source_id": "sidof",
+    "url": "https://sidof.segob.gob.mx/dof/sidof/notas/06-01-2026"
+  },
+  "status": "changed"
+}

@@ -1,0 +1,122 @@
+{
+  "notes": [
+    {
+      "canonical_url": "https://sidof.segob.gob.mx/notas/5780140",
+      "code": "5780140",
+      "has_document": false,
+      "has_html": true,
+      "has_image": true,
+      "issuer_primary": "PODER EJECUTIVO",
+      "issuer_secondary": "PRESIDENCIA DE LA REPUBLICA",
+      "journal_code": "325686",
+      "page_end": 0,
+      "page_start": 2,
+      "record_sha256": "2b4d521fdff03d904e9475bf9b4ba3aa9e4df60ca2a1d6e2e4298c76129530fc",
+      "section": "UNICA",
+      "source_api_url": "https://sidof.segob.gob.mx/dof/sidof/notas/nota/5780140",
+      "source_id": "sidof",
+      "tags": [],
+      "title": "Nota DOF 5780140",
+      "title_available": false
+    },
+    {
+      "canonical_url": "https://sidof.segob.gob.mx/notas/5780141",
+      "code": "5780141",
+      "has_document": true,
+      "has_html": true,
+      "has_image": true,
+      "issuer_primary": "PODER EJECUTIVO",
+      "issuer_secondary": "PRESIDENCIA DE LA REPUBLICA",
+      "journal_code": "325686",
+      "page_end": 0,
+      "page_start": 2,
+      "record_sha256": "d9311425594252313c18b58d30a5f6417e2cb4f1b85bb614f0903074433d2683",
+      "section": "UNICA",
+      "source_api_url": "https://sidof.segob.gob.mx/dof/sidof/notas/nota/5780141",
+      "source_id": "sidof",
+      "tags": [
+        {
+          "confidence": "rule_match",
+          "evidence": "decreto",
+          "name": "document_type",
+          "rule_id": "document_type.decreto",
+          "rule_version": "1.5",
+          "value": "decreto"
+        },
+        {
+          "confidence": "low",
+          "evidence": "Decreto por el que se concede autorización a la Presidenta de los Estados Unidos Mexicanos para permitir el ingreso a territorio nacional de diecinueve (19) elementos del Equipo 2 de los Navy SEAL's de la Marina de los Estados Unidos de América, a efecto de que participen en el evento emergente denominado \"Mejorar la Capacidad de las Fuerzas de Operaciones Especiales\" que se llevará a cabo del 15 de febrero al 16 de abril de 2026, en el Centro de Capacitación y Adiestramiento Especializado de Infantería de Marina, ubicado en San Luis Carpizo, Campeche, así como en el Sector Naval de Ciudad del Carmen.",
+          "name": "topic",
+          "rule_id": "topic.other",
+          "rule_version": "1.5",
+          "value": "other"
+        }
+      ],
+      "title": "Decreto por el que se concede autorización a la Presidenta de los Estados Unidos Mexicanos para permitir el ingreso a territorio nacional de diecinueve (19) elementos del Equipo 2 de los Navy SEAL's de la Marina de los Estados Unidos de América, a efecto de que participen en el evento emergente denominado \"Mejorar la Capacidad de las Fuerzas de Operaciones Especiales\" que se llevará a cabo del 15 de febrero al 16 de abril de 2026, en el Centro de Capacitación y Adiestramiento Especializado de Infantería de Marina, ubicado en San Luis Carpizo, Campeche, así como en el Sector Naval de Ciudad del Carmen.",
+      "title_available": true
+    },
+    {
+      "canonical_url": "https://sidof.segob.gob.mx/notas/5780142",
+      "code": "5780142",
+      "has_document": false,
+      "has_html": true,
+      "has_image": true,
+      "issuer_primary": "PODER EJECUTIVO",
+      "issuer_secondary": "SECRETARIA DE GOBERNACION",
+      "journal_code": "325686",
+      "page_end": 0,
+      "page_start": 3,
+      "record_sha256": "a1bdfff0e4edfc523acef1267a484876d3cfb4108a72ff52ff2e644eb380717d",
+      "section": "UNICA",
+      "source_api_url": "https://sidof.segob.gob.mx/dof/sidof/notas/nota/5780142",
+      "source_id": "sidof",
+      "tags": [],
+      "title": "Nota DOF 5780142",
+      "title_available": false
+    },
+    {
+      "canonical_url": "https://sidof.segob.gob.mx/notas/5780143",
+      "code": "5780143",
+      "has_document": true,
+      "has_html": true,
+      "has_image": true,
+      "issuer_primary": "PODER EJECUTIVO",
+      "issuer_secondary": "SECRETARIA DE GOBERNACION",
+      "journal_code": "325686",
+      "page_end": 0,
+      "page_start": 3,
+      "record_sha256": "6b4a7c8a5e6e103bf63f84228e7ad6b430d9d9ded01599651c29448f1d938c32",
+      "section": "UNICA",
+      "source_api_url": "https://sidof.segob.gob.mx/dof/sidof/notas/nota/5780143",
+      "source_id": "sidof",
+      "tags": [
+        {
+          "confidence": "rule_match",
+          "evidence": "aviso",
+          "name": "document_type",
+          "rule_id": "document_type.aviso",
+          "rule_version": "1.5",
+          "value": "aviso"
+        },
+        {
+          "confidence": "rule_match",
+          "evidence": "asociacion religiosa",
+          "name": "topic",
+          "rule_id": "topic.religious_affairs",
+          "rule_version": "1.5",
+          "value": "religious_affairs"
+        }
+      ],
+      "title": "Aviso por el que se da a conocer el extracto de la solicitud de registro constitutivo como asociación religiosa que presentó la C. Rocío de la O Frías y firmantes de la agrupación denominada Hosanna Centro de Fe, Sanidad y Avivamiento.",
+      "title_available": true
+    }
+  ],
+  "schema_version": "1.1",
+  "source": {
+    "edition": "vespertina",
+    "index_url": "https://sidof.segob.gob.mx/dof/sidof/notas/13-02-2026",
+    "name": "SIDOF open data",
+    "publication_date": "2026-02-13",
+    "source_id": "sidof"
+  }
+}

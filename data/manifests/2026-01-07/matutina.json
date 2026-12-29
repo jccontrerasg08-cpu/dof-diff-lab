@@ -1,0 +1,46 @@
+{
+  "edition": "matutina",
+  "generated_at": "2026-12-29T19:14:18+00:00",
+  "insights": {
+    "by_document_type": {
+      "acuerdo": 1,
+      "aviso": 12,
+      "circular": 3,
+      "convenio": 4,
+      "otro": 6,
+      "resolucion": 1
+    },
+    "by_issuer": {
+      "AVISOS JUDICIALES Y GENERALES": 12,
+      "BANCO DE MEXICO": 8,
+      "INSTITUTO NACIONAL ELECTORAL": 2,
+      "SECRETARIA DE CIENCIA, HUMANIDADES, TECNOLOGIA E INNOVACION": 2,
+      "SECRETARIA DE DESARROLLO AGRARIO, TERRITORIAL Y URBANO": 4,
+      "SECRETARIA DE ECONOMIA": 2,
+      "SECRETARIA DE EDUCACION PUBLICA": 2,
+      "SECRETARIA DE SALUD": 2
+    },
+    "by_topic": {
+      "electoral": 1,
+      "financial": 7,
+      "fiscal": 4,
+      "health": 1,
+      "intergovernmental": 4,
+      "judicial": 1,
+      "other": 14,
+      "trade": 1
+    }
+  },
+  "normalized_path": "data/normalized/2026-01-07/matutina.json",
+  "normalized_sha256": "4178d96c3c81edd61a0f9a609c51abf6b75ef86d799a97bb1c6ebbafebb5ef29",
+  "note_count": 34,
+  "parser_version": "sidof-1.1",
+  "publication_date": "2026-01-07",
+  "schema_version": "1.1",
+  "source": {
+    "authority": "primary",
+    "source_id": "sidof",
+    "url": "https://sidof.segob.gob.mx/dof/sidof/notas/07-01-2026"
+  },
+  "status": "changed"
+}

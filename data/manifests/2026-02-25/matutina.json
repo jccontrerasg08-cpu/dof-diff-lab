@@ -1,0 +1,52 @@
+{
+  "edition": "matutina",
+  "generated_at": "2026-12-29T18:23:59+00:00",
+  "insights": {
+    "by_document_type": {
+      "acuerdo": 3,
+      "aviso": 21,
+      "convenio": 1,
+      "otro": 23,
+      "resolucion": 1,
+      "sentencia": 1
+    },
+    "by_issuer": {
+      "AVISOS JUDICIALES Y GENERALES": 21,
+      "BANCO DE MEXICO": 8,
+      "CONVOCATORIAS PARA CONCURSOS DE PLAZAS VACANTES DEL SERVICIO PROFESIONAL DE CARRERA EN LA ADMINISTRACION PUBLICA FEDERAL": 8,
+      "FISCALIA GENERAL DE LA REPUBLICA": 2,
+      "INSTITUTO NACIONAL DE ESTADISTICA Y GEOGRAFIA": 2,
+      "SECRETARIA DE CULTURA": 2,
+      "SECRETARIA DE DESARROLLO AGRARIO, TERRITORIAL Y URBANO": 2,
+      "SECRETARIA DE ECONOMIA": 2,
+      "SECRETARIA DE HACIENDA Y CREDITO PUBLICO": 4,
+      "SECRETARIA DE INFRAESTRUCTURA, COMUNICACIONES Y TRANSPORTES": 2,
+      "SECRETARIA DE SALUD": 4,
+      "SUPREMA CORTE DE JUSTICIA DE LA NACION": 2,
+      "TRIBUNAL FEDERAL DE JUSTICIA ADMINISTRATIVA": 2
+    },
+    "by_topic": {
+      "environment": 3,
+      "financial": 8,
+      "fiscal": 8,
+      "health": 3,
+      "intergovernmental": 1,
+      "judicial": 2,
+      "other": 25,
+      "trade": 1,
+      "transport": 1
+    }
+  },
+  "normalized_path": "data/normalized/2026-02-25/matutina.json",
+  "normalized_sha256": "fd64e400808c8059256a44951e8c9cb694124998bb1af73b28392ffe83eff79a",
+  "note_count": 61,
+  "parser_version": "sidof-1.1",
+  "publication_date": "2026-02-25",
+  "schema_version": "1.1",
+  "source": {
+    "authority": "primary",
+    "source_id": "sidof",
+    "url": "https://sidof.segob.gob.mx/dof/sidof/notas/25-02-2026"
+  },
+  "status": "changed"
+}

@@ -1,0 +1,54 @@
+{
+  "edition": "matutina",
+  "generated_at": "2026-12-29T18:43:33+00:00",
+  "insights": {
+    "by_document_type": {
+      "acuerdo": 4,
+      "aviso": 43,
+      "convenio": 1,
+      "decreto": 3,
+      "otro": 6,
+      "resolucion": 1,
+      "sentencia": 1
+    },
+    "by_issuer": {
+      "AVISOS JUDICIALES Y GENERALES": 43,
+      "BANCO DE MEXICO": 4,
+      "COMISION NACIONAL ANTIMONOPOLIO": 2,
+      "COMISION NACIONAL DE LOS SALARIOS MINIMOS": 2,
+      "INSTITUTO MEXICANO DEL SEGURO SOCIAL": 2,
+      "INSTITUTO NACIONAL DE ESTADISTICA Y GEOGRAFIA": 2,
+      "INSTITUTO NACIONAL ELECTORAL": 2,
+      "PRESIDENCIA DE LA REPUBLICA": 4,
+      "SECRETARIA DE CIENCIA, HUMANIDADES, TECNOLOGIA E INNOVACION": 2,
+      "SECRETARIA DE GOBERNACION": 2,
+      "SECRETARIA DE MARINA": 2,
+      "SECRETARIA DE SALUD": 2,
+      "SUPREMA CORTE DE JUSTICIA DE LA NACION": 2
+    },
+    "by_topic": {
+      "electoral": 1,
+      "financial": 3,
+      "fiscal": 2,
+      "health": 1,
+      "intergovernmental": 1,
+      "judicial": 1,
+      "labor": 2,
+      "land": 3,
+      "other": 45,
+      "transport": 1
+    }
+  },
+  "normalized_path": "data/normalized/2026-02-09/matutina.json",
+  "normalized_sha256": "9c734ca62d013527d9aff609f84c3e9833c71f266a9c2ea7b4d445b4c5a96ccb",
+  "note_count": 71,
+  "parser_version": "sidof-1.1",
+  "publication_date": "2026-02-09",
+  "schema_version": "1.1",
+  "source": {
+    "authority": "primary",
+    "source_id": "sidof",
+    "url": "https://sidof.segob.gob.mx/dof/sidof/notas/09-02-2026"
+  },
+  "status": "changed"
+}

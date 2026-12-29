@@ -1,0 +1,53 @@
+{
+  "edition": "matutina",
+  "generated_at": "2026-12-29T18:39:33+00:00",
+  "insights": {
+    "by_document_type": {
+      "acuerdo": 6,
+      "aviso": 25,
+      "convenio": 1,
+      "otro": 68,
+      "sentencia": 1
+    },
+    "by_issuer": {
+      "AVISOS JUDICIALES Y GENERALES": 25,
+      "BANCO DE MEXICO": 5,
+      "CENTRO FEDERAL DE CONCILIACION Y REGISTRO LABORAL": 2,
+      "CONVOCATORIAS PARA CONCURSOS DE ADQUISICIONES, ARRENDAMIENTOS, OBRAS Y SERVICIOS DEL SECTOR PUBLICO": 63,
+      "SECRETARIA ANTICORRUPCION Y BUEN GOBIERNO": 2,
+      "SECRETARIA DE BIENESTAR": 3,
+      "SECRETARIA DE DESARROLLO AGRARIO, TERRITORIAL Y URBANO": 2,
+      "SECRETARIA DE ECONOMIA": 2,
+      "SECRETARIA DE HACIENDA Y CREDITO PUBLICO": 2,
+      "SUPREMA CORTE DE JUSTICIA DE LA NACION": 2,
+      "TRIBUNAL FEDERAL DE JUSTICIA ADMINISTRATIVA": 2
+    },
+    "by_topic": {
+      "energy": 7,
+      "environment": 3,
+      "financial": 8,
+      "fiscal": 3,
+      "gender": 1,
+      "health": 1,
+      "intergovernmental": 1,
+      "judicial": 2,
+      "labor": 3,
+      "other": 72,
+      "public_procurement": 1,
+      "trade": 1,
+      "transport": 4
+    }
+  },
+  "normalized_path": "data/normalized/2026-02-12/matutina.json",
+  "normalized_sha256": "e44f9d3a98e63f966441a7338b2a28072526816ff5c9bb80cdd3b60d169bc515",
+  "note_count": 110,
+  "parser_version": "sidof-1.1",
+  "publication_date": "2026-02-12",
+  "schema_version": "1.1",
+  "source": {
+    "authority": "primary",
+    "source_id": "sidof",
+    "url": "https://sidof.segob.gob.mx/dof/sidof/notas/12-02-2026"
+  },
+  "status": "changed"
+}

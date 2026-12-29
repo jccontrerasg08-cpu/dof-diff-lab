@@ -1,0 +1,75 @@
+{
+  "notes": [
+    {
+      "canonical_url": "https://sidof.segob.gob.mx/notas/5780476",
+      "code": "5780476",
+      "has_document": false,
+      "has_html": true,
+      "has_image": true,
+      "issuer_primary": "PODER LEGISLATIVO",
+      "issuer_secondary": "CAMARA DE DIPUTADOS",
+      "journal_code": "325785",
+      "page_end": 0,
+      "page_start": 2,
+      "record_sha256": "56402d5abd1cf2b8d4eac7638012f4b0dc90585781154fd8dcee6d0dc811897c",
+      "section": "UNICA",
+      "source_api_url": "https://sidof.segob.gob.mx/dof/sidof/notas/nota/5780476",
+      "source_id": "sidof",
+      "tags": [],
+      "title": "Nota DOF 5780476",
+      "title_available": false
+    },
+    {
+      "canonical_url": "https://sidof.segob.gob.mx/notas/5780477",
+      "code": "5780477",
+      "has_document": true,
+      "has_html": true,
+      "has_image": true,
+      "issuer_primary": "PODER LEGISLATIVO",
+      "issuer_secondary": "CAMARA DE DIPUTADOS",
+      "journal_code": "325785",
+      "page_end": 0,
+      "page_start": 2,
+      "record_sha256": "b0469d69319aeb6eb166eae09d75cb350961be46c379f5b50c97f85dc1779b0e",
+      "section": "UNICA",
+      "source_api_url": "https://sidof.segob.gob.mx/dof/sidof/notas/nota/5780477",
+      "source_id": "sidof",
+      "tags": [
+        {
+          "confidence": "rule_match",
+          "evidence": "acuerdo",
+          "name": "document_type",
+          "rule_id": "document_type.acuerdo",
+          "rule_version": "1.5",
+          "value": "acuerdo"
+        },
+        {
+          "confidence": "rule_match",
+          "evidence": "convocatoria",
+          "name": "signal",
+          "rule_id": "signal.contains_call_for_bids",
+          "rule_version": "1.5",
+          "value": "contains_call_for_bids"
+        },
+        {
+          "confidence": "low",
+          "evidence": "Acuerdo CVASF/LXVI/001/2026, mediante el cual se emite la Convocatoria pública para la designación de la persona Titular de la Auditoría Superior de la Federación para el periodo 2026-2034.",
+          "name": "topic",
+          "rule_id": "topic.other",
+          "rule_version": "1.5",
+          "value": "other"
+        }
+      ],
+      "title": "Acuerdo CVASF/LXVI/001/2026, mediante el cual se emite la Convocatoria pública para la designación de la persona Titular de la Auditoría Superior de la Federación para el periodo 2026-2034.",
+      "title_available": true
+    }
+  ],
+  "schema_version": "1.1",
+  "source": {
+    "edition": "vespertina",
+    "index_url": "https://sidof.segob.gob.mx/dof/sidof/notas/18-02-2026",
+    "name": "SIDOF open data",
+    "publication_date": "2026-02-18",
+    "source_id": "sidof"
+  }
+}

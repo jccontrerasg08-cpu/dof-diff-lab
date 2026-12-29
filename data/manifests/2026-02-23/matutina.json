@@ -1,0 +1,56 @@
+{
+  "edition": "matutina",
+  "generated_at": "2026-12-29T18:27:08+00:00",
+  "insights": {
+    "by_document_type": {
+      "acuerdo": 8,
+      "aviso": 58,
+      "convenio": 1,
+      "decreto": 1,
+      "otro": 17,
+      "sentencia": 1
+    },
+    "by_issuer": {
+      "AUDITORIA SUPERIOR DE LA FEDERACION": 5,
+      "AVISOS JUDICIALES Y GENERALES": 57,
+      "BANCO DE MEXICO": 4,
+      "COMISION NACIONAL ANTIMONOPOLIO": 2,
+      "INSTITUTO MEXICANO DE LA PROPIEDAD INDUSTRIAL": 3,
+      "INSTITUTO NACIONAL DE ESTADISTICA Y GEOGRAFIA": 2,
+      "PRESIDENCIA DE LA REPUBLICA": 2,
+      "PROCURADURIA DE LA DEFENSA DEL CONTRIBUYENTE": 2,
+      "SECRETARIA DE HACIENDA Y CREDITO PUBLICO": 4,
+      "SECRETARIA DE INFRAESTRUCTURA, COMUNICACIONES Y TRANSPORTES": 2,
+      "SECRETARIA DE LAS MUJERES": 2,
+      "SECRETARIA DE SALUD": 5,
+      "SUPREMA CORTE DE JUSTICIA DE LA NACION": 2,
+      "TRIBUNAL FEDERAL DE JUSTICIA ADMINISTRATIVA": 7
+    },
+    "by_topic": {
+      "environment": 1,
+      "financial": 4,
+      "fiscal": 5,
+      "gender": 2,
+      "health": 3,
+      "intergovernmental": 1,
+      "judicial": 6,
+      "land": 1,
+      "other": 62,
+      "public_integrity": 1,
+      "trade": 1,
+      "transport": 1
+    }
+  },
+  "normalized_path": "data/normalized/2026-02-23/matutina.json",
+  "normalized_sha256": "ea265aa963a53f9a34881a0a227bf2bfb76cb7d8f0123468850c0e93b1778cb1",
+  "note_count": 99,
+  "parser_version": "sidof-1.1",
+  "publication_date": "2026-02-23",
+  "schema_version": "1.1",
+  "source": {
+    "authority": "primary",
+    "source_id": "sidof",
+    "url": "https://sidof.segob.gob.mx/dof/sidof/notas/23-02-2026"
+  },
+  "status": "changed"
+}

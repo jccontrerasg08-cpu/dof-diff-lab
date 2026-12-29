@@ -1,0 +1,45 @@
+{
+  "edition": "matutina",
+  "generated_at": "2026-12-29T18:55:07+00:00",
+  "insights": {
+    "by_document_type": {
+      "acuerdo": 1,
+      "aviso": 10,
+      "convenio": 2,
+      "otro": 15,
+      "sentencia": 1
+    },
+    "by_issuer": {
+      "AVISOS JUDICIALES Y GENERALES": 9,
+      "BANCO DE MEXICO": 8,
+      "INSTITUTO NACIONAL ELECTORAL": 2,
+      "SECRETARIA DE HACIENDA Y CREDITO PUBLICO": 2,
+      "SECRETARIA DE LAS MUJERES": 4,
+      "SECRETARIA DE TURISMO": 2,
+      "SUPREMA CORTE DE JUSTICIA DE LA NACION": 2,
+      "TRIBUNAL FEDERAL DE JUSTICIA ADMINISTRATIVA": 7
+    },
+    "by_topic": {
+      "electoral": 1,
+      "environment": 2,
+      "financial": 7,
+      "fiscal": 2,
+      "gender": 3,
+      "intergovernmental": 2,
+      "judicial": 5,
+      "other": 10
+    }
+  },
+  "normalized_path": "data/normalized/2026-01-26/matutina.json",
+  "normalized_sha256": "6af641c0d553085f5f0dc2e46c9601032f15888832cb8593f1e0cbff4292a464",
+  "note_count": 36,
+  "parser_version": "sidof-1.1",
+  "publication_date": "2026-01-26",
+  "schema_version": "1.1",
+  "source": {
+    "authority": "primary",
+    "source_id": "sidof",
+    "url": "https://sidof.segob.gob.mx/dof/sidof/notas/26-01-2026"
+  },
+  "status": "changed"
+}

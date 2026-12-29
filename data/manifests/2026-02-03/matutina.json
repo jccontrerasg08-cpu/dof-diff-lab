@@ -1,0 +1,51 @@
+{
+  "edition": "matutina",
+  "generated_at": "2026-12-29T18:47:49+00:00",
+  "insights": {
+    "by_document_type": {
+      "acuerdo": 3,
+      "aviso": 32,
+      "convenio": 4,
+      "decreto": 1,
+      "otro": 51,
+      "sentencia": 1
+    },
+    "by_issuer": {
+      "AVISOS JUDICIALES Y GENERALES": 32,
+      "BANCO DE MEXICO": 4,
+      "COMISION NACIONAL DE LOS DERECHOS HUMANOS": 2,
+      "CONVOCATORIAS PARA CONCURSOS DE ADQUISICIONES, ARRENDAMIENTOS, OBRAS Y SERVICIOS DEL SECTOR PUBLICO": 48,
+      "PRESIDENCIA DE LA REPUBLICA": 2,
+      "SECRETARIA DE AGRICULTURA Y DESARROLLO RURAL": 2,
+      "SECRETARIA DE HACIENDA Y CREDITO PUBLICO": 3,
+      "SECRETARIA DE LAS MUJERES": 4,
+      "SUPREMA CORTE DE JUSTICIA DE LA NACION": 2
+    },
+    "by_topic": {
+      "energy": 9,
+      "financial": 4,
+      "fiscal": 2,
+      "gender": 3,
+      "health": 4,
+      "intergovernmental": 4,
+      "judicial": 1,
+      "labor": 2,
+      "land": 1,
+      "other": 62,
+      "public_integrity": 1,
+      "transport": 3
+    }
+  },
+  "normalized_path": "data/normalized/2026-02-03/matutina.json",
+  "normalized_sha256": "827f0535ce19ad017b9b4dba4f28ab5c3c293b8b4ae7cd8d0d2791ba0c364b4c",
+  "note_count": 99,
+  "parser_version": "sidof-1.1",
+  "publication_date": "2026-02-03",
+  "schema_version": "1.1",
+  "source": {
+    "authority": "primary",
+    "source_id": "sidof",
+    "url": "https://sidof.segob.gob.mx/dof/sidof/notas/03-02-2026"
+  },
+  "status": "changed"
+}

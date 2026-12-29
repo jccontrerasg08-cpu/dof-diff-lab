@@ -1,0 +1,51 @@
+{
+  "edition": "matutina",
+  "generated_at": "2026-12-29T18:36:48+00:00",
+  "insights": {
+    "by_document_type": {
+      "acuerdo": 4,
+      "aviso": 37,
+      "circular": 1,
+      "decreto": 5,
+      "otro": 5,
+      "resolucion": 1,
+      "sentencia": 1
+    },
+    "by_issuer": {
+      "AVISOS JUDICIALES Y GENERALES": 35,
+      "BANCO DE MEXICO": 4,
+      "INSTITUTO NACIONAL DE ESTADISTICA Y GEOGRAFIA": 2,
+      "INSTITUTO NACIONAL ELECTORAL": 3,
+      "PRESIDENCIA DE LA REPUBLICA": 6,
+      "SECRETARIA ANTICORRUPCION Y BUEN GOBIERNO": 2,
+      "SECRETARIA DE ECONOMIA": 2,
+      "SECRETARIA DE ENERGIA": 2,
+      "SECRETARIA DE INFRAESTRUCTURA, COMUNICACIONES Y TRANSPORTES": 2,
+      "SECRETARIA DE MARINA": 3,
+      "SUPREMA CORTE DE JUSTICIA DE LA NACION": 3
+    },
+    "by_topic": {
+      "administrative_organization": 1,
+      "electoral": 2,
+      "financial": 4,
+      "judicial": 2,
+      "land": 5,
+      "other": 36,
+      "public_integrity": 1,
+      "trade": 1,
+      "transport": 4
+    }
+  },
+  "normalized_path": "data/normalized/2026-02-16/matutina.json",
+  "normalized_sha256": "61dbb122a0a398cbbeccc59631434f75e1183895f215267264c70c08e84a8396",
+  "note_count": 64,
+  "parser_version": "sidof-1.1",
+  "publication_date": "2026-02-16",
+  "schema_version": "1.1",
+  "source": {
+    "authority": "primary",
+    "source_id": "sidof",
+    "url": "https://sidof.segob.gob.mx/dof/sidof/notas/16-02-2026"
+  },
+  "status": "changed"
+}
