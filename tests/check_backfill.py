@@ -53,6 +53,15 @@ def main() -> None:
                               have_text=frozenset({"2019-12-31", "2019-12-30"}), git_start=date(2025, 1, 1),
                               have_index=frozenset())
         assert mixed == [date(2020, 1, 1), date(2019, 12, 31)], mixed
+        # Desde git_start, un día con texto y sin índice va en su turno, antes que
+        # un día más viejo sin capturar: no espera a que termine el historial.
+        (root / "data" / "manifests" / "2026-08-19").mkdir(parents=True)
+        (root / "data" / "manifests" / "2026-08-19" / "matutina.json").write_text(
+            '{"note_count": 5, "source": {"source_id": "sidof"}}', encoding="utf-8")
+        recent = missing_dates(root, date(2026, 8, 16), date(2026, 8, 21), limit=1,
+                               have_text=frozenset({"2026-08-20", "2026-08-19"}), git_start=date(2025, 1, 1),
+                               have_index=frozenset({"2026-08-20"}))
+        assert recent == [date(2026, 8, 19)], recent
 
     workflow = (ROOT / ".github" / "workflows" / "historial.yml").read_text(encoding="utf-8")
     assert "git add -- data/normalized data/manifests" in workflow
