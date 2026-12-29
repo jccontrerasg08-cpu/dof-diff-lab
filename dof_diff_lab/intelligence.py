@@ -8,12 +8,14 @@ from pathlib import Path
 import sqlite3
 import sys
 from typing import Callable
+from zoneinfo import ZoneInfo
 from urllib.error import HTTPError
 
 from .calendar_mx import no_edition_basis
 from .corpus import build_corpus, search_corpus
 from .discovery import DiscoveryDisabled, tavily_search
 from .monitor import (
+    folded_text,
     SCHEMA_VERSION,
     MonitorResult,
     NoRecognizableEditionError,
@@ -146,6 +148,23 @@ def _sidof_reports_no_content(error: BaseException | None) -> int | None:
     return None
 
 
+MEXICO_CITY = ZoneInfo("America/Mexico_City")
+
+
+def _dof_reports_no_data(publication_date: date, dof_response: SourceResponse, today: date | None = None) -> str | None:
+    """'dof_sin_datos' si el índice de una fecha ya pasada dice «No hay datos para la fecha seleccionada».
+
+    Observado el 2026-05-05: día hábil sin edición, SIDOF sin notas y dof.gob.mx
+    con ese aviso. Para el día en curso no cuenta, porque el índice muestra lo
+    mismo antes de que salga la edición.
+    """
+    today = today or datetime.now(MEXICO_CITY).date()
+    text = folded_text(dof_response.body.decode("utf-8", errors="replace"))
+    if publication_date < today and "no hay datos para la fecha seleccionada" in text:
+        return "dof_sin_datos"
+    return None
+
+
 def _write_confirmed_no_edition(publication_date: date, root: Path, dof_response: SourceResponse, basis: str, sidof_status: int | None = None) -> dict[str, object]:
     date_key = publication_date.isoformat()
     edition = "matutina"
@@ -233,7 +252,7 @@ def sync_date(
     except NoRecognizableEditionError:
         # Fail-closed: SIDOF respondio sin error y sin notas, el indice DOF no trae
         # fecha/edicion reconocibles y la fecha es fin de semana o feriado oficial.
-        basis = no_edition_basis(publication_date)
+        basis = no_edition_basis(publication_date) or _dof_reports_no_data(publication_date, dof_response)
         sidof_status = _sidof_reports_no_content(sidof_error)
         if basis is not None and (sidof_error is None or sidof_status is not None):
             return _write_confirmed_no_edition(publication_date, root, dof_response, basis, sidof_status)

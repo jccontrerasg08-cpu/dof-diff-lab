@@ -8,7 +8,7 @@ import tempfile
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT))
 
-from dof_diff_lab.intelligence import sync_date
+from dof_diff_lab.intelligence import _dof_reports_no_data, sync_date
 from dof_diff_lab.monitor import ParseError, SourceResponse
 
 HTML = b"""
@@ -155,6 +155,17 @@ def main() -> None:
                 raise AssertionError(f"{day} must fail closed")
 
     must_fail(date(2026, 11, 17), lambda _d: [])  # dia habil con indice malformado
+
+    # 2026-05-05: dia habil sin edicion; dof.gob.mx dice «No hay datos para la fecha seleccionada».
+    sin_datos = b"<html><body><td>No hay datos para la fecha seleccionada</td></body></html>"
+    with tempfile.TemporaryDirectory() as directory:
+        result = sync_date(date(2026, 5, 5), Path(directory), sidof_fetch=lambda _d: [], dof_fetch=lambda _u: SourceResponse(200, "text/html", sin_datos))
+        assert result["status"] == "no_edition"
+        manifest = json.loads((Path(directory) / "data" / "manifests" / "2026-05-05" / "matutina.json").read_text(encoding="utf-8"))
+        assert manifest["source"]["no_edition_basis"] == "dof_sin_datos"
+    must_fail(date(2026, 5, 5), lambda _d: (_ for _ in ()).throw(OSError("network down")), dof=lambda _u: SourceResponse(200, "text/html", sin_datos))
+    hoy = date(2026, 5, 5)
+    assert _dof_reports_no_data(hoy, SourceResponse(200, "text/html", sin_datos), today=hoy) is None  # el dia en curso aun puede publicarse
 
     # SIDOF contesta 406 a un dia sin edicion (observado 2026-11-15 y 2026-11-16).
     def sidof_status(code: int):
