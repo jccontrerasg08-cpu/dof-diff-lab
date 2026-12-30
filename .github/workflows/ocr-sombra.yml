@@ -1,8 +1,9 @@
 name: OCR en sombra (manual)
 
 # Lee con OCR notas del DOF que solo existen como imagen (sin HTML ni Word).
-# El resultado queda como artefacto del workflow para revisarlo: no se sube al
-# release ni al sitio, y cada registro dice que el texto no está revisado.
+# El resultado queda como artefacto del workflow para revisarlo. Solo con
+# publicar=true se sube al release del mes como AAAA-MM-DD.ocr.jsonl.gz; nunca
+# al sitio. Cada registro dice que el texto no está revisado.
 on:
   workflow_dispatch:
     inputs:
@@ -10,6 +11,11 @@ on:
         description: Notas separadas por espacio, cada una AAAA-MM-DD:codigo (ej. 2026-04-01:5783844).
         required: true
         type: string
+      publicar:
+        description: Subir el resultado al release texto-AAAA-MM como AAAA-MM-DD.ocr.jsonl.gz (después de revisar una corrida sin publicar).
+        required: false
+        default: false
+        type: boolean
 
 permissions:
   contents: read
@@ -22,6 +28,8 @@ jobs:
   ocr:
     runs-on: ubuntu-latest
     timeout-minutes: 60
+    permissions:
+      contents: write # solo para subir el archivo .ocr.jsonl.gz al release cuando publicar=true
     steps:
       - name: Recuperar repositorio
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
@@ -44,3 +52,21 @@ jobs:
           name: ocr-sombra
           path: ocr-sombra.jsonl
           retention-days: 30
+
+      - name: Subir al release del mes (solo con publicar)
+        if: ${{ inputs.publicar }}
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          python3 - <<'PY'
+          import gzip, json, collections
+          by_day = collections.defaultdict(list)
+          for line in open("ocr-sombra.jsonl", encoding="utf-8"):
+              by_day[json.loads(line)["publication_date"]].append(line)
+          for day, lines in by_day.items():
+              with gzip.open(f"{day}.ocr.jsonl.gz", "wt", encoding="utf-8") as out:
+                  out.writelines(lines)
+          PY
+          for f in *.ocr.jsonl.gz; do
+            gh release upload "texto-${f:0:7}" "$f" --clobber
+          done
