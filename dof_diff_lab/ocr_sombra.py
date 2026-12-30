@@ -118,6 +118,8 @@ def main(argv: list[str] | None = None) -> int:
             record = ocr_note(date.fromisoformat(day), code, fetch)
             out.write(json.dumps(record, ensure_ascii=False) + "\n")
             print(f"{code}: páginas {record['pages'][0]}-{record['pages'][1]}, {len(record['text'])} caracteres")
+            # Muestra en el registro de la corrida, para revisar la calidad sin bajar el artefacto.
+            print("  muestra: " + " ".join(str(record["text"]).split())[:600])
     return 0
 
 
