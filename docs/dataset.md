@@ -49,6 +49,8 @@ Desde el mismo cambio, la versión en Word (`.doc`) de esas notas se baja de `do
 
 Desde el 26-12-2026 también se sube `AAAA-MM-DD.word.jsonl.gz`: el texto de cada `.doc` del zip, sacado con LibreOffice, una nota por línea con `code`, `publication_date`, `edition`, `title`, `url`, `document_url`, `text`, `text_sha256`, `tariff_items`, `noms` y `cited_dof_dates`. Va aparte del archivo del día porque viene de otra fuente (el Word, no la página). Por ejemplo, el Word de la LIGIE de 2022 (nota 5654292) trae 8,182 fracciones. Si LibreOffice falla, el Word queda guardado y el día se sube igual.
 
+Desde el 30-12-2026 puede haber `AAAA-MM-DD.ocr.jsonl.gz` para notas que dof.gob.mx solo muestra como imagen (sin HTML ni Word). Lo genera a mano el workflow «OCR en sombra» con Tesseract a partir del visor oficial de imágenes, y solo se sube después de revisar una corrida. Cada línea trae `code`, `publication_date`, `url`, `pages`, `method` (`ocr_tesseract_spa`), `reviewed: false`, `note` y `text`. El texto puede tener errores de lectura y parte de la nota siguiente: no lo uses como dato oficial sin cotejarlo con la imagen.
+
 Ojo: SIDOF lista, por cada sección del índice del DOF (por ejemplo, «SECRETARIA DE ECONOMIA»), una entrada sin título y sin HTML. Su `document_url` es el Word de toda la sección, con el texto de todas sus notas, que casi siempre ya están en el archivo del día. Desde el 28-12-2026 esas entradas llevan `"kind": "seccion"` y `issuer_secondary` en `sin-texto.json` y en `word.jsonl.gz`; en los días anteriores se reconocen porque `title` es `null`. No son notas: el 28-12-2026, 19 de las 84 entradas de SIDOF eran secciones.
 
 ## Cargarlo

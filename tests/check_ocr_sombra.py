@@ -48,7 +48,11 @@ def main() -> None:
 
     workflow = (ROOT / ".github" / "workflows" / "ocr-sombra.yml").read_text(encoding="utf-8")
     assert "workflow_dispatch" in workflow and "contents: read" in workflow
-    assert "upload-artifact" in workflow and "gh release" not in workflow
+    assert "upload-artifact" in workflow
+    # Solo sube al release si se pide; nunca toca el sitio.
+    upload = workflow.split("Subir al release del mes", 1)[1]
+    assert "if: ${{ inputs.publicar }}" in upload and "default: false" in workflow
+    assert workflow.count("gh release upload") == 1 and "pages" not in workflow.lower()
     print("ocr_sombra OK")
 
 
