@@ -38,6 +38,7 @@ jobs:
           python3 tests/check_repository_integrity.py
           python3 tests/check_site.py
           python3 tests/check_fulltext.py
+          python3 tests/check_ocr_sombra.py
           python3 tests/check_ai_review.py
           python3 tests/check_month_index.py
           python3 tests/check_backfill.py
