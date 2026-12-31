@@ -1,0 +1,43 @@
+{
+  "edition": "vespertina",
+  "generated_at": "2026-12-31T21:53:27+00:00",
+  "insights": {
+    "by_document_type": {
+      "acuerdo": 6,
+      "aviso": 1,
+      "decreto": 3,
+      "resolucion": 1
+    },
+    "by_issuer": {
+      "PRESIDENCIA DE LA REPUBLICA": 4,
+      "SECRETARIA DE AGRICULTURA Y DESARROLLO RURAL": 2,
+      "SECRETARIA DE EDUCACION PUBLICA": 2,
+      "SECRETARIA DE ENERGIA": 2,
+      "SECRETARIA DE HACIENDA Y CREDITO PUBLICO": 3,
+      "SECRETARIA DE INFRAESTRUCTURA, COMUNICACIONES Y TRANSPORTES": 2,
+      "SECRETARIA DE SALUD": 2,
+      "SERVICIOS DE SALUD DEL INSTITUTO MEXICANO DEL SEGURO SOCIAL PARA EL BIENESTAR (IMSS-BIENESTAR)": 2
+    },
+    "by_topic": {
+      "energy": 1,
+      "fiscal": 5,
+      "health": 1,
+      "land": 2,
+      "other": 2,
+      "trade": 1,
+      "transport": 1
+    }
+  },
+  "normalized_path": "data/normalized/2026-12-31/vespertina.json",
+  "normalized_sha256": "50d4fc1664280de25475353ad4385a01e9a3b7d1dc99d547a5e0503b76d9a441",
+  "note_count": 19,
+  "parser_version": "sidof-1.1",
+  "publication_date": "2026-12-31",
+  "schema_version": "1.1",
+  "source": {
+    "authority": "primary",
+    "source_id": "sidof",
+    "url": "https://sidof.segob.gob.mx/dof/sidof/notas/31-12-2026"
+  },
+  "status": "changed"
+}
