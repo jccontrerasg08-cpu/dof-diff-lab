@@ -1,0 +1,67 @@
+{
+  "notes": [
+    {
+      "canonical_url": "https://sidof.segob.gob.mx/notas/5775996",
+      "code": "5775996",
+      "has_document": false,
+      "has_html": true,
+      "has_image": true,
+      "issuer_primary": "PODER EJECUTIVO",
+      "issuer_secondary": "PRESIDENCIA DE LA REPUBLICA",
+      "journal_code": "324605",
+      "page_end": 0,
+      "page_start": 2,
+      "record_sha256": "dd471a8f338c0d1e351b1dfb0543bc0e61c8e55a7901686e4e451f239371feb8",
+      "section": "UNICA",
+      "source_api_url": "https://sidof.segob.gob.mx/dof/sidof/notas/nota/5775996",
+      "source_id": "sidof",
+      "tags": [],
+      "title": "Nota DOF 5775996",
+      "title_available": false
+    },
+    {
+      "canonical_url": "https://sidof.segob.gob.mx/notas/5775997",
+      "code": "5775997",
+      "has_document": true,
+      "has_html": true,
+      "has_image": true,
+      "issuer_primary": "PODER EJECUTIVO",
+      "issuer_secondary": "PRESIDENCIA DE LA REPUBLICA",
+      "journal_code": "324605",
+      "page_end": 0,
+      "page_start": 2,
+      "record_sha256": "9e62d186c375d488fd117d519c87354c8833bf0a8539cc466cbc372b1df209c1",
+      "section": "UNICA",
+      "source_api_url": "https://sidof.segob.gob.mx/dof/sidof/notas/nota/5775997",
+      "source_id": "sidof",
+      "tags": [
+        {
+          "confidence": "rule_match",
+          "evidence": "decreto",
+          "name": "document_type",
+          "rule_id": "document_type.decreto",
+          "rule_version": "1.5",
+          "value": "decreto"
+        },
+        {
+          "confidence": "rule_match",
+          "evidence": "reglamento interior",
+          "name": "topic",
+          "rule_id": "topic.administrative_organization",
+          "rule_version": "1.5",
+          "value": "administrative_organization"
+        }
+      ],
+      "title": "Decreto por el que se expide el Reglamento Interior de la Secretaría de Marina.",
+      "title_available": true
+    }
+  ],
+  "schema_version": "1.1",
+  "source": {
+    "edition": "vespertina",
+    "index_url": "https://sidof.segob.gob.mx/dof/sidof/notas/11-12-2025",
+    "name": "SIDOF open data",
+    "publication_date": "2025-12-11",
+    "source_id": "sidof"
+  }
+}

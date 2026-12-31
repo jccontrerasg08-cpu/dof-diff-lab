@@ -1,0 +1,62 @@
+{
+  "edition": "matutina",
+  "generated_at": "2026-12-31T18:38:33+00:00",
+  "insights": {
+    "by_document_type": {
+      "acuerdo": 12,
+      "aviso": 64,
+      "circular": 1,
+      "convenio": 1,
+      "decreto": 1,
+      "otro": 18,
+      "resolucion": 1,
+      "sentencia": 1
+    },
+    "by_issuer": {
+      "AVISOS JUDICIALES Y GENERALES": 64,
+      "BANCO DE MEXICO": 4,
+      "COMISION NACIONAL PARA LA PROTECCION Y DEFENSA DE LOS USUARIOS DE SERVICIOS FINANCIEROS": 2,
+      "CONSEJO DE SALUBRIDAD GENERAL": 2,
+      "CONVOCATORIAS PARA CONCURSOS DE PLAZAS VACANTES DEL SERVICIO PROFESIONAL DE CARRERA EN LA ADMINISTRACION PUBLICA FEDERAL": 11,
+      "INSTITUTO DE SEGURIDAD Y SERVICIOS SOCIALES DE LOS TRABAJADORES DEL ESTADO": 2,
+      "INSTITUTO NACIONAL ELECTORAL": 2,
+      "INSTITUTO PARA LA PROTECCION AL AHORRO BANCARIO": 2,
+      "PRESIDENCIA DE LA REPUBLICA": 2,
+      "SECRETARIA ANTICORRUPCION Y BUEN GOBIERNO": 2,
+      "SECRETARIA DE ENERGIA": 2,
+      "SECRETARIA DE HACIENDA Y CREDITO PUBLICO": 8,
+      "SECRETARIA DE MEDIO AMBIENTE Y RECURSOS NATURALES": 2,
+      "SERVICIOS DE SALUD DEL INSTITUTO MEXICANO DEL SEGURO SOCIAL PARA EL BIENESTAR (IMSS-BIENESTAR)": 2,
+      "SUPREMA CORTE DE JUSTICIA DE LA NACION": 4,
+      "TRIBUNAL FEDERAL DE JUSTICIA ADMINISTRATIVA": 2
+    },
+    "by_topic": {
+      "administrative_calendar": 2,
+      "electoral": 1,
+      "energy": 2,
+      "environment": 3,
+      "financial": 7,
+      "fiscal": 6,
+      "health": 2,
+      "intergovernmental": 1,
+      "judicial": 4,
+      "labor": 1,
+      "other": 70,
+      "public_integrity": 1,
+      "public_procurement": 2,
+      "trade": 1
+    }
+  },
+  "normalized_path": "data/normalized/2025-12-03/matutina.json",
+  "normalized_sha256": "ee0c966622a593667534de0ca730f0ddf87ae991affead02b7f3b68b72dae60e",
+  "note_count": 113,
+  "parser_version": "sidof-1.1",
+  "publication_date": "2025-12-03",
+  "schema_version": "1.1",
+  "source": {
+    "authority": "primary",
+    "source_id": "sidof",
+    "url": "https://sidof.segob.gob.mx/dof/sidof/notas/03-12-2025"
+  },
+  "status": "changed"
+}

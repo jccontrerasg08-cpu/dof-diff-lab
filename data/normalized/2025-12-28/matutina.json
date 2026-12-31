@@ -1,0 +1,139 @@
+{
+  "notes": [
+    {
+      "canonical_url": "https://sidof.segob.gob.mx/notas/5777216",
+      "code": "5777216",
+      "has_document": false,
+      "has_html": true,
+      "has_image": true,
+      "issuer_primary": "PODER EJECUTIVO",
+      "issuer_secondary": "SECRETARIA DE HACIENDA Y CREDITO PUBLICO",
+      "journal_code": "324885",
+      "page_end": 0,
+      "page_start": 2,
+      "record_sha256": "26e1b1879e18eab79d8d1ec8fb8eb45c557839af54362d546ffbc1428db1f7e3",
+      "section": "UNICA",
+      "source_api_url": "https://sidof.segob.gob.mx/dof/sidof/notas/nota/5777216",
+      "source_id": "sidof",
+      "tags": [],
+      "title": "Nota DOF 5777216",
+      "title_available": false
+    },
+    {
+      "canonical_url": "https://sidof.segob.gob.mx/notas/5777217",
+      "code": "5777217",
+      "has_document": true,
+      "has_html": true,
+      "has_image": true,
+      "issuer_primary": "PODER EJECUTIVO",
+      "issuer_secondary": "SECRETARIA DE HACIENDA Y CREDITO PUBLICO",
+      "journal_code": "324885",
+      "page_end": 0,
+      "page_start": 2,
+      "record_sha256": "cb8a8abfa7739b880f945c0bdf9e145fdc7381a63bddb58abd22b539370b1991",
+      "section": "UNICA",
+      "source_api_url": "https://sidof.segob.gob.mx/dof/sidof/notas/nota/5777217",
+      "source_id": "sidof",
+      "tags": [
+        {
+          "confidence": "rule_match",
+          "evidence": "resolucion",
+          "name": "document_type",
+          "rule_id": "document_type.resolucion",
+          "rule_version": "1.5",
+          "value": "resolucion"
+        },
+        {
+          "confidence": "rule_match",
+          "evidence": "fiscal",
+          "name": "topic",
+          "rule_id": "topic.fiscal",
+          "rule_version": "1.5",
+          "value": "fiscal"
+        }
+      ],
+      "title": "Resolución Miscelánea Fiscal para 2026.",
+      "title_available": true
+    },
+    {
+      "canonical_url": "https://sidof.segob.gob.mx/notas/5777218",
+      "code": "5777218",
+      "has_document": true,
+      "has_html": true,
+      "has_image": true,
+      "issuer_primary": "PODER EJECUTIVO",
+      "issuer_secondary": "SECRETARIA DE HACIENDA Y CREDITO PUBLICO",
+      "journal_code": "324885",
+      "page_end": 0,
+      "page_start": 668,
+      "record_sha256": "877724e4e59cb8a000689842f102f2e5ea2a04e08ac77e11a9070058709acb21",
+      "section": "UNICA",
+      "source_api_url": "https://sidof.segob.gob.mx/dof/sidof/notas/nota/5777218",
+      "source_id": "sidof",
+      "tags": [
+        {
+          "confidence": "low",
+          "evidence": "Anexo 1 de la Resolución Miscelánea Fiscal para 2026.",
+          "name": "document_type",
+          "rule_id": "document_type.other",
+          "rule_version": "1.5",
+          "value": "otro"
+        },
+        {
+          "confidence": "rule_match",
+          "evidence": "fiscal",
+          "name": "topic",
+          "rule_id": "topic.fiscal",
+          "rule_version": "1.5",
+          "value": "fiscal"
+        }
+      ],
+      "title": "Anexo 1 de la Resolución Miscelánea Fiscal para 2026.",
+      "title_available": true
+    },
+    {
+      "canonical_url": "https://sidof.segob.gob.mx/notas/5777219",
+      "code": "5777219",
+      "has_document": true,
+      "has_html": true,
+      "has_image": true,
+      "issuer_primary": "PODER EJECUTIVO",
+      "issuer_secondary": "SECRETARIA DE HACIENDA Y CREDITO PUBLICO",
+      "journal_code": "324885",
+      "page_end": 0,
+      "page_start": 849,
+      "record_sha256": "4f689e8bb0d02d8d6b6e38f86102aabb0ba08ba09f345316bbf9f5feb7ca244f",
+      "section": "UNICA",
+      "source_api_url": "https://sidof.segob.gob.mx/dof/sidof/notas/nota/5777219",
+      "source_id": "sidof",
+      "tags": [
+        {
+          "confidence": "low",
+          "evidence": "Anexos 4, 5, 6, 8, 15 y 25 de la Resolución Miscelánea Fiscal para 2026.",
+          "name": "document_type",
+          "rule_id": "document_type.other",
+          "rule_version": "1.5",
+          "value": "otro"
+        },
+        {
+          "confidence": "rule_match",
+          "evidence": "fiscal",
+          "name": "topic",
+          "rule_id": "topic.fiscal",
+          "rule_version": "1.5",
+          "value": "fiscal"
+        }
+      ],
+      "title": "Anexos 4, 5, 6, 8, 15 y 25 de la Resolución Miscelánea Fiscal para 2026.",
+      "title_available": true
+    }
+  ],
+  "schema_version": "1.1",
+  "source": {
+    "edition": "matutina",
+    "index_url": "https://sidof.segob.gob.mx/dof/sidof/notas/28-12-2025",
+    "name": "SIDOF open data",
+    "publication_date": "2025-12-28",
+    "source_id": "sidof"
+  }
+}

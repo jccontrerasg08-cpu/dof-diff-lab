@@ -1,0 +1,50 @@
+{
+  "edition": "matutina",
+  "generated_at": "2026-12-31T18:43:45+00:00",
+  "insights": {
+    "by_document_type": {
+      "acuerdo": 6,
+      "aviso": 73,
+      "convenio": 1,
+      "otro": 7,
+      "sentencia": 1
+    },
+    "by_issuer": {
+      "AVISOS JUDICIALES Y GENERALES": 71,
+      "BANCO DE MEXICO": 4,
+      "CAMARA DE SENADORES": 2,
+      "COMISION FEDERAL DE ELECTRICIDAD": 2,
+      "INSTITUTO NACIONAL DE ESTADISTICA Y GEOGRAFIA": 2,
+      "INSTITUTO NACIONAL ELECTORAL": 2,
+      "SECRETARIA DE EDUCACION PUBLICA": 2,
+      "SECRETARIA DE HACIENDA Y CREDITO PUBLICO": 4,
+      "SECRETARIA DE MARINA": 4,
+      "SERVICIOS DE SALUD DEL INSTITUTO MEXICANO DEL SEGURO SOCIAL PARA EL BIENESTAR (IMSS-BIENESTAR)": 2,
+      "SUPREMA CORTE DE JUSTICIA DE LA NACION": 2,
+      "TRIBUNAL FEDERAL DE JUSTICIA ADMINISTRATIVA": 2
+    },
+    "by_topic": {
+      "electoral": 1,
+      "energy": 4,
+      "financial": 3,
+      "fiscal": 4,
+      "health": 1,
+      "intergovernmental": 1,
+      "judicial": 2,
+      "other": 75,
+      "transport": 2
+    }
+  },
+  "normalized_path": "data/normalized/2025-11-28/matutina.json",
+  "normalized_sha256": "095ac066b14d554e7bd9bcca13fa9b213522ba5eac485154673560d57f548b53",
+  "note_count": 99,
+  "parser_version": "sidof-1.1",
+  "publication_date": "2025-11-28",
+  "schema_version": "1.1",
+  "source": {
+    "authority": "primary",
+    "source_id": "sidof",
+    "url": "https://sidof.segob.gob.mx/dof/sidof/notas/28-11-2025"
+  },
+  "status": "changed"
+}

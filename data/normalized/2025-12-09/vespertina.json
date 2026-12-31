@@ -1,0 +1,67 @@
+{
+  "notes": [
+    {
+      "canonical_url": "https://sidof.segob.gob.mx/notas/5775676",
+      "code": "5775676",
+      "has_document": false,
+      "has_html": true,
+      "has_image": true,
+      "issuer_primary": "ORGANISMOS DESCONCENTRADOS O DESCENTRALIZADOS",
+      "issuer_secondary": "COMISION REGULADORA DE TELECOMUNICACIONES",
+      "journal_code": "324565",
+      "page_end": 0,
+      "page_start": 2,
+      "record_sha256": "b147976d2152982aab23c82592f41102b1d6dadb464d9ac27e0d8faef90b1f70",
+      "section": "UNICA",
+      "source_api_url": "https://sidof.segob.gob.mx/dof/sidof/notas/nota/5775676",
+      "source_id": "sidof",
+      "tags": [],
+      "title": "Nota DOF 5775676",
+      "title_available": false
+    },
+    {
+      "canonical_url": "https://sidof.segob.gob.mx/notas/5775677",
+      "code": "5775677",
+      "has_document": true,
+      "has_html": true,
+      "has_image": true,
+      "issuer_primary": "ORGANISMOS DESCONCENTRADOS O DESCENTRALIZADOS",
+      "issuer_secondary": "COMISION REGULADORA DE TELECOMUNICACIONES",
+      "journal_code": "324565",
+      "page_end": 0,
+      "page_start": 2,
+      "record_sha256": "636b4feb9b746bb8a85e417be472aeadce04b4130d2f3c5176868699b89df65b",
+      "section": "UNICA",
+      "source_api_url": "https://sidof.segob.gob.mx/dof/sidof/notas/nota/5775677",
+      "source_id": "sidof",
+      "tags": [
+        {
+          "confidence": "rule_match",
+          "evidence": "acuerdo",
+          "name": "document_type",
+          "rule_id": "document_type.acuerdo",
+          "rule_version": "1.5",
+          "value": "acuerdo"
+        },
+        {
+          "confidence": "low",
+          "evidence": "Acuerdo mediante el cual el Pleno de la Comisión Reguladora de Telecomunicaciones aprueba y emite los Lineamientos para la Identificación de Líneas Telefónicas Móviles.",
+          "name": "topic",
+          "rule_id": "topic.other",
+          "rule_version": "1.5",
+          "value": "other"
+        }
+      ],
+      "title": "Acuerdo mediante el cual el Pleno de la Comisión Reguladora de Telecomunicaciones aprueba y emite los Lineamientos para la Identificación de Líneas Telefónicas Móviles.",
+      "title_available": true
+    }
+  ],
+  "schema_version": "1.1",
+  "source": {
+    "edition": "vespertina",
+    "index_url": "https://sidof.segob.gob.mx/dof/sidof/notas/09-12-2025",
+    "name": "SIDOF open data",
+    "publication_date": "2025-12-09",
+    "source_id": "sidof"
+  }
+}

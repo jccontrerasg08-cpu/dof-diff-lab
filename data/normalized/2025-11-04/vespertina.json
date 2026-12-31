@@ -1,0 +1,122 @@
+{
+  "notes": [
+    {
+      "canonical_url": "https://sidof.segob.gob.mx/notas/5771936",
+      "code": "5771936",
+      "has_document": false,
+      "has_html": true,
+      "has_image": true,
+      "issuer_primary": "PODER EJECUTIVO",
+      "issuer_secondary": "PRESIDENCIA DE LA REPUBLICA",
+      "journal_code": "323943",
+      "page_end": 0,
+      "page_start": 2,
+      "record_sha256": "9bacfde17c72345573b3947a5adc326bac104977d34e01e1a3ebaee8ec52c3c8",
+      "section": "UNICA",
+      "source_api_url": "https://sidof.segob.gob.mx/dof/sidof/notas/nota/5771936",
+      "source_id": "sidof",
+      "tags": [],
+      "title": "Nota DOF 5771936",
+      "title_available": false
+    },
+    {
+      "canonical_url": "https://sidof.segob.gob.mx/notas/5771937",
+      "code": "5771937",
+      "has_document": true,
+      "has_html": true,
+      "has_image": true,
+      "issuer_primary": "PODER EJECUTIVO",
+      "issuer_secondary": "PRESIDENCIA DE LA REPUBLICA",
+      "journal_code": "323943",
+      "page_end": 0,
+      "page_start": 2,
+      "record_sha256": "c0ea41d69311ec54a89116a6101ecff0874c45f320d8b85251cb08cae89a87f2",
+      "section": "UNICA",
+      "source_api_url": "https://sidof.segob.gob.mx/dof/sidof/notas/nota/5771937",
+      "source_id": "sidof",
+      "tags": [
+        {
+          "confidence": "rule_match",
+          "evidence": "decreto",
+          "name": "document_type",
+          "rule_id": "document_type.decreto",
+          "rule_version": "1.5",
+          "value": "decreto"
+        },
+        {
+          "confidence": "rule_match",
+          "evidence": "fiscal",
+          "name": "topic",
+          "rule_id": "topic.fiscal",
+          "rule_version": "1.5",
+          "value": "fiscal"
+        }
+      ],
+      "title": "Decreto que establece las disposiciones para el otorgamiento del aguinaldo correspondiente al ejercicio fiscal de 2025.",
+      "title_available": true
+    },
+    {
+      "canonical_url": "https://sidof.segob.gob.mx/notas/5771938",
+      "code": "5771938",
+      "has_document": false,
+      "has_html": true,
+      "has_image": true,
+      "issuer_primary": "ORGANISMOS AUTONOMOS",
+      "issuer_secondary": "INSTITUTO NACIONAL DE ESTADISTICA Y GEOGRAFIA",
+      "journal_code": "323943",
+      "page_end": 0,
+      "page_start": 5,
+      "record_sha256": "d28af9773f9bd3570f0eee46c6bc8c74498056c0162624ae4f0c143b74541a06",
+      "section": "UNICA",
+      "source_api_url": "https://sidof.segob.gob.mx/dof/sidof/notas/nota/5771938",
+      "source_id": "sidof",
+      "tags": [],
+      "title": "Nota DOF 5771938",
+      "title_available": false
+    },
+    {
+      "canonical_url": "https://sidof.segob.gob.mx/notas/5771939",
+      "code": "5771939",
+      "has_document": true,
+      "has_html": true,
+      "has_image": true,
+      "issuer_primary": "ORGANISMOS AUTONOMOS",
+      "issuer_secondary": "INSTITUTO NACIONAL DE ESTADISTICA Y GEOGRAFIA",
+      "journal_code": "323943",
+      "page_end": 0,
+      "page_start": 5,
+      "record_sha256": "9331a86a123995571bd8693eb48e42d13dea11c971908ca3237569932edfbe8b",
+      "section": "UNICA",
+      "source_api_url": "https://sidof.segob.gob.mx/dof/sidof/notas/nota/5771939",
+      "source_id": "sidof",
+      "tags": [
+        {
+          "confidence": "low",
+          "evidence": "Programa Nacional de Estadística y Geografía 2025-2030.",
+          "name": "document_type",
+          "rule_id": "document_type.other",
+          "rule_version": "1.5",
+          "value": "otro"
+        },
+        {
+          "confidence": "low",
+          "evidence": "Programa Nacional de Estadística y Geografía 2025-2030.",
+          "name": "topic",
+          "rule_id": "topic.other",
+          "rule_version": "1.5",
+          "value": "other"
+        }
+      ],
+      "title": "Programa Nacional de Estadística y Geografía 2025-2030.",
+      "title_available": true
+    }
+  ],
+  "schema_version": "1.1",
+  "source": {
+    "edition": "vespertina",
+    "index_url": "https://sidof.segob.gob.mx/dof/sidof/notas/04-11-2025",
+    "name": "SIDOF open data",
+    "publication_date": "2025-11-04",
+    "source_id": "sidof"
+  }
+}

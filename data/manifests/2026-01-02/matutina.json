@@ -1,0 +1,52 @@
+{
+  "edition": "matutina",
+  "generated_at": "2026-12-31T18:06:26+00:00",
+  "insights": {
+    "by_document_type": {
+      "acuerdo": 6,
+      "aviso": 23,
+      "convenio": 2,
+      "norma": 1,
+      "otro": 4,
+      "sentencia": 1
+    },
+    "by_issuer": {
+      "AVISOS JUDICIALES Y GENERALES": 19,
+      "BANCO DE MEXICO": 4,
+      "INSTITUTO NACIONAL ELECTORAL": 2,
+      "PROCURADURIA AGRARIA": 3,
+      "PROCURADURIA FEDERAL DEL CONSUMIDOR": 4,
+      "SECRETARIA DE AGRICULTURA Y DESARROLLO RURAL": 2,
+      "SECRETARIA DE DESARROLLO AGRARIO, TERRITORIAL Y URBANO": 3,
+      "SECRETARIA DE MARINA": 2,
+      "SECRETARIA DE MEDIO AMBIENTE Y RECURSOS NATURALES": 3,
+      "SECRETARIA DE SALUD": 3,
+      "SUPREMA CORTE DE JUSTICIA DE LA NACION": 2
+    },
+    "by_topic": {
+      "electoral": 1,
+      "environment": 2,
+      "financial": 3,
+      "fiscal": 2,
+      "gender": 1,
+      "health": 2,
+      "intergovernmental": 2,
+      "judicial": 2,
+      "other": 24,
+      "standards": 1,
+      "transport": 1
+    }
+  },
+  "normalized_path": "data/normalized/2026-01-02/matutina.json",
+  "normalized_sha256": "f8655084a8a280261a8fa7cb93f26211c7a78a0f06591f45dea70f6aac27c275",
+  "note_count": 47,
+  "parser_version": "sidof-1.1",
+  "publication_date": "2026-01-02",
+  "schema_version": "1.1",
+  "source": {
+    "authority": "primary",
+    "source_id": "sidof",
+    "url": "https://sidof.segob.gob.mx/dof/sidof/notas/02-01-2026"
+  },
+  "status": "changed"
+}

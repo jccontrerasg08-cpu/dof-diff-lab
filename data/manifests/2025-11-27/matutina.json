@@ -1,0 +1,59 @@
+{
+  "edition": "matutina",
+  "generated_at": "2026-12-31T18:45:08+00:00",
+  "insights": {
+    "by_document_type": {
+      "acuerdo": 3,
+      "aviso": 48,
+      "circular": 1,
+      "convenio": 1,
+      "decreto": 1,
+      "otro": 80,
+      "resolucion": 1,
+      "sentencia": 1
+    },
+    "by_issuer": {
+      "AVISOS JUDICIALES Y GENERALES": 45,
+      "BANCO DE MEXICO": 4,
+      "CONVOCATORIAS PARA CONCURSOS DE ADQUISICIONES, ARRENDAMIENTOS, OBRAS Y SERVICIOS DEL SECTOR PUBLICO": 69,
+      "INSTITUTO NACIONAL ELECTORAL": 2,
+      "ORGANO DE ADMINISTRACION JUDICIAL": 2,
+      "PRESIDENCIA DE LA REPUBLICA": 3,
+      "SECRETARIA ANTICORRUPCION Y BUEN GOBIERNO": 4,
+      "SECRETARIA DE GOBERNACION": 2,
+      "SECRETARIA DE HACIENDA Y CREDITO PUBLICO": 2,
+      "SECRETARIA DE MARINA": 3,
+      "SECRETARIA DE RELACIONES EXTERIORES": 6,
+      "SECRETARIA DE SALUD": 2,
+      "SERVICIOS DE SALUD DEL INSTITUTO MEXICANO DEL SEGURO SOCIAL PARA EL BIENESTAR (IMSS-BIENESTAR)": 2,
+      "SUPREMA CORTE DE JUSTICIA DE LA NACION": 2
+    },
+    "by_topic": {
+      "administrative_calendar": 3,
+      "electoral": 4,
+      "energy": 4,
+      "environment": 7,
+      "financial": 4,
+      "fiscal": 2,
+      "foreign_affairs": 4,
+      "health": 8,
+      "intergovernmental": 1,
+      "judicial": 2,
+      "other": 97,
+      "public_integrity": 3,
+      "transport": 3
+    }
+  },
+  "normalized_path": "data/normalized/2025-11-27/matutina.json",
+  "normalized_sha256": "0fbfbd8fee92639c089578ef6cd8d0f82719edb5318ae952b7e459640d332d48",
+  "note_count": 148,
+  "parser_version": "sidof-1.1",
+  "publication_date": "2025-11-27",
+  "schema_version": "1.1",
+  "source": {
+    "authority": "primary",
+    "source_id": "sidof",
+    "url": "https://sidof.segob.gob.mx/dof/sidof/notas/27-11-2025"
+  },
+  "status": "changed"
+}

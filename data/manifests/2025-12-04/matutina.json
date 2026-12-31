@@ -1,0 +1,59 @@
+{
+  "edition": "matutina",
+  "generated_at": "2026-12-31T18:37:06+00:00",
+  "insights": {
+    "by_document_type": {
+      "acuerdo": 6,
+      "aviso": 20,
+      "circular": 1,
+      "convocatoria": 1,
+      "norma": 2,
+      "otro": 82,
+      "resolucion": 1,
+      "sentencia": 1
+    },
+    "by_issuer": {
+      "AVISOS JUDICIALES Y GENERALES": 20,
+      "BANCO DE MEXICO": 5,
+      "CENTRO FEDERAL DE CONCILIACION Y REGISTRO LABORAL": 2,
+      "CONVOCATORIAS PARA CONCURSOS DE ADQUISICIONES, ARRENDAMIENTOS, OBRAS Y SERVICIOS DEL SECTOR PUBLICO": 71,
+      "INSTITUTO NACIONAL ELECTORAL": 3,
+      "ORGANO DE ADMINISTRACION JUDICIAL": 2,
+      "PROCURADURIA FEDERAL DEL CONSUMIDOR": 2,
+      "SECRETARIA ANTICORRUPCION Y BUEN GOBIERNO": 2,
+      "SECRETARIA DE HACIENDA Y CREDITO PUBLICO": 7,
+      "SECRETARIA DE INFRAESTRUCTURA, COMUNICACIONES Y TRANSPORTES": 3,
+      "SECRETARIA DE LAS MUJERES": 4,
+      "SUPREMA CORTE DE JUSTICIA DE LA NACION": 2,
+      "TRIBUNAL SUPERIOR AGRARIO": 2
+    },
+    "by_topic": {
+      "electoral": 4,
+      "energy": 10,
+      "environment": 8,
+      "financial": 9,
+      "fiscal": 6,
+      "gender": 3,
+      "health": 3,
+      "judicial": 3,
+      "labor": 1,
+      "other": 59,
+      "public_integrity": 1,
+      "public_procurement": 1,
+      "standards": 2,
+      "transport": 7
+    }
+  },
+  "normalized_path": "data/normalized/2025-12-04/matutina.json",
+  "normalized_sha256": "2c0292646b40e1f2d66fd35a0a050a86b7810bb76d5a7de9e27a1d582abe83a9",
+  "note_count": 125,
+  "parser_version": "sidof-1.1",
+  "publication_date": "2025-12-04",
+  "schema_version": "1.1",
+  "source": {
+    "authority": "primary",
+    "source_id": "sidof",
+    "url": "https://sidof.segob.gob.mx/dof/sidof/notas/04-12-2025"
+  },
+  "status": "changed"
+}

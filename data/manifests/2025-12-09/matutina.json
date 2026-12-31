@@ -1,0 +1,57 @@
+{
+  "edition": "matutina",
+  "generated_at": "2026-12-31T18:32:17+00:00",
+  "insights": {
+    "by_document_type": {
+      "acuerdo": 6,
+      "aviso": 42,
+      "convenio": 6,
+      "otro": 91,
+      "resolucion": 1,
+      "sentencia": 1
+    },
+    "by_issuer": {
+      "AVISOS JUDICIALES Y GENERALES": 42,
+      "BANCO DE MEXICO": 4,
+      "COMISION NACIONAL DE LOS SALARIOS MINIMOS": 2,
+      "CONVOCATORIAS PARA CONCURSOS DE ADQUISICIONES, ARRENDAMIENTOS, OBRAS Y SERVICIOS DEL SECTOR PUBLICO": 82,
+      "INSTITUTO DEL FONDO NACIONAL PARA EL CONSUMO DE LOS TRABAJADORES": 2,
+      "ORGANO DE ADMINISTRACION JUDICIAL": 2,
+      "SECRETARIA DE AGRICULTURA Y DESARROLLO RURAL": 4,
+      "SECRETARIA DE GOBERNACION": 2,
+      "SECRETARIA DE HACIENDA Y CREDITO PUBLICO": 5,
+      "SECRETARIA DE INFRAESTRUCTURA, COMUNICACIONES Y TRANSPORTES": 4,
+      "SECRETARIA DE MEDIO AMBIENTE Y RECURSOS NATURALES": 2,
+      "SERVICIOS DE SALUD DEL INSTITUTO MEXICANO DEL SEGURO SOCIAL PARA EL BIENESTAR (IMSS-BIENESTAR)": 2,
+      "SUPREMA CORTE DE JUSTICIA DE LA NACION": 2,
+      "TRIBUNAL FEDERAL DE JUSTICIA ADMINISTRATIVA": 4
+    },
+    "by_topic": {
+      "administrative_calendar": 1,
+      "energy": 6,
+      "environment": 6,
+      "financial": 6,
+      "fiscal": 3,
+      "health": 9,
+      "intergovernmental": 6,
+      "judicial": 4,
+      "labor": 5,
+      "other": 96,
+      "public_procurement": 1,
+      "trade": 1,
+      "transport": 8
+    }
+  },
+  "normalized_path": "data/normalized/2025-12-09/matutina.json",
+  "normalized_sha256": "7f2def1d540853df036807b6e27c167956b1354e8efcc14e3d4f79e8283645d2",
+  "note_count": 159,
+  "parser_version": "sidof-1.1",
+  "publication_date": "2025-12-09",
+  "schema_version": "1.1",
+  "source": {
+    "authority": "primary",
+    "source_id": "sidof",
+    "url": "https://sidof.segob.gob.mx/dof/sidof/notas/09-12-2025"
+  },
+  "status": "changed"
+}

@@ -1,0 +1,53 @@
+{
+  "edition": "matutina",
+  "generated_at": "2026-12-31T18:34:13+00:00",
+  "insights": {
+    "by_document_type": {
+      "acuerdo": 2,
+      "aviso": 65,
+      "circular": 3,
+      "convenio": 4,
+      "convocatoria": 1,
+      "otro": 7,
+      "sentencia": 1
+    },
+    "by_issuer": {
+      "AVISOS JUDICIALES Y GENERALES": 65,
+      "BANCO DE MEXICO": 4,
+      "COMISION EJECUTIVA DE ATENCION A VICTIMAS": 2,
+      "COMISION NACIONAL PARA LA PROTECCION Y DEFENSA DE LOS USUARIOS DE SERVICIOS FINANCIEROS": 2,
+      "SECRETARIA ANTICORRUPCION Y BUEN GOBIERNO": 5,
+      "SECRETARIA DE AGRICULTURA Y DESARROLLO RURAL": 4,
+      "SECRETARIA DE GOBERNACION": 2,
+      "SECRETARIA DE HACIENDA Y CREDITO PUBLICO": 2,
+      "SECRETARIA DE LAS MUJERES": 2,
+      "SECRETARIA DE MEDIO AMBIENTE Y RECURSOS NATURALES": 2,
+      "SERVICIOS DE SALUD DEL INSTITUTO MEXICANO DEL SEGURO SOCIAL PARA EL BIENESTAR (IMSS-BIENESTAR)": 2,
+      "SUPREMA CORTE DE JUSTICIA DE LA NACION": 2
+    },
+    "by_topic": {
+      "energy": 1,
+      "environment": 1,
+      "financial": 3,
+      "fiscal": 4,
+      "gender": 1,
+      "health": 1,
+      "intergovernmental": 4,
+      "judicial": 1,
+      "other": 69,
+      "public_integrity": 3
+    }
+  },
+  "normalized_path": "data/normalized/2025-12-08/matutina.json",
+  "normalized_sha256": "d4a556b4eb3eed07236ea1cbafeae3268cd4c94950ac86364645b01cbc89dc18",
+  "note_count": 94,
+  "parser_version": "sidof-1.1",
+  "publication_date": "2025-12-08",
+  "schema_version": "1.1",
+  "source": {
+    "authority": "primary",
+    "source_id": "sidof",
+    "url": "https://sidof.segob.gob.mx/dof/sidof/notas/08-12-2025"
+  },
+  "status": "changed"
+}

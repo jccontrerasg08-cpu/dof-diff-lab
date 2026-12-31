@@ -1,0 +1,54 @@
+{
+  "edition": "matutina",
+  "generated_at": "2026-12-31T18:22:44+00:00",
+  "insights": {
+    "by_document_type": {
+      "acuerdo": 3,
+      "aviso": 16,
+      "convenio": 1,
+      "convocatoria": 2,
+      "otro": 101,
+      "sentencia": 1
+    },
+    "by_issuer": {
+      "AVISOS JUDICIALES Y GENERALES": 16,
+      "BANCO DE MEXICO": 4,
+      "CENTRO FEDERAL DE CONCILIACION Y REGISTRO LABORAL": 3,
+      "CONVOCATORIAS PARA CONCURSOS DE ADQUISICIONES, ARRENDAMIENTOS, OBRAS Y SERVICIOS DEL SECTOR PUBLICO": 90,
+      "SECRETARIA DE AGRICULTURA Y DESARROLLO RURAL": 2,
+      "SECRETARIA DE EDUCACION PUBLICA": 3,
+      "SECRETARIA DE ENERGIA": 2,
+      "SECRETARIA DE GOBERNACION": 2,
+      "SECRETARIA DE HACIENDA Y CREDITO PUBLICO": 4,
+      "SECRETARIA DE MARINA": 2,
+      "SECRETARIA DE MEDIO AMBIENTE Y RECURSOS NATURALES": 3,
+      "SUPREMA CORTE DE JUSTICIA DE LA NACION": 3
+    },
+    "by_topic": {
+      "electoral": 3,
+      "energy": 10,
+      "environment": 11,
+      "financial": 4,
+      "fiscal": 5,
+      "health": 4,
+      "intergovernmental": 1,
+      "judicial": 2,
+      "labor": 5,
+      "other": 74,
+      "trade": 1,
+      "transport": 4
+    }
+  },
+  "normalized_path": "data/normalized/2025-12-16/matutina.json",
+  "normalized_sha256": "10d984640d23f8b870131c4f21a81c1d063f174eeb9914be16a12ee1a918a56a",
+  "note_count": 134,
+  "parser_version": "sidof-1.1",
+  "publication_date": "2025-12-16",
+  "schema_version": "1.1",
+  "source": {
+    "authority": "primary",
+    "source_id": "sidof",
+    "url": "https://sidof.segob.gob.mx/dof/sidof/notas/16-12-2025"
+  },
+  "status": "changed"
+}

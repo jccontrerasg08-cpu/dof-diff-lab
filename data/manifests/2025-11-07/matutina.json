@@ -1,0 +1,50 @@
+{
+  "edition": "matutina",
+  "generated_at": "2026-12-31T19:11:54+00:00",
+  "insights": {
+    "by_document_type": {
+      "acuerdo": 3,
+      "aviso": 91,
+      "convenio": 6,
+      "otro": 6
+    },
+    "by_issuer": {
+      "AVISOS JUDICIALES Y GENERALES": 84,
+      "BANCO DE MEXICO": 4,
+      "PROCURADURIA FEDERAL DEL CONSUMIDOR": 2,
+      "SECRETARIA DE AGRICULTURA Y DESARROLLO RURAL": 3,
+      "SECRETARIA DE DESARROLLO AGRARIO, TERRITORIAL Y URBANO": 2,
+      "SECRETARIA DE GOBERNACION": 7,
+      "SECRETARIA DE HACIENDA Y CREDITO PUBLICO": 5,
+      "SECRETARIA DE LAS MUJERES": 3,
+      "SECRETARIA DE MEDIO AMBIENTE Y RECURSOS NATURALES": 2,
+      "SECRETARIA DE SALUD": 2,
+      "TRIBUNAL FEDERAL DE JUSTICIA ADMINISTRATIVA": 2
+    },
+    "by_topic": {
+      "energy": 3,
+      "environment": 1,
+      "financial": 3,
+      "fiscal": 4,
+      "gender": 2,
+      "health": 1,
+      "intergovernmental": 6,
+      "judicial": 1,
+      "land": 1,
+      "other": 85,
+      "religious_affairs": 5
+    }
+  },
+  "normalized_path": "data/normalized/2025-11-07/matutina.json",
+  "normalized_sha256": "62684bcd6f1ca5e422c9e50220bea713a76af30afcb61b7f0f09f633cc5cc433",
+  "note_count": 116,
+  "parser_version": "sidof-1.1",
+  "publication_date": "2025-11-07",
+  "schema_version": "1.1",
+  "source": {
+    "authority": "primary",
+    "source_id": "sidof",
+    "url": "https://sidof.segob.gob.mx/dof/sidof/notas/07-11-2025"
+  },
+  "status": "changed"
+}
