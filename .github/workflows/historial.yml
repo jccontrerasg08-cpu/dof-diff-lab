@@ -53,8 +53,8 @@ jobs:
           # Desde esta fecha los metadatos van a git; antes, solo el texto a releases.
           GIT_START: '2025-01-01'
         run: |
-          # GitHub a veces responde 500 al reemplazar un asset: un reintento evita perder la corrida.
-          subir() { gh release upload "$@" --clobber || { sleep 15; gh release upload "$@" --clobber; }; }
+          # GitHub a veces responde 500 al reemplazar un asset: hasta cuatro intentos evitan perder la corrida.
+          subir() { for wait in 15 30 60 0; do gh release upload "$@" --clobber && return 0; (( wait )) && sleep "$wait"; done; return 1; }
           today="$(TZ=America/Mexico_City date +%F)"
           mkdir -p tmp
           gh api "repos/${GITHUB_REPOSITORY}/releases?per_page=100" --paginate \
@@ -70,49 +70,64 @@ jobs:
             exit 0
           fi
           failed=0
-          for day in $days; do
-            if [[ "$day" < "$GIT_START" ]]; then
-              # Archivo: se captura en una carpeta aparte y solo se sube el texto.
-              root="tmp/archivo/${day}"
-              if ! python3 -m dof_diff_lab.intelligence sync --date "$day" --root "$root"; then
+          pending="$days"
+          # SIDOF y la API de GitHub fallan a ratos (504, lecturas lentas): las fechas que
+          # fallan se reintentan una vez al final de la corrida antes de dejarla en rojo.
+          for pass in 1 2; do
+            retry=()
+            for day in $pending; do
+              if [[ "$day" < "$GIT_START" ]]; then
+                # Archivo: se captura en una carpeta aparte y solo se sube el texto.
+                root="tmp/archivo/${day}"
+                if ! python3 -m dof_diff_lab.intelligence sync --date "$day" --root "$root"; then
+                  echo "No se pudo recuperar ${day}; se intentará en la próxima corrida." >&2
+                  retry+=("$day")
+                  continue
+                fi
+                python3 -m dof_diff_lab.fulltext --date "$day" --root "$root" --output tmp/texto --mark-empty || { retry+=("$day"); continue; }
+              # Una fecha pedida a mano se vuelve a bajar de SIDOF aunque ya esté en
+              # git: el DOF a veces republica una edición con otros números de nota
+              # (p. ej. la matutina del 22-12-2026).
+              elif { [[ -n "$DATES" ]] || [[ ! -d "data/manifests/${day}" ]] || ! grep -qs '"source_id": "sidof' data/manifests/"${day}"/*.json; } &&
+                 ! python3 -m dof_diff_lab.intelligence sync --date "$day" --root .; then
                 echo "No se pudo recuperar ${day}; se intentará en la próxima corrida." >&2
-                failed=1
+                retry+=("$day")
                 continue
+              else
+                python3 -m dof_diff_lab.fulltext --date "$day" --root . --output tmp/texto || { retry+=("$day"); continue; }
               fi
-              python3 -m dof_diff_lab.fulltext --date "$day" --root "$root" --output tmp/texto --mark-empty || failed=1
-            # Una fecha pedida a mano se vuelve a bajar de SIDOF aunque ya esté en
-            # git: el DOF a veces republica una edición con otros números de nota
-            # (p. ej. la matutina del 22-12-2026).
-            elif { [[ -n "$DATES" ]] || [[ ! -d "data/manifests/${day}" ]] || ! grep -qs '"source_id": "sidof' data/manifests/"${day}"/*.json; } &&
-               ! python3 -m dof_diff_lab.intelligence sync --date "$day" --root .; then
-              echo "No se pudo recuperar ${day}; se intentará en la próxima corrida." >&2
-              failed=1
-              continue
+              file="tmp/texto/${day}.jsonl.gz"
+              [[ -s "$file" ]] || continue
+              tag="texto-${day:0:7}"
+              # Un mes pasado no debe quedar como "Latest": ese lugar es del mes en curso.
+              gh release view "$tag" >/dev/null 2>&1 || gh release create "$tag" --latest=false \
+                --title "Texto completo DOF ${day:0:7}" \
+                --notes "Un archivo JSONL comprimido por día con el texto de cada nota, tomado de dof.gob.mx. Derivado técnico: la fuente oficial es la publicación en el DOF."
+              subir "$tag" "$file"
+              # Índice del mes sin texto ni tablas, para buscar en muchos días sin bajar cada uno.
+              month_index="tmp/texto/${day:0:7}.indice.jsonl.gz"
+              [[ -f "$month_index" ]] || gh release download "$tag" -p "${day:0:7}.indice.jsonl.gz" -D tmp/texto 2>/dev/null || true
+              python3 -m dof_diff_lab.month_index --index "$month_index" --day-file "$file" --date "$day"
+              subir "$tag" "$month_index"
+              # Notas sin texto completo (solo imagen, muy grandes o solo título).
+              index="tmp/texto/${day}.sin-texto.json"
+              [[ -s "$index" ]] && subir "$tag" "$index"
+              # Versión en Word de esas notas, cuando dof.gob.mx la entrega.
+              word="tmp/texto/${day}.word.zip"
+              [[ -s "$word" ]] && subir "$tag" "$word"
+              # Texto de esos Word (LibreOffice), aparte del archivo del día.
+              word_text="tmp/texto/${day}.word.jsonl.gz"
+              [[ -s "$word_text" ]] && subir "$tag" "$word_text"
+            done
+            [[ ${#retry[@]} -eq 0 ]] && break
+            pending="${retry[*]}"
+            if [[ "$pass" == 1 ]]; then
+              echo "Se reintentan en 60 s: ${pending}" >&2
+              sleep 60
             else
-              python3 -m dof_diff_lab.fulltext --date "$day" --root . --output tmp/texto || failed=1
+              echo "Siguen sin recuperarse: ${pending}" >&2
+              failed=1
             fi
-            file="tmp/texto/${day}.jsonl.gz"
-            [[ -s "$file" ]] || continue
-            tag="texto-${day:0:7}"
-            # Un mes pasado no debe quedar como "Latest": ese lugar es del mes en curso.
-            gh release view "$tag" >/dev/null 2>&1 || gh release create "$tag" --latest=false \
-              --title "Texto completo DOF ${day:0:7}" \
-              --notes "Un archivo JSONL comprimido por día con el texto de cada nota, tomado de dof.gob.mx. Derivado técnico: la fuente oficial es la publicación en el DOF."
-            subir "$tag" "$file"
-            # Índice del mes sin texto ni tablas, para buscar en muchos días sin bajar cada uno.
-            month_index="tmp/texto/${day:0:7}.indice.jsonl.gz"
-            [[ -f "$month_index" ]] || gh release download "$tag" -p "${day:0:7}.indice.jsonl.gz" -D tmp/texto 2>/dev/null || true
-            python3 -m dof_diff_lab.month_index --index "$month_index" --day-file "$file" --date "$day"
-            subir "$tag" "$month_index"
-            # Notas sin texto completo (solo imagen, muy grandes o solo título).
-            index="tmp/texto/${day}.sin-texto.json"
-            [[ -s "$index" ]] && subir "$tag" "$index"
-            # Versión en Word de esas notas, cuando dof.gob.mx la entrega.
-            word="tmp/texto/${day}.word.zip"
-            [[ -s "$word" ]] && subir "$tag" "$word"
-            # Texto de esos Word (LibreOffice), aparte del archivo del día.
-            word_text="tmp/texto/${day}.word.jsonl.gz"
-            [[ -s "$word_text" ]] && subir "$tag" "$word_text"
           done
           # El paso siguiente guarda lo que sí se recuperó; esta marca deja la
           # corrida en rojo para que se vea qué fechas faltaron.
