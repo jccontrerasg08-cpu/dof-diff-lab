@@ -1,0 +1,46 @@
+{
+  "edition": "matutina",
+  "generated_at": "2027-01-01T19:15:41+00:00",
+  "insights": {
+    "by_document_type": {
+      "acuerdo": 3,
+      "aviso": 17,
+      "convenio": 6,
+      "otro": 50
+    },
+    "by_issuer": {
+      "AVISOS JUDICIALES Y GENERALES": 16,
+      "BANCO DE MEXICO": 8,
+      "CONSEJO DE SALUBRIDAD GENERAL": 3,
+      "CONVOCATORIAS PARA CONCURSOS DE ADQUISICIONES, ARRENDAMIENTOS, OBRAS Y SERVICIOS DEL SECTOR PUBLICO": 41,
+      "INSTITUTO NACIONAL DE ESTADISTICA Y GEOGRAFIA": 2,
+      "INSTITUTO NACIONAL ELECTORAL": 3,
+      "SECRETARIA DE DESARROLLO AGRARIO, TERRITORIAL Y URBANO": 3,
+      "SECRETARIA DE INFRAESTRUCTURA, COMUNICACIONES Y TRANSPORTES": 2,
+      "SECRETARIA DE SALUD": 4,
+      "SECRETARIA DEL TRABAJO Y PREVISION SOCIAL": 2
+    },
+    "by_topic": {
+      "electoral": 2,
+      "energy": 6,
+      "financial": 10,
+      "gender": 1,
+      "health": 11,
+      "intergovernmental": 6,
+      "other": 40,
+      "transport": 3
+    }
+  },
+  "normalized_path": "data/normalized/2025-09-25/matutina.json",
+  "normalized_sha256": "1ac271afd428a59257b96eb0ed6ab1d02d0c280d9c7b2b058009b88f6326496d",
+  "note_count": 84,
+  "parser_version": "sidof-1.1",
+  "publication_date": "2025-09-25",
+  "schema_version": "1.1",
+  "source": {
+    "authority": "primary",
+    "source_id": "sidof",
+    "url": "https://sidof.segob.gob.mx/dof/sidof/notas/25-09-2025"
+  },
+  "status": "changed"
+}

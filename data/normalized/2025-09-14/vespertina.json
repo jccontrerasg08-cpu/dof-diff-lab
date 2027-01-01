@@ -1,0 +1,75 @@
+{
+  "notes": [
+    {
+      "canonical_url": "https://sidof.segob.gob.mx/notas/5767916",
+      "code": "5767916",
+      "has_document": false,
+      "has_html": true,
+      "has_image": true,
+      "issuer_primary": "PODER JUDICIAL",
+      "issuer_secondary": "ORGANO DE ADMINISTRACION JUDICIAL",
+      "journal_code": "323083",
+      "page_end": 0,
+      "page_start": 2,
+      "record_sha256": "988ad59bb2c3ca812f6c16291b57eaa91cd6c99936074fe8239d902a24bc62e1",
+      "section": "UNICA",
+      "source_api_url": "https://sidof.segob.gob.mx/dof/sidof/notas/nota/5767916",
+      "source_id": "sidof",
+      "tags": [],
+      "title": "Nota DOF 5767916",
+      "title_available": false
+    },
+    {
+      "canonical_url": "https://sidof.segob.gob.mx/notas/5767917",
+      "code": "5767917",
+      "has_document": true,
+      "has_html": true,
+      "has_image": true,
+      "issuer_primary": "PODER JUDICIAL",
+      "issuer_secondary": "ORGANO DE ADMINISTRACION JUDICIAL",
+      "journal_code": "323083",
+      "page_end": 0,
+      "page_start": 2,
+      "record_sha256": "f9b450cfc4507da0bbe1a10a14cfd7abbdd88e57120f82205fa80e2c017e33f5",
+      "section": "UNICA",
+      "source_api_url": "https://sidof.segob.gob.mx/dof/sidof/notas/nota/5767917",
+      "source_id": "sidof",
+      "tags": [
+        {
+          "confidence": "rule_match",
+          "evidence": "acuerdo",
+          "name": "document_type",
+          "rule_id": "document_type.acuerdo",
+          "rule_version": "1.5",
+          "value": "acuerdo"
+        },
+        {
+          "confidence": "rule_match",
+          "evidence": "administracion judicial",
+          "name": "topic",
+          "rule_id": "topic.judicial",
+          "rule_version": "1.5",
+          "value": "judicial"
+        },
+        {
+          "confidence": "rule_match",
+          "evidence": "electoral",
+          "name": "topic",
+          "rule_id": "topic.electoral",
+          "rule_version": "1.5",
+          "value": "electoral"
+        }
+      ],
+      "title": "Acuerdo General del Pleno del Órgano de Administración Judicial por el que se adscriben a las personas electas en el Proceso Electoral Extraordinario a diversos cargos del Poder Judicial de la Federación 2024-2025, asimismo, se comisionan, reubican y readscriben, a personas funcionarias de los Órganos Jurisdiccionales, se designan y, en su caso, prorrogan a personas secretarias en funciones de Personas Juzgadoras.",
+      "title_available": true
+    }
+  ],
+  "schema_version": "1.1",
+  "source": {
+    "edition": "vespertina",
+    "index_url": "https://sidof.segob.gob.mx/dof/sidof/notas/14-09-2025",
+    "name": "SIDOF open data",
+    "publication_date": "2025-09-14",
+    "source_id": "sidof"
+  }
+}

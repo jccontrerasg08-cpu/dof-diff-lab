@@ -1,0 +1,49 @@
+{
+  "edition": "matutina",
+  "generated_at": "2027-01-01T19:24:51+00:00",
+  "insights": {
+    "by_document_type": {
+      "acuerdo": 2,
+      "aviso": 19,
+      "circular": 2,
+      "convenio": 2,
+      "decreto": 2,
+      "otro": 8
+    },
+    "by_issuer": {
+      "AVISOS JUDICIALES Y GENERALES": 14,
+      "BANCO DE MEXICO": 4,
+      "PRESIDENCIA DE LA REPUBLICA": 5,
+      "SECRETARIA ANTICORRUPCION Y BUEN GOBIERNO": 3,
+      "SECRETARIA DE AGRICULTURA Y DESARROLLO RURAL": 4,
+      "SECRETARIA DE GOBERNACION": 4,
+      "SECRETARIA DE HACIENDA Y CREDITO PUBLICO": 5,
+      "SECRETARIA DE SALUD": 2,
+      "SISTEMA NACIONAL PARA EL DESARROLLO INTEGRAL DE LA FAMILIA": 2
+    },
+    "by_topic": {
+      "administrative_organization": 1,
+      "environment": 2,
+      "financial": 3,
+      "fiscal": 4,
+      "intergovernmental": 2,
+      "judicial": 1,
+      "other": 19,
+      "public_integrity": 1,
+      "religious_affairs": 3,
+      "transport": 1
+    }
+  },
+  "normalized_path": "data/normalized/2025-09-15/matutina.json",
+  "normalized_sha256": "8a6b8c881cd499200ce467f2d41142108af0364c5505c7917b347bac91760fec",
+  "note_count": 43,
+  "parser_version": "sidof-1.1",
+  "publication_date": "2025-09-15",
+  "schema_version": "1.1",
+  "source": {
+    "authority": "primary",
+    "source_id": "sidof",
+    "url": "https://sidof.segob.gob.mx/dof/sidof/notas/15-09-2025"
+  },
+  "status": "changed"
+}

@@ -1,0 +1,55 @@
+{
+  "edition": "matutina",
+  "generated_at": "2027-01-01T19:07:42+00:00",
+  "insights": {
+    "by_document_type": {
+      "acuerdo": 8,
+      "aviso": 17,
+      "convenio": 2,
+      "decreto": 1,
+      "otro": 15,
+      "resolucion": 1
+    },
+    "by_issuer": {
+      "AVISOS JUDICIALES Y GENERALES": 16,
+      "BANCO DE MEXICO": 4,
+      "INSTITUTO NACIONAL ELECTORAL": 2,
+      "PRESIDENCIA DE LA REPUBLICA": 2,
+      "SECRETARIA DE AGRICULTURA Y DESARROLLO RURAL": 2,
+      "SECRETARIA DE DESARROLLO AGRARIO, TERRITORIAL Y URBANO": 2,
+      "SECRETARIA DE ECONOMIA": 3,
+      "SECRETARIA DE HACIENDA Y CREDITO PUBLICO": 10,
+      "SECRETARIA DE INFRAESTRUCTURA, COMUNICACIONES Y TRANSPORTES": 2,
+      "SECRETARIA DE MEDIO AMBIENTE Y RECURSOS NATURALES": 3,
+      "SISTEMA NACIONAL PARA EL DESARROLLO INTEGRAL DE LA FAMILIA": 2,
+      "SUPREMA CORTE DE JUSTICIA DE LA NACION": 3,
+      "TRIBUNAL FEDERAL DE JUSTICIA ADMINISTRATIVA": 5
+    },
+    "by_topic": {
+      "administrative_organization": 1,
+      "electoral": 2,
+      "energy": 3,
+      "environment": 3,
+      "financial": 3,
+      "fiscal": 9,
+      "gender": 1,
+      "intergovernmental": 2,
+      "judicial": 5,
+      "other": 17,
+      "trade": 2,
+      "transport": 2
+    }
+  },
+  "normalized_path": "data/normalized/2025-10-03/matutina.json",
+  "normalized_sha256": "d478104660e4eeddf10d3229dcd8ecb47e4760fce27819ccc9849e4bd52e2874",
+  "note_count": 56,
+  "parser_version": "sidof-1.1",
+  "publication_date": "2025-10-03",
+  "schema_version": "1.1",
+  "source": {
+    "authority": "primary",
+    "source_id": "sidof",
+    "url": "https://sidof.segob.gob.mx/dof/sidof/notas/03-10-2025"
+  },
+  "status": "changed"
+}

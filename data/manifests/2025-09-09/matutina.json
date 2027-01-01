@@ -1,0 +1,53 @@
+{
+  "edition": "matutina",
+  "generated_at": "2027-01-01T19:31:45+00:00",
+  "insights": {
+    "by_document_type": {
+      "aviso": 11,
+      "circular": 1,
+      "convenio": 9,
+      "decreto": 1,
+      "otro": 49,
+      "resolucion": 2
+    },
+    "by_issuer": {
+      "AVISOS JUDICIALES Y GENERALES": 11,
+      "BANCO DE MEXICO": 4,
+      "CONVOCATORIAS PARA CONCURSOS DE ADQUISICIONES, ARRENDAMIENTOS, OBRAS Y SERVICIOS DEL SECTOR PUBLICO": 42,
+      "FISCALIA GENERAL DE LA REPUBLICA": 2,
+      "INSTITUTO NACIONAL DE LA INFRAESTRUCTURA FISICA EDUCATIVA": 5,
+      "PRESIDENCIA DE LA REPUBLICA": 2,
+      "SECRETARIA ANTICORRUPCION Y BUEN GOBIERNO": 2,
+      "SECRETARIA DE AGRICULTURA Y DESARROLLO RURAL": 3,
+      "SECRETARIA DE HACIENDA Y CREDITO PUBLICO": 3,
+      "SECRETARIA DE SALUD": 3,
+      "SECRETARIA DEL TRABAJO Y PREVISION SOCIAL": 2,
+      "TRIBUNAL FEDERAL DE JUSTICIA ADMINISTRATIVA": 4
+    },
+    "by_topic": {
+      "energy": 8,
+      "environment": 1,
+      "financial": 6,
+      "fiscal": 1,
+      "health": 4,
+      "intergovernmental": 9,
+      "judicial": 4,
+      "labor": 2,
+      "other": 39,
+      "public_integrity": 1,
+      "transport": 1
+    }
+  },
+  "normalized_path": "data/normalized/2025-09-09/matutina.json",
+  "normalized_sha256": "efc76a8e4779bb187c8a9239880327463f2d7f1f68b75b1b4ae8716522a4e9c7",
+  "note_count": 83,
+  "parser_version": "sidof-1.1",
+  "publication_date": "2025-09-09",
+  "schema_version": "1.1",
+  "source": {
+    "authority": "primary",
+    "source_id": "sidof",
+    "url": "https://sidof.segob.gob.mx/dof/sidof/notas/09-09-2025"
+  },
+  "status": "changed"
+}

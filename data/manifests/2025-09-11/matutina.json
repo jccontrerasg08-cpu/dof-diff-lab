@@ -1,0 +1,52 @@
+{
+  "edition": "matutina",
+  "generated_at": "2027-01-01T19:26:37+00:00",
+  "insights": {
+    "by_document_type": {
+      "acuerdo": 6,
+      "aviso": 24,
+      "convenio": 10,
+      "otro": 47,
+      "resolucion": 1
+    },
+    "by_issuer": {
+      "AGENCIA DE TRANSFORMACION DIGITAL Y TELECOMUNICACIONES": 2,
+      "AVISOS JUDICIALES Y GENERALES": 24,
+      "BANCO DE MEXICO": 4,
+      "CONVOCATORIAS PARA CONCURSOS DE ADQUISICIONES, ARRENDAMIENTOS, OBRAS Y SERVICIOS DEL SECTOR PUBLICO": 43,
+      "SECRETARIA DE DESARROLLO AGRARIO, TERRITORIAL Y URBANO": 3,
+      "SECRETARIA DE HACIENDA Y CREDITO PUBLICO": 2,
+      "SECRETARIA DE MARINA": 3,
+      "SECRETARIA DE MEDIO AMBIENTE Y RECURSOS NATURALES": 5,
+      "SECRETARIA DE SALUD": 4,
+      "SECRETARIA DE SEGURIDAD Y PROTECCION CIUDADANA": 2,
+      "SECRETARIA DEL TRABAJO Y PREVISION SOCIAL": 4,
+      "TRIBUNAL SUPERIOR AGRARIO": 2
+    },
+    "by_topic": {
+      "energy": 4,
+      "environment": 6,
+      "financial": 7,
+      "fiscal": 1,
+      "health": 6,
+      "intergovernmental": 10,
+      "judicial": 1,
+      "labor": 4,
+      "other": 56,
+      "public_integrity": 1,
+      "transport": 2
+    }
+  },
+  "normalized_path": "data/normalized/2025-09-11/matutina.json",
+  "normalized_sha256": "4b4ee652d0dc0ac7c8b923f781f1f0c08f3737801d80762e14678aecb6f5272b",
+  "note_count": 98,
+  "parser_version": "sidof-1.1",
+  "publication_date": "2025-09-11",
+  "schema_version": "1.1",
+  "source": {
+    "authority": "primary",
+    "source_id": "sidof",
+    "url": "https://sidof.segob.gob.mx/dof/sidof/notas/11-09-2025"
+  },
+  "status": "changed"
+}

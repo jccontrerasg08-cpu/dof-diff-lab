@@ -1,0 +1,47 @@
+{
+  "edition": "matutina",
+  "generated_at": "2027-01-01T19:25:43+00:00",
+  "insights": {
+    "by_document_type": {
+      "acuerdo": 5,
+      "aviso": 25,
+      "circular": 2,
+      "convenio": 8,
+      "otro": 7
+    },
+    "by_issuer": {
+      "AVISOS JUDICIALES Y GENERALES": 24,
+      "BANCO DE MEXICO": 5,
+      "INSTITUTO NACIONAL DE ESTADISTICA Y GEOGRAFIA": 3,
+      "PETROLEOS MEXICANOS": 2,
+      "PROCURADURIA DE LA DEFENSA DEL CONTRIBUYENTE": 2,
+      "SECRETARIA DE AGRICULTURA Y DESARROLLO RURAL": 4,
+      "SECRETARIA DE DESARROLLO AGRARIO, TERRITORIAL Y URBANO": 4,
+      "SECRETARIA DE HACIENDA Y CREDITO PUBLICO": 7,
+      "SECRETARIA DEL TRABAJO Y PREVISION SOCIAL": 4
+    },
+    "by_topic": {
+      "administrative_calendar": 1,
+      "administrative_organization": 1,
+      "energy": 4,
+      "environment": 1,
+      "financial": 4,
+      "fiscal": 9,
+      "intergovernmental": 8,
+      "other": 24,
+      "public_integrity": 2
+    }
+  },
+  "normalized_path": "data/normalized/2025-09-12/matutina.json",
+  "normalized_sha256": "e51635072f4895b104d929d321f5f95b58eefe55b345353308948efc6730bb04",
+  "note_count": 55,
+  "parser_version": "sidof-1.1",
+  "publication_date": "2025-09-12",
+  "schema_version": "1.1",
+  "source": {
+    "authority": "primary",
+    "source_id": "sidof",
+    "url": "https://sidof.segob.gob.mx/dof/sidof/notas/12-09-2025"
+  },
+  "status": "changed"
+}

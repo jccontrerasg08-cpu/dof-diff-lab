@@ -1,0 +1,60 @@
+{
+  "edition": "matutina",
+  "generated_at": "2027-01-01T19:09:07+00:00",
+  "insights": {
+    "by_document_type": {
+      "acuerdo": 6,
+      "aviso": 22,
+      "circular": 2,
+      "convenio": 3,
+      "decreto": 1,
+      "otro": 55,
+      "resolucion": 1,
+      "sentencia": 1
+    },
+    "by_issuer": {
+      "AVISOS JUDICIALES Y GENERALES": 22,
+      "BANCO DE MEXICO": 4,
+      "CONVOCATORIAS PARA CONCURSOS DE ADQUISICIONES, ARRENDAMIENTOS, OBRAS Y SERVICIOS DEL SECTOR PUBLICO": 48,
+      "INSTITUTO NACIONAL ELECTORAL": 2,
+      "ORGANO DE ADMINISTRACION JUDICIAL": 3,
+      "PRESIDENCIA DE LA REPUBLICA": 2,
+      "SECRETARIA ANTICORRUPCION Y BUEN GOBIERNO": 3,
+      "SECRETARIA DE AGRICULTURA Y DESARROLLO RURAL": 3,
+      "SECRETARIA DE DESARROLLO AGRARIO, TERRITORIAL Y URBANO": 4,
+      "SECRETARIA DE ECONOMIA": 2,
+      "SECRETARIA DE GOBERNACION": 2,
+      "SECRETARIA DE HACIENDA Y CREDITO PUBLICO": 3,
+      "SECRETARIA DE SALUD": 2,
+      "SERVICIOS DE SALUD DEL INSTITUTO MEXICANO DEL SEGURO SOCIAL PARA EL BIENESTAR (IMSS-BIENESTAR)": 2,
+      "SUPREMA CORTE DE JUSTICIA DE LA NACION": 2
+    },
+    "by_topic": {
+      "administrative_organization": 1,
+      "electoral": 1,
+      "energy": 13,
+      "environment": 2,
+      "financial": 5,
+      "fiscal": 4,
+      "health": 3,
+      "intergovernmental": 3,
+      "judicial": 3,
+      "land": 1,
+      "other": 56,
+      "trade": 1,
+      "transport": 3
+    }
+  },
+  "normalized_path": "data/normalized/2025-10-02/matutina.json",
+  "normalized_sha256": "6cd37228e545010057c012a4de16184ad5309e90d43afb595592514073ba8639",
+  "note_count": 104,
+  "parser_version": "sidof-1.1",
+  "publication_date": "2025-10-02",
+  "schema_version": "1.1",
+  "source": {
+    "authority": "primary",
+    "source_id": "sidof",
+    "url": "https://sidof.segob.gob.mx/dof/sidof/notas/02-10-2025"
+  },
+  "status": "changed"
+}

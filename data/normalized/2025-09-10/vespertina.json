@@ -1,0 +1,75 @@
+{
+  "notes": [
+    {
+      "canonical_url": "https://sidof.segob.gob.mx/notas/5767716",
+      "code": "5767716",
+      "has_document": false,
+      "has_html": true,
+      "has_image": true,
+      "issuer_primary": "PODER LEGISLATIVO",
+      "issuer_secondary": "CAMARA DE DIPUTADOS",
+      "journal_code": "323023",
+      "page_end": 0,
+      "page_start": 2,
+      "record_sha256": "cc73e2781ad547cb2503f6f31d0f608649fe427db373af9840af99004e040e0a",
+      "section": "UNICA",
+      "source_api_url": "https://sidof.segob.gob.mx/dof/sidof/notas/nota/5767716",
+      "source_id": "sidof",
+      "tags": [],
+      "title": "Nota DOF 5767716",
+      "title_available": false
+    },
+    {
+      "canonical_url": "https://sidof.segob.gob.mx/notas/5767717",
+      "code": "5767717",
+      "has_document": true,
+      "has_html": true,
+      "has_image": true,
+      "issuer_primary": "PODER LEGISLATIVO",
+      "issuer_secondary": "CAMARA DE DIPUTADOS",
+      "journal_code": "323023",
+      "page_end": 0,
+      "page_start": 2,
+      "record_sha256": "742a7b9bf229c484cf69e99c425cf275df0b81063a01c7c47120b1f1763b5f50",
+      "section": "UNICA",
+      "source_api_url": "https://sidof.segob.gob.mx/dof/sidof/notas/nota/5767717",
+      "source_id": "sidof",
+      "tags": [
+        {
+          "confidence": "rule_match",
+          "evidence": "acuerdo",
+          "name": "document_type",
+          "rule_id": "document_type.acuerdo",
+          "rule_version": "1.5",
+          "value": "acuerdo"
+        },
+        {
+          "confidence": "rule_match",
+          "evidence": "convocatoria",
+          "name": "signal",
+          "rule_id": "signal.contains_call_for_bids",
+          "rule_version": "1.5",
+          "value": "contains_call_for_bids"
+        },
+        {
+          "confidence": "low",
+          "evidence": "Acuerdo de la Junta de Coordinación Política por el que se emite Convocatoria Pública para la designación del Titular del Órgano Interno de Control de la Fiscalía General de la República.",
+          "name": "topic",
+          "rule_id": "topic.other",
+          "rule_version": "1.5",
+          "value": "other"
+        }
+      ],
+      "title": "Acuerdo de la Junta de Coordinación Política por el que se emite Convocatoria Pública para la designación del Titular del Órgano Interno de Control de la Fiscalía General de la República.",
+      "title_available": true
+    }
+  ],
+  "schema_version": "1.1",
+  "source": {
+    "edition": "vespertina",
+    "index_url": "https://sidof.segob.gob.mx/dof/sidof/notas/10-09-2025",
+    "name": "SIDOF open data",
+    "publication_date": "2025-09-10",
+    "source_id": "sidof"
+  }
+}

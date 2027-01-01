@@ -1,0 +1,47 @@
+{
+  "edition": "matutina",
+  "generated_at": "2027-01-01T19:30:35+00:00",
+  "insights": {
+    "by_document_type": {
+      "acuerdo": 1,
+      "aviso": 38,
+      "convenio": 14,
+      "otro": 20
+    },
+    "by_issuer": {
+      "AVISOS JUDICIALES Y GENERALES": 38,
+      "BANCO DE MEXICO": 5,
+      "CONVOCATORIAS PARA CONCURSOS DE PLAZAS VACANTES DEL SERVICIO PROFESIONAL DE CARRERA EN LA ADMINISTRACION PUBLICA FEDERAL": 13,
+      "INSTITUTO NACIONAL DE ESTADISTICA Y GEOGRAFIA": 2,
+      "INSTITUTO NACIONAL DE LA INFRAESTRUCTURA FISICA EDUCATIVA": 6,
+      "INSTITUTO NACIONAL ELECTORAL": 3,
+      "SECRETARIA DE AGRICULTURA Y DESARROLLO RURAL": 4,
+      "SECRETARIA DE GOBERNACION": 3,
+      "SECRETARIA DE SALUD": 5,
+      "SECRETARIA DEL TRABAJO Y PREVISION SOCIAL": 2
+    },
+    "by_topic": {
+      "electoral": 2,
+      "environment": 1,
+      "financial": 5,
+      "fiscal": 3,
+      "health": 5,
+      "intergovernmental": 14,
+      "other": 45,
+      "public_integrity": 1,
+      "transport": 2
+    }
+  },
+  "normalized_path": "data/normalized/2025-09-10/matutina.json",
+  "normalized_sha256": "69c1472c86181564ab561f186685eb27b8c262a8ad11c4fe13a29fcb137e4866",
+  "note_count": 81,
+  "parser_version": "sidof-1.1",
+  "publication_date": "2025-09-10",
+  "schema_version": "1.1",
+  "source": {
+    "authority": "primary",
+    "source_id": "sidof",
+    "url": "https://sidof.segob.gob.mx/dof/sidof/notas/10-09-2025"
+  },
+  "status": "changed"
+}

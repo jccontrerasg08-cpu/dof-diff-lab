@@ -1,0 +1,55 @@
+{
+  "edition": "matutina",
+  "generated_at": "2027-01-01T18:32:04+00:00",
+  "insights": {
+    "by_document_type": {
+      "acuerdo": 6,
+      "aviso": 62,
+      "convenio": 6,
+      "otro": 52
+    },
+    "by_issuer": {
+      "AVISOS JUDICIALES Y GENERALES": 58,
+      "BANCO DE MEXICO": 4,
+      "COMISION NACIONAL PARA LA PROTECCION Y DEFENSA DE LOS USUARIOS DE SERVICIOS FINANCIEROS": 3,
+      "CONVOCATORIAS PARA CONCURSOS DE ADQUISICIONES, ARRENDAMIENTOS, OBRAS Y SERVICIOS DEL SECTOR PUBLICO": 44,
+      "INSTITUTO MEXICANO DEL SEGURO SOCIAL": 2,
+      "SECRETARIA DE AGRICULTURA Y DESARROLLO RURAL": 2,
+      "SECRETARIA DE CULTURA": 2,
+      "SECRETARIA DE DESARROLLO AGRARIO, TERRITORIAL Y URBANO": 3,
+      "SECRETARIA DE GOBERNACION": 4,
+      "SECRETARIA DE HACIENDA Y CREDITO PUBLICO": 5,
+      "SECRETARIA DE LAS MUJERES": 2,
+      "SECRETARIA DE MEDIO AMBIENTE Y RECURSOS NATURALES": 2,
+      "SECRETARIA DE SALUD": 3,
+      "SERVICIOS DE SALUD DEL INSTITUTO MEXICANO DEL SEGURO SOCIAL PARA EL BIENESTAR (IMSS-BIENESTAR)": 3,
+      "SUPREMA CORTE DE JUSTICIA DE LA NACION": 2
+    },
+    "by_topic": {
+      "energy": 9,
+      "environment": 3,
+      "financial": 8,
+      "fiscal": 4,
+      "gender": 2,
+      "health": 7,
+      "intergovernmental": 6,
+      "judicial": 1,
+      "labor": 1,
+      "other": 90,
+      "religious_affairs": 3,
+      "transport": 1
+    }
+  },
+  "normalized_path": "data/normalized/2025-10-30/matutina.json",
+  "normalized_sha256": "6fc6f8acde0322df79686a2c8bdbe54a8a501f9ac5fd6fb5cfc2f72b82671e14",
+  "note_count": 139,
+  "parser_version": "sidof-1.1",
+  "publication_date": "2025-10-30",
+  "schema_version": "1.1",
+  "source": {
+    "authority": "primary",
+    "source_id": "sidof",
+    "url": "https://sidof.segob.gob.mx/dof/sidof/notas/30-10-2025"
+  },
+  "status": "changed"
+}

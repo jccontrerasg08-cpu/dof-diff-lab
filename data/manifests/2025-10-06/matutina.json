@@ -1,0 +1,63 @@
+{
+  "edition": "matutina",
+  "generated_at": "2027-01-01T19:06:21+00:00",
+  "insights": {
+    "by_document_type": {
+      "acuerdo": 4,
+      "aviso": 16,
+      "circular": 2,
+      "convenio": 8,
+      "decreto": 1,
+      "otro": 11,
+      "resolucion": 1,
+      "sentencia": 1
+    },
+    "by_issuer": {
+      "AVISOS JUDICIALES Y GENERALES": 15,
+      "BANCO DE MEXICO": 5,
+      "CORREDOR INTEROCEANICO DEL ISTMO DE TEHUANTEPEC": 2,
+      "INSTITUTO DE SEGURIDAD SOCIAL PARA LAS FUERZAS ARMADAS MEXICANAS": 2,
+      "INSTITUTO MEXICANO DE LA PROPIEDAD INDUSTRIAL": 6,
+      "INSTITUTO MEXICANO DEL SEGURO SOCIAL": 2,
+      "INSTITUTO NACIONAL DE LA INFRAESTRUCTURA FISICA EDUCATIVA": 2,
+      "INSTITUTO NACIONAL ELECTORAL": 2,
+      "PRESIDENCIA DE LA REPUBLICA": 2,
+      "SECRETARIA ANTICORRUPCION Y BUEN GOBIERNO": 3,
+      "SECRETARIA DE AGRICULTURA Y DESARROLLO RURAL": 3,
+      "SECRETARIA DE DESARROLLO AGRARIO, TERRITORIAL Y URBANO": 3,
+      "SECRETARIA DE ECONOMIA": 2,
+      "SECRETARIA DE ENERGIA": 3,
+      "SECRETARIA DE GOBERNACION": 2,
+      "SECRETARIA DE LAS MUJERES": 2,
+      "SECRETARIA DE SALUD": 2,
+      "SERVICIOS DE SALUD DEL INSTITUTO MEXICANO DEL SEGURO SOCIAL PARA EL BIENESTAR (IMSS-BIENESTAR)": 2,
+      "SUPREMA CORTE DE JUSTICIA DE LA NACION": 2
+    },
+    "by_topic": {
+      "administrative_organization": 2,
+      "electoral": 1,
+      "energy": 2,
+      "financial": 4,
+      "fiscal": 5,
+      "gender": 2,
+      "health": 2,
+      "intergovernmental": 8,
+      "judicial": 2,
+      "other": 22,
+      "public_integrity": 2,
+      "trade": 1
+    }
+  },
+  "normalized_path": "data/normalized/2025-10-06/matutina.json",
+  "normalized_sha256": "e7ccd3c3ac481bb70757ca2122e6fec4b477d7afc69de5630c0b23cf7e1cb7fd",
+  "note_count": 62,
+  "parser_version": "sidof-1.1",
+  "publication_date": "2025-10-06",
+  "schema_version": "1.1",
+  "source": {
+    "authority": "primary",
+    "source_id": "sidof",
+    "url": "https://sidof.segob.gob.mx/dof/sidof/notas/06-10-2025"
+  },
+  "status": "changed"
+}

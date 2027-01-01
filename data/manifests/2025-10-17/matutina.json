@@ -1,0 +1,55 @@
+{
+  "edition": "matutina",
+  "generated_at": "2027-01-01T18:53:25+00:00",
+  "insights": {
+    "by_document_type": {
+      "acuerdo": 5,
+      "aviso": 30,
+      "circular": 1,
+      "convenio": 4,
+      "otro": 10
+    },
+    "by_issuer": {
+      "AUDITORIA SUPERIOR DE LA FEDERACION": 2,
+      "AVISOS JUDICIALES Y GENERALES": 29,
+      "BANCO DE MEXICO": 5,
+      "INSTITUTO NACIONAL DE ESTADISTICA Y GEOGRAFIA": 2,
+      "INSTITUTO NACIONAL ELECTORAL": 3,
+      "ORGANO DE ADMINISTRACION JUDICIAL": 2,
+      "SECRETARIA ANTICORRUPCION Y BUEN GOBIERNO": 2,
+      "SECRETARIA DE AGRICULTURA Y DESARROLLO RURAL": 2,
+      "SECRETARIA DE DESARROLLO AGRARIO, TERRITORIAL Y URBANO": 3,
+      "SECRETARIA DE HACIENDA Y CREDITO PUBLICO": 4,
+      "SECRETARIA DE MARINA": 2,
+      "SECRETARIA DE SALUD": 4,
+      "SERVICIOS DE SALUD DEL INSTITUTO MEXICANO DEL SEGURO SOCIAL PARA EL BIENESTAR (IMSS-BIENESTAR)": 2
+    },
+    "by_topic": {
+      "administrative_organization": 3,
+      "data_protection": 1,
+      "electoral": 2,
+      "energy": 3,
+      "environment": 1,
+      "financial": 5,
+      "fiscal": 6,
+      "health": 4,
+      "intergovernmental": 4,
+      "judicial": 1,
+      "other": 29,
+      "public_integrity": 1,
+      "transport": 1
+    }
+  },
+  "normalized_path": "data/normalized/2025-10-17/matutina.json",
+  "normalized_sha256": "dd07698bc6b4d9517e717402680ca362173c6ecc86e113358120770eb227863d",
+  "note_count": 62,
+  "parser_version": "sidof-1.1",
+  "publication_date": "2025-10-17",
+  "schema_version": "1.1",
+  "source": {
+    "authority": "primary",
+    "source_id": "sidof",
+    "url": "https://sidof.segob.gob.mx/dof/sidof/notas/17-10-2025"
+  },
+  "status": "changed"
+}

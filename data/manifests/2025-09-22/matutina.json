@@ -1,0 +1,48 @@
+{
+  "edition": "matutina",
+  "generated_at": "2027-01-01T19:19:17+00:00",
+  "insights": {
+    "by_document_type": {
+      "acuerdo": 8,
+      "aviso": 19,
+      "convenio": 4,
+      "otro": 6,
+      "sentencia": 1
+    },
+    "by_issuer": {
+      "AVISOS JUDICIALES Y GENERALES": 18,
+      "BANCO DE MEXICO": 4,
+      "COMISION FEDERAL DE ELECTRICIDAD": 2,
+      "INSTITUTO NACIONAL DE ESTADISTICA Y GEOGRAFIA": 2,
+      "INSTITUTO NACIONAL ELECTORAL": 3,
+      "SECRETARIA DE AGRICULTURA Y DESARROLLO RURAL": 3,
+      "SECRETARIA DE GOBERNACION": 2,
+      "SECRETARIA DE HACIENDA Y CREDITO PUBLICO": 3,
+      "SECRETARIA DEL TRABAJO Y PREVISION SOCIAL": 3,
+      "SUPREMA CORTE DE JUSTICIA DE LA NACION": 7
+    },
+    "by_topic": {
+      "electoral": 2,
+      "energy": 1,
+      "financial": 5,
+      "fiscal": 1,
+      "gender": 1,
+      "intergovernmental": 4,
+      "judicial": 6,
+      "labor": 2,
+      "other": 19
+    }
+  },
+  "normalized_path": "data/normalized/2025-09-22/matutina.json",
+  "normalized_sha256": "606852cfa89e8325dbb161c438508ea8e19fe083bee55b8cfcb1aa9373e5bcd4",
+  "note_count": 47,
+  "parser_version": "sidof-1.1",
+  "publication_date": "2025-09-22",
+  "schema_version": "1.1",
+  "source": {
+    "authority": "primary",
+    "source_id": "sidof",
+    "url": "https://sidof.segob.gob.mx/dof/sidof/notas/22-09-2025"
+  },
+  "status": "changed"
+}

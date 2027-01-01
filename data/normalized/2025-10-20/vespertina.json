@@ -1,0 +1,67 @@
+{
+  "notes": [
+    {
+      "canonical_url": "https://sidof.segob.gob.mx/notas/5770436",
+      "code": "5770436",
+      "has_document": false,
+      "has_html": true,
+      "has_image": true,
+      "issuer_primary": "PODER EJECUTIVO",
+      "issuer_secondary": "SECRETARIA DE HACIENDA Y CREDITO PUBLICO",
+      "journal_code": "323643",
+      "page_end": 0,
+      "page_start": 2,
+      "record_sha256": "7a886567b20dd66548a5a898108b033325d987d5650fae85316a892223da1fd4",
+      "section": "UNICA",
+      "source_api_url": "https://sidof.segob.gob.mx/dof/sidof/notas/nota/5770436",
+      "source_id": "sidof",
+      "tags": [],
+      "title": "Nota DOF 5770436",
+      "title_available": false
+    },
+    {
+      "canonical_url": "https://sidof.segob.gob.mx/notas/5770437",
+      "code": "5770437",
+      "has_document": true,
+      "has_html": true,
+      "has_image": true,
+      "issuer_primary": "PODER EJECUTIVO",
+      "issuer_secondary": "SECRETARIA DE HACIENDA Y CREDITO PUBLICO",
+      "journal_code": "323643",
+      "page_end": 0,
+      "page_start": 2,
+      "record_sha256": "4b6c6abe468c1142a4889993795bd1458dacd11e1a6c55cc6d503da9f4e670fb",
+      "section": "UNICA",
+      "source_api_url": "https://sidof.segob.gob.mx/dof/sidof/notas/nota/5770437",
+      "source_id": "sidof",
+      "tags": [
+        {
+          "confidence": "low",
+          "evidence": "Lineamientos para la elaboración y presentación de los costos, gastos e inversiones; la procura de bienes y servicios, así como la revisión contable de los Contratos Mixtos.",
+          "name": "document_type",
+          "rule_id": "document_type.other",
+          "rule_version": "1.5",
+          "value": "otro"
+        },
+        {
+          "confidence": "low",
+          "evidence": "SECRETARIA DE HACIENDA Y CREDITO PUBLICO",
+          "name": "topic",
+          "rule_id": "topic.issuer.fiscal",
+          "rule_version": "1.5",
+          "value": "fiscal"
+        }
+      ],
+      "title": "Lineamientos para la elaboración y presentación de los costos, gastos e inversiones; la procura de bienes y servicios, así como la revisión contable de los Contratos Mixtos.",
+      "title_available": true
+    }
+  ],
+  "schema_version": "1.1",
+  "source": {
+    "edition": "vespertina",
+    "index_url": "https://sidof.segob.gob.mx/dof/sidof/notas/20-10-2025",
+    "name": "SIDOF open data",
+    "publication_date": "2025-10-20",
+    "source_id": "sidof"
+  }
+}

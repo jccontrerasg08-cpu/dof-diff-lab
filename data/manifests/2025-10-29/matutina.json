@@ -1,0 +1,60 @@
+{
+  "edition": "matutina",
+  "generated_at": "2027-01-01T18:33:46+00:00",
+  "insights": {
+    "by_document_type": {
+      "acuerdo": 10,
+      "aviso": 99,
+      "circular": 1,
+      "convenio": 4,
+      "decreto": 2,
+      "otro": 20
+    },
+    "by_issuer": {
+      "AVISOS JUDICIALES Y GENERALES": 95,
+      "BANCO DE MEXICO": 4,
+      "CAMARA DE DIPUTADOS": 2,
+      "CAMARA DE SENADORES": 2,
+      "CONVOCATORIAS PARA CONCURSOS DE PLAZAS VACANTES DEL SERVICIO PROFESIONAL DE CARRERA EN LA ADMINISTRACION PUBLICA FEDERAL": 10,
+      "INSTITUTO DE SEGURIDAD SOCIAL PARA LAS FUERZAS ARMADAS MEXICANAS": 2,
+      "INSTITUTO MEXICANO DEL SEGURO SOCIAL": 2,
+      "PRESIDENCIA DE LA REPUBLICA": 3,
+      "SECRETARIA ANTICORRUPCION Y BUEN GOBIERNO": 2,
+      "SECRETARIA DE AGRICULTURA Y DESARROLLO RURAL": 2,
+      "SECRETARIA DE DESARROLLO AGRARIO, TERRITORIAL Y URBANO": 3,
+      "SECRETARIA DE GOBERNACION": 4,
+      "SECRETARIA DE HACIENDA Y CREDITO PUBLICO": 6,
+      "SECRETARIA DE INFRAESTRUCTURA, COMUNICACIONES Y TRANSPORTES": 3,
+      "SECRETARIA DE LAS MUJERES": 2,
+      "SECRETARIA DE MARINA": 4,
+      "SECRETARIA DE SALUD": 3,
+      "SERVICIOS DE SALUD DEL INSTITUTO MEXICANO DEL SEGURO SOCIAL PARA EL BIENESTAR (IMSS-BIENESTAR)": 3
+    },
+    "by_topic": {
+      "environment": 1,
+      "financial": 3,
+      "fiscal": 5,
+      "gender": 1,
+      "health": 5,
+      "intergovernmental": 4,
+      "judicial": 1,
+      "land": 1,
+      "other": 109,
+      "public_integrity": 3,
+      "religious_affairs": 3,
+      "transport": 5
+    }
+  },
+  "normalized_path": "data/normalized/2025-10-29/matutina.json",
+  "normalized_sha256": "03de035f4a1dd306524f5ba81c1e6608154f251a42ded116822e39433e6c5c62",
+  "note_count": 152,
+  "parser_version": "sidof-1.1",
+  "publication_date": "2025-10-29",
+  "schema_version": "1.1",
+  "source": {
+    "authority": "primary",
+    "source_id": "sidof",
+    "url": "https://sidof.segob.gob.mx/dof/sidof/notas/29-10-2025"
+  },
+  "status": "changed"
+}

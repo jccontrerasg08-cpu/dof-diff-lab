@@ -1,0 +1,56 @@
+{
+  "edition": "matutina",
+  "generated_at": "2027-01-01T19:21:07+00:00",
+  "insights": {
+    "by_document_type": {
+      "acuerdo": 11,
+      "aviso": 18,
+      "convenio": 4,
+      "decreto": 1,
+      "otro": 8,
+      "resolucion": 1,
+      "sentencia": 1
+    },
+    "by_issuer": {
+      "AVISOS JUDICIALES Y GENERALES": 18,
+      "BANCO DE MEXICO": 4,
+      "INSTITUTO DEL FONDO NACIONAL DE LA VIVIENDA PARA LOS TRABAJADORES": 2,
+      "INSTITUTO NACIONAL DE ESTADISTICA Y GEOGRAFIA": 2,
+      "INSTITUTO NACIONAL ELECTORAL": 2,
+      "PRESIDENCIA DE LA REPUBLICA": 3,
+      "SECRETARIA DE AGRICULTURA Y DESARROLLO RURAL": 3,
+      "SECRETARIA DE ECONOMIA": 2,
+      "SECRETARIA DE HACIENDA Y CREDITO PUBLICO": 4,
+      "SECRETARIA DE MARINA": 2,
+      "SECRETARIA DEL TRABAJO Y PREVISION SOCIAL": 3,
+      "SERVICIOS DE SALUD DEL INSTITUTO MEXICANO DEL SEGURO SOCIAL PARA EL BIENESTAR (IMSS-BIENESTAR)": 3,
+      "SUPREMA CORTE DE JUSTICIA DE LA NACION": 8
+    },
+    "by_topic": {
+      "electoral": 1,
+      "energy": 3,
+      "financial": 4,
+      "fiscal": 3,
+      "gender": 1,
+      "health": 1,
+      "intergovernmental": 4,
+      "judicial": 7,
+      "labor": 2,
+      "other": 21,
+      "public_procurement": 1,
+      "trade": 1
+    }
+  },
+  "normalized_path": "data/normalized/2025-09-19/matutina.json",
+  "normalized_sha256": "baade0e94fae3d21e6e7a7c48c5875e75d33630be84de36564613f15d1ee82f0",
+  "note_count": 56,
+  "parser_version": "sidof-1.1",
+  "publication_date": "2025-09-19",
+  "schema_version": "1.1",
+  "source": {
+    "authority": "primary",
+    "source_id": "sidof",
+    "url": "https://sidof.segob.gob.mx/dof/sidof/notas/19-09-2025"
+  },
+  "status": "changed"
+}

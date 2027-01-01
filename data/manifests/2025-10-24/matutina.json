@@ -1,0 +1,57 @@
+{
+  "edition": "matutina",
+  "generated_at": "2027-01-01T18:42:37+00:00",
+  "insights": {
+    "by_document_type": {
+      "acuerdo": 11,
+      "aviso": 42,
+      "circular": 1,
+      "convenio": 3,
+      "otro": 15
+    },
+    "by_issuer": {
+      "AUDITORIA SUPERIOR DE LA FEDERACION": 2,
+      "AVISOS JUDICIALES Y GENERALES": 38,
+      "BANCO DE MEXICO": 5,
+      "INSTITUTO NACIONAL DE ESTADISTICA Y GEOGRAFIA": 2,
+      "ORGANO DE ADMINISTRACION JUDICIAL": 3,
+      "SECRETARIA DE AGRICULTURA Y DESARROLLO RURAL": 2,
+      "SECRETARIA DE CULTURA": 4,
+      "SECRETARIA DE DESARROLLO AGRARIO, TERRITORIAL Y URBANO": 2,
+      "SECRETARIA DE GOBERNACION": 4,
+      "SECRETARIA DE HACIENDA Y CREDITO PUBLICO": 11,
+      "SECRETARIA DE MEDIO AMBIENTE Y RECURSOS NATURALES": 4,
+      "SECRETARIA DE SALUD": 3,
+      "SECRETARIA DE SEGURIDAD Y PROTECCION CIUDADANA": 3,
+      "SERVICIOS DE SALUD DEL INSTITUTO MEXICANO DEL SEGURO SOCIAL PARA EL BIENESTAR (IMSS-BIENESTAR)": 2
+    },
+    "by_topic": {
+      "administrative_organization": 1,
+      "energy": 4,
+      "environment": 4,
+      "financial": 6,
+      "fiscal": 10,
+      "health": 3,
+      "intergovernmental": 3,
+      "judicial": 2,
+      "labor": 3,
+      "land": 2,
+      "other": 43,
+      "public_integrity": 1,
+      "public_procurement": 1,
+      "religious_affairs": 3
+    }
+  },
+  "normalized_path": "data/normalized/2025-10-24/matutina.json",
+  "normalized_sha256": "e7a360b4c16629d20a1e197e639c5c8b9348da002bcd28cd4efe3403386df9b2",
+  "note_count": 85,
+  "parser_version": "sidof-1.1",
+  "publication_date": "2025-10-24",
+  "schema_version": "1.1",
+  "source": {
+    "authority": "primary",
+    "source_id": "sidof",
+    "url": "https://sidof.segob.gob.mx/dof/sidof/notas/24-10-2025"
+  },
+  "status": "changed"
+}

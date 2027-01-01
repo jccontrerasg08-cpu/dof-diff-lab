@@ -1,0 +1,48 @@
+{
+  "edition": "matutina",
+  "generated_at": "2027-01-01T18:29:15+00:00",
+  "insights": {
+    "by_document_type": {
+      "acuerdo": 1,
+      "aviso": 96,
+      "circular": 1,
+      "convenio": 8,
+      "otro": 5
+    },
+    "by_issuer": {
+      "AVISOS JUDICIALES Y GENERALES": 93,
+      "BANCO DE MEXICO": 4,
+      "SECRETARIA DE DESARROLLO AGRARIO, TERRITORIAL Y URBANO": 3,
+      "SECRETARIA DE GOBERNACION": 4,
+      "SECRETARIA DE HACIENDA Y CREDITO PUBLICO": 3,
+      "SECRETARIA DE INFRAESTRUCTURA, COMUNICACIONES Y TRANSPORTES": 3,
+      "SECRETARIA DE LAS MUJERES": 3,
+      "SECRETARIA DE SALUD": 3,
+      "SUPREMA CORTE DE JUSTICIA DE LA NACION": 2,
+      "TRIBUNAL FEDERAL DE JUSTICIA ADMINISTRATIVA": 2
+    },
+    "by_topic": {
+      "financial": 3,
+      "fiscal": 4,
+      "gender": 2,
+      "health": 2,
+      "intergovernmental": 8,
+      "other": 94,
+      "public_integrity": 1,
+      "religious_affairs": 3,
+      "transport": 2
+    }
+  },
+  "normalized_path": "data/normalized/2025-11-03/matutina.json",
+  "normalized_sha256": "1ac8dcca4521a6420869906b618e3b2535905cea6d262435684607971869fbcb",
+  "note_count": 120,
+  "parser_version": "sidof-1.1",
+  "publication_date": "2025-11-03",
+  "schema_version": "1.1",
+  "source": {
+    "authority": "primary",
+    "source_id": "sidof",
+    "url": "https://sidof.segob.gob.mx/dof/sidof/notas/03-11-2025"
+  },
+  "status": "changed"
+}

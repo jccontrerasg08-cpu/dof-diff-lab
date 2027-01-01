@@ -1,0 +1,55 @@
+{
+  "edition": "matutina",
+  "generated_at": "2027-01-01T19:42:13+00:00",
+  "insights": {
+    "by_document_type": {
+      "acuerdo": 6,
+      "aviso": 28,
+      "circular": 1,
+      "convenio": 9,
+      "decreto": 3,
+      "otro": 6,
+      "resolucion": 1
+    },
+    "by_issuer": {
+      "AVISOS JUDICIALES Y GENERALES": 26,
+      "BANCO DE MEXICO": 4,
+      "INSTITUTO NACIONAL DE LA INFRAESTRUCTURA FISICA EDUCATIVA": 6,
+      "PRESIDENCIA DE LA REPUBLICA": 7,
+      "PROCURADURIA AGRARIA": 2,
+      "SECRETARIA ANTICORRUPCION Y BUEN GOBIERNO": 2,
+      "SECRETARIA DE AGRICULTURA Y DESARROLLO RURAL": 3,
+      "SECRETARIA DE GOBERNACION": 4,
+      "SECRETARIA DE HACIENDA Y CREDITO PUBLICO": 5,
+      "SECRETARIA DE RELACIONES EXTERIORES": 2,
+      "SECRETARIA DE SALUD": 2,
+      "SECRETARIA DEL TRABAJO Y PREVISION SOCIAL": 2
+    },
+    "by_topic": {
+      "energy": 3,
+      "environment": 2,
+      "financial": 4,
+      "fiscal": 3,
+      "gender": 1,
+      "intergovernmental": 9,
+      "judicial": 1,
+      "labor": 1,
+      "other": 31,
+      "public_integrity": 2,
+      "religious_affairs": 2,
+      "transport": 2
+    }
+  },
+  "normalized_path": "data/normalized/2025-09-05/matutina.json",
+  "normalized_sha256": "76ab43fd277b72aec807014089bdf44e25fc0c41703216ad16771454af986f35",
+  "note_count": 65,
+  "parser_version": "sidof-1.1",
+  "publication_date": "2025-09-05",
+  "schema_version": "1.1",
+  "source": {
+    "authority": "primary",
+    "source_id": "sidof",
+    "url": "https://sidof.segob.gob.mx/dof/sidof/notas/05-09-2025"
+  },
+  "status": "changed"
+}

@@ -1,0 +1,58 @@
+{
+  "edition": "matutina",
+  "generated_at": "2027-01-01T19:13:23+00:00",
+  "insights": {
+    "by_document_type": {
+      "acuerdo": 3,
+      "aviso": 15,
+      "convenio": 3,
+      "decreto": 1,
+      "otro": 10,
+      "resolucion": 2,
+      "sentencia": 1
+    },
+    "by_issuer": {
+      "AVISOS JUDICIALES Y GENERALES": 15,
+      "BANCO DE MEXICO": 4,
+      "CAMARA DE DIPUTADOS": 2,
+      "COMISION FEDERAL DE COMPETENCIA ECONOMICA": 2,
+      "INSTITUTO NACIONAL ELECTORAL": 2,
+      "ORGANO DE ADMINISTRACION JUDICIAL": 2,
+      "SECRETARIA DE AGRICULTURA Y DESARROLLO RURAL": 2,
+      "SECRETARIA DE DESARROLLO AGRARIO, TERRITORIAL Y URBANO": 2,
+      "SECRETARIA DE ECONOMIA": 2,
+      "SECRETARIA DE GOBERNACION": 2,
+      "SECRETARIA DE HACIENDA Y CREDITO PUBLICO": 6,
+      "SECRETARIA DE SALUD": 2,
+      "SECRETARIA DE SEGURIDAD Y PROTECCION CIUDADANA": 2,
+      "SERVICIOS DE SALUD DEL INSTITUTO MEXICANO DEL SEGURO SOCIAL PARA EL BIENESTAR (IMSS-BIENESTAR)": 2,
+      "SUPREMA CORTE DE JUSTICIA DE LA NACION": 2
+    },
+    "by_topic": {
+      "electoral": 1,
+      "energy": 1,
+      "environment": 1,
+      "financial": 3,
+      "fiscal": 7,
+      "gender": 1,
+      "health": 2,
+      "intergovernmental": 3,
+      "judicial": 2,
+      "land": 1,
+      "other": 18,
+      "trade": 1
+    }
+  },
+  "normalized_path": "data/normalized/2025-09-29/matutina.json",
+  "normalized_sha256": "012c0d92415a8d4189a4ac3439616590bbb40db222220f118a2d6558041ace67",
+  "note_count": 49,
+  "parser_version": "sidof-1.1",
+  "publication_date": "2025-09-29",
+  "schema_version": "1.1",
+  "source": {
+    "authority": "primary",
+    "source_id": "sidof",
+    "url": "https://sidof.segob.gob.mx/dof/sidof/notas/29-09-2025"
+  },
+  "status": "changed"
+}
