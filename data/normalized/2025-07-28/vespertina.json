@@ -1,0 +1,130 @@
+{
+  "notes": [
+    {
+      "canonical_url": "https://sidof.segob.gob.mx/notas/5763996",
+      "code": "5763996",
+      "has_document": false,
+      "has_html": true,
+      "has_image": true,
+      "issuer_primary": "PODER EJECUTIVO",
+      "issuer_secondary": "SECRETARIA DE HACIENDA Y CREDITO PUBLICO",
+      "journal_code": "322263",
+      "page_end": 0,
+      "page_start": 2,
+      "record_sha256": "06b51c446613c94e3a5465ce6a43b4f30171f4ac5495bf5887e4f201503cb4fd",
+      "section": "UNICA",
+      "source_api_url": "https://sidof.segob.gob.mx/dof/sidof/notas/nota/5763996",
+      "source_id": "sidof",
+      "tags": [],
+      "title": "Nota DOF 5763996",
+      "title_available": false
+    },
+    {
+      "canonical_url": "https://sidof.segob.gob.mx/notas/5763997",
+      "code": "5763997",
+      "has_document": true,
+      "has_html": true,
+      "has_image": true,
+      "issuer_primary": "PODER EJECUTIVO",
+      "issuer_secondary": "SECRETARIA DE HACIENDA Y CREDITO PUBLICO",
+      "journal_code": "322263",
+      "page_end": 0,
+      "page_start": 2,
+      "record_sha256": "a9109ecbad3999e487646c0721aa1fa613946b7710c9c31fac9bce2ec4fda744",
+      "section": "UNICA",
+      "source_api_url": "https://sidof.segob.gob.mx/dof/sidof/notas/nota/5763997",
+      "source_id": "sidof",
+      "tags": [
+        {
+          "confidence": "low",
+          "evidence": "Cuarta Resolución de Modificaciones a las Reglas Generales de Comercio Exterior para 2025.",
+          "name": "document_type",
+          "rule_id": "document_type.other",
+          "rule_version": "1.5",
+          "value": "otro"
+        },
+        {
+          "confidence": "rule_match",
+          "evidence": "modificaciones",
+          "name": "signal",
+          "rule_id": "signal.possible_modification",
+          "rule_version": "1.5",
+          "value": "possible_modification"
+        },
+        {
+          "confidence": "rule_match",
+          "evidence": "comercio exterior",
+          "name": "topic",
+          "rule_id": "topic.trade",
+          "rule_version": "1.5",
+          "value": "trade"
+        }
+      ],
+      "title": "Cuarta Resolución de Modificaciones a las Reglas Generales de Comercio Exterior para 2025.",
+      "title_available": true
+    },
+    {
+      "canonical_url": "https://sidof.segob.gob.mx/notas/5763998",
+      "code": "5763998",
+      "has_document": false,
+      "has_html": true,
+      "has_image": true,
+      "issuer_primary": "PODER EJECUTIVO",
+      "issuer_secondary": "SECRETARIA DE DESARROLLO AGRARIO, TERRITORIAL Y URBANO",
+      "journal_code": "322263",
+      "page_end": 0,
+      "page_start": 3,
+      "record_sha256": "a9625c476edfed0529ec317a9b838ed120c16e4c2f47596ca5c8617f015df8b9",
+      "section": "UNICA",
+      "source_api_url": "https://sidof.segob.gob.mx/dof/sidof/notas/nota/5763998",
+      "source_id": "sidof",
+      "tags": [],
+      "title": "Nota DOF 5763998",
+      "title_available": false
+    },
+    {
+      "canonical_url": "https://sidof.segob.gob.mx/notas/5763999",
+      "code": "5763999",
+      "has_document": true,
+      "has_html": true,
+      "has_image": true,
+      "issuer_primary": "PODER EJECUTIVO",
+      "issuer_secondary": "SECRETARIA DE DESARROLLO AGRARIO, TERRITORIAL Y URBANO",
+      "journal_code": "322263",
+      "page_end": 0,
+      "page_start": 3,
+      "record_sha256": "555be3f2ac8a8b8dc3d2976c63bd3b0670f25484b53d7e068f30cd15710c4747",
+      "section": "UNICA",
+      "source_api_url": "https://sidof.segob.gob.mx/dof/sidof/notas/nota/5763999",
+      "source_id": "sidof",
+      "tags": [
+        {
+          "confidence": "rule_match",
+          "evidence": "convenio",
+          "name": "document_type",
+          "rule_id": "document_type.convenio",
+          "rule_version": "1.5",
+          "value": "convenio"
+        },
+        {
+          "confidence": "rule_match",
+          "evidence": "convenio",
+          "name": "topic",
+          "rule_id": "topic.intergovernmental",
+          "rule_version": "1.5",
+          "value": "intergovernmental"
+        }
+      ],
+      "title": "Convenio Marco de Coordinación para impulsar el ordenamiento territorial y la planeación urbana en el Estado de Colima, que celebran la Secretaría de Desarrollo Agrario, Territorial y Urbano y el Estado de Colima.",
+      "title_available": true
+    }
+  ],
+  "schema_version": "1.1",
+  "source": {
+    "edition": "vespertina",
+    "index_url": "https://sidof.segob.gob.mx/dof/sidof/notas/28-07-2025",
+    "name": "SIDOF open data",
+    "publication_date": "2025-07-28",
+    "source_id": "sidof"
+  }
+}

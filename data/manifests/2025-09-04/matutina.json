@@ -1,0 +1,56 @@
+{
+  "edition": "matutina",
+  "generated_at": "2027-01-01T20:46:12+00:00",
+  "insights": {
+    "by_document_type": {
+      "acuerdo": 3,
+      "aviso": 21,
+      "circular": 1,
+      "convenio": 6,
+      "decreto": 2,
+      "otro": 46,
+      "resolucion": 1
+    },
+    "by_issuer": {
+      "AVISOS JUDICIALES Y GENERALES": 18,
+      "BANCO DE MEXICO": 5,
+      "CONVOCATORIAS PARA CONCURSOS DE ADQUISICIONES, ARRENDAMIENTOS, OBRAS Y SERVICIOS DEL SECTOR PUBLICO": 39,
+      "INSTITUTO DEL FONDO NACIONAL DE LA VIVIENDA PARA LOS TRABAJADORES": 2,
+      "INSTITUTO NACIONAL ELECTORAL": 2,
+      "PRESIDENCIA DE LA REPUBLICA": 5,
+      "SECRETARIA ANTICORRUPCION Y BUEN GOBIERNO": 2,
+      "SECRETARIA DE GOBERNACION": 3,
+      "SECRETARIA DE HACIENDA Y CREDITO PUBLICO": 3,
+      "SECRETARIA DE SALUD": 6,
+      "SECRETARIA DEL TRABAJO Y PREVISION SOCIAL": 2,
+      "SUPREMA CORTE DE JUSTICIA DE LA NACION": 3
+    },
+    "by_topic": {
+      "electoral": 1,
+      "energy": 6,
+      "environment": 2,
+      "financial": 5,
+      "fiscal": 2,
+      "health": 10,
+      "intergovernmental": 6,
+      "judicial": 2,
+      "labor": 2,
+      "other": 49,
+      "public_integrity": 1,
+      "religious_affairs": 2,
+      "transport": 1
+    }
+  },
+  "normalized_path": "data/normalized/2025-09-04/matutina.json",
+  "normalized_sha256": "99cd90117b0c56bb14d5fd9e048723f6e01ed5e5f0387387478c3713e1dc6e60",
+  "note_count": 90,
+  "parser_version": "sidof-1.1",
+  "publication_date": "2025-09-04",
+  "schema_version": "1.1",
+  "source": {
+    "authority": "primary",
+    "source_id": "sidof",
+    "url": "https://sidof.segob.gob.mx/dof/sidof/notas/04-09-2025"
+  },
+  "status": "changed"
+}

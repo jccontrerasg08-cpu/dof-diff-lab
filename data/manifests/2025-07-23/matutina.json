@@ -1,0 +1,54 @@
+{
+  "edition": "matutina",
+  "generated_at": "2027-01-01T21:27:19+00:00",
+  "insights": {
+    "by_document_type": {
+      "acuerdo": 3,
+      "aviso": 27,
+      "convenio": 6,
+      "otro": 26,
+      "resolucion": 5,
+      "sentencia": 1
+    },
+    "by_issuer": {
+      "AVISOS JUDICIALES Y GENERALES": 24,
+      "BANCO DE MEXICO": 7,
+      "COMISION FEDERAL DE COMPETENCIA ECONOMICA": 3,
+      "CONVOCATORIAS PARA CONCURSOS DE PLAZAS VACANTES DEL SERVICIO PROFESIONAL DE CARRERA EN LA ADMINISTRACION PUBLICA FEDERAL": 19,
+      "SECRETARIA DE AGRICULTURA Y DESARROLLO RURAL": 3,
+      "SECRETARIA DE HACIENDA Y CREDITO PUBLICO": 6,
+      "SECRETARIA DE LAS MUJERES": 3,
+      "SECRETARIA DE MARINA": 2,
+      "SECRETARIA DE SALUD": 5,
+      "SUPREMA CORTE DE JUSTICIA DE LA NACION": 2,
+      "TRIBUNAL ELECTORAL DEL PODER JUDICIAL DE LA FEDERACION": 3
+    },
+    "by_topic": {
+      "administrative_calendar": 2,
+      "data_protection": 2,
+      "electoral": 2,
+      "environment": 2,
+      "financial": 9,
+      "fiscal": 11,
+      "gender": 2,
+      "health": 3,
+      "intergovernmental": 6,
+      "judicial": 1,
+      "other": 37,
+      "public_integrity": 2,
+      "transport": 1
+    }
+  },
+  "normalized_path": "data/normalized/2025-07-23/matutina.json",
+  "normalized_sha256": "bb55225b02cb2ec67d8f29b3dcd578073acac34b6ba8479c828ce430755956c4",
+  "note_count": 77,
+  "parser_version": "sidof-1.1",
+  "publication_date": "2025-07-23",
+  "schema_version": "1.1",
+  "source": {
+    "authority": "primary",
+    "source_id": "sidof",
+    "url": "https://sidof.segob.gob.mx/dof/sidof/notas/23-07-2025"
+  },
+  "status": "changed"
+}

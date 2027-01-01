@@ -1,0 +1,44 @@
+{
+  "edition": "matutina",
+  "generated_at": "2027-01-01T21:34:12+00:00",
+  "insights": {
+    "by_document_type": {
+      "acuerdo": 1,
+      "aviso": 54,
+      "convenio": 11,
+      "otro": 5,
+      "sentencia": 1
+    },
+    "by_issuer": {
+      "AVISOS JUDICIALES Y GENERALES": 54,
+      "BANCO DE MEXICO": 5,
+      "INSTITUTO NACIONAL ELECTORAL": 2,
+      "SECRETARIA DE AGRICULTURA Y DESARROLLO RURAL": 3,
+      "SECRETARIA DE HACIENDA Y CREDITO PUBLICO": 2,
+      "SECRETARIA DE SALUD": 10,
+      "SUPREMA CORTE DE JUSTICIA DE LA NACION": 2
+    },
+    "by_topic": {
+      "electoral": 1,
+      "financial": 4,
+      "fiscal": 4,
+      "health": 1,
+      "intergovernmental": 11,
+      "judicial": 1,
+      "other": 54,
+      "public_procurement": 1
+    }
+  },
+  "normalized_path": "data/normalized/2025-07-14/matutina.json",
+  "normalized_sha256": "21cda78d51ba4d8b835ccd09a06ff0ffa21cb79f09c5c6fe404524522e070932",
+  "note_count": 78,
+  "parser_version": "sidof-1.1",
+  "publication_date": "2025-07-14",
+  "schema_version": "1.1",
+  "source": {
+    "authority": "primary",
+    "source_id": "sidof",
+    "url": "https://sidof.segob.gob.mx/dof/sidof/notas/14-07-2025"
+  },
+  "status": "changed"
+}

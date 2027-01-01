@@ -1,0 +1,61 @@
+{
+  "edition": "matutina",
+  "generated_at": "2027-01-01T21:17:11+00:00",
+  "insights": {
+    "by_document_type": {
+      "acuerdo": 1,
+      "aviso": 25,
+      "circular": 1,
+      "convenio": 6,
+      "decreto": 2,
+      "otro": 94,
+      "resolucion": 3,
+      "sentencia": 1
+    },
+    "by_issuer": {
+      "AVISOS JUDICIALES Y GENERALES": 24,
+      "BANCO DE MEXICO": 4,
+      "CONVOCATORIAS PARA CONCURSOS DE ADQUISICIONES, ARRENDAMIENTOS, OBRAS Y SERVICIOS DEL SECTOR PUBLICO": 89,
+      "INSTITUTO NACIONAL ELECTORAL": 2,
+      "PRESIDENCIA DE LA REPUBLICA": 3,
+      "SECRETARIA ANTICORRUPCION Y BUEN GOBIERNO": 2,
+      "SECRETARIA DE CULTURA": 2,
+      "SECRETARIA DE DESARROLLO AGRARIO, TERRITORIAL Y URBANO": 2,
+      "SECRETARIA DE ECONOMIA": 3,
+      "SECRETARIA DE INFRAESTRUCTURA, COMUNICACIONES Y TRANSPORTES": 2,
+      "SECRETARIA DE SALUD": 7,
+      "SECRETARIA DEL TRABAJO Y PREVISION SOCIAL": 2,
+      "SUPREMA CORTE DE JUSTICIA DE LA NACION": 2
+    },
+    "by_topic": {
+      "electoral": 2,
+      "energy": 14,
+      "environment": 6,
+      "financial": 11,
+      "fiscal": 1,
+      "gender": 1,
+      "health": 8,
+      "intellectual_property": 1,
+      "intergovernmental": 6,
+      "judicial": 1,
+      "labor": 2,
+      "land": 3,
+      "other": 71,
+      "public_integrity": 1,
+      "trade": 1,
+      "transport": 6
+    }
+  },
+  "normalized_path": "data/normalized/2025-08-05/matutina.json",
+  "normalized_sha256": "70fb4a0fcc5c1394236df20e033263b2087e2e211918ef34324f51e02f2cd6cf",
+  "note_count": 144,
+  "parser_version": "sidof-1.1",
+  "publication_date": "2025-08-05",
+  "schema_version": "1.1",
+  "source": {
+    "authority": "primary",
+    "source_id": "sidof",
+    "url": "https://sidof.segob.gob.mx/dof/sidof/notas/05-08-2025"
+  },
+  "status": "changed"
+}

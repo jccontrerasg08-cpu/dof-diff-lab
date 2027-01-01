@@ -1,0 +1,52 @@
+{
+  "edition": "matutina",
+  "generated_at": "2027-01-01T21:35:08+00:00",
+  "insights": {
+    "by_document_type": {
+      "acuerdo": 7,
+      "aviso": 53,
+      "convenio": 8,
+      "otro": 12,
+      "resolucion": 1,
+      "sentencia": 1
+    },
+    "by_issuer": {
+      "AVISOS JUDICIALES Y GENERALES": 53,
+      "BANCO DE MEXICO": 4,
+      "SECRETARIA ANTICORRUPCION Y BUEN GOBIERNO": 2,
+      "SECRETARIA DE AGRICULTURA Y DESARROLLO RURAL": 3,
+      "SECRETARIA DE ECONOMIA": 2,
+      "SECRETARIA DE EDUCACION PUBLICA": 2,
+      "SECRETARIA DE ENERGIA": 2,
+      "SECRETARIA DE HACIENDA Y CREDITO PUBLICO": 11,
+      "SECRETARIA DE LAS MUJERES": 2,
+      "SECRETARIA DE SALUD": 9,
+      "SUPREMA CORTE DE JUSTICIA DE LA NACION": 2
+    },
+    "by_topic": {
+      "energy": 4,
+      "financial": 3,
+      "fiscal": 13,
+      "gender": 1,
+      "health": 2,
+      "intergovernmental": 8,
+      "judicial": 1,
+      "other": 55,
+      "public_integrity": 1,
+      "public_procurement": 1,
+      "trade": 1
+    }
+  },
+  "normalized_path": "data/normalized/2025-07-11/matutina.json",
+  "normalized_sha256": "c18278aa16ba3e1677125e5baa4622c9d269e7feea878e2793bb8591f2ab8b83",
+  "note_count": 92,
+  "parser_version": "sidof-1.1",
+  "publication_date": "2025-07-11",
+  "schema_version": "1.1",
+  "source": {
+    "authority": "primary",
+    "source_id": "sidof",
+    "url": "https://sidof.segob.gob.mx/dof/sidof/notas/11-07-2025"
+  },
+  "status": "changed"
+}

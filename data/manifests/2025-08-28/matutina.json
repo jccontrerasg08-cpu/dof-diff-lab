@@ -1,0 +1,56 @@
+{
+  "edition": "matutina",
+  "generated_at": "2027-01-01T20:51:49+00:00",
+  "insights": {
+    "by_document_type": {
+      "acuerdo": 1,
+      "aviso": 23,
+      "convenio": 2,
+      "decreto": 1,
+      "otro": 48,
+      "sentencia": 4
+    },
+    "by_issuer": {
+      "ARCHIVO GENERAL DE LA NACION": 2,
+      "AVISOS JUDICIALES Y GENERALES": 20,
+      "BANCO DE MEXICO": 4,
+      "COMISION EJECUTIVA DE ATENCION A VICTIMAS": 2,
+      "CONVOCATORIAS PARA CONCURSOS DE ADQUISICIONES, ARRENDAMIENTOS, OBRAS Y SERVICIOS DEL SECTOR PUBLICO": 36,
+      "INSTITUTO DE SEGURIDAD Y SERVICIOS SOCIALES DE LOS TRABAJADORES DEL ESTADO": 2,
+      "PRESIDENCIA DE LA REPUBLICA": 2,
+      "PROCURADURIA DE LA DEFENSA DEL CONTRIBUYENTE": 2,
+      "SECRETARIA DE AGRICULTURA Y DESARROLLO RURAL": 2,
+      "SECRETARIA DE DESARROLLO AGRARIO, TERRITORIAL Y URBANO": 4,
+      "SECRETARIA DE HACIENDA Y CREDITO PUBLICO": 5,
+      "SECRETARIA DE SALUD": 3,
+      "SISTEMA PUBLICO DE RADIODIFUSION DEL ESTADO MEXICANO": 2,
+      "SUPREMA CORTE DE JUSTICIA DE LA NACION": 5
+    },
+    "by_topic": {
+      "energy": 8,
+      "environment": 1,
+      "financial": 5,
+      "fiscal": 4,
+      "health": 3,
+      "intergovernmental": 2,
+      "judicial": 4,
+      "labor": 2,
+      "land": 3,
+      "other": 47,
+      "trade": 1,
+      "transport": 2
+    }
+  },
+  "normalized_path": "data/normalized/2025-08-28/matutina.json",
+  "normalized_sha256": "4ae520f23b419949c63eb280792706a764e40d6b669581e747f84d2e3ec7ff91",
+  "note_count": 91,
+  "parser_version": "sidof-1.1",
+  "publication_date": "2025-08-28",
+  "schema_version": "1.1",
+  "source": {
+    "authority": "primary",
+    "source_id": "sidof",
+    "url": "https://sidof.segob.gob.mx/dof/sidof/notas/28-08-2025"
+  },
+  "status": "changed"
+}

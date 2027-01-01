@@ -1,0 +1,63 @@
+{
+  "edition": "matutina",
+  "generated_at": "2027-01-01T21:38:49+00:00",
+  "insights": {
+    "by_document_type": {
+      "acuerdo": 1,
+      "aviso": 45,
+      "circular": 2,
+      "convenio": 9,
+      "decreto": 3,
+      "otro": 87,
+      "sentencia": 1
+    },
+    "by_issuer": {
+      "AVISOS JUDICIALES Y GENERALES": 39,
+      "BANCO DE MEXICO": 4,
+      "CAMARA DE SENADORES": 2,
+      "CONVOCATORIAS PARA CONCURSOS DE ADQUISICIONES, ARRENDAMIENTOS, OBRAS Y SERVICIOS DEL SECTOR PUBLICO": 81,
+      "PRESIDENCIA DE LA REPUBLICA": 4,
+      "SECRETARIA ANTICORRUPCION Y BUEN GOBIERNO": 3,
+      "SECRETARIA DE AGRICULTURA Y DESARROLLO RURAL": 4,
+      "SECRETARIA DE CIENCIA, HUMANIDADES, TECNOLOGIA E INNOVACION": 2,
+      "SECRETARIA DE DESARROLLO AGRARIO, TERRITORIAL Y URBANO": 2,
+      "SECRETARIA DE GOBERNACION": 4,
+      "SECRETARIA DE LAS MUJERES": 4,
+      "SECRETARIA DE SALUD": 5,
+      "SECRETARIA DEL TRABAJO Y PREVISION SOCIAL": 3,
+      "SERVICIOS DE SALUD DEL INSTITUTO MEXICANO DEL SEGURO SOCIAL PARA EL BIENESTAR (IMSS-BIENESTAR)": 2,
+      "SUPREMA CORTE DE JUSTICIA DE LA NACION": 2
+    },
+    "by_topic": {
+      "administrative_organization": 1,
+      "electoral": 1,
+      "energy": 8,
+      "environment": 1,
+      "financial": 7,
+      "fiscal": 2,
+      "gender": 3,
+      "health": 5,
+      "intergovernmental": 9,
+      "judicial": 2,
+      "labor": 3,
+      "land": 3,
+      "other": 100,
+      "public_integrity": 1,
+      "public_procurement": 1,
+      "religious_affairs": 3,
+      "transport": 7
+    }
+  },
+  "normalized_path": "data/normalized/2025-07-08/matutina.json",
+  "normalized_sha256": "96a6222f8fdf084610b6a087ead77561869765a56e2431b25901e7987e42ae51",
+  "note_count": 161,
+  "parser_version": "sidof-1.1",
+  "publication_date": "2025-07-08",
+  "schema_version": "1.1",
+  "source": {
+    "authority": "primary",
+    "source_id": "sidof",
+    "url": "https://sidof.segob.gob.mx/dof/sidof/notas/08-07-2025"
+  },
+  "status": "changed"
+}

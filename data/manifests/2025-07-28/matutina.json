@@ -1,0 +1,46 @@
+{
+  "edition": "matutina",
+  "generated_at": "2027-01-01T21:24:14+00:00",
+  "insights": {
+    "by_document_type": {
+      "acuerdo": 2,
+      "aviso": 34,
+      "convenio": 7,
+      "otro": 3,
+      "resolucion": 1,
+      "sentencia": 1
+    },
+    "by_issuer": {
+      "AVISOS JUDICIALES Y GENERALES": 33,
+      "BANCO DE MEXICO": 4,
+      "FISCALIA GENERAL DE LA REPUBLICA": 2,
+      "INSTITUTO NACIONAL ELECTORAL": 2,
+      "SECRETARIA DE HACIENDA Y CREDITO PUBLICO": 2,
+      "SECRETARIA DE LAS MUJERES": 3,
+      "SECRETARIA DE MARINA": 2,
+      "SECRETARIA DE SALUD": 6,
+      "SUPREMA CORTE DE JUSTICIA DE LA NACION": 2
+    },
+    "by_topic": {
+      "electoral": 1,
+      "financial": 3,
+      "gender": 2,
+      "health": 2,
+      "intergovernmental": 7,
+      "judicial": 2,
+      "other": 34
+    }
+  },
+  "normalized_path": "data/normalized/2025-07-28/matutina.json",
+  "normalized_sha256": "ba9e587c655b684638248d09411c1909e94d7418c52c5a88dad5aa132e8e83ca",
+  "note_count": 56,
+  "parser_version": "sidof-1.1",
+  "publication_date": "2025-07-28",
+  "schema_version": "1.1",
+  "source": {
+    "authority": "primary",
+    "source_id": "sidof",
+    "url": "https://sidof.segob.gob.mx/dof/sidof/notas/28-07-2025"
+  },
+  "status": "changed"
+}

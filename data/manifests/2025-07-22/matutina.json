@@ -1,0 +1,59 @@
+{
+  "edition": "matutina",
+  "generated_at": "2027-01-01T21:28:17+00:00",
+  "insights": {
+    "by_document_type": {
+      "acuerdo": 3,
+      "aviso": 19,
+      "circular": 1,
+      "convenio": 6,
+      "decreto": 2,
+      "otro": 77,
+      "sentencia": 1
+    },
+    "by_issuer": {
+      "AVISOS JUDICIALES Y GENERALES": 16,
+      "BANCO DE MEXICO": 4,
+      "COMISION FEDERAL DE COMPETENCIA ECONOMICA": 2,
+      "COMISION NACIONAL DE LOS DERECHOS HUMANOS": 2,
+      "CONSEJO NACIONAL PARA PREVENIR LA DISCRIMINACION": 2,
+      "CONVOCATORIAS PARA CONCURSOS DE ADQUISICIONES, ARRENDAMIENTOS, OBRAS Y SERVICIOS DEL SECTOR PUBLICO": 72,
+      "LOTERIA NACIONAL": 2,
+      "PRESIDENCIA DE LA REPUBLICA": 3,
+      "SECRETARIA ANTICORRUPCION Y BUEN GOBIERNO": 2,
+      "SECRETARIA DE AGRICULTURA Y DESARROLLO RURAL": 3,
+      "SECRETARIA DE LAS MUJERES": 3,
+      "SECRETARIA DE MARINA": 3,
+      "SECRETARIA DE SALUD": 5,
+      "SUPREMA CORTE DE JUSTICIA DE LA NACION": 2
+    },
+    "by_topic": {
+      "administrative_organization": 1,
+      "data_protection": 1,
+      "energy": 10,
+      "environment": 1,
+      "financial": 11,
+      "fiscal": 5,
+      "gender": 2,
+      "health": 2,
+      "intergovernmental": 6,
+      "judicial": 2,
+      "labor": 2,
+      "other": 69,
+      "public_procurement": 1,
+      "transport": 5
+    }
+  },
+  "normalized_path": "data/normalized/2025-07-22/matutina.json",
+  "normalized_sha256": "1834b5cf7a205771f57bf4979195902c9d8316158ae3ceea9f51a5041454f116",
+  "note_count": 121,
+  "parser_version": "sidof-1.1",
+  "publication_date": "2025-07-22",
+  "schema_version": "1.1",
+  "source": {
+    "authority": "primary",
+    "source_id": "sidof",
+    "url": "https://sidof.segob.gob.mx/dof/sidof/notas/22-07-2025"
+  },
+  "status": "changed"
+}

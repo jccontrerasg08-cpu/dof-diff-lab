@@ -1,0 +1,103 @@
+{
+  "notes": [
+    {
+      "canonical_url": "https://sidof.segob.gob.mx/notas/5765756",
+      "code": "5765756",
+      "has_document": false,
+      "has_html": true,
+      "has_image": true,
+      "issuer_primary": "PODER EJECUTIVO",
+      "issuer_secondary": "SECRETARIA DE EDUCACION PUBLICA",
+      "journal_code": "322583",
+      "page_end": 0,
+      "page_start": 2,
+      "record_sha256": "af5e91aedfb69592a140bda5a013f7ae7dbdbdb72a1d239b6e53b658204f6bf4",
+      "section": "UNICA",
+      "source_api_url": "https://sidof.segob.gob.mx/dof/sidof/notas/nota/5765756",
+      "source_id": "sidof",
+      "tags": [],
+      "title": "Nota DOF 5765756",
+      "title_available": false
+    },
+    {
+      "canonical_url": "https://sidof.segob.gob.mx/notas/5765757",
+      "code": "5765757",
+      "has_document": true,
+      "has_html": true,
+      "has_image": true,
+      "issuer_primary": "PODER EJECUTIVO",
+      "issuer_secondary": "SECRETARIA DE EDUCACION PUBLICA",
+      "journal_code": "322583",
+      "page_end": 0,
+      "page_start": 2,
+      "record_sha256": "ec1fd32268557e0ba1a8a7d5ac6d10c1f2cc46aeb89e2ae5cd11dae04e804456",
+      "section": "UNICA",
+      "source_api_url": "https://sidof.segob.gob.mx/dof/sidof/notas/nota/5765757",
+      "source_id": "sidof",
+      "tags": [
+        {
+          "confidence": "rule_match",
+          "evidence": "acuerdo",
+          "name": "document_type",
+          "rule_id": "document_type.acuerdo",
+          "rule_version": "1.5",
+          "value": "acuerdo"
+        },
+        {
+          "confidence": "low",
+          "evidence": "Acuerdo número 21/08/25 por el que se establece y regula el Marco Curricular Común de la Educación Media Superior.",
+          "name": "topic",
+          "rule_id": "topic.other",
+          "rule_version": "1.5",
+          "value": "other"
+        }
+      ],
+      "title": "Acuerdo número 21/08/25 por el que se establece y regula el Marco Curricular Común de la Educación Media Superior.",
+      "title_available": true
+    },
+    {
+      "canonical_url": "https://sidof.segob.gob.mx/notas/5765758",
+      "code": "5765758",
+      "has_document": true,
+      "has_html": true,
+      "has_image": true,
+      "issuer_primary": "PODER EJECUTIVO",
+      "issuer_secondary": "SECRETARIA DE EDUCACION PUBLICA",
+      "journal_code": "322583",
+      "page_end": 0,
+      "page_start": 23,
+      "record_sha256": "d4b89a19421cc65042995c105378a3fd5010a824dc005a64b08ecca49c473099",
+      "section": "UNICA",
+      "source_api_url": "https://sidof.segob.gob.mx/dof/sidof/notas/nota/5765758",
+      "source_id": "sidof",
+      "tags": [
+        {
+          "confidence": "rule_match",
+          "evidence": "acuerdo",
+          "name": "document_type",
+          "rule_id": "document_type.acuerdo",
+          "rule_version": "1.5",
+          "value": "acuerdo"
+        },
+        {
+          "confidence": "low",
+          "evidence": "Acuerdo número 22/08/25 por el que se establece y regula el Sistema Nacional de Bachillerato de la Nueva Escuela Mexicana (SINBANEM).",
+          "name": "topic",
+          "rule_id": "topic.other",
+          "rule_version": "1.5",
+          "value": "other"
+        }
+      ],
+      "title": "Acuerdo número 22/08/25 por el que se establece y regula el Sistema Nacional de Bachillerato de la Nueva Escuela Mexicana (SINBANEM).",
+      "title_available": true
+    }
+  ],
+  "schema_version": "1.1",
+  "source": {
+    "edition": "vespertina",
+    "index_url": "https://sidof.segob.gob.mx/dof/sidof/notas/15-08-2025",
+    "name": "SIDOF open data",
+    "publication_date": "2025-08-15",
+    "source_id": "sidof"
+  }
+}

@@ -1,0 +1,67 @@
+{
+  "notes": [
+    {
+      "canonical_url": "https://sidof.segob.gob.mx/notas/5767336",
+      "code": "5767336",
+      "has_document": false,
+      "has_html": true,
+      "has_image": true,
+      "issuer_primary": "PODER EJECUTIVO",
+      "issuer_secondary": "PRESIDENCIA DE LA REPUBLICA",
+      "journal_code": "322923",
+      "page_end": 0,
+      "page_start": 2,
+      "record_sha256": "defb5d1ecde0193e3dabdf9619e0c25bcffb3f65667c07e203862bdb532a1f2b",
+      "section": "UNICA",
+      "source_api_url": "https://sidof.segob.gob.mx/dof/sidof/notas/nota/5767336",
+      "source_id": "sidof",
+      "tags": [],
+      "title": "Nota DOF 5767336",
+      "title_available": false
+    },
+    {
+      "canonical_url": "https://sidof.segob.gob.mx/notas/5767337",
+      "code": "5767337",
+      "has_document": true,
+      "has_html": true,
+      "has_image": true,
+      "issuer_primary": "PODER EJECUTIVO",
+      "issuer_secondary": "PRESIDENCIA DE LA REPUBLICA",
+      "journal_code": "322923",
+      "page_end": 0,
+      "page_start": 2,
+      "record_sha256": "7e5fe32ff4e726434712160b1b5d4d1766e77329a9e7d06da938852fce657a7d",
+      "section": "UNICA",
+      "source_api_url": "https://sidof.segob.gob.mx/dof/sidof/notas/nota/5767337",
+      "source_id": "sidof",
+      "tags": [
+        {
+          "confidence": "rule_match",
+          "evidence": "decreto",
+          "name": "document_type",
+          "rule_id": "document_type.decreto",
+          "rule_version": "1.5",
+          "value": "decreto"
+        },
+        {
+          "confidence": "low",
+          "evidence": "Decreto por el que se da a conocer el listado de plaguicidas que se determinan como prohibidos en el territorio nacional.",
+          "name": "topic",
+          "rule_id": "topic.other",
+          "rule_version": "1.5",
+          "value": "other"
+        }
+      ],
+      "title": "Decreto por el que se da a conocer el listado de plaguicidas que se determinan como prohibidos en el territorio nacional.",
+      "title_available": true
+    }
+  ],
+  "schema_version": "1.1",
+  "source": {
+    "edition": "vespertina",
+    "index_url": "https://sidof.segob.gob.mx/dof/sidof/notas/04-09-2025",
+    "name": "SIDOF open data",
+    "publication_date": "2025-09-04",
+    "source_id": "sidof"
+  }
+}

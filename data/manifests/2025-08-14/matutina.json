@@ -1,0 +1,55 @@
+{
+  "edition": "matutina",
+  "generated_at": "2027-01-01T21:09:04+00:00",
+  "insights": {
+    "by_document_type": {
+      "acuerdo": 4,
+      "aviso": 20,
+      "circular": 2,
+      "convenio": 7,
+      "otro": 147,
+      "sentencia": 1
+    },
+    "by_issuer": {
+      "AVISOS JUDICIALES Y GENERALES": 14,
+      "BANCO DE MEXICO": 4,
+      "CONVOCATORIAS PARA CONCURSOS DE ADQUISICIONES, ARRENDAMIENTOS, OBRAS Y SERVICIOS DEL SECTOR PUBLICO": 143,
+      "SECRETARIA ANTICORRUPCION Y BUEN GOBIERNO": 3,
+      "SECRETARIA DE CULTURA": 2,
+      "SECRETARIA DE ECONOMIA": 2,
+      "SECRETARIA DE GOBERNACION": 5,
+      "SECRETARIA DE HACIENDA Y CREDITO PUBLICO": 3,
+      "SECRETARIA DE MARINA": 3,
+      "SECRETARIA DE SALUD": 8,
+      "SECRETARIA DEL TRABAJO Y PREVISION SOCIAL": 2,
+      "SUPREMA CORTE DE JUSTICIA DE LA NACION": 2
+    },
+    "by_topic": {
+      "energy": 7,
+      "environment": 5,
+      "financial": 13,
+      "fiscal": 3,
+      "health": 5,
+      "intellectual_property": 1,
+      "intergovernmental": 7,
+      "judicial": 3,
+      "labor": 10,
+      "other": 103,
+      "religious_affairs": 4,
+      "trade": 1,
+      "transport": 23
+    }
+  },
+  "normalized_path": "data/normalized/2025-08-14/matutina.json",
+  "normalized_sha256": "5a8d368e7a3113a363b5ca30c5ce23216d3806b6c6c2c10a36c7d3f007cd8269",
+  "note_count": 191,
+  "parser_version": "sidof-1.1",
+  "publication_date": "2025-08-14",
+  "schema_version": "1.1",
+  "source": {
+    "authority": "primary",
+    "source_id": "sidof",
+    "url": "https://sidof.segob.gob.mx/dof/sidof/notas/14-08-2025"
+  },
+  "status": "changed"
+}

@@ -1,0 +1,67 @@
+{
+  "notes": [
+    {
+      "canonical_url": "https://sidof.segob.gob.mx/notas/5764896",
+      "code": "5764896",
+      "has_document": false,
+      "has_html": true,
+      "has_image": true,
+      "issuer_primary": "PODER EJECUTIVO",
+      "issuer_secondary": "SECRETARIA DE HACIENDA Y CREDITO PUBLICO",
+      "journal_code": "322423",
+      "page_end": 0,
+      "page_start": 2,
+      "record_sha256": "8118559beb9ab7a41953ff20e81d23461f8fc572112bfa6098468c7cb961f0d6",
+      "section": "UNICA",
+      "source_api_url": "https://sidof.segob.gob.mx/dof/sidof/notas/nota/5764896",
+      "source_id": "sidof",
+      "tags": [],
+      "title": "Nota DOF 5764896",
+      "title_available": false
+    },
+    {
+      "canonical_url": "https://sidof.segob.gob.mx/notas/5764897",
+      "code": "5764897",
+      "has_document": true,
+      "has_html": true,
+      "has_image": true,
+      "issuer_primary": "PODER EJECUTIVO",
+      "issuer_secondary": "SECRETARIA DE HACIENDA Y CREDITO PUBLICO",
+      "journal_code": "322423",
+      "page_end": 0,
+      "page_start": 2,
+      "record_sha256": "63108f383d4b34e2e8f3db87caebae43f6ba7c4df55360644fa762472268527b",
+      "section": "UNICA",
+      "source_api_url": "https://sidof.segob.gob.mx/dof/sidof/notas/nota/5764897",
+      "source_id": "sidof",
+      "tags": [
+        {
+          "confidence": "rule_match",
+          "evidence": "acuerdo",
+          "name": "document_type",
+          "rule_id": "document_type.acuerdo",
+          "rule_version": "1.5",
+          "value": "acuerdo"
+        },
+        {
+          "confidence": "rule_match",
+          "evidence": "importacion",
+          "name": "topic",
+          "rule_id": "topic.trade",
+          "rule_version": "1.5",
+          "value": "trade"
+        }
+      ],
+      "title": "Acuerdo Interinstitucional por el que se otorgan facilidades administrativas para la importación temporal de mercancías destinadas a la Copa Mundial de Fútbol 2026.",
+      "title_available": true
+    }
+  ],
+  "schema_version": "1.1",
+  "source": {
+    "edition": "vespertina",
+    "index_url": "https://sidof.segob.gob.mx/dof/sidof/notas/06-08-2025",
+    "name": "SIDOF open data",
+    "publication_date": "2025-08-06",
+    "source_id": "sidof"
+  }
+}

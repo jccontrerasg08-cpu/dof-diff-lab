@@ -1,0 +1,60 @@
+{
+  "edition": "matutina",
+  "generated_at": "2027-01-01T20:57:54+00:00",
+  "insights": {
+    "by_document_type": {
+      "acuerdo": 2,
+      "aviso": 17,
+      "circular": 1,
+      "convenio": 6,
+      "convocatoria": 2,
+      "otro": 81,
+      "resolucion": 1,
+      "sentencia": 3
+    },
+    "by_issuer": {
+      "AVISOS JUDICIALES Y GENERALES": 16,
+      "BANCO DE MEXICO": 4,
+      "CENTRO FEDERAL DE CONCILIACION Y REGISTRO LABORAL": 3,
+      "COMISION FEDERAL DE ELECTRICIDAD": 2,
+      "CONVOCATORIAS PARA CONCURSOS DE ADQUISICIONES, ARRENDAMIENTOS, OBRAS Y SERVICIOS DEL SECTOR PUBLICO": 72,
+      "INSTITUTO NACIONAL ELECTORAL": 2,
+      "SECRETARIA ANTICORRUPCION Y BUEN GOBIERNO": 2,
+      "SECRETARIA DE ECONOMIA": 6,
+      "SECRETARIA DE GOBERNACION": 2,
+      "SECRETARIA DE HACIENDA Y CREDITO PUBLICO": 2,
+      "SECRETARIA DE LAS MUJERES": 2,
+      "SECRETARIA DE SALUD": 6,
+      "SUPREMA CORTE DE JUSTICIA DE LA NACION": 5
+    },
+    "by_topic": {
+      "administrative_organization": 1,
+      "electoral": 2,
+      "energy": 8,
+      "environment": 1,
+      "financial": 4,
+      "fiscal": 3,
+      "gender": 1,
+      "health": 3,
+      "intergovernmental": 6,
+      "judicial": 5,
+      "labor": 4,
+      "other": 67,
+      "public_integrity": 2,
+      "trade": 1,
+      "transport": 11
+    }
+  },
+  "normalized_path": "data/normalized/2025-08-21/matutina.json",
+  "normalized_sha256": "9ed57fb2c6787453f0d541c6d904aa514ca4023d44760832713db5c8b5a12be5",
+  "note_count": 124,
+  "parser_version": "sidof-1.1",
+  "publication_date": "2025-08-21",
+  "schema_version": "1.1",
+  "source": {
+    "authority": "primary",
+    "source_id": "sidof",
+    "url": "https://sidof.segob.gob.mx/dof/sidof/notas/21-08-2025"
+  },
+  "status": "changed"
+}

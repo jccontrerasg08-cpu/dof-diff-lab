@@ -1,0 +1,58 @@
+{
+  "edition": "matutina",
+  "generated_at": "2027-01-01T21:29:32+00:00",
+  "insights": {
+    "by_document_type": {
+      "acuerdo": 8,
+      "aviso": 42,
+      "circular": 2,
+      "convenio": 6,
+      "decreto": 2,
+      "otro": 7,
+      "sentencia": 1
+    },
+    "by_issuer": {
+      "AVISOS JUDICIALES Y GENERALES": 39,
+      "BANCO DE MEXICO": 5,
+      "COMISION FEDERAL DE COMPETENCIA ECONOMICA": 2,
+      "INSTITUTO FEDERAL DE TELECOMUNICACIONES": 3,
+      "PRESIDENCIA DE LA REPUBLICA": 3,
+      "SECRETARIA ANTICORRUPCION Y BUEN GOBIERNO": 3,
+      "SECRETARIA DE AGRICULTURA Y DESARROLLO RURAL": 4,
+      "SECRETARIA DE DESARROLLO AGRARIO, TERRITORIAL Y URBANO": 2,
+      "SECRETARIA DE ENERGIA": 2,
+      "SECRETARIA DE HACIENDA Y CREDITO PUBLICO": 4,
+      "SECRETARIA DE INFRAESTRUCTURA, COMUNICACIONES Y TRANSPORTES": 2,
+      "SECRETARIA DE LAS MUJERES": 3,
+      "SECRETARIA DE RELACIONES EXTERIORES": 2,
+      "SECRETARIA DE SALUD": 6,
+      "SUPREMA CORTE DE JUSTICIA DE LA NACION": 2
+    },
+    "by_topic": {
+      "energy": 4,
+      "financial": 4,
+      "fiscal": 5,
+      "gender": 2,
+      "health": 3,
+      "intergovernmental": 6,
+      "judicial": 1,
+      "labor": 1,
+      "land": 2,
+      "other": 47,
+      "public_integrity": 2,
+      "transport": 1
+    }
+  },
+  "normalized_path": "data/normalized/2025-07-18/matutina.json",
+  "normalized_sha256": "bcd21b8e9efc6326fee934fe26f4543251d223824544b3129c296bf8da5a3bf9",
+  "note_count": 82,
+  "parser_version": "sidof-1.1",
+  "publication_date": "2025-07-18",
+  "schema_version": "1.1",
+  "source": {
+    "authority": "primary",
+    "source_id": "sidof",
+    "url": "https://sidof.segob.gob.mx/dof/sidof/notas/18-07-2025"
+  },
+  "status": "changed"
+}

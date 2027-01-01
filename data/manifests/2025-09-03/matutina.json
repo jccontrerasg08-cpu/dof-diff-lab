@@ -1,0 +1,56 @@
+{
+  "edition": "matutina",
+  "generated_at": "2027-01-01T20:47:39+00:00",
+  "insights": {
+    "by_document_type": {
+      "acuerdo": 5,
+      "aviso": 20,
+      "circular": 1,
+      "convenio": 6,
+      "decreto": 3,
+      "otro": 13,
+      "resolucion": 2
+    },
+    "by_issuer": {
+      "AVISOS JUDICIALES Y GENERALES": 16,
+      "BANCO DE MEXICO": 4,
+      "CONVOCATORIAS PARA CONCURSOS DE PLAZAS VACANTES DEL SERVICIO PROFESIONAL DE CARRERA EN LA ADMINISTRACION PUBLICA FEDERAL": 8,
+      "INSTITUTO NACIONAL ELECTORAL": 2,
+      "PRESIDENCIA DE LA REPUBLICA": 6,
+      "SECRETARIA ANTICORRUPCION Y BUEN GOBIERNO": 2,
+      "SECRETARIA DE AGRICULTURA Y DESARROLLO RURAL": 2,
+      "SECRETARIA DE ECONOMIA": 2,
+      "SECRETARIA DE GOBERNACION": 7,
+      "SECRETARIA DE HACIENDA Y CREDITO PUBLICO": 4,
+      "SECRETARIA DE SALUD": 6
+    },
+    "by_topic": {
+      "administrative_organization": 1,
+      "electoral": 1,
+      "environment": 1,
+      "financial": 3,
+      "fiscal": 4,
+      "health": 5,
+      "intergovernmental": 6,
+      "judicial": 1,
+      "other": 24,
+      "public_integrity": 2,
+      "public_procurement": 2,
+      "religious_affairs": 4,
+      "trade": 1,
+      "transport": 2
+    }
+  },
+  "normalized_path": "data/normalized/2025-09-03/matutina.json",
+  "normalized_sha256": "d630ee3ca1e2e6d627fdc47089f764595640c61062f6e97366f87a0c8e1e3b56",
+  "note_count": 59,
+  "parser_version": "sidof-1.1",
+  "publication_date": "2025-09-03",
+  "schema_version": "1.1",
+  "source": {
+    "authority": "primary",
+    "source_id": "sidof",
+    "url": "https://sidof.segob.gob.mx/dof/sidof/notas/03-09-2025"
+  },
+  "status": "changed"
+}

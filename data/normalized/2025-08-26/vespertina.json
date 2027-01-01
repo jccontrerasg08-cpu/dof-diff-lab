@@ -1,0 +1,67 @@
+{
+  "notes": [
+    {
+      "canonical_url": "https://sidof.segob.gob.mx/notas/5766716",
+      "code": "5766716",
+      "has_document": false,
+      "has_html": true,
+      "has_image": true,
+      "issuer_primary": "PODER EJECUTIVO",
+      "issuer_secondary": "PRESIDENCIA DE LA REPUBLICA",
+      "journal_code": "322743",
+      "page_end": 0,
+      "page_start": 2,
+      "record_sha256": "f315da1dde34c89336650b69fdd7541e6d7d1c9fa28cae1367656166473684e7",
+      "section": "UNICA",
+      "source_api_url": "https://sidof.segob.gob.mx/dof/sidof/notas/nota/5766716",
+      "source_id": "sidof",
+      "tags": [],
+      "title": "Nota DOF 5766716",
+      "title_available": false
+    },
+    {
+      "canonical_url": "https://sidof.segob.gob.mx/notas/5766717",
+      "code": "5766717",
+      "has_document": true,
+      "has_html": true,
+      "has_image": true,
+      "issuer_primary": "PODER EJECUTIVO",
+      "issuer_secondary": "PRESIDENCIA DE LA REPUBLICA",
+      "journal_code": "322743",
+      "page_end": 0,
+      "page_start": 2,
+      "record_sha256": "1fd0aeeb810c32fb87bc7b0797f86d41dac793ac97875c25d5fc732556ffc501",
+      "section": "UNICA",
+      "source_api_url": "https://sidof.segob.gob.mx/dof/sidof/notas/nota/5766717",
+      "source_id": "sidof",
+      "tags": [
+        {
+          "confidence": "rule_match",
+          "evidence": "decreto",
+          "name": "document_type",
+          "rule_id": "document_type.decreto",
+          "rule_version": "1.5",
+          "value": "decreto"
+        },
+        {
+          "confidence": "rule_match",
+          "evidence": "expropia",
+          "name": "topic",
+          "rule_id": "topic.land",
+          "rule_version": "1.5",
+          "value": "land"
+        }
+      ],
+      "title": "Decreto por el que se expropia por causa de utilidad pública la superficie de 16-13-69 hectáreas del ejido \"San Diego Chalma\", municipio de Tehuacán, estado de Puebla, a favor del Instituto Nacional del Suelo Sustentable.",
+      "title_available": true
+    }
+  ],
+  "schema_version": "1.1",
+  "source": {
+    "edition": "vespertina",
+    "index_url": "https://sidof.segob.gob.mx/dof/sidof/notas/26-08-2025",
+    "name": "SIDOF open data",
+    "publication_date": "2025-08-26",
+    "source_id": "sidof"
+  }
+}

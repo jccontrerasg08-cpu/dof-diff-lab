@@ -1,0 +1,67 @@
+{
+  "notes": [
+    {
+      "canonical_url": "https://sidof.segob.gob.mx/notas/5762236",
+      "code": "5762236",
+      "has_document": false,
+      "has_html": true,
+      "has_image": true,
+      "issuer_primary": "PODER EJECUTIVO",
+      "issuer_secondary": "SECRETARIA DE SALUD",
+      "journal_code": "321943",
+      "page_end": 0,
+      "page_start": 2,
+      "record_sha256": "90030cce07a492cff5efbf99e99b7d065b5501a357ebb96019cff80afa9bd656",
+      "section": "UNICA",
+      "source_api_url": "https://sidof.segob.gob.mx/dof/sidof/notas/nota/5762236",
+      "source_id": "sidof",
+      "tags": [],
+      "title": "Nota DOF 5762236",
+      "title_available": false
+    },
+    {
+      "canonical_url": "https://sidof.segob.gob.mx/notas/5762237",
+      "code": "5762237",
+      "has_document": true,
+      "has_html": true,
+      "has_image": true,
+      "issuer_primary": "PODER EJECUTIVO",
+      "issuer_secondary": "SECRETARIA DE SALUD",
+      "journal_code": "321943",
+      "page_end": 0,
+      "page_start": 2,
+      "record_sha256": "e39f8158c87dc41a61f8b968b34e87c6c928513fc69ea6fb930ea923a96ac864",
+      "section": "UNICA",
+      "source_api_url": "https://sidof.segob.gob.mx/dof/sidof/notas/nota/5762237",
+      "source_id": "sidof",
+      "tags": [
+        {
+          "confidence": "rule_match",
+          "evidence": "acuerdo",
+          "name": "document_type",
+          "rule_id": "document_type.acuerdo",
+          "rule_version": "1.5",
+          "value": "acuerdo"
+        },
+        {
+          "confidence": "rule_match",
+          "evidence": "salud",
+          "name": "topic",
+          "rule_id": "topic.health",
+          "rule_version": "1.5",
+          "value": "health"
+        }
+      ],
+      "title": "Acuerdo por el que se dan a conocer los Listados de dispositivos médicos considerados como de bajo riesgo que requieren registro sanitario, los que no requieren registro sanitario, y de aquellos productos que, por su naturaleza, características propias y uso no se consideran como insumos para la salud y por ende no requieren registro sanitario.",
+      "title_available": true
+    }
+  ],
+  "schema_version": "1.1",
+  "source": {
+    "edition": "vespertina",
+    "index_url": "https://sidof.segob.gob.mx/dof/sidof/notas/07-07-2025",
+    "name": "SIDOF open data",
+    "publication_date": "2025-07-07",
+    "source_id": "sidof"
+  }
+}

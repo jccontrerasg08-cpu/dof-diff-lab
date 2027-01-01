@@ -1,0 +1,60 @@
+{
+  "edition": "matutina",
+  "generated_at": "2027-01-01T21:40:12+00:00",
+  "insights": {
+    "by_document_type": {
+      "acuerdo": 5,
+      "aviso": 63,
+      "convenio": 7,
+      "decreto": 4,
+      "norma": 1,
+      "otro": 3,
+      "sentencia": 1
+    },
+    "by_issuer": {
+      "AVISOS JUDICIALES Y GENERALES": 60,
+      "BANCO DE MEXICO": 4,
+      "CONGRESO DE LA UNION": 2,
+      "INSTITUTO DE SEGURIDAD Y SERVICIOS SOCIALES DE LOS TRABAJADORES DEL ESTADO": 2,
+      "INSTITUTO NACIONAL ELECTORAL": 3,
+      "PRESIDENCIA DE LA REPUBLICA": 4,
+      "SECRETARIA DE ECONOMIA": 3,
+      "SECRETARIA DE GOBERNACION": 3,
+      "SECRETARIA DE LAS MUJERES": 5,
+      "SECRETARIA DE MARINA": 2,
+      "SECRETARIA DE SALUD": 4,
+      "SECRETARIA DE TURISMO": 2,
+      "SUPREMA CORTE DE JUSTICIA DE LA NACION": 2
+    },
+    "by_topic": {
+      "administrative_organization": 1,
+      "electoral": 2,
+      "environment": 1,
+      "financial": 3,
+      "fiscal": 2,
+      "gender": 4,
+      "health": 1,
+      "intergovernmental": 7,
+      "judicial": 1,
+      "labor": 1,
+      "land": 3,
+      "other": 63,
+      "public_procurement": 1,
+      "religious_affairs": 2,
+      "standards": 1,
+      "transport": 1
+    }
+  },
+  "normalized_path": "data/normalized/2025-07-07/matutina.json",
+  "normalized_sha256": "c7d51f9ab3af23d28c6d2759add653fef3daa2f18bd17e730535b8c78d1aeecd",
+  "note_count": 96,
+  "parser_version": "sidof-1.1",
+  "publication_date": "2025-07-07",
+  "schema_version": "1.1",
+  "source": {
+    "authority": "primary",
+    "source_id": "sidof",
+    "url": "https://sidof.segob.gob.mx/dof/sidof/notas/07-07-2025"
+  },
+  "status": "changed"
+}

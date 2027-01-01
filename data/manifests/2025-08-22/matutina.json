@@ -1,0 +1,54 @@
+{
+  "edition": "matutina",
+  "generated_at": "2027-01-01T20:55:56+00:00",
+  "insights": {
+    "by_document_type": {
+      "acuerdo": 8,
+      "aviso": 49,
+      "circular": 1,
+      "convenio": 6,
+      "otro": 7,
+      "sentencia": 4
+    },
+    "by_issuer": {
+      "AVISOS JUDICIALES Y GENERALES": 49,
+      "BANCO DE MEXICO": 4,
+      "CONSEJO DE LA JUDICATURA FEDERAL": 2,
+      "INSTITUTO NACIONAL DE ESTADISTICA Y GEOGRAFIA": 2,
+      "SECRETARIA ANTICORRUPCION Y BUEN GOBIERNO": 2,
+      "SECRETARIA DE DESARROLLO AGRARIO, TERRITORIAL Y URBANO": 3,
+      "SECRETARIA DE ECONOMIA": 2,
+      "SECRETARIA DE ENERGIA": 3,
+      "SECRETARIA DE GOBERNACION": 2,
+      "SECRETARIA DE HACIENDA Y CREDITO PUBLICO": 4,
+      "SECRETARIA DE SALUD": 7,
+      "SECRETARIA DEL TRABAJO Y PREVISION SOCIAL": 2,
+      "SUPREMA CORTE DE JUSTICIA DE LA NACION": 5
+    },
+    "by_topic": {
+      "energy": 5,
+      "environment": 1,
+      "financial": 5,
+      "fiscal": 5,
+      "health": 2,
+      "intergovernmental": 6,
+      "judicial": 4,
+      "labor": 1,
+      "land": 1,
+      "other": 52,
+      "public_integrity": 1
+    }
+  },
+  "normalized_path": "data/normalized/2025-08-22/matutina.json",
+  "normalized_sha256": "5342c4eaadc9c5db04fa0e0c322558afbb6f583b2df96c9b6ec98acec3ec0507",
+  "note_count": 87,
+  "parser_version": "sidof-1.1",
+  "publication_date": "2025-08-22",
+  "schema_version": "1.1",
+  "source": {
+    "authority": "primary",
+    "source_id": "sidof",
+    "url": "https://sidof.segob.gob.mx/dof/sidof/notas/22-08-2025"
+  },
+  "status": "changed"
+}

@@ -1,0 +1,67 @@
+{
+  "notes": [
+    {
+      "canonical_url": "https://sidof.segob.gob.mx/notas/5764496",
+      "code": "5764496",
+      "has_document": false,
+      "has_html": true,
+      "has_image": false,
+      "issuer_primary": "PODER EJECUTIVO",
+      "issuer_secondary": "SECRETARIA DE MEDIO AMBIENTE Y RECURSOS NATURALES",
+      "journal_code": "322343",
+      "page_end": 0,
+      "page_start": 2,
+      "record_sha256": "ef5160e601be1049b91e7f8c57697096381f43a6c3a0c8face1c548e439e345c",
+      "section": "UNICA",
+      "source_api_url": "https://sidof.segob.gob.mx/dof/sidof/notas/nota/5764496",
+      "source_id": "sidof",
+      "tags": [],
+      "title": "Nota DOF 5764496",
+      "title_available": false
+    },
+    {
+      "canonical_url": "https://sidof.segob.gob.mx/notas/5764497",
+      "code": "5764497",
+      "has_document": true,
+      "has_html": true,
+      "has_image": false,
+      "issuer_primary": "PODER EJECUTIVO",
+      "issuer_secondary": "SECRETARIA DE MEDIO AMBIENTE Y RECURSOS NATURALES",
+      "journal_code": "322343",
+      "page_end": 0,
+      "page_start": 2,
+      "record_sha256": "c7871f797c20af37cb3a28a6d917da3bfe180498c2dbb9669c643497f37774ed",
+      "section": "UNICA",
+      "source_api_url": "https://sidof.segob.gob.mx/dof/sidof/notas/nota/5764497",
+      "source_id": "sidof",
+      "tags": [
+        {
+          "confidence": "rule_match",
+          "evidence": "acuerdo",
+          "name": "document_type",
+          "rule_id": "document_type.acuerdo",
+          "rule_version": "1.5",
+          "value": "acuerdo"
+        },
+        {
+          "confidence": "low",
+          "evidence": "SECRETARIA DE MEDIO AMBIENTE Y RECURSOS NATURALES",
+          "name": "topic",
+          "rule_id": "topic.issuer.environment",
+          "rule_version": "1.5",
+          "value": "environment"
+        }
+      ],
+      "title": "Acuerdo por el que se emite la Declaratoria del Polo de Desarrollo de Economía Circular para el Bienestar, Parque Hidalgo.",
+      "title_available": true
+    }
+  ],
+  "schema_version": "1.1",
+  "source": {
+    "edition": "vespertina",
+    "index_url": "https://sidof.segob.gob.mx/dof/sidof/notas/01-08-2025",
+    "name": "SIDOF open data",
+    "publication_date": "2025-08-01",
+    "source_id": "sidof"
+  }
+}

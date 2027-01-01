@@ -1,0 +1,67 @@
+{
+  "notes": [
+    {
+      "canonical_url": "https://sidof.segob.gob.mx/notas/5763296",
+      "code": "5763296",
+      "has_document": false,
+      "has_html": true,
+      "has_image": true,
+      "issuer_primary": "PODER EJECUTIVO",
+      "issuer_secondary": "SECRETARIA DE GOBERNACION",
+      "journal_code": "322123",
+      "page_end": 0,
+      "page_start": 2,
+      "record_sha256": "fa32bd0b09d1865948c607347f5555beecde6a377b0cfd5e005f32bda6a597d6",
+      "section": "UNICA",
+      "source_api_url": "https://sidof.segob.gob.mx/dof/sidof/notas/nota/5763296",
+      "source_id": "sidof",
+      "tags": [],
+      "title": "Nota DOF 5763296",
+      "title_available": false
+    },
+    {
+      "canonical_url": "https://sidof.segob.gob.mx/notas/5763297",
+      "code": "5763297",
+      "has_document": true,
+      "has_html": true,
+      "has_image": true,
+      "issuer_primary": "PODER EJECUTIVO",
+      "issuer_secondary": "SECRETARIA DE GOBERNACION",
+      "journal_code": "322123",
+      "page_end": 0,
+      "page_start": 2,
+      "record_sha256": "5626da780869b2a0f112edb4240b1cf040ecb905a1d1973d3dfbce0716f6ea4e",
+      "section": "UNICA",
+      "source_api_url": "https://sidof.segob.gob.mx/dof/sidof/notas/nota/5763297",
+      "source_id": "sidof",
+      "tags": [
+        {
+          "confidence": "rule_match",
+          "evidence": "acuerdo",
+          "name": "document_type",
+          "rule_id": "document_type.acuerdo",
+          "rule_version": "1.5",
+          "value": "acuerdo"
+        },
+        {
+          "confidence": "low",
+          "evidence": "Acuerdo por el que se establecen los Lineamientos para la mejora y simplificación del procedimiento para el ingreso del menaje doméstico de personas mexicanas repatriadas o en retorno a territorio nacional desde los Estados Unidos de América.",
+          "name": "topic",
+          "rule_id": "topic.other",
+          "rule_version": "1.5",
+          "value": "other"
+        }
+      ],
+      "title": "Acuerdo por el que se establecen los Lineamientos para la mejora y simplificación del procedimiento para el ingreso del menaje doméstico de personas mexicanas repatriadas o en retorno a territorio nacional desde los Estados Unidos de América.",
+      "title_available": true
+    }
+  ],
+  "schema_version": "1.1",
+  "source": {
+    "edition": "vespertina",
+    "index_url": "https://sidof.segob.gob.mx/dof/sidof/notas/17-07-2025",
+    "name": "SIDOF open data",
+    "publication_date": "2025-07-17",
+    "source_id": "sidof"
+  }
+}

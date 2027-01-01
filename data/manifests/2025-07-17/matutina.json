@@ -1,0 +1,56 @@
+{
+  "edition": "matutina",
+  "generated_at": "2027-01-01T21:30:29+00:00",
+  "insights": {
+    "by_document_type": {
+      "acuerdo": 5,
+      "aviso": 19,
+      "convenio": 7,
+      "convocatoria": 1,
+      "otro": 73,
+      "sentencia": 1
+    },
+    "by_issuer": {
+      "AVISOS JUDICIALES Y GENERALES": 19,
+      "BANCO DE MEXICO": 4,
+      "CONVOCATORIAS PARA CONCURSOS DE ADQUISICIONES, ARRENDAMIENTOS, OBRAS Y SERVICIOS DEL SECTOR PUBLICO": 63,
+      "INSTITUTO DE SEGURIDAD Y SERVICIOS SOCIALES DE LOS TRABAJADORES DEL ESTADO": 2,
+      "INSTITUTO MEXICANO DE LA PROPIEDAD INDUSTRIAL": 3,
+      "SECRETARIA DE AGRICULTURA Y DESARROLLO RURAL": 4,
+      "SECRETARIA DE HACIENDA Y CREDITO PUBLICO": 3,
+      "SECRETARIA DE LAS MUJERES": 3,
+      "SECRETARIA DE MEDIO AMBIENTE Y RECURSOS NATURALES": 4,
+      "SECRETARIA DE SALUD": 5,
+      "SECRETARIA DE SEGURIDAD Y PROTECCION CIUDADANA": 2,
+      "SECRETARIA DEL TRABAJO Y PREVISION SOCIAL": 3,
+      "SUPREMA CORTE DE JUSTICIA DE LA NACION": 2
+    },
+    "by_topic": {
+      "electoral": 3,
+      "energy": 9,
+      "environment": 6,
+      "financial": 6,
+      "fiscal": 4,
+      "gender": 2,
+      "health": 4,
+      "intergovernmental": 7,
+      "judicial": 1,
+      "labor": 7,
+      "other": 59,
+      "trade": 2,
+      "transport": 3
+    }
+  },
+  "normalized_path": "data/normalized/2025-07-17/matutina.json",
+  "normalized_sha256": "07a6da9b29137ce98db220a592248ee2d78b97a9283c5f8a3b43dbe7d25eb005",
+  "note_count": 117,
+  "parser_version": "sidof-1.1",
+  "publication_date": "2025-07-17",
+  "schema_version": "1.1",
+  "source": {
+    "authority": "primary",
+    "source_id": "sidof",
+    "url": "https://sidof.segob.gob.mx/dof/sidof/notas/17-07-2025"
+  },
+  "status": "changed"
+}

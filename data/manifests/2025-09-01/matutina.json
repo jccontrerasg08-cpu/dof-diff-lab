@@ -1,0 +1,47 @@
+{
+  "edition": "matutina",
+  "generated_at": "2027-01-01T20:50:07+00:00",
+  "insights": {
+    "by_document_type": {
+      "acuerdo": 2,
+      "aviso": 14,
+      "convenio": 4,
+      "decreto": 3,
+      "norma": 1,
+      "otro": 8
+    },
+    "by_issuer": {
+      "AVISOS JUDICIALES Y GENERALES": 14,
+      "BANCO DE MEXICO": 4,
+      "INSTITUTO NACIONAL DE ESTADISTICA Y GEOGRAFIA": 2,
+      "PRESIDENCIA DE LA REPUBLICA": 7,
+      "SECRETARIA ANTICORRUPCION Y BUEN GOBIERNO": 2,
+      "SECRETARIA DE ENERGIA": 2,
+      "SECRETARIA DE MEDIO AMBIENTE Y RECURSOS NATURALES": 2,
+      "SECRETARIA DE SALUD": 5,
+      "SECRETARIA DE SEGURIDAD Y PROTECCION CIUDADANA": 2
+    },
+    "by_topic": {
+      "environment": 1,
+      "financial": 3,
+      "fiscal": 2,
+      "health": 3,
+      "intergovernmental": 4,
+      "other": 23,
+      "public_integrity": 1,
+      "standards": 1
+    }
+  },
+  "normalized_path": "data/normalized/2025-09-01/matutina.json",
+  "normalized_sha256": "eb51b2f3b745064f41ef807ae6eb44da4bb7e2c324e4d220f3e7ed8e81cfcd7d",
+  "note_count": 40,
+  "parser_version": "sidof-1.1",
+  "publication_date": "2025-09-01",
+  "schema_version": "1.1",
+  "source": {
+    "authority": "primary",
+    "source_id": "sidof",
+    "url": "https://sidof.segob.gob.mx/dof/sidof/notas/01-09-2025"
+  },
+  "status": "changed"
+}
