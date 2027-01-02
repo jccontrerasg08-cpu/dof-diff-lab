@@ -71,6 +71,11 @@ def main() -> None:
     assert "--have-text tmp/have-text.txt" in workflow
     assert "START: ${{ inputs.start || '2020-01-01' }}" in workflow and "GIT_START: '2025-01-01'" in workflow
     assert "--mark-empty" in workflow
+    # Un 500 de GitHub marca la fecha para reintento; no aborta la corrida.
+    assert "source .github/scripts/releases.sh" in workflow
+    assert 'publicar_dia "$day" --latest=false || { retry+=("$day"); continue; }' in workflow
+    assert "reintentar listar_texto" in workflow
+    assert "gh release create" not in workflow and "gh release download" not in workflow
     assert "exit 1" in workflow.rsplit("Avisar si alguna fecha", 1)[1]
     import re
     refs = re.findall(r"uses:\s*[^@\s]+@([^\s]+)", workflow)

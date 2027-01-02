@@ -144,8 +144,8 @@ jobs:
           PUBLICATION_DATE: ${{ needs.capture.outputs.publication_date }}
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
         run: |
-          # GitHub a veces responde 500 al reemplazar un asset: un reintento evita perder la corrida.
-          subir() { gh release upload "$@" --clobber || { sleep 15; gh release upload "$@" --clobber; }; }
+          # La API de GitHub responde 500 a ratos: estas funciones reintentan cada llamada.
+          source .github/scripts/releases.sh
           failed=0
           for dir in $(ls -d data/normalized/*/ | tail -n 7); do
             day="$(basename "$dir")"
@@ -157,32 +157,16 @@ jobs:
             fi
             python3 -m dof_diff_lab.fulltext --date "$day" --root . --output tmp/texto || failed=1
             [[ -s "$file" ]] || continue
-            gh release view "$tag" >/dev/null 2>&1 || gh release create "$tag" \
-              --title "Texto completo DOF ${day:0:7}" \
-              --notes "Un archivo JSONL comprimido por día con el texto de cada nota, tomado de dof.gob.mx. Derivado técnico: la fuente oficial es la publicación en el DOF."
-            subir "$tag" "$file"
-            # Índice del mes sin texto ni tablas, para buscar en muchos días sin bajar cada uno.
-            month_index="tmp/texto/${day:0:7}.indice.jsonl.gz"
-            [[ -f "$month_index" ]] || gh release download "$tag" -p "${day:0:7}.indice.jsonl.gz" -D tmp/texto 2>/dev/null || true
-            python3 -m dof_diff_lab.month_index --index "$month_index" --day-file "$file" --date "$day"
-            subir "$tag" "$month_index"
-            # Notas sin texto completo (solo imagen, muy grandes o solo título).
-            index="tmp/texto/${day}.sin-texto.json"
-            [[ -s "$index" ]] && subir "$tag" "$index"
-            # Versión en Word de esas notas, cuando dof.gob.mx la entrega.
-            word="tmp/texto/${day}.word.zip"
-            [[ -s "$word" ]] && subir "$tag" "$word"
-            # Texto de esos Word (LibreOffice), aparte del archivo del día.
-            word_text="tmp/texto/${day}.word.jsonl.gz"
-            [[ -s "$word_text" ]] && subir "$tag" "$word_text"
+            # Si GitHub falla aun con reintentos, se marca y se sigue con los demás días.
+            publicar_dia "$day" || { failed=1; continue; }
             # Segunda lectura con Gemini (sugerencias para revisión, no datos
             # oficiales). Solo corre si existe el secreto GEMINI_API_KEY.
             python3 -m dof_diff_lab.ai_review --date "$day" || true
             review="tmp/texto/${day}.revision-ia.json"
-            [[ -s "$review" ]] && subir "$tag" "$review"
+            if [[ -s "$review" ]]; then subir "$tag" "$review" || failed=1; fi
           done
           if [[ "$failed" != 0 ]]; then
-            echo "Una o más notas quedaron sin texto; las demás sí se subieron." >&2
+            echo "Una o más notas o archivos no quedaron arriba; los demás sí se subieron." >&2
             exit 1
           fi
 

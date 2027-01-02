@@ -53,12 +53,15 @@ jobs:
           # Desde esta fecha los metadatos van a git; antes, solo el texto a releases.
           GIT_START: '2025-01-01'
         run: |
-          # GitHub a veces responde 500 al reemplazar un asset: hasta cuatro intentos evitan perder la corrida.
-          subir() { for wait in 15 30 60 0; do gh release upload "$@" --clobber && return 0; (( wait )) && sleep "$wait"; done; return 1; }
+          # La API de GitHub responde 500 a ratos: estas funciones reintentan cada llamada.
+          source .github/scripts/releases.sh
           today="$(TZ=America/Mexico_City date +%F)"
           mkdir -p tmp
-          gh api "repos/${GITHUB_REPOSITORY}/releases?per_page=100" --paginate \
-            --jq '.[] | select(.tag_name | startswith("texto-")) | .assets[].name' > tmp/have-text.txt
+          listar_texto() {
+            gh api "repos/${GITHUB_REPOSITORY}/releases?per_page=100" --paginate \
+              --jq '.[] | select(.tag_name | startswith("texto-")) | .assets[].name' > tmp/have-text.txt
+          }
+          reintentar listar_texto
           if [[ -n "$DATES" ]]; then
             # Fechas pedidas a mano (p. ej. un decreto viejo que hace falta ya).
             days="$(python3 -c 'import sys,datetime; print(" ".join(datetime.date.fromisoformat(d).isoformat() for d in sys.argv[1:]))' $DATES)"
@@ -96,28 +99,10 @@ jobs:
               else
                 python3 -m dof_diff_lab.fulltext --date "$day" --root . --output tmp/texto || { retry+=("$day"); continue; }
               fi
-              file="tmp/texto/${day}.jsonl.gz"
-              [[ -s "$file" ]] || continue
-              tag="texto-${day:0:7}"
+              [[ -s "tmp/texto/${day}.jsonl.gz" ]] || continue
               # Un mes pasado no debe quedar como "Latest": ese lugar es del mes en curso.
-              gh release view "$tag" >/dev/null 2>&1 || gh release create "$tag" --latest=false \
-                --title "Texto completo DOF ${day:0:7}" \
-                --notes "Un archivo JSONL comprimido por día con el texto de cada nota, tomado de dof.gob.mx. Derivado técnico: la fuente oficial es la publicación en el DOF."
-              subir "$tag" "$file"
-              # Índice del mes sin texto ni tablas, para buscar en muchos días sin bajar cada uno.
-              month_index="tmp/texto/${day:0:7}.indice.jsonl.gz"
-              [[ -f "$month_index" ]] || gh release download "$tag" -p "${day:0:7}.indice.jsonl.gz" -D tmp/texto 2>/dev/null || true
-              python3 -m dof_diff_lab.month_index --index "$month_index" --day-file "$file" --date "$day"
-              subir "$tag" "$month_index"
-              # Notas sin texto completo (solo imagen, muy grandes o solo título).
-              index="tmp/texto/${day}.sin-texto.json"
-              [[ -s "$index" ]] && subir "$tag" "$index"
-              # Versión en Word de esas notas, cuando dof.gob.mx la entrega.
-              word="tmp/texto/${day}.word.zip"
-              [[ -s "$word" ]] && subir "$tag" "$word"
-              # Texto de esos Word (LibreOffice), aparte del archivo del día.
-              word_text="tmp/texto/${day}.word.jsonl.gz"
-              [[ -s "$word_text" ]] && subir "$tag" "$word_text"
+              # Si GitHub falla aun con reintentos, la fecha se reintenta al final.
+              publicar_dia "$day" --latest=false || { retry+=("$day"); continue; }
             done
             [[ ${#retry[@]} -eq 0 ]] && break
             pending="${retry[*]}"
